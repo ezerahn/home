@@ -105,3 +105,12 @@ table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
 .legend{font-size:13px;margin-top:12px} .legend .bdg{margin-left:6px}
 .legend .bdg:first-child{margin-left:0}
 .expl dt.k-단{color:var(--ok)}
+
+/* 지원 안 할 학교: 회색 처리 (application.csv 지원여부 = X) */
+#schTbl tr[data-ap="x"] td{background:#f1f1ef;color:#8d8d88}
+#schTbl tr[data-ap="x"] td a,#schTbl tr[data-ap="x"] td b{color:#8d8d88}
+#schTbl tr[data-ap="x"] td .pill{background:#e4e4e1;color:#8d8d88}
+.card.off{background:#f1f1ef;border-color:#e2e2df}
+.card.off b,.card.off .sub,.card.off .go{color:#8d8d88}
+.card.off .ico{filter:grayscale(1);opacity:.6}
+.card.off .go{background:#d9d9d5;color:#fff}
