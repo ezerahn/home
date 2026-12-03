@@ -1,1 +1,3092 @@
-[]
+[
+ {
+  "id": "gachon-s1-1",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 1,
+  "question": "The senator, usually so talkative, turned **cagey** when reporters asked about the donation.",
+  "choices": [
+   "evasive",
+   "irate",
+   "jocular",
+   "contrite"
+  ],
+  "answer": 0,
+  "explanation": "정답: cagey 말을 아끼는 = evasive"
+ },
+ {
+  "id": "gachon-s1-2",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 2,
+  "question": "Critics **panned** the sequel, calling it a lazy retread of the original.",
+  "choices": [
+   "lauded",
+   "lambasted",
+   "parodied",
+   "shelved"
+  ],
+  "answer": 1,
+  "explanation": "정답: pan 혹평하다 = lambaste"
+ },
+ {
+  "id": "gachon-s1-3",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 3,
+  "question": "The startup's valuation had been **inflated** by hype rather than by revenue.",
+  "choices": [
+   "audited",
+   "eroded",
+   "bloated",
+   "vindicated"
+  ],
+  "answer": 2,
+  "explanation": "정답: inflated 부풀려진 = bloated"
+ },
+ {
+  "id": "gachon-s1-4",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 4,
+  "question": "After years of **penny-pinching**, the couple finally had enough for a deposit on a house.",
+  "choices": [
+   "philandering",
+   "procrastination",
+   "profligacy",
+   "parsimony"
+  ],
+  "answer": 3,
+  "explanation": "정답: penny-pinching 인색함 = parsimony"
+ },
+ {
+  "id": "gachon-s1-5",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 5,
+  "question": "The mayor tried to **paper over** the rift within his own party before the election.",
+  "choices": [
+   "conceal",
+   "widen",
+   "exploit",
+   "lament"
+  ],
+  "answer": 0,
+  "explanation": "정답: paper over 덮어 가리다 = conceal"
+ },
+ {
+  "id": "gachon-s1-6",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 6,
+  "question": "Her memoir is refreshingly free of the **mawkish** nostalgia that mars so many books of its kind.",
+  "choices": [
+   "caustic",
+   "maudlin",
+   "pedantic",
+   "furtive"
+  ],
+  "answer": 1,
+  "explanation": "정답: mawkish 감상적인 = maudlin"
+ },
+ {
+  "id": "gachon-s1-7",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 7,
+  "question": "The chef's menu is a **mishmash** of Korean, Mexican and Southern flavors.",
+  "choices": [
+   "paragon",
+   "travesty",
+   "hodgepodge",
+   "distillation"
+  ],
+  "answer": 2,
+  "explanation": "정답: mishmash 뒤죽박죽 = hodgepodge"
+ },
+ {
+  "id": "gachon-s1-8",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 8,
+  "question": "Regulators have been **dragging their feet** on rules for self-driving cars.",
+  "choices": [
+   "backtracking",
+   "overreaching",
+   "colluding",
+   "stalling"
+  ],
+  "answer": 3,
+  "explanation": "정답: drag one's feet 꾸물거리다 = stall"
+ },
+ {
+  "id": "gachon-s1-9",
+  "type": "어법 오류",
+  "set": "세트 1",
+  "no": 9,
+  "question": "Few inventions have reshaped domestic life ①as thoroughly as the refrigerator. Before it, households ②shopped daily and preserved food by salting or drying; after it, a week's groceries could ③be stored at once. What we eat, how often we shop, and even the layout of our kitchens ④was altered by a humming box in the corner.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ was → were(주어 3개)"
+ },
+ {
+  "id": "gachon-s1-10",
+  "type": "어법 오류",
+  "set": "세트 1",
+  "no": 10,
+  "question": "The novelist insists that she never set out ①to write about grief. The subject, she says, simply arrived, ②as uninvited as the loss itself, and refused to leave. Critics who read the book as therapy ③misses the point: it is less a record of healing ④than an argument with the idea that one must heal.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ misses → miss(주어 Critics)"
+ },
+ {
+  "id": "gachon-s1-11",
+  "type": "어법 오류",
+  "set": "세트 1",
+  "no": 11,
+  "question": "①Had the committee read the engineers' memo, the launch would have been postponed. Instead, the warning, ②buried on page forty of an appendix, went unnoticed, and the managers, ③confident that every risk had been reviewed, gave an approval ④what they would regret for the rest of their careers.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ what → that"
+ },
+ {
+  "id": "gachon-s1-12",
+  "type": "어법·연결 빈칸",
+  "set": "세트 1",
+  "no": 12,
+  "question": "Streaming was supposed to free viewers from the tyranny of schedules. ______ has it done so than it has imposed a new burden: the obligation to choose, endlessly, from a catalogue too vast to survey.",
+  "choices": [
+   "No sooner",
+   "Hardly ever",
+   "Not only",
+   "So much"
+  ],
+  "answer": 0,
+  "explanation": "포인트: No sooner ~ than 도치"
+ },
+ {
+  "id": "gachon-s1-13",
+  "type": "어법·연결 빈칸",
+  "set": "세트 1",
+  "no": 13,
+  "question": "The museum's defenders argue that the sculptures are safer in London than they would be in Athens. ______, the argument is beside the point: the question is not where the marbles are best preserved but to whom they belong.",
+  "choices": [
+   "For that reason",
+   "By the same token",
+   "As a result",
+   "Be that as it may"
+  ],
+  "answer": 3,
+  "explanation": "포인트: Be that as it may(그렇다 하더라도)"
+ },
+ {
+  "id": "gachon-s1-14",
+  "type": "어법·연결 빈칸",
+  "set": "세트 1",
+  "no": 14,
+  "question": "The essayist writes about her hometown with affection but without illusion. She loves it ______ its narrowness, the way one loves a difficult relative.",
+  "choices": [
+   "owing to",
+   "in lieu of",
+   "for all",
+   "on behalf of"
+  ],
+  "answer": 2,
+  "explanation": "포인트: for all(…에도 불구하고)"
+ },
+ {
+  "id": "gachon-s1-15",
+  "type": "논리 빈칸",
+  "set": "세트 1",
+  "no": 15,
+  "question": "When the factory closed, officials promised that retraining would turn steelworkers into coders. A decade later the promise looks ______: most of those laid off are working for lower wages, and few ever wrote a line of code.",
+  "choices": [
+   "prescient",
+   "hollow",
+   "modest",
+   "overdue"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s1-16",
+  "type": "논리 빈칸",
+  "set": "세트 1",
+  "no": 16,
+  "question": "The biographer has a weakness for speculation. Where the record is silent, she does not hesitate to ______ what her subject \"must have felt.\"",
+  "choices": [
+   "omit",
+   "verify",
+   "conjecture",
+   "retract"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s1-17",
+  "type": "논리 빈칸",
+  "set": "세트 1",
+  "no": 17,
+  "question": "Luxury brands have long understood that ______ is part of the appeal. A handbag that anyone could buy would be a handbag that few would want.",
+  "choices": [
+   "scarcity",
+   "durability",
+   "practicality",
+   "novelty"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s1-18",
+  "type": "논리 빈칸",
+  "set": "세트 1",
+  "no": 18,
+  "question": "The film's reputation has undergone a remarkable ______. Dismissed on release as a self-indulgent failure, it is now routinely listed among the greatest ever made.",
+  "choices": [
+   "decline",
+   "scrutiny",
+   "plateau",
+   "rehabilitation"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s1-19",
+  "type": "논리 빈칸",
+  "set": "세트 1",
+  "no": 19,
+  "question": "Economists like to say that there is no such thing as a free lunch. Social media, which costs its users nothing, would seem to be an exception—until one remembers that the users are not the customers but the ______.",
+  "choices": [
+   "critics",
+   "product",
+   "investors",
+   "audience"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s1-20",
+  "type": "논리 빈칸",
+  "set": "세트 1",
+  "no": 20,
+  "question": "The peace agreement was ______ from the start. Neither side trusted the other, the mediators lacked authority, and the ceasefire line ran through the middle of contested villages.",
+  "choices": [
+   "auspicious",
+   "binding",
+   "precarious",
+   "lopsided"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s1-21",
+  "type": "논리 빈칸",
+  "set": "세트 1",
+  "no": 21,
+  "question": "Politicians praise small business in every speech, yet the tax code they write consistently favors large corporations. The gap between ______ is hard to miss.",
+  "choices": [
+   "rhetoric and policy",
+   "supply and demand",
+   "cause and effect",
+   "risk and reward"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s1-22",
+  "type": "논리 빈칸",
+  "set": "세트 1",
+  "no": 22,
+  "question": "Translation is often described as loss, but the best translators regard it as ______: an opportunity to discover what the original was doing by being forced to do it again in another language.",
+  "choices": [
+   "a betrayal",
+   "a compromise",
+   "an imitation",
+   "a form of close reading"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s1-23",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 23,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "stubbornness …… abandonment",
+   "greed …… prosperity",
+   "ambition …… renovation",
+   "ignorance …… hospitality"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The village's last bakery closed in the spring. Its owner, seventy-nine, had kept it open years longer than the accounts justified, out of what she called (A)________; when she finally retired there was no one to take over. The shelves are still there, and the sign. Visitors sometimes photograph the building, mistaking (B)________ for charm."
+ },
+ {
+  "id": "gachon-s1-24",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 24,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "The parking rules lowered the cost of housing.",
+   "The rules ended up deepening the car dependence they were meant to manage.",
+   "Cities repealed the rules because few people still own cars.",
+   "Developers lobbied for more parking than the rules required."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "For most of the twentieth century, American cities required every new building to provide a minimum number of parking spaces. The rules were meant to keep parked cars off crowded streets. Their effect was to make housing more expensive, since each space added substantially to construction costs, and to spread buildings apart behind seas of asphalt, making it harder to live without a car. Dozens of cities have now repealed the requirements."
+ },
+ {
+  "id": "gachon-s1-25",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 25,
+  "question": "Which of the following is the most appropriate title of the passage?",
+  "choices": [
+   "Why Typing Should Be Banned in Schools",
+   "A History of Note-Taking in the Classroom",
+   "How Lecturers Can Hold Students' Attention",
+   "The Hidden Advantage of Writing Slowly"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Handwriting is disappearing from classrooms, and many educators see no reason to mourn it. Yet studies suggest that students who take notes by hand understand lectures better than those who type. Typists tend to transcribe word for word; hand-writers, unable to keep up, are forced to summarize, and summarizing is a form of thinking. The slowness that makes handwriting seem obsolete may be precisely its value."
+ },
+ {
+  "id": "gachon-s1-26",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 26,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "retire …… laboratory",
+   "resurrect …… rerun",
+   "criticize …… marketplace",
+   "invent …… rehearsal"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Nostalgia sells. Studios (A)________ old franchises not because audiences demand them but because a familiar title reduces risk. The result is a culture that looks increasingly like a (B)________: everything in it has been seen before."
+ },
+ {
+  "id": "gachon-s1-27",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 27,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "inconspicuous",
+   "exhausted",
+   "reckless",
+   "notorious"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "What distinguishes Mira Okafor from other marathon runners is not speed but restraint. For the first thirty kilometers she is almost (A)anonymous, tucked into the pack, letting others set the pace and take the wind. Commentators call it patience; her rivals, who have learned what follows, call it something less polite. Only when the leaders begin to tire does she move, and by then the race is usually over."
+ },
+ {
+  "id": "gachon-s1-28",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 28,
+  "question": "Which of the following best summarizes the main point of the passage?",
+  "choices": [
+   "Okafor's rivals refuse to run beside her.",
+   "Commentators misunderstand the marathon.",
+   "Okafor wins by holding back until late in the race.",
+   "Okafor is the fastest starter among marathon runners."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "What distinguishes Mira Okafor from other marathon runners is not speed but restraint. For the first thirty kilometers she is almost (A)anonymous, tucked into the pack, letting others set the pace and take the wind. Commentators call it patience; her rivals, who have learned what follows, call it something less polite. Only when the leaders begin to tire does she move, and by then the race is usually over."
+ },
+ {
+  "id": "gachon-s1-29",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 29,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "soothes",
+   "fuels",
+   "conceals",
+   "measures"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Doomscrolling refers to the compulsive consumption of negative news online, typically late at night and long past the point of usefulness. Researchers describe it as a self-reinforcing loop: anxiety prompts a search for information, the information (A)stokes further anxiety, and the feed, designed to supply whatever holds attention, obliges. What separates it from simply keeping informed is that the reader gains no new understanding and feels unable to stop."
+ },
+ {
+  "id": "gachon-s1-30",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 30,
+  "question": "According to the passage, what distinguishes doomscrolling from keeping informed?",
+  "choices": [
+   "The time of day at which the news is read",
+   "The number of sources that the reader consults",
+   "The accuracy of the news being read",
+   "The absence of any benefit, combined with a loss of control"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Doomscrolling refers to the compulsive consumption of negative news online, typically late at night and long past the point of usefulness. Researchers describe it as a self-reinforcing loop: anxiety prompts a search for information, the information (A)stokes further anxiety, and the feed, designed to supply whatever holds attention, obliges. What separates it from simply keeping informed is that the reader gains no new understanding and feels unable to stop."
+ },
+ {
+  "id": "gachon-s1-31",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 31,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "People with a large hippocampus are drawn to taxi driving.",
+   "The change appears to result from the demands of navigation rather than from driving as such.",
+   "Bus drivers have better memories than taxi drivers.",
+   "Trainees who failed had unusually small brains to begin with."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "A study of London taxi drivers, who must memorize thousands of streets to earn a licence, found that the rear part of their hippocampus—a region involved in spatial memory—was larger than in other adults, and largest in those who had driven longest. Bus drivers, who follow fixed routes, showed no such difference. Trainees who failed the licensing exam showed no growth either. The findings were among the first to show that the adult brain remains (A)plastic."
+ },
+ {
+  "id": "gachon-s1-32",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 32,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "synthetic",
+   "brittle",
+   "malleable",
+   "dormant"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "A study of London taxi drivers, who must memorize thousands of streets to earn a licence, found that the rear part of their hippocampus—a region involved in spatial memory—was larger than in other adults, and largest in those who had driven longest. Bus drivers, who follow fixed routes, showed no such difference. Trainees who failed the licensing exam showed no growth either. The findings were among the first to show that the adult brain remains (A)plastic."
+ },
+ {
+  "id": "gachon-s1-33",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 33,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "optimistic",
+   "indignant",
+   "evasive",
+   "generous"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The city council has announced that public comment at its meetings will be limited to written submissions, which members may read \"at their discretion.\" The council president defended the change as a matter of efficiency. A local press association was less (A)sanguine. \"The right to stand up and ask a question in front of one's neighbours is not a courtesy,\" it said. \"A council that hears from citizens only when it chooses to is accountable (B)________.\""
+ },
+ {
+  "id": "gachon-s1-34",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 34,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "to everyone",
+   "beyond question",
+   "at great expense",
+   "in name only"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The city council has announced that public comment at its meetings will be limited to written submissions, which members may read \"at their discretion.\" The council president defended the change as a matter of efficiency. A local press association was less (A)sanguine. \"The right to stand up and ask a question in front of one's neighbours is not a courtesy,\" it said. \"A council that hears from citizens only when it chooses to is accountable (B)________.\""
+ },
+ {
+  "id": "gachon-s1-35",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 35,
+  "question": "Which of the following is most appropriate for the blanks (A) and (C)?",
+  "choices": [
+   "impatience …… waiting",
+   "ambition …… talent",
+   "ignorance …… luck",
+   "generosity …… effort"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Bread, like most things worth making, punishes (A)________. My first sourdough loaves were dense as bricks because I would not wait for the starter to ripen. The next batch I (B)proofed overnight, as instructed, and it rose so well that I began to think myself gifted —until I learned that the kitchen had simply been warm. Good bread, it turns out, is mostly (C)________, and very little genius."
+ },
+ {
+  "id": "gachon-s1-36",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 36,
+  "question": "Which of the following is closest in meaning to the bold (B)?",
+  "choices": [
+   "kneaded",
+   "left to rise",
+   "baked",
+   "sliced"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Bread, like most things worth making, punishes (A)________. My first sourdough loaves were dense as bricks because I would not wait for the starter to ripen. The next batch I (B)proofed overnight, as instructed, and it rose so well that I began to think myself gifted —until I learned that the kitchen had simply been warm. Good bread, it turns out, is mostly (C)________, and very little genius."
+ },
+ {
+  "id": "gachon-s1-37",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 37,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "Lottery winners generally become unhappy.",
+   "Most winners spend their prizes within a few years.",
+   "Money has no effect of any kind on people's lives.",
+   "Temperament seems to matter more than sudden wealth for everyday mood."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Economists who tracked thousands of lottery winners found that large prizes did little to change how satisfied the winners said they were with their daily lives. People who had been anxious remained anxious; people who had been cheerful remained so. What the money did change was their sense of security: winners worried less about bills and felt freer to leave jobs they disliked. \"Wealth doesn't seem to buy joy,\" one author remarked, \"but it does (A)______.\""
+ },
+ {
+  "id": "gachon-s1-38",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 38,
+  "question": "Which of the following is most appropriate for the blank (A)?",
+  "choices": [
+   "breed resentment",
+   "invite envy",
+   "buy room to choose",
+   "guarantee success"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Economists who tracked thousands of lottery winners found that large prizes did little to change how satisfied the winners said they were with their daily lives. People who had been anxious remained anxious; people who had been cheerful remained so. What the money did change was their sense of security: winners worried less about bills and felt freer to leave jobs they disliked. \"Wealth doesn't seem to buy joy,\" one author remarked, \"but it does (A)______.\""
+ },
+ {
+  "id": "gachon-s1-39",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 39,
+  "question": "Which of the following is most appropriate for the blank (A)?",
+  "choices": [
+   "refusing to answer",
+   "copying a single source",
+   "doing what it was built to do, which is to predict plausible text",
+   "correcting its own mistakes"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Language models are trained on text written by people, and they inherit people's habits—including the habit of sounding certain. Asked a question they cannot answer, they will often produce a fluent, confident and entirely invented reply. Engineers call these fabrications \"hallucinations,\" though the word is misleading: the system is not perceiving anything falsely; it is simply (A)______. Reducing such errors is now the industry's chief (B)preoccupation."
+ },
+ {
+  "id": "gachon-s1-40",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 40,
+  "question": "Which of the following is closest in meaning to the bold (B)?",
+  "choices": [
+   "concern",
+   "pastime",
+   "achievement",
+   "regret"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Language models are trained on text written by people, and they inherit people's habits—including the habit of sounding certain. Asked a question they cannot answer, they will often produce a fluent, confident and entirely invented reply. Engineers call these fabrications \"hallucinations,\" though the word is misleading: the system is not perceiving anything falsely; it is simply (A)______. Reducing such errors is now the industry's chief (B)preoccupation."
+ },
+ {
+  "id": "gachon-s2-1",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 1,
+  "question": "The chief executive's apology struck many employees as **glib**.",
+  "choices": [
+   "heartfelt",
+   "slick",
+   "belated",
+   "cryptic"
+  ],
+  "answer": 1,
+  "explanation": "정답: glib 말만 번지르르한 = slick"
+ },
+ {
+  "id": "gachon-s2-2",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 2,
+  "question": "The documentary **debunks** the legend that the town was founded by pirates.",
+  "choices": [
+   "explodes",
+   "embellishes",
+   "commemorates",
+   "traces"
+  ],
+  "answer": 0,
+  "explanation": "정답: debunk 허구임을 밝히다 = explode"
+ },
+ {
+  "id": "gachon-s2-3",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 3,
+  "question": "Fans were **miffed** when the band played nothing but new songs.",
+  "choices": [
+   "elated",
+   "baffled",
+   "bored",
+   "peeved"
+  ],
+  "answer": 3,
+  "explanation": "정답: miffed 언짢은 = peeved"
+ },
+ {
+  "id": "gachon-s2-4",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 4,
+  "question": "The inquiry was **hamstrung** from the outset by a lack of reliable data.",
+  "choices": [
+   "bolstered",
+   "prompted",
+   "hobbled",
+   "inspired"
+  ],
+  "answer": 2,
+  "explanation": "정답: hamstrung 무력해진 = hobbled"
+ },
+ {
+  "id": "gachon-s2-5",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 5,
+  "question": "My grandfather was **finicky** about his tea, which had to steep for exactly four minutes.",
+  "choices": [
+   "fastidious",
+   "forgetful",
+   "generous",
+   "secretive"
+  ],
+  "answer": 0,
+  "explanation": "정답: finicky 까다로운 = fastidious"
+ },
+ {
+  "id": "gachon-s2-6",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 6,
+  "question": "The plan for a new stadium was quietly **mothballed** after the election.",
+  "choices": [
+   "revived",
+   "shelved",
+   "publicized",
+   "funded"
+  ],
+  "answer": 1,
+  "explanation": "정답: mothball 보류하다 = shelve"
+ },
+ {
+  "id": "gachon-s2-7",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 7,
+  "question": "The town has a **seedy** bus station but a splendid public library.",
+  "choices": [
+   "bustling",
+   "quaint",
+   "squalid",
+   "spacious"
+  ],
+  "answer": 2,
+  "explanation": "정답: seedy 지저분한 = squalid"
+ },
+ {
+  "id": "gachon-s2-8",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 8,
+  "question": "She **bristled** at the suggestion that her success had been a matter of luck.",
+  "choices": [
+   "laughed",
+   "hesitated",
+   "nodded",
+   "took offense"
+  ],
+  "answer": 3,
+  "explanation": "정답: bristle 발끈하다 = take offense"
+ },
+ {
+  "id": "gachon-s2-9",
+  "type": "어법 오류",
+  "set": "세트 2",
+  "no": 9,
+  "question": "The first photographs required exposures of several minutes, ①which is why nobody in them smiles. A smile cannot ②be held that long; a neutral face can. The solemnity we ③associate to the Victorians may owe less to their character ④than to their cameras.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ associate to → associate with"
+ },
+ {
+  "id": "gachon-s2-10",
+  "type": "어법 오류",
+  "set": "세트 2",
+  "no": 10,
+  "question": "Every generation believes ①itself to be uniquely distracted. In the 1880s doctors warned that the telegraph and the daily newspaper ②was overloading the nervous system; in the 1950s ③it was television. The complaint is constant; only the device ④changes.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② was → were"
+ },
+ {
+  "id": "gachon-s2-11",
+  "type": "어법 오류",
+  "set": "세트 2",
+  "no": 11,
+  "question": "The orchestra's new conductor is ①enough young to be the grandson of some of his players, ②which has not prevented him from ③telling them, politely but firmly, that they ④have been playing Brahms too fast for decades.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① enough young → young enough"
+ },
+ {
+  "id": "gachon-s2-12",
+  "type": "어법·연결 빈칸",
+  "set": "세트 2",
+  "no": 12,
+  "question": "Little ______ when they adopted the puppy that it would grow to the size of a small horse.",
+  "choices": [
+   "they knew",
+   "did they know",
+   "they did know",
+   "knew they"
+  ],
+  "answer": 1,
+  "explanation": "포인트: Little 도치"
+ },
+ {
+  "id": "gachon-s2-13",
+  "type": "어법·연결 빈칸",
+  "set": "세트 2",
+  "no": 13,
+  "question": "The plan was approved unanimously, ______ no one on the board actually believed that it would work.",
+  "choices": [
+   "so that",
+   "as though",
+   "even though",
+   "in that"
+  ],
+  "answer": 2,
+  "explanation": "포인트: even though"
+ },
+ {
+  "id": "gachon-s2-14",
+  "type": "어법·연결 빈칸",
+  "set": "세트 2",
+  "no": 14,
+  "question": "The report does not say that the bridge is unsafe. ______, it says that no one has checked.",
+  "choices": [
+   "Rather",
+   "Likewise",
+   "Therefore",
+   "Otherwise"
+  ],
+  "answer": 0,
+  "explanation": "포인트: Rather(오히려)"
+ },
+ {
+  "id": "gachon-s2-15",
+  "type": "논리 빈칸",
+  "set": "세트 2",
+  "no": 15,
+  "question": "The minister's statement was a masterpiece of ______: after ten minutes, no one in the room could say whether taxes would rise or fall.",
+  "choices": [
+   "candor",
+   "brevity",
+   "evasion",
+   "foresight"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s2-16",
+  "type": "논리 빈칸",
+  "set": "세트 2",
+  "no": 16,
+  "question": "Far from being ______, the old craftsman was delighted to explain his methods to anyone who asked.",
+  "choices": [
+   "secretive",
+   "skilled",
+   "modest",
+   "patient"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s2-17",
+  "type": "논리 빈칸",
+  "set": "세트 2",
+  "no": 17,
+  "question": "The author's early novels were ignored; her late ones were celebrated. The books had not changed so much as the ______ had.",
+  "choices": [
+   "prices",
+   "readers",
+   "characters",
+   "covers"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s2-18",
+  "type": "논리 빈칸",
+  "set": "세트 2",
+  "no": 18,
+  "question": "Because the vaccine must be kept frozen, distributing it in regions without reliable electricity presents a formidable ______ challenge.",
+  "choices": [
+   "moral",
+   "rhetorical",
+   "aesthetic",
+   "logistical"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s2-19",
+  "type": "논리 빈칸",
+  "set": "세트 2",
+  "no": 19,
+  "question": "Urban planners once treated traffic like water, assuming that wider roads would let it flow. They learned instead that new lanes ______ new drivers, and congestion returned within years.",
+  "choices": [
+   "deter",
+   "attract",
+   "tax",
+   "slow"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s2-20",
+  "type": "논리 빈칸",
+  "set": "세트 2",
+  "no": 20,
+  "question": "The scientist was ______ in victory: she devoted half of her prize lecture to the rivals whose work had made hers possible.",
+  "choices": [
+   "magnanimous",
+   "vindictive",
+   "complacent",
+   "reticent"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s2-21",
+  "type": "논리 빈칸",
+  "set": "세트 2",
+  "no": 21,
+  "question": "A reputation built over decades can be ______ in a single afternoon.",
+  "choices": [
+   "burnished",
+   "inherited",
+   "squandered",
+   "insured"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s2-22",
+  "type": "논리 빈칸",
+  "set": "세트 2",
+  "no": 22,
+  "question": "The tour guide's commentary was so ______ that several visitors wandered off before he had finished describing the first room.",
+  "choices": [
+   "succinct",
+   "vivid",
+   "erudite",
+   "long-winded"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s2-23",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 23,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "extinct …… supply",
+   "crowded …… price",
+   "profitable …… safety",
+   "modern …… fashion"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Europe's night trains, nearly (A)________ a decade ago, are returning. Travelers weary of airports have rediscovered the pleasure of falling asleep in one country and waking in another. Operators cannot build sleeping cars fast enough; the obstacle now is not demand but (B)________."
+ },
+ {
+  "id": "gachon-s2-24",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 24,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "The ban ruined the island's economy.",
+   "Some residents came to value what the absence of cars had made possible.",
+   "The road was never repaired.",
+   "The islanders had always disliked their neighbors."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "When a small island banned cars for a summer in order to repair its only road, residents expected hardship. Deliveries were slower, certainly. But the pub filled earlier, children played in the lane, and neighbors who had waved from behind windscreens for years stopped to talk. When the road reopened, a third of the islanders signed a petition to keep it closed on Sundays."
+ },
+ {
+  "id": "gachon-s2-25",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 25,
+  "question": "Which of the following is the most appropriate title of the passage?",
+  "choices": [
+   "The Decline of the English Language",
+   "How to Write a Letter of Protest",
+   "The Dictionary: A Mirror, Not a Judge",
+   "Why \"Literally\" Is Always Wrong"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Dictionaries do not decide what words mean; they record how words are used. When enough speakers use \"literally\" to mean \"figuratively,\" lexicographers add the sense, and letters of protest arrive. The protesters imagine the dictionary as a judge. Its makers think of it as a mirror."
+ },
+ {
+  "id": "gachon-s2-26",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 26,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "cheap …… serious",
+   "famous …… petty",
+   "ugly …… modern",
+   "small …… public"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The architect's houses photograph beautifully and live badly. Roofs leak; rooms overheat. Clients forgave him because the buildings were (A)________, and because he had persuaded them that comfort was a (B)________ concern."
+ },
+ {
+  "id": "gachon-s2-27",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 27,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "plainly",
+   "hastily",
+   "sweetly",
+   "loudly"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The pianist Elena Varga is admired above all for what she leaves out. Where others flood a slow movement with feeling, she plays it almost (A)dryly, trusting the notes to do their own work. Audiences expecting tears are sometimes disappointed. Those who listen longer discover that restraint, sustained for twenty minutes, can be more moving than any display."
+ },
+ {
+  "id": "gachon-s2-28",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 28,
+  "question": "Which of the following best summarizes the main point of the passage?",
+  "choices": [
+   "Varga's playing lacks feeling.",
+   "Audiences always prefer emotional display.",
+   "Slow movements are too long for modern listeners.",
+   "Varga's power lies in understatement."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The pianist Elena Varga is admired above all for what she leaves out. Where others flood a slow movement with feeling, she plays it almost (A)dryly, trusting the notes to do their own work. Audiences expecting tears are sometimes disappointed. Those who listen longer discover that restraint, sustained for twenty minutes, can be more moving than any display."
+ },
+ {
+  "id": "gachon-s2-29",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 29,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "subtle",
+   "shameless",
+   "accidental",
+   "lawful"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "\"Greenwashing\" is the practice of presenting a company or product as more environmentally responsible than it is. It ranges from the vague—packaging printed in leaf-green and labeled \"natural\"—to the (A)brazen, as when an airline advertises \"carbon-neutral\" flights on the strength of tree-planting schemes that are never audited. Regulators in several countries now require that environmental claims be specific and supported by evidence."
+ },
+ {
+  "id": "gachon-s2-30",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 30,
+  "question": "According to the passage, what do regulators now demand?",
+  "choices": [
+   "That green packaging be banned",
+   "That companies plant more trees",
+   "That environmental claims be precise and backed by proof",
+   "That airlines stop advertising"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "\"Greenwashing\" is the practice of presenting a company or product as more environmentally responsible than it is. It ranges from the vague—packaging printed in leaf-green and labeled \"natural\"—to the (A)brazen, as when an airline advertises \"carbon-neutral\" flights on the strength of tree-planting schemes that are never audited. Regulators in several countries now require that environmental claims be specific and supported by evidence."
+ },
+ {
+  "id": "gachon-s2-31",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 31,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "The participants found the shocks pleasant.",
+   "The participants had been trained in meditation.",
+   "For some participants, even an unpleasant stimulus was preferable to none.",
+   "Most people enjoy time spent simply thinking."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Psychologists asked volunteers to sit alone in a bare room for fifteen minutes with nothing to do but think. Most found the experience unpleasant. In a second round, the room contained a button that delivered a mild electric shock. A surprising number of participants pressed it at least once, apparently preferring pain to their own (A)unoccupied minds. The researchers concluded that the untrained mind does not like to be alone with itself."
+ },
+ {
+  "id": "gachon-s2-32",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 32,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "idle",
+   "troubled",
+   "gifted",
+   "crowded"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Psychologists asked volunteers to sit alone in a bare room for fifteen minutes with nothing to do but think. Most found the experience unpleasant. In a second round, the room contained a button that delivered a mild electric shock. A surprising number of participants pressed it at least once, apparently preferring pain to their own (A)unoccupied minds. The researchers concluded that the untrained mind does not like to be alone with itself."
+ },
+ {
+  "id": "gachon-s2-33",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 33,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "grateful",
+   "indifferent",
+   "confused",
+   "suspicious"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The ministry has replaced its annual statistical report with what it calls a \"dynamic dashboard,\" updated at the ministry's discretion. Officials describe the change as modernization. Researchers who rely on the figures are (A)wary: a printed report cannot be quietly revised, whereas a web page can. \"Transparency,\" one statistician observed, \"means little if the record can be altered (B)________.\""
+ },
+ {
+  "id": "gachon-s2-34",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 34,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "at great cost",
+   "without a trace",
+   "by the public",
+   "in print"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The ministry has replaced its annual statistical report with what it calls a \"dynamic dashboard,\" updated at the ministry's discretion. Officials describe the change as modernization. Researchers who rely on the figures are (A)wary: a printed report cannot be quietly revised, whereas a web page can. \"Transparency,\" one statistician observed, \"means little if the record can be altered (B)________.\""
+ },
+ {
+  "id": "gachon-s2-35",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 35,
+  "question": "Which of the following is most appropriate for the blanks (A) and (C)?",
+  "choices": [
+   "humility …… pay attention",
+   "confidence …… take control",
+   "thrift …… spend less",
+   "speed …… hurry"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Gardening has taught me (A)________. I once planted tomatoes in March because the packet said I could, and lost them all to frost. I have (B)coddled roses that died anyway and neglected a fig tree that now shades the whole yard. After twenty years I offer only one piece of advice: the garden will do what it likes, and your job is mostly to (C)________."
+ },
+ {
+  "id": "gachon-s2-36",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 36,
+  "question": "Which of the following is closest in meaning to the bold (B)?",
+  "choices": [
+   "uprooted",
+   "pampered",
+   "photographed",
+   "sold"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Gardening has taught me (A)________. I once planted tomatoes in March because the packet said I could, and lost them all to frost. I have (B)coddled roses that died anyway and neglected a fig tree that now shades the whole yard. After twenty years I offer only one piece of advice: the garden will do what it likes, and your job is mostly to (C)________."
+ },
+ {
+  "id": "gachon-s2-37",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 37,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "Talent alone explains the difference among the students.",
+   "The best students practiced for fewer hours than the others.",
+   "Effective practice targets weaknesses and is often uncomfortable.",
+   "Playing a piece straight through is the best way to improve."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Researchers who followed young violinists for years found that the best were distinguished less by how much they practiced than by how they practiced. Average students played pieces through from beginning to end. The strongest stopped at each mistake, isolated the difficult bar, and repeated it slowly until it was right—work they described as tiring and not much fun. \"Enjoyable practice,\" the lead author noted, \"is usually (A)______.\""
+ },
+ {
+  "id": "gachon-s2-38",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 38,
+  "question": "Which of the following is most appropriate for the blank (A)?",
+  "choices": [
+   "the most productive kind",
+   "impossible for beginners",
+   "practice of what one can already do",
+   "reserved for professionals"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Researchers who followed young violinists for years found that the best were distinguished less by how much they practiced than by how they practiced. Average students played pieces through from beginning to end. The strongest stopped at each mistake, isolated the difficult bar, and repeated it slowly until it was right—work they described as tiring and not much fun. \"Enjoyable practice,\" the lead author noted, \"is usually (A)______.\""
+ },
+ {
+  "id": "gachon-s2-39",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 39,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "immediate",
+   "enormous",
+   "hard to achieve",
+   "well documented"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Self-checkout machines were sold to supermarkets as a way to cut labor costs. The savings have proved (A)elusive. The machines break down, customers need help, and theft—some deliberate, much accidental—has risen. Several chains are now removing them. The work of scanning groceries, it seems, was never eliminated; it was merely (B)______."
+ },
+ {
+  "id": "gachon-s2-40",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 40,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "automated",
+   "handed to the customer",
+   "made enjoyable",
+   "sent abroad"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Self-checkout machines were sold to supermarkets as a way to cut labor costs. The savings have proved (A)elusive. The machines break down, customers need help, and theft—some deliberate, much accidental—has risen. Several chains are now removing them. The work of scanning groceries, it seems, was never eliminated; it was merely (B)______."
+ },
+ {
+  "id": "gachon-s3-1",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 1,
+  "question": "The minister **sidestepped** every question about the budget.",
+  "choices": [
+   "welcomed",
+   "misread",
+   "dodged",
+   "repeated"
+  ],
+  "answer": 2,
+  "explanation": "정답: sidestep 회피하다 = dodge"
+ },
+ {
+  "id": "gachon-s3-2",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 2,
+  "question": "The novel's plot is **far-fetched**, but its characters are utterly convincing.",
+  "choices": [
+   "hackneyed",
+   "implausible",
+   "intricate",
+   "somber"
+  ],
+  "answer": 1,
+  "explanation": "정답: far-fetched 억지스러운 = implausible"
+ },
+ {
+  "id": "gachon-s3-3",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 3,
+  "question": "The home team was **trounced** in the final.",
+  "choices": [
+   "sidelined",
+   "disqualified",
+   "routed",
+   "commended"
+  ],
+  "answer": 2,
+  "explanation": "정답: trounce 완패시키다 = rout"
+ },
+ {
+  "id": "gachon-s3-4",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 4,
+  "question": "He has a **knack** for making strangers feel at ease.",
+  "choices": [
+   "flair",
+   "dread",
+   "distaste",
+   "pretext"
+  ],
+  "answer": 0,
+  "explanation": "정답: knack 재주 = flair"
+ },
+ {
+  "id": "gachon-s3-5",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 5,
+  "question": "Some landlords **gouged** their tenants during the housing shortage.",
+  "choices": [
+   "fleeced",
+   "evicted",
+   "screened",
+   "courted"
+  ],
+  "answer": 0,
+  "explanation": "정답: gouge 바가지 씌우다 = fleece"
+ },
+ {
+  "id": "gachon-s3-6",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 6,
+  "question": "The comedian's **off-the-cuff** remarks were funnier than his prepared material.",
+  "choices": [
+   "scripted",
+   "offensive",
+   "repetitive",
+   "impromptu"
+  ],
+  "answer": 3,
+  "explanation": "정답: off-the-cuff 즉석의 = impromptu"
+ },
+ {
+  "id": "gachon-s3-7",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 7,
+  "question": "The scandal left the governing party **reeling**.",
+  "choices": [
+   "regrouping",
+   "gloating",
+   "staggering",
+   "recruiting"
+  ],
+  "answer": 2,
+  "explanation": "정답: reel 휘청거리다 = stagger"
+ },
+ {
+  "id": "gachon-s3-8",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 8,
+  "question": "The professor is a **stickler** for correct citation, and no slip escapes her red pen.",
+  "choices": [
+   "novice",
+   "skeptic",
+   "stand-in",
+   "martinet"
+  ],
+  "answer": 3,
+  "explanation": "정답: stickler 까다롭게 따지는 사람 = martinet"
+ },
+ {
+  "id": "gachon-s3-9",
+  "type": "어법 오류",
+  "set": "세트 3",
+  "no": 9,
+  "question": "Coffee reached Europe in the seventeenth century and ①was promptly denounced. Physicians warned that it dried the blood; clergymen called it the devil's drink. ②Neither objection survived the discovery that people who drank it at work ③was more alert than those who drank beer, ④which had been the usual morning beverage.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ was → were(주어 people)"
+ },
+ {
+  "id": "gachon-s3-10",
+  "type": "어법 오류",
+  "set": "세트 3",
+  "no": 10,
+  "question": "The author spent a decade ①researching the book, and it shows—not always to its advantage. Every fact she uncovered ②has found its way onto the page, ③relevant or not, so that the story she set out to tell ④buried under the weight of her diligence.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ buried → is buried(수동)"
+ },
+ {
+  "id": "gachon-s3-11",
+  "type": "어법 오류",
+  "set": "세트 3",
+  "no": 11,
+  "question": "It is ①not the critics who decide which books last. Prizes are forgotten, reviews ②yellows, and bestseller lists become curiosities. What keeps a book alive is one reader ③pressing it into the hands of another and ④saying, \"You must read this.\"",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② yellows → yellow"
+ },
+ {
+  "id": "gachon-s3-12",
+  "type": "어법·연결 빈칸",
+  "set": "세트 3",
+  "no": 12,
+  "question": "The treaty was signed in haste. Not until the delegates had gone home ______ how much they had conceded.",
+  "choices": [
+   "they realized",
+   "did they realize",
+   "they did realize",
+   "had realized they"
+  ],
+  "answer": 1,
+  "explanation": "포인트: Not until 도치"
+ },
+ {
+  "id": "gachon-s3-13",
+  "type": "어법·연결 빈칸",
+  "set": "세트 3",
+  "no": 13,
+  "question": "The novel is set in a town so small that everyone knows everyone else's business—or, ______, believes that he does.",
+  "choices": [
+   "what amounts to the same thing",
+   "that amounts to the same",
+   "which the same amounts",
+   "it amounts the same thing"
+  ],
+  "answer": 0,
+  "explanation": "포인트: what amounts to the same thing(삽입절)"
+ },
+ {
+  "id": "gachon-s3-14",
+  "type": "어법·연결 빈칸",
+  "set": "세트 3",
+  "no": 14,
+  "question": "The company insists that the layoffs were unavoidable. ______, its executives received record bonuses in the same quarter.",
+  "choices": [
+   "Accordingly",
+   "In short",
+   "For instance",
+   "Meanwhile"
+  ],
+  "answer": 3,
+  "explanation": "포인트: Meanwhile"
+ },
+ {
+  "id": "gachon-s3-15",
+  "type": "논리 빈칸",
+  "set": "세트 3",
+  "no": 15,
+  "question": "The diplomat's memoirs are a model of ______: three hundred pages in which he manages to offend no one and reveal nothing.",
+  "choices": [
+   "indiscretion",
+   "discretion",
+   "candor",
+   "brevity"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s3-16",
+  "type": "논리 빈칸",
+  "set": "세트 3",
+  "no": 16,
+  "question": "The theory was elegant, but elegance is not evidence. When the measurements came in, they ______ it.",
+  "choices": [
+   "contradicted",
+   "confirmed",
+   "inspired",
+   "anticipated"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s3-17",
+  "type": "논리 빈칸",
+  "set": "세트 3",
+  "no": 17,
+  "question": "Tourists come to the island for its solitude, and in such numbers that the solitude has become ______.",
+  "choices": [
+   "priceless",
+   "seasonal",
+   "a fiction",
+   "a tradition"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s3-18",
+  "type": "논리 빈칸",
+  "set": "세트 3",
+  "no": 18,
+  "question": "The editor's cuts were ______ rather than destructive: the book lost a hundred pages and gained a shape.",
+  "choices": [
+   "arbitrary",
+   "timid",
+   "belated",
+   "surgical"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s3-19",
+  "type": "논리 빈칸",
+  "set": "세트 3",
+  "no": 19,
+  "question": "A good negotiator knows that silence is not ______. The other side, uneasy, will often fill it with a better offer.",
+  "choices": [
+   "golden",
+   "rare",
+   "polite",
+   "weakness"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s3-20",
+  "type": "논리 빈칸",
+  "set": "세트 3",
+  "no": 20,
+  "question": "The town's revival has been ______: one street of cafés and galleries, surrounded by blocks of shuttered shops.",
+  "choices": [
+   "complete",
+   "unnoticed",
+   "patchy",
+   "reversed"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s3-21",
+  "type": "논리 빈칸",
+  "set": "세트 3",
+  "no": 21,
+  "question": "Scientists are trained to doubt, but funding rewards ______. Grant applications that promise breakthroughs fare better than those that honestly admit the odds.",
+  "choices": [
+   "caution",
+   "replication",
+   "confidence",
+   "collaboration"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s3-22",
+  "type": "논리 빈칸",
+  "set": "세트 3",
+  "no": 22,
+  "question": "The memoir's great strength is its refusal of ______. The author does not pretend that suffering made her wiser, only older.",
+  "choices": [
+   "detail",
+   "humor",
+   "chronology",
+   "consolation"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s3-23",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 23,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "paying …… defiance",
+   "reading …… commerce",
+   "speaking …… obedience",
+   "working …… nostalgia"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The public library is the last indoor space where a person may sit all day without (A)________. That alone would justify it. That it also lends books is, in an age that measures everything by revenue, almost an act of (B)________."
+ },
+ {
+  "id": "gachon-s3-24",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 24,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "The old forms contained medical errors.",
+   "Many earlier readmissions stemmed from instructions that patients could not follow.",
+   "Pictures are more effective than medicine.",
+   "The hospital reduced its staff at the same time."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "A hospital that redesigned its discharge forms—replacing three pages of dense text with a single page of large type and pictures—saw readmissions fall sharply. No treatment had changed. Patients had simply begun, for the first time, to understand what they were supposed to do when they got home."
+ },
+ {
+  "id": "gachon-s3-25",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 25,
+  "question": "Which of the following is the most appropriate title of the passage?",
+  "choices": [
+   "The Invention of the Washing Machine",
+   "How to Work Faster",
+   "Why Time Cannot Be Saved",
+   "The Decline of the Railway"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "We speak of \"saving\" time as though it could be banked. But the hour gained by a faster train is not stored anywhere; it is immediately spent, usually on more work. Each labor-saving device of the last century raised expectations as fast as it reduced effort. The washing machine did not give households leisure; it gave them cleaner clothes, washed more often."
+ },
+ {
+  "id": "gachon-s3-26",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 26,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "larger …… demanding",
+   "smaller …… fleeing",
+   "younger …… creating",
+   "richer …… buying"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Awards ceremonies have become longer as their audiences have become (A)________. Organizers respond to falling ratings by adding performances, tributes and montages—that is, by supplying more of what viewers are (B)________."
+ },
+ {
+  "id": "gachon-s3-27",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 27,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "overly restrained",
+   "done to please only herself",
+   "technically flawed",
+   "commercially safe"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The director Ana Reyes is known for long, unbroken takes, some lasting ten minutes. Admirers call them immersive. Her editors, who are left with little to cut, have been known to call them (A)self-indulgent. Reyes answers that a cut is a small lie: it hides the time that passes between one moment and the next. Whether or not one accepts the argument, her films feel like no one else's."
+ },
+ {
+  "id": "gachon-s3-28",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 28,
+  "question": "Which of the following best summarizes the main point of the passage?",
+  "choices": [
+   "Reyes's editors refuse to work with her.",
+   "Long takes are dishonest.",
+   "Films need more cuts than Reyes allows.",
+   "Reyes's distinctive style rests on her refusal to cut."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The director Ana Reyes is known for long, unbroken takes, some lasting ten minutes. Admirers call them immersive. Her editors, who are left with little to cut, have been known to call them (A)self-indulgent. Reyes answers that a cut is a small lie: it hides the time that passes between one moment and the next. Whether or not one accepts the argument, her films feel like no one else's."
+ },
+ {
+  "id": "gachon-s3-29",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 29,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "unnoticed",
+   "unpunished",
+   "unexplained",
+   "unopposed"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "\"Shrinkflation\" occurs when a manufacturer reduces the size of a product while keeping its price the same. A chocolate bar loses a square; a roll of paper towels, a dozen sheets. Because shoppers notice prices far more readily than weights, the change usually passes (A)unremarked. Consumer groups regard it as a hidden price rise and have called for labels that state the cost per unit in large type."
+ },
+ {
+  "id": "gachon-s3-30",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 30,
+  "question": "According to the passage, why does shrinkflation usually succeed?",
+  "choices": [
+   "The products improve in quality.",
+   "Shoppers pay closer attention to price than to quantity.",
+   "Labels already show the cost per unit clearly.",
+   "Consumer groups approve of the practice."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "\"Shrinkflation\" occurs when a manufacturer reduces the size of a product while keeping its price the same. A chocolate bar loses a square; a roll of paper towels, a dozen sheets. Because shoppers notice prices far more readily than weights, the change usually passes (A)unremarked. Consumer groups regard it as a hidden price rise and have called for labels that state the cost per unit in large type."
+ },
+ {
+  "id": "gachon-s3-31",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 31,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "People are less honest when more money is at stake.",
+   "Concern for one's self-image can outweigh material gain.",
+   "Wallets without money were never returned.",
+   "The researchers' prediction proved correct."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "When researchers left wallets in public places in dozens of countries, some containing money and some not, they expected the cash-filled wallets to be kept more often. The opposite happened: in nearly every country, wallets with money were more likely to be returned, and those with large sums most of all. Interviews suggested why. People did not want to see themselves as thieves, and the more money a wallet held, the more keeping it (A)smacked of theft."
+ },
+ {
+  "id": "gachon-s3-32",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 32,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "profited from",
+   "differed from",
+   "resembled",
+   "prevented"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "When researchers left wallets in public places in dozens of countries, some containing money and some not, they expected the cash-filled wallets to be kept more often. The opposite happened: in nearly every country, wallets with money were more likely to be returned, and those with large sums most of all. Interviews suggested why. People did not want to see themselves as thieves, and the more money a wallet held, the more keeping it (A)smacked of theft."
+ },
+ {
+  "id": "gachon-s3-33",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 33,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "informed",
+   "appeased",
+   "alarmed",
+   "consulted"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The university has announced that student evaluations will no longer be used in decisions about promotion. Administrators cite research showing that the ratings reward easy grading and penalize some instructors unfairly. Not everyone is (A)mollified. \"The evaluations were flawed,\" one student representative said, \"but they were the only formal channel we had. Abolishing a flawed voice is not the same as (B)________.\""
+ },
+ {
+  "id": "gachon-s3-34",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 34,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "ignoring it",
+   "grading easily",
+   "providing a better one",
+   "silencing critics"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The university has announced that student evaluations will no longer be used in decisions about promotion. Administrators cite research showing that the ratings reward easy grading and penalize some instructors unfairly. Not everyone is (A)mollified. \"The evaluations were flawed,\" one student representative said, \"but they were the only formal channel we had. Abolishing a flawed voice is not the same as (B)________.\""
+ },
+ {
+  "id": "gachon-s3-35",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 35,
+  "question": "Which of the following is most appropriate for the blanks (A) and (C)?",
+  "choices": [
+   "self-deception …… none",
+   "generosity …… all",
+   "geography …… most",
+   "patience …… some"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Moving house is an education in (A)________. I had thought of myself as a person of few possessions until I had to carry them down four flights of stairs. Books I had not opened in a decade, cables for devices long dead, a fondue set: all of it had (B)accrued while I was not looking. I now own half as much and miss (C)________ of it."
+ },
+ {
+  "id": "gachon-s3-36",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 36,
+  "question": "Which of the following is closest in meaning to the bold (B)?",
+  "choices": [
+   "vanished",
+   "accumulated",
+   "depreciated",
+   "broken"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Moving house is an education in (A)________. I had thought of myself as a person of few possessions until I had to carry them down four flights of stairs. Books I had not opened in a decade, cables for devices long dead, a fondue set: all of it had (B)accrued while I was not looking. I now own half as much and miss (C)________ of it."
+ },
+ {
+  "id": "gachon-s3-37",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 37,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "Longer lessons always produce more learning.",
+   "The teachers' initial fear proved unfounded.",
+   "The pupils disliked being outdoors.",
+   "The breaks reduced the pupils' attention."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "A study of primary schools found that pupils given a fifteen-minute outdoor break after every lesson learned more, not less, than pupils kept at their desks. Teachers had feared that the breaks would eat into instruction. In practice, children returned calmer and more attentive, and the time lost was more than repaid. \"We tend to assume,\" the authors wrote, \"that learning is proportional to time in a chair. It is closer to the truth that (A)______.\""
+ },
+ {
+  "id": "gachon-s3-38",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 38,
+  "question": "Which of the following is most appropriate for the blank (A)?",
+  "choices": [
+   "attention, not time, is the scarce resource",
+   "chairs should be replaced with benches",
+   "teachers need more training",
+   "lessons cannot be held outdoors"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "A study of primary schools found that pupils given a fifteen-minute outdoor break after every lesson learned more, not less, than pupils kept at their desks. Teachers had feared that the breaks would eat into instruction. In practice, children returned calmer and more attentive, and the time lost was more than repaid. \"We tend to assume,\" the authors wrote, \"that learning is proportional to time in a chair. It is closer to the truth that (A)______.\""
+ },
+ {
+  "id": "gachon-s3-39",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 39,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "biased",
+   "incomplete",
+   "fond",
+   "outdated"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Recommendation algorithms are often accused of trapping users in bubbles of the familiar. The engineers who build them tend to see the matter differently: the system, they say, merely gives people what their clicks show they want. Both accounts are (A)partial. An algorithm does follow our choices, but it also shapes the menu from which we choose, and a preference that is fed long enough begins to look like (B)______."
+ },
+ {
+  "id": "gachon-s3-40",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 40,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "a mistake",
+   "a statistic",
+   "a passing fashion",
+   "an identity Page 16 of 28"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Recommendation algorithms are often accused of trapping users in bubbles of the familiar. The engineers who build them tend to see the matter differently: the system, they say, merely gives people what their clicks show they want. Both accounts are (A)partial. An algorithm does follow our choices, but it also shapes the menu from which we choose, and a preference that is fed long enough begins to look like (B)______."
+ },
+ {
+  "id": "gachon-s4-1",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 1,
+  "question": "The reviewer called the much-advertised exhibition **underwhelming**.",
+  "choices": [
+   "disappointing",
+   "overcrowded",
+   "provocative",
+   "overpriced"
+  ],
+  "answer": 0,
+  "explanation": "정답: underwhelming 기대에 못 미치는 = disappointing"
+ },
+ {
+  "id": "gachon-s4-2",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 2,
+  "question": "Negotiators **hammered out** a deal just before midnight.",
+  "choices": [
+   "abandoned",
+   "leaked",
+   "rejected",
+   "forged"
+  ],
+  "answer": 3,
+  "explanation": "정답: hammer out 어렵게 타결하다 = forge"
+ },
+ {
+  "id": "gachon-s4-3",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 3,
+  "question": "The senator's speech was full of **bluster** but short on detail.",
+  "choices": [
+   "statistics",
+   "swagger",
+   "apology",
+   "humor"
+  ],
+  "answer": 1,
+  "explanation": "정답: bluster 허세 = swagger"
+ },
+ {
+  "id": "gachon-s4-4",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 4,
+  "question": "Sales of the car **tanked** after the safety recall.",
+  "choices": [
+   "rebounded",
+   "leveled off",
+   "plummeted",
+   "doubled"
+  ],
+  "answer": 2,
+  "explanation": "정답: tank 급락하다 = plummet"
+ },
+ {
+  "id": "gachon-s4-5",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 5,
+  "question": "She gave only a **lukewarm** endorsement of her party's candidate.",
+  "choices": [
+   "tepid",
+   "ringing",
+   "belated",
+   "covert"
+  ],
+  "answer": 0,
+  "explanation": "정답: lukewarm 미지근한 = tepid"
+ },
+ {
+  "id": "gachon-s4-6",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 6,
+  "question": "The witness was visibly **rattled** by the lawyer's questions.",
+  "choices": [
+   "amused",
+   "bored",
+   "flattered",
+   "unnerved"
+  ],
+  "answer": 3,
+  "explanation": "정답: rattled 당황한 = unnerved"
+ },
+ {
+  "id": "gachon-s4-7",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 7,
+  "question": "The company **touts** its phones as the most secure on the market.",
+  "choices": [
+   "prices",
+   "trumpets",
+   "tests",
+   "recalls"
+  ],
+  "answer": 1,
+  "explanation": "정답: tout 내세우다 = trumpet"
+ },
+ {
+  "id": "gachon-s4-8",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 8,
+  "question": "Their friendship **fizzled out** after college.",
+  "choices": [
+   "deepened",
+   "resumed",
+   "petered out",
+   "turned bitter"
+  ],
+  "answer": 2,
+  "explanation": "정답: fizzle out 흐지부지되다 = peter out"
+ },
+ {
+  "id": "gachon-s4-9",
+  "type": "어법 오류",
+  "set": "세트 4",
+  "no": 9,
+  "question": "Maps are arguments. ①Every one of them selects, omits and distorts, ②if only because a sphere cannot be flattened without stretching it. The familiar world map, ③on which Greenland looks as large as Africa, is not wrong so much as ④interesting in something other than size.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ interesting → interested"
+ },
+ {
+  "id": "gachon-s4-10",
+  "type": "어법 오류",
+  "set": "세트 4",
+  "no": 10,
+  "question": "The restaurant's fame rests on a single dish, a soup ①whose recipe the founder is said ②to have taken to her grave. Her grandchildren, who ③runs the kitchen today, insist that what they serve is identical. Regulars old enough ④to remember the original are not so sure.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ runs → run"
+ },
+ {
+  "id": "gachon-s4-11",
+  "type": "어법 오류",
+  "set": "세트 4",
+  "no": 11,
+  "question": "①Rarely a policy has been so thoroughly studied and so little understood. Economists ②have published hundreds of papers on the minimum wage, and they still disagree about ③whether raising it costs jobs, ④let alone how many.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① → Rarely has a policy been(도치)"
+ },
+ {
+  "id": "gachon-s4-12",
+  "type": "어법·연결 빈칸",
+  "set": "세트 4",
+  "no": 12,
+  "question": "The orchestra played magnificently, ______ the hall's dreadful acoustics.",
+  "choices": [
+   "notwithstanding",
+   "nevertheless",
+   "although",
+   "whereas"
+  ],
+  "answer": 0,
+  "explanation": "포인트: notwithstanding(전치사)"
+ },
+ {
+  "id": "gachon-s4-13",
+  "type": "어법·연결 빈칸",
+  "set": "세트 4",
+  "no": 13,
+  "question": "He is not so much a historian ______ a storyteller who happens to use footnotes.",
+  "choices": [
+   "than",
+   "but",
+   "as",
+   "like"
+  ],
+  "answer": 2,
+  "explanation": "포인트: not so much A as B"
+ },
+ {
+  "id": "gachon-s4-14",
+  "type": "어법·연결 빈칸",
+  "set": "세트 4",
+  "no": 14,
+  "question": "The city spent millions on a bridge that few people use. ______ the money been spent on buses, thousands of commuters would have benefited.",
+  "choices": [
+   "If",
+   "Were",
+   "Should",
+   "Had"
+  ],
+  "answer": 3,
+  "explanation": "포인트: Had 도치"
+ },
+ {
+  "id": "gachon-s4-15",
+  "type": "논리 빈칸",
+  "set": "세트 4",
+  "no": 15,
+  "question": "The actor's performance is all surface—every gesture polished, nothing ______.",
+  "choices": [
+   "rehearsed",
+   "felt",
+   "visible",
+   "wasted"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s4-16",
+  "type": "논리 빈칸",
+  "set": "세트 4",
+  "no": 16,
+  "question": "Critics of the new airport call it a ______: built for prestige, far from the city, and used by a handful of flights a day.",
+  "choices": [
+   "white elephant",
+   "cash cow",
+   "dark horse",
+   "sacred cow"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s4-17",
+  "type": "논리 빈칸",
+  "set": "세트 4",
+  "no": 17,
+  "question": "The historian warns against ______: judging the people of the past by standards they could not have known.",
+  "choices": [
+   "nostalgia",
+   "plagiarism",
+   "pedantry",
+   "presentism"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s4-18",
+  "type": "논리 빈칸",
+  "set": "세트 4",
+  "no": 18,
+  "question": "The startup grew quickly by ignoring regulations that bound its competitors. What its founders called disruption, its rivals called ______.",
+  "choices": [
+   "innovation",
+   "patience",
+   "cheating",
+   "charity"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s4-19",
+  "type": "논리 빈칸",
+  "set": "세트 4",
+  "no": 19,
+  "question": "Far from ______ the rumor, the company's clumsy denial convinced many people that it must be true.",
+  "choices": [
+   "quelling",
+   "spreading",
+   "starting",
+   "believing"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s4-20",
+  "type": "논리 빈칸",
+  "set": "세트 4",
+  "no": 20,
+  "question": "The poet's reputation rests on a ______ output: fewer than fifty poems in a career of forty years.",
+  "choices": [
+   "prolific",
+   "slender",
+   "uneven",
+   "derivative"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s4-21",
+  "type": "논리 빈칸",
+  "set": "세트 4",
+  "no": 21,
+  "question": "The reform was popular in principle and resisted in practice. Everyone agreed that sacrifices were needed, provided that they were made by ______.",
+  "choices": [
+   "volunteers",
+   "the government",
+   "everyone",
+   "someone else"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s4-22",
+  "type": "논리 빈칸",
+  "set": "세트 4",
+  "no": 22,
+  "question": "The committee's report is cautious to the point of ______; it identifies no causes, assigns no blame and recommends only further study.",
+  "choices": [
+   "recklessness",
+   "eloquence",
+   "uselessness",
+   "bias"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s4-23",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 23,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "mocking …… publicly",
+   "even-handed …… unobserved",
+   "occasional …… slowly",
+   "borrowed …… democratically"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The local newspaper printed its last edition on Friday. For a century it had recorded births, zoning disputes and high-school football with the same (A)________ seriousness. National outlets will not cover the town council; no one will. A community that is no longer reported on does not stop making decisions. It merely makes them (B)________."
+ },
+ {
+  "id": "gachon-s4-24",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 24,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "Windows spread infection in hospital wards.",
+   "Patients were allowed to choose their own beds.",
+   "Hospitals once preferred brick walls to gardens.",
+   "The early observation proved sound despite long neglect."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Decades ago, a hospital noticed that patients in beds beside windows facing a garden seemed to recover faster than those facing a brick wall. The observation was ignored for many years. When it was finally tested in a careful study, the result held: patients with a view of trees needed fewer painkillers and went home sooner."
+ },
+ {
+  "id": "gachon-s4-25",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 25,
+  "question": "Which of the following is the most appropriate title of the passage?",
+  "choices": [
+   "The Myth of the Solitary Scientist",
+   "How Children Draw Scientists",
+   "Why Research Papers Are Too Long",
+   "The Dangers of Laboratory Work"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Ask people to draw a scientist and most will draw a figure in a white coat, alone. Science has rarely worked that way. The modern research paper has dozens of authors, sometimes thousands. Discoveries emerge from arguments in corridors, borrowed equipment and students who notice what their supervisors missed. The lone genius is a convenient story; the laboratory is closer to a noisy workshop."
+ },
+ {
+  "id": "gachon-s4-26",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 26,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "honest …… marketing budget",
+   "expensive …… location",
+   "confusing …… honesty",
+   "global …… age"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Customer reviews were meant to make markets more (A)________. Then sellers learned to buy them. Today the five-star rating tells a shopper less about the product than about the seller's (B)________."
+ },
+ {
+  "id": "gachon-s4-27",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 27,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "arrogance",
+   "reserve",
+   "productivity",
+   "carelessness"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The novelist J. M. Hale publishes a book every nine or ten years and gives no interviews. In an age of constant self-promotion this (A)reticence has itself become a kind of fame: profiles are written about his refusal to be profiled. Readers, deprived of the author, are thrown back on the books—which is, one suspects, exactly where he wants them."
+ },
+ {
+  "id": "gachon-s4-28",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 28,
+  "question": "Which of the following best summarizes the main point of the passage?",
+  "choices": [
+   "Hale's silence turns attention to his work and has, paradoxically, made him famous.",
+   "Hale dislikes his readers.",
+   "Self-promotion is the only way to sell books.",
+   "Hale writes more quickly than other novelists."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The novelist J. M. Hale publishes a book every nine or ten years and gives no interviews. In an age of constant self-promotion this (A)reticence has itself become a kind of fame: profiles are written about his refusal to be profiled. Readers, deprived of the author, are thrown back on the books—which is, one suspects, exactly where he wants them."
+ },
+ {
+  "id": "gachon-s4-29",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 29,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "justified",
+   "exaggerated",
+   "overdue",
+   "contagious"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "\"Quiet quitting\" does not mean resigning. It describes employees who continue to do their jobs but decline to do more than the job requires: no unpaid overtime, no answering messages at midnight. Managers have described the trend as a crisis of commitment. Others find the alarm (A)overblown, pointing out that doing what one is paid to do was, until recently, simply called working."
+ },
+ {
+  "id": "gachon-s4-30",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 30,
+  "question": "According to the passage, what do \"quiet quitters\" do?",
+  "choices": [
+   "They leave their jobs without notice.",
+   "They refuse the tasks assigned to them.",
+   "They perform their duties but nothing beyond them.",
+   "They demand higher pay for overtime."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "\"Quiet quitting\" does not mean resigning. It describes employees who continue to do their jobs but decline to do more than the job requires: no unpaid overtime, no answering messages at midnight. Managers have described the trend as a crisis of commitment. Others find the alarm (A)overblown, pointing out that doing what one is paid to do was, until recently, simply called working."
+ },
+ {
+  "id": "gachon-s4-31",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 31,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "The cash payments encouraged drinking.",
+   "The recipients generally used the money in ways that improved their long-term prospects.",
+   "The incomes of the neighbors fell.",
+   "The payments came with strict conditions."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Economists studying a poor rural village gave some households a large one-time cash payment with no conditions attached. Skeptics predicted that the money would be wasted on alcohol and tobacco. Follow-up surveys found no increase in such spending. Recipients bought livestock, replaced thatched roofs with metal ones and started small businesses, and years later their incomes remained higher than their neighbors'. The assumption that the poor cannot be (A)entrusted with money, the authors concluded, says more about those who hold it than about the poor."
+ },
+ {
+  "id": "gachon-s4-32",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 32,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "given responsibility for",
+   "taxed on",
+   "lent",
+   "deprived of"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Economists studying a poor rural village gave some households a large one-time cash payment with no conditions attached. Skeptics predicted that the money would be wasted on alcohol and tobacco. Follow-up surveys found no increase in such spending. Recipients bought livestock, replaced thatched roofs with metal ones and started small businesses, and years later their incomes remained higher than their neighbors'. The assumption that the poor cannot be (A)entrusted with money, the authors concluded, says more about those who hold it than about the poor."
+ },
+ {
+  "id": "gachon-s4-33",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 33,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "detail",
+   "cheerlessness",
+   "noise",
+   "advertising"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The broadcaster has announced that its nightly news will be shortened from thirty minutes to fifteen, with the remaining time given to \"audience-led features.\" Executives say viewers want less (A)gloom. A former editor disagreed. \"The news is not gloomy because journalists prefer it that way. It reports what has gone wrong because that is what citizens need to know. A bulletin designed never to disturb anyone will (B)________.\""
+ },
+ {
+  "id": "gachon-s4-34",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 34,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "anger its viewers",
+   "cost more to make",
+   "inform no one",
+   "run longer"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The broadcaster has announced that its nightly news will be shortened from thirty minutes to fifteen, with the remaining time given to \"audience-led features.\" Executives say viewers want less (A)gloom. A former editor disagreed. \"The news is not gloomy because journalists prefer it that way. It reports what has gone wrong because that is what citizens need to know. A bulletin designed never to disturb anyone will (B)________.\""
+ },
+ {
+  "id": "gachon-s4-35",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 35,
+  "question": "Which of the following is most appropriate for the blanks (A) and (C)?",
+  "choices": [
+   "authority …… an expert",
+   "humility …… a beginner",
+   "patience …… a teacher",
+   "memory …… a manager"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Learning a language in middle age is a lesson in (A)________. At work I am listened to; in my Italian class I cannot ask for a glass of water without rehearsing. Last week I (B)mangled a verb so badly that the teacher, a kind woman, had to leave the room. And yet I have not enjoyed anything so much in years. There is a freedom in being, once again, (C)________."
+ },
+ {
+  "id": "gachon-s4-36",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 36,
+  "question": "Which of the following is closest in meaning to the bold (B)?",
+  "choices": [
+   "botched",
+   "memorized",
+   "invented",
+   "avoided"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Learning a language in middle age is a lesson in (A)________. At work I am listened to; in my Italian class I cannot ask for a glass of water without rehearsing. Last week I (B)mangled a verb so badly that the teacher, a kind woman, had to leave the room. And yet I have not enjoyed anything so much in years. There is a freedom in being, once again, (C)________."
+ },
+ {
+  "id": "gachon-s4-37",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 37,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "Tidy desks are the most productive.",
+   "Having a choice taken away was worse than never having had one.",
+   "Managers know best how desks should be arranged.",
+   "Lighting was the main factor in productivity."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Researchers who gave office workers control over the lighting and layout of their own desks found that productivity rose markedly compared with workers in identical but fixed surroundings. Strikingly, it made little difference what the workers chose; some preferred clutter, others bare surfaces. A third group, allowed to arrange their desks and then overruled by a manager, performed worst of all. \"What matters,\" the authors concluded, \"is not the arrangement but (A)______.\""
+ },
+ {
+  "id": "gachon-s4-38",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 38,
+  "question": "Which of the following is most appropriate for the blank (A)?",
+  "choices": [
+   "the cost of the furniture",
+   "the manager's taste",
+   "who gets to decide",
+   "the size of the office"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Researchers who gave office workers control over the lighting and layout of their own desks found that productivity rose markedly compared with workers in identical but fixed surroundings. Strikingly, it made little difference what the workers chose; some preferred clutter, others bare surfaces. A third group, allowed to arrange their desks and then overruled by a manager, performed worst of all. \"What matters,\" the authors concluded, \"is not the arrangement but (A)______.\""
+ },
+ {
+  "id": "gachon-s4-39",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 39,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "conclusive",
+   "inconsistent",
+   "abundant",
+   "ignored"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The first generation of fitness trackers promised that data would make people healthier. The evidence has been (A)mixed. Wearers do walk slightly more, at least at first, but in one trial dieters who used trackers lost less weight than those who did not. A possible explanation is that the device turns exercise into a score, and a score, once achieved, feels like (B)______."
+ },
+ {
+  "id": "gachon-s4-40",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 40,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "a warning",
+   "a burden",
+   "a mystery",
+   "permission to stop"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The first generation of fitness trackers promised that data would make people healthier. The evidence has been (A)mixed. Wearers do walk slightly more, at least at first, but in one trial dieters who used trackers lost less weight than those who did not. A possible explanation is that the device turns exercise into a score, and a score, once achieved, feels like (B)______."
+ },
+ {
+  "id": "gachon-s5-1",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 1,
+  "question": "The governor **waffled** when asked whether he would run again.",
+  "choices": [
+   "boasted",
+   "equivocated",
+   "joked",
+   "confirmed"
+  ],
+  "answer": 1,
+  "explanation": "정답: waffle 얼버무리다 = equivocate"
+ },
+ {
+  "id": "gachon-s5-2",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 2,
+  "question": "Investors were **spooked** by the sudden resignation of the finance chief.",
+  "choices": [
+   "reassured",
+   "amused",
+   "ignored",
+   "alarmed"
+  ],
+  "answer": 3,
+  "explanation": "정답: spooked 겁먹은 = alarmed"
+ },
+ {
+  "id": "gachon-s5-3",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 3,
+  "question": "The essay is a witty **takedown** of the self-help industry.",
+  "choices": [
+   "history",
+   "defense",
+   "demolition",
+   "imitation"
+  ],
+  "answer": 2,
+  "explanation": "정답: takedown 신랄한 비판 = demolition"
+ },
+ {
+  "id": "gachon-s5-4",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 4,
+  "question": "The summer festival has become a **cash cow** for the city.",
+  "choices": [
+   "money-spinner",
+   "liability",
+   "tradition",
+   "controversy"
+  ],
+  "answer": 0,
+  "explanation": "정답: cash cow 돈줄 = money-spinner"
+ },
+ {
+  "id": "gachon-s5-5",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 5,
+  "question": "His **deadpan** delivery made the joke even funnier.",
+  "choices": [
+   "exaggerated",
+   "hurried",
+   "nervous",
+   "expressionless"
+  ],
+  "answer": 3,
+  "explanation": "정답: deadpan 무표정한 = expressionless"
+ },
+ {
+  "id": "gachon-s5-6",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 6,
+  "question": "The team **squandered** a two-goal lead in the last ten minutes.",
+  "choices": [
+   "frittered away",
+   "defended",
+   "extended",
+   "celebrated"
+  ],
+  "answer": 0,
+  "explanation": "정답: squander 날리다 = fritter away"
+ },
+ {
+  "id": "gachon-s5-7",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 7,
+  "question": "The mayor's **pet project** was a tram line that nobody else wanted.",
+  "choices": [
+   "burden",
+   "favorite scheme",
+   "blunder",
+   "secret"
+  ],
+  "answer": 1,
+  "explanation": "정답: pet project 애착을 가진 사업 = favorite scheme"
+ },
+ {
+  "id": "gachon-s5-8",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 8,
+  "question": "The talks **foundered** on the question of borders.",
+  "choices": [
+   "focused",
+   "began",
+   "collapsed",
+   "resumed"
+  ],
+  "answer": 2,
+  "explanation": "정답: founder 좌초하다 = collapse"
+ },
+ {
+  "id": "gachon-s5-9",
+  "type": "어법 오류",
+  "set": "세트 5",
+  "no": 9,
+  "question": "The city's oldest bookshop has survived two wars, a fire and the arrival of online retail. ①What it may not survive is the rent. The landlord, ②who bought the building last year, has tripled the price, and the owner says she ③can no longer afford ④staying.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ staying → to stay(afford to V)"
+ },
+ {
+  "id": "gachon-s5-10",
+  "type": "어법 오류",
+  "set": "세트 5",
+  "no": 10,
+  "question": "Critics complain that the museum's new wing ①looks like a shopping mall. They are not wrong, but the comparison is less damning than they ②suppose. A mall is a building ③which people enjoy spending time, and that is ④more than can be said of most museums.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ which → in which"
+ },
+ {
+  "id": "gachon-s5-11",
+  "type": "어법 오류",
+  "set": "세트 5",
+  "no": 11,
+  "question": "①Scarcely the minister had finished promising lower taxes ②when her own department published figures ③showing that revenue had fallen ④short of forecasts.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① → Scarcely had the minister(도치)"
+ },
+ {
+  "id": "gachon-s5-12",
+  "type": "어법·연결 빈칸",
+  "set": "세트 5",
+  "no": 12,
+  "question": "The author never tells us what the letter said. ______ it contained, it was enough to make the heroine leave the country that night.",
+  "choices": [
+   "Whatever",
+   "However",
+   "Whichever",
+   "No matter"
+  ],
+  "answer": 0,
+  "explanation": "포인트: Whatever"
+ },
+ {
+  "id": "gachon-s5-13",
+  "type": "어법·연결 빈칸",
+  "set": "세트 5",
+  "no": 13,
+  "question": "The village has no doctor, ______ a hospital.",
+  "choices": [
+   "much more",
+   "rather than",
+   "so as",
+   "let alone"
+  ],
+  "answer": 3,
+  "explanation": "포인트: let alone"
+ },
+ {
+  "id": "gachon-s5-14",
+  "type": "어법·연결 빈칸",
+  "set": "세트 5",
+  "no": 14,
+  "question": "Electric cars produce no exhaust. ______, they are only as clean as the power stations that charge them.",
+  "choices": [
+   "Similarly",
+   "That said",
+   "In brief",
+   "As a result"
+  ],
+  "answer": 1,
+  "explanation": "포인트: That said(그렇긴 해도)"
+ },
+ {
+  "id": "gachon-s5-15",
+  "type": "논리 빈칸",
+  "set": "세트 5",
+  "no": 15,
+  "question": "The chief executive described the layoffs as \"rightsizing.\" Employees were not fooled by the ______.",
+  "choices": [
+   "statistic",
+   "apology",
+   "euphemism",
+   "promise"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s5-16",
+  "type": "논리 빈칸",
+  "set": "세트 5",
+  "no": 16,
+  "question": "The young chess champion is ______ at the board: opponents say she attacks from the first move and never offers a draw.",
+  "choices": [
+   "diffident",
+   "merciless",
+   "erratic",
+   "courteous"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s5-17",
+  "type": "논리 빈칸",
+  "set": "세트 5",
+  "no": 17,
+  "question": "The agreement was hailed as historic, but it was largely ______; it committed the signatories to nothing they were not already doing.",
+  "choices": [
+   "symbolic",
+   "punitive",
+   "secret",
+   "premature"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s5-18",
+  "type": "논리 빈칸",
+  "set": "세트 5",
+  "no": 18,
+  "question": "Good teachers do not simply transmit information. They ______ curiosity, so that students go on learning after the course has ended.",
+  "choices": [
+   "satisfy",
+   "test",
+   "postpone",
+   "kindle"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s5-19",
+  "type": "논리 빈칸",
+  "set": "세트 5",
+  "no": 19,
+  "question": "The witness's story was detailed and consistent. It was also, as the phone records showed, entirely ______.",
+  "choices": [
+   "accurate",
+   "fabricated",
+   "harmless",
+   "familiar"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s5-20",
+  "type": "논리 빈칸",
+  "set": "세트 5",
+  "no": 20,
+  "question": "The architect believed that buildings should be honest: a bank should not ______ a Greek temple.",
+  "choices": [
+   "finance",
+   "replace",
+   "face",
+   "masquerade as"
+  ],
+  "answer": 3,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s5-21",
+  "type": "논리 빈칸",
+  "set": "세트 5",
+  "no": 21,
+  "question": "Antibiotics were so effective for so long that medicine grew ______, and the search for new ones slowed almost to a halt.",
+  "choices": [
+   "complacent",
+   "anxious",
+   "inventive",
+   "frugal"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s5-22",
+  "type": "논리 빈칸",
+  "set": "세트 5",
+  "no": 22,
+  "question": "The biography is admiring without being ______; the author records her subject's cruelties as carefully as his achievements.",
+  "choices": [
+   "accurate",
+   "critical",
+   "fawning",
+   "thorough"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "gachon-s5-23",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 23,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "much …… reform",
+   "little …… thrift",
+   "often …… charity",
+   "quickly …… luxury"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The four-day school week, adopted by many rural districts to save money, has saved very (A)________—buildings must still be heated and salaries paid. What it has done is attract teachers, who value the extra day more than a raise. A policy sold as (B)________ has turned out to be a recruiting tool."
+ },
+ {
+  "id": "gachon-s5-24",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 24,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "Signs are the most effective way to change habits.",
+   "People in the second city disliked elevators.",
+   "A small inconvenience changed behavior more than persuasion did.",
+   "The calorie figures on the signs were inaccurate."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "A city that painted footprints on its stairways and posted signs showing the calories burned by climbing saw stair use rise modestly. A neighboring city simply slowed its elevators by a few seconds. Stair use there rose far more, and no one could recall seeing a sign."
+ },
+ {
+  "id": "gachon-s5-25",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 25,
+  "question": "Which of the following is the most appropriate title of the passage?",
+  "choices": [
+   "Why Handshakes Spread Disease",
+   "How to Greet Strangers Politely",
+   "The End of an Old Custom",
+   "The Stubborn Survival of the Handshake"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The handshake has been declared dead many times—most recently during the pandemic, when health officials urged people to bump elbows instead. It returned within months. Gestures of greeting survive because they do a job that words cannot: they show, at some small risk, that we come unarmed and in good faith. A custom that old does not yield to a memo."
+ },
+ {
+  "id": "gachon-s5-26",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 26,
+  "question": "Which of the following is most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "privacy …… silence",
+   "collaboration …… proximity",
+   "discipline …… noise",
+   "efficiency …… profit"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Open-plan offices were introduced to encourage (A)________. Studies that tracked workers before and after the walls came down found that face-to-face conversation fell sharply and e-mail rose. Surrounded by colleagues, people protected themselves with headphones. The design produced (B)________ and little else."
+ },
+ {
+  "id": "gachon-s5-27",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 27,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "delighted",
+   "bewildered",
+   "offended",
+   "inspired"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The chef Tomás Riera has four tables and no menu. Guests eat what he found at the market that morning, cooked as simply as he can manage. Food writers who arrive expecting spectacle are sometimes (A)nonplussed: a tomato, salted; a fish, grilled. Riera is unmoved. \"The more I do to an ingredient,\" he says, \"the more I am cooking myself instead of the food.\""
+ },
+ {
+  "id": "gachon-s5-28",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 28,
+  "question": "Which of the following best summarizes the main point of the passage?",
+  "choices": [
+   "Riera's cooking is defined by deliberate simplicity.",
+   "Riera refuses to serve food writers.",
+   "Market prices determine what restaurants charge.",
+   "Spectacle is essential to fine dining."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The chef Tomás Riera has four tables and no menu. Guests eat what he found at the market that morning, cooked as simply as he can manage. Food writers who arrive expecting spectacle are sometimes (A)nonplussed: a tomato, salted; a fish, grilled. Riera is unmoved. \"The more I do to an ingredient,\" he says, \"the more I am cooking myself instead of the food.\""
+ },
+ {
+  "id": "gachon-s5-29",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 29,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "attract",
+   "displace",
+   "repeat",
+   "distort"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "\"Sportswashing\" refers to the use of sporting events by governments to improve a reputation damaged by their conduct elsewhere. By hosting a tournament or buying a famous club, a state can associate itself with excitement and success, and the coverage that follows tends to (A)crowd out less flattering news. Critics argue that athletes and fans become unwitting participants; defenders reply that engagement exposes closed societies to scrutiny they would otherwise escape."
+ },
+ {
+  "id": "gachon-s5-30",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 30,
+  "question": "According to the passage, what do defenders claim?",
+  "choices": [
+   "That sport should be kept apart from politics",
+   "That athletes are well paid for taking part",
+   "That hosting events brings outside attention to such societies",
+   "That the critics are motivated by envy"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "\"Sportswashing\" refers to the use of sporting events by governments to improve a reputation damaged by their conduct elsewhere. By hosting a tournament or buying a famous club, a state can associate itself with excitement and success, and the coverage that follows tends to (A)crowd out less flattering news. Critics argue that athletes and fans become unwitting participants; defenders reply that engagement exposes closed societies to scrutiny they would otherwise escape."
+ },
+ {
+  "id": "gachon-s5-31",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 31,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "Speakers pause at length to plan each sentence.",
+   "Listeners anticipate the end of a turn rather than waiting for it.",
+   "Turn-taking differs enormously from language to language.",
+   "Conversation places few demands on the brain."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Linguists recording conversations in many languages found that the gap between one speaker's turn and the next is, on average, a small fraction of a second—shorter than the time the brain needs to plan even a single word. Listeners, it follows, must begin (A)formulating their replies well before the speaker has finished, predicting how the sentence will end. Conversation, which feels effortless, turns out to be one of the most demanding things the mind does."
+ },
+ {
+  "id": "gachon-s5-32",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 32,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "composing",
+   "delaying",
+   "memorizing",
+   "abandoning"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Linguists recording conversations in many languages found that the gap between one speaker's turn and the next is, on average, a small fraction of a second—shorter than the time the brain needs to plan even a single word. Listeners, it follows, must begin (A)formulating their replies well before the speaker has finished, predicting how the sentence will end. Conversation, which feels effortless, turns out to be one of the most demanding things the mind does."
+ },
+ {
+  "id": "gachon-s5-33",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 33,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "harshly critical",
+   "mildly amused",
+   "quietly supportive",
+   "deeply confused"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The government has proposed that parliamentary questions be submitted a week in advance \"to improve the quality of answers.\" Opposition members were (A)scathing. \"A question the minister has had seven days to prepare for is not a question; it is a cue. The purpose of the session is not to hear what ministers wish to say but to learn (B)________.\""
+ },
+ {
+  "id": "gachon-s5-34",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 34,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "how long they can speak",
+   "who wrote their speeches",
+   "which questions they like",
+   "what they would rather not"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The government has proposed that parliamentary questions be submitted a week in advance \"to improve the quality of answers.\" Opposition members were (A)scathing. \"A question the minister has had seven days to prepare for is not a question; it is a cue. The purpose of the session is not to hear what ministers wish to say but to learn (B)________.\""
+ },
+ {
+  "id": "gachon-s5-35",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 35,
+  "question": "Which of the following is most appropriate for the blanks (A) and (C)?",
+  "choices": [
+   "trudged out …… without announcing themselves",
+   "slept in …… all at once",
+   "raced ahead …… by appointment",
+   "stayed home …… with great noise"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Running, I was told, would clear my head. For the first month it did nothing but hurt. I (A)________ every morning and counted the minutes until I could stop. Somewhere in the second month the counting ceased. I cannot say when I began to enjoy it, only that one day I noticed I had been (B)dawdling over breakfast because the run was over too soon. Habits, it seems, arrive the way seasons do: (C)________."
+ },
+ {
+  "id": "gachon-s5-36",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 36,
+  "question": "Which of the following is closest in meaning to the bold (B)?",
+  "choices": [
+   "hurrying",
+   "choking",
+   "lingering",
+   "skipping"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Running, I was told, would clear my head. For the first month it did nothing but hurt. I (A)________ every morning and counted the minutes until I could stop. Somewhere in the second month the counting ceased. I cannot say when I began to enjoy it, only that one day I noticed I had been (B)dawdling over breakfast because the run was over too soon. Habits, it seems, arrive the way seasons do: (C)________."
+ },
+ {
+  "id": "gachon-s5-37",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 37,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "People have no knowledge of their own past performance.",
+   "Optimistic planning comes less from ignorance than from failing to use what one already knows.",
+   "The second group wrote faster than the first.",
+   "Forecasts of this kind are useless."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Psychologists asked two groups to predict how long a writing project would take. The first group simply estimated; the second was first asked how long similar projects had taken them in the past. The first group's guesses were wildly optimistic. The second group's were close to the truth. People know perfectly well that their projects usually run late; the knowledge simply is not consulted unless someone asks. \"The best forecast,\" the authors remarked, \"is (A)______.\""
+ },
+ {
+  "id": "gachon-s5-38",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 38,
+  "question": "Which of the following is most appropriate for the blank (A)?",
+  "choices": [
+   "usually a hope",
+   "a secret",
+   "rarely needed",
+   "a memory"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Psychologists asked two groups to predict how long a writing project would take. The first group simply estimated; the second was first asked how long similar projects had taken them in the past. The first group's guesses were wildly optimistic. The second group's were close to the truth. People know perfectly well that their projects usually run late; the knowledge simply is not consulted unless someone asks. \"The best forecast,\" the authors remarked, \"is (A)______.\""
+ },
+ {
+  "id": "gachon-s5-39",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 39,
+  "question": "Which of the following is closest in meaning to the bold (A)?",
+  "choices": [
+   "expensive",
+   "accommodating",
+   "fragile",
+   "official"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The promise of the paperless office is now half a century old. Paper has not disappeared; offices still use far more of it than the prophets expected. Paper endures because it is (A)forgiving: it can be scribbled on, spread across a desk, handed to a colleague and read without a battery. Each new screen was supposed to replace it. Most have ended up (B)______."
+ },
+ {
+  "id": "gachon-s5-40",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 40,
+  "question": "Which of the following is most appropriate for the blank (B)?",
+  "choices": [
+   "being recycled",
+   "costing less",
+   "sitting beside it",
+   "banning it"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The promise of the paperless office is now half a century old. Paper has not disappeared; offices still use far more of it than the prophets expected. Paper endures because it is (A)forgiving: it can be scribbled on, spread across a desk, handed to a colleague and read without a battery. Each new screen was supposed to replace it. Most have ended up (B)______."
+ }
+]
