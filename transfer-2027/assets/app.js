@@ -1,0 +1,266 @@
+'use strict';
+/* 데이터는 모두 data/, schools/<id>/, common/ 의 파일에서 읽는다. 이 파일은 고칠 필요 없음. */
+const REPO_URL='https://github.com/ezerahn/home/tree/main/transfer-2027';
+const YEARS_COMP=[2025,2026,2027];
+const GRAMMAR_PARTS=['수일치','시제','태','가정법','조동사','부정사','동명사','분사','관계사','접속사','형용사·부사','비교','도치·강조','대명사','명사·관사','전치사','병치·특수구문'];
+const S={schools:[],app:{},comp:[],common:{},cache:{}};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=v=>{const n=Number(String(v??'').replace(/[,\s]/g,''));return v===''||v==null||isNaN(n)?null:n};
+const won=n=>n==null?'-':n.toLocaleString('ko-KR')+'원';
+
+async function txt(p){const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw new Error(p+' '+r.status);return r.text()}
+async function tryTxt(p){try{return await txt(p)}catch(e){return ''}}
+function parseCSV(t){
+  t=(t||'').replace(/^﻿/,'');const rows=[];let row=[],cur='',q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(q){if(c==='"'){if(t[i+1]==='"'){cur+='"';i++}else q=false}else cur+=c}
+    else if(c==='"')q=true;
+    else if(c===','){row.push(cur);cur=''}
+    else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;row.push(cur);cur='';rows.push(row);row=[]}
+    else cur+=c}
+  if(cur!==''||row.length){row.push(cur);rows.push(row)}
+  const clean=rows.filter(r=>r.some(x=>x.trim()!==''));
+  if(!clean.length)return[];
+  const h=clean[0].map(x=>x.trim());
+  return clean.slice(1).map(r=>Object.fromEntries(h.map((k,i)=>[k,(r[i]??'').trim()])));
+}
+function md(t){
+  if(!t)return '<p class="muted">내용이 없습니다.</p>';
+  const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`(.+?)`/g,'<code>$1</code>');
+  let out='',list=false;
+  for(const raw of t.split('\n')){const l=raw.trimEnd();
+    const li=l.match(/^\s*[-*]\s+(.*)/);
+    if(li){if(!list){out+='<ul>';list=true}out+='<li>'+inl(li[1])+'</li>';continue}
+    if(list){out+='</ul>';list=false}
+    const h=l.match(/^(#{1,3})\s+(.*)/);
+    if(h)out+=`<h${h[1].length}>${inl(h[2])}</h${h[1].length}>`;
+    else if(l.trim())out+='<p>'+inl(l)+'</p>'}
+  if(list)out+='</ul>';return out;
+}
+function dday(iso){
+  if(!iso)return null;const d=Math.ceil((new Date(iso)-new Date())/86400000);return d;
+}
+function ddayTxt(iso){const d=dday(iso);if(d==null)return '-';return d<0?'종료':(d===0?'D-day':'D-'+d)}
+function ddayPill(iso){const d=dday(iso);if(d==null)return '';const c=d<0?'':(d<=3?'hot':(d<=14?'warn':''));return `<span class="pill ${c}">${ddayTxt(iso)}</span>`}
+const sch=id=>S.schools.find(s=>s.id===id);
+const appOf=id=>S.app[id]||{};
+const applied=id=>appOf(id)['지원여부']==='Y';
+const paid=id=>appOf(id)['결제']==='완료';
+
+/* ---------- 홈 ---------- */
+function card(href,ico,title,sub,hot,go='열기'){
+  return `<a class="card${hot?' hot':''}" href="#${href}"><span class="ico">${ico}</span><span class="body"><b>${esc(title)}</b><span class="sub">${sub}</span></span><span class="go">${go}</span></a>`;
+}
+function viewHome(){
+  const now=new Date(),w=['일','월','화','수','목','금','토'][now.getDay()];
+  const nApplied=S.schools.filter(s=>applied(s.id)).length;
+  return `<div class="top"><div class="tag">편입 워크스페이스</div><div class="date">${now.getFullYear()}. ${String(now.getMonth()+1).padStart(2,'0')}. ${String(now.getDate()).padStart(2,'0')} (${w})</div></div>
+  <h1>2027 편입 영어</h1>
+  <p class="muted">학교별로 일정·인원·경쟁률·기출 분석을 모읍니다. 카드를 누르면 각 영역으로 이동합니다.</p>
+  <div class="sec">지원 · 일정<small>매일 보는 곳</small></div>
+  <div class="grid">
+   ${card('schools','📋','학교 리스트 · 신청현황',`지원 ${nApplied}곳 · 결제 상태`,true)}
+   ${card('schedule','🗓️','시험·발표 일정','필기고사 순서 · 서류 마감')}
+  </div>
+  <div class="sec">인원 · 경쟁률</div>
+  <div class="grid">
+   ${card('headcount','👥','학교별 모집인원','경영 · 경제 · 종교 일반편입')}
+   ${card('competition','📈','경쟁률 3개년 비교','2025 · 2026 · 2027학년도')}
+  </div>
+  <div class="sec">학교별 분석<small>어휘·동의어 · 문법 · 독해 · 팁 · 연습문제</small></div>
+  <div class="grid">${S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date)).map(s=>card('school-'+s.id,applied(s.id)?'✅':'🏫',s.name,`필기 ${esc(s.exam_date.slice(5).replace('-','.'))} · ${ddayTxt(s.exam_date)}${applied(s.id)?' · 지원':''}`,applied(s.id))).join('')}</div>
+  <div class="sec">공통 학습</div>
+  <div class="grid">
+   ${card('vocab','🔤','필수 어휘 · 동의어','학교 구분 없이 외울 것')}
+   ${card('grammar','✏️','문법 체크리스트','파트별 필수 암기')}
+   ${card('genres','📰','독해 지문 장르 가이드','기사문 · 철학 · 과학 …')}
+   ${card('quiz','🧩','연습문제','공통 + 학교별 문제 풀기',true)}
+  </div>
+  <p class="muted" style="margin-top:40px">자료 추가·수정 방법은 <a href="${REPO_URL}" target="_blank" rel="noopener">저장소의 README</a>를 보세요.</p>`;
+}
+
+/* ---------- 목록류 ---------- */
+function viewSchools(){
+  const list=S.schools.slice().sort((a,b)=>(a.deadline||'9').localeCompare(b.deadline||'9'));
+  const ap=list.filter(s=>applied(s.id));
+  const paidSum=ap.filter(s=>paid(s.id)).reduce((t,s)=>t+(num(appOf(s.id)['전형료'])||0),0);
+  const allSum=list.reduce((t,s)=>t+(num(appOf(s.id)['전형료'])||0),0);
+  const remain=list.filter(s=>!paid(s.id)).reduce((t,s)=>t+(num(appOf(s.id)['전형료'])||0),0);
+  return `<a class="back" href="#home">← 홈</a><h2>학교 리스트 · 신청현황</h2>
+  <div class="tiles"><div class="tile"><b>${ap.length}</b><span>지원한 학교</span></div><div class="tile"><b>${won(paidSum)}</b><span>결제 완료</span></div><div class="tile"><b>${won(remain)}</b><span>미결제 (금액 확인된 학교)</span></div><div class="tile"><b>${won(allSum)}</b><span>전체 전형료</span></div></div>
+  <div class="row" style="margin-bottom:10px"><button class="chip" id="onlyApplied" aria-pressed="false">지원한 학교만 보기</button><span class="muted">지원 여부·지원학과·결제는 <code>data/application.csv</code>에서 수정</span></div>
+  <div class="tbl"><table id="schTbl"><thead><tr><th>학교</th><th>지원</th><th>지원학과</th><th>결제</th><th class="n">전형료</th><th>원서 마감</th><th>필기고사</th><th>합격자 발표</th></tr></thead><tbody>
+  ${list.map(s=>{const a=appOf(s.id);return `<tr data-ap="${applied(s.id)?1:0}"><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a></td><td>${applied(s.id)?'<span class="pill ok">지원</span>':'<span class="pill">미지원</span>'}</td><td>${esc(a['지원학과']||'')}</td><td>${paid(s.id)?'<span class="pill ok">완료</span>':'<span class="pill warn">미결제</span>'}</td><td class="n">${won(num(a['전형료']))}</td><td>${esc((s.open||'').split('~').pop().trim())} ${ddayPill(s.deadline)}</td><td>${esc((s.exam||'').split('\n')[0])} ${ddayPill(s.exam_date)}</td><td>${esc((s.final||'').split('\n')[0])}</td></tr>`}).join('')}
+  </tbody></table></div>`;
+}
+function bindSchools(){
+  const b=$('#onlyApplied');if(!b)return;
+  b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+    document.querySelectorAll('#schTbl tbody tr').forEach(r=>r.style.display=on&&r.dataset.ap!=='1'?'none':'')};
+}
+function viewSchedule(){
+  const list=S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date));
+  return `<a class="back" href="#home">← 홈</a><h2>시험·발표 일정</h2><p class="muted">필기고사 날짜순. 학교 사정에 따라 바뀔 수 있으니 입학처 공지를 확인하세요.</p>
+  <div class="tbl"><table><thead><tr><th>필기고사</th><th>학교</th><th>D-day</th><th>고사장 확인</th><th>서류제출</th><th>1단계 발표</th><th>합격자 발표</th></tr></thead><tbody>
+  ${list.map(s=>`<tr><td>${esc(s.exam)}</td><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a></td><td>${ddayPill(s.exam_date)}</td><td>${esc(s.venue)}</td><td>${esc(s.docs)}</td><td>${esc(s.stage1)}</td><td>${esc(s.final)}</td></tr>`).join('')}
+  </tbody></table></div>`;
+}
+function viewHeadcount(){
+  return `<a class="back" href="#home">← 홈</a><h2>학교별 모집인원 (일반편입)</h2><p class="muted">숫자는 일반편입 정원 내 인원. 원본은 <code>data/schools.json</code>의 hc 항목.</p>
+  <div class="tbl"><table><thead><tr><th>학교</th><th class="n">경영</th><th class="n">경제</th><th>종교</th><th>경영 유사학과</th><th>비고</th></tr></thead><tbody>
+  ${S.schools.map(s=>`<tr><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a></td><td class="n">${esc(s.hc.biz)}</td><td class="n">${esc(s.hc.econ)}</td><td>${esc(s.hc.rel)}</td><td>${esc(s.hc.similar)}</td><td>${esc(s.hc.note)}</td></tr>`).join('')}
+  </tbody></table></div>`;
+}
+function rateCell(rows,dept,y){
+  const r=rows.find(x=>x['학과']===dept&&String(x['학년도'])===String(y));
+  if(!r)return {t:'-',v:null};
+  const q=num(r['모집인원']),a=num(r['지원자']);
+  if(q&&a!=null)return {t:`<b>${(a/q).toFixed(1)} : 1</b><br><span class="muted">${a}명/${q}명</span>`,v:a/q};
+  return {t:q?`<span class="muted">모집 ${q}명<br>지원자 미입력</span>`:'-',v:null};
+}
+function compTable(rows,withSchool){
+  const keys=[...new Set(rows.map(r=>r['학교ID']+'|'+r['학과']))];
+  if(!keys.length)return '<div class="empty">경쟁률 자료가 없습니다. <code>data/competition.csv</code>에 행을 추가하세요.</div>';
+  return `<div class="tbl"><table><thead><tr>${withSchool?'<th>학교</th>':''}<th>학과</th>${YEARS_COMP.map(y=>`<th>${y}학년도</th>`).join('')}<th>추세</th></tr></thead><tbody>
+  ${keys.map(k=>{const [id,dept]=k.split('|');const rs=rows.filter(r=>r['학교ID']===id);const cells=YEARS_COMP.map(y=>rateCell(rs,dept,y));
+    const vals=cells.map(c=>c.v).filter(v=>v!=null);let tr='-';
+    if(vals.length>=2){const d=vals[vals.length-1]-vals[0];tr=d>0.05?'<span class="pill hot">▲ 상승</span>':(d<-0.05?'<span class="pill ok">▼ 하락</span>':'<span class="pill">보합</span>')}
+    return `<tr>${withSchool?`<td><a href="#school-${id}"><b>${esc(sch(id)?.name||id)}</b></a></td>`:''}<td>${esc(dept)}</td>${cells.map(c=>`<td>${c.t}</td>`).join('')}<td>${tr}</td></tr>`}).join('')}
+  </tbody></table></div>`;
+}
+function viewCompetition(){
+  return `<a class="back" href="#home">← 홈</a><h2>경쟁률 3개년 비교</h2>
+  <p class="muted">학교 입학처의 경쟁률 공고 또는 대학어디가·입시 사이트에서 확인한 값을 <code>data/competition.csv</code>에 넣으면 자동 계산됩니다 (경쟁률 = 지원자 ÷ 모집인원). 2027학년도 지원자 수는 원서접수 마감 후 공개됩니다.</p>
+  ${compTable(S.comp,true)}`;
+}
+
+/* ---------- 공통 ---------- */
+function viewVocab(){
+  const rows=S.common.vocab||[];
+  return `<a class="back" href="#home">← 홈</a><h2>필수 어휘 · 동의어 (공통)</h2><p class="muted">편입 영어에서 널리 쓰이는 어휘의 일반 목록입니다. 학교별 출제 기록으로 검증한 것이 아니므로, 학교별 기출 분석은 각 학교 페이지에서 확인하세요. 파일: <code>common/vocab-core.csv</code></p>
+  <div class="tbl"><table><thead><tr><th>어휘</th><th>동의어</th><th>비고</th></tr></thead><tbody>${rows.map(r=>`<tr><td><b>${esc(r['어휘'])}</b></td><td>${esc(r['동의어'])}</td><td>${esc(r['비고'])}</td></tr>`).join('')}</tbody></table></div>`;
+}
+const viewMd=(title,key)=>`<a class="back" href="#home">← 홈</a><h2>${title}</h2><div class="md">${md(S.common[key])}</div>`;
+
+/* ---------- 학교 상세 ---------- */
+async function loadSchool(id){
+  if(S.cache[id])return S.cache[id];
+  const b=`schools/${id}/`;
+  const [v,g,r,p,o,t,q]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json'].map(f=>tryTxt(b+f)));
+  let prac=[];try{prac=JSON.parse(q||'[]')}catch(e){console.warn('practice.json 오류',e)}
+  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac};
+}
+function tabVocab(id,d){
+  const words=new Map(),groups=new Map();
+  const add=(w,y,role)=>{w=w.trim().toLowerCase();if(!w)return;if(!words.has(w))words.set(w,{years:new Set(),n:0,roles:new Set()});const e=words.get(w);e.years.add(y);e.n++;e.roles.add(role)};
+  for(const r of d.vocab){const y=r['학년도'];
+    add(r['출제단어']||'',y,'밑줄');add(r['정답']||'',y,'정답');(r['선지단어들']||'').split(/[\/,]/).forEach(w=>add(w,y,'선지'));
+    const g=(r['동의어그룹']||'').trim();if(g){if(!groups.has(g))groups.set(g,{years:new Set(),n:0,w:new Set()});const e=groups.get(g);e.years.add(y);e.n++;[r['출제단어'],r['정답']].forEach(w=>w&&e.w.add(w.trim()))}}
+  const rep=[...words].filter(([,e])=>e.years.size>=2).sort((a,b)=>b[1].years.size-a[1].years.size||b[1].n-a[1].n);
+  const order={'상':0,'중':1,'하':2};
+  const pred=d.pred.slice().sort((a,b)=>(order[a['우선순위']]??9)-(order[b['우선순위']]??9));
+  let h=`<h3>다른 연도에 다시 나온 단어</h3>`;
+  h+=!d.vocab.length?`<div class="empty">기출 어휘 기록이 없습니다. <code>schools/${id}/vocab.csv</code>에 문제별로 한 줄씩 추가하면 재출연 단어와 동의어 그룹이 자동으로 집계됩니다.</div>`
+   :(rep.length?`<div class="tbl"><table><thead><tr><th>단어</th><th>출제 연도</th><th class="n">횟수</th><th>역할</th></tr></thead><tbody>${rep.map(([w,e])=>`<tr><td><b>${esc(w)}</b></td><td>${esc([...e.years].sort().join(', '))}</td><td class="n">${e.n}</td><td>${esc([...e.roles].join('·'))}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">2개 연도 이상에 나온 단어가 아직 없습니다.</div>');
+  h+=`<h3>동의어 그룹별 출제</h3>`;
+  h+=groups.size?`<div class="tbl"><table><thead><tr><th>그룹</th><th>단어</th><th>출제 연도</th><th class="n">횟수</th></tr></thead><tbody>${[...groups].sort((a,b)=>b[1].years.size-a[1].years.size).map(([g,e])=>`<tr><td><b>${esc(g)}</b> ${e.years.size>=2?'<span class="pill hot">재출연</span>':''}</td><td>${esc([...e.w].join(', '))}</td><td>${esc([...e.years].sort().join(', '))}</td><td class="n">${e.n}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">동의어그룹 칸을 채우면 여기 집계됩니다 (예: 같은 뜻의 단어에 같은 그룹명 입력).</div>';
+  h+=`<h3>2027 예상 단어</h3>`;
+  h+=pred.length?`<div class="tbl"><table><thead><tr><th>단어</th><th>동의어</th><th>예상 근거</th><th>우선순위</th></tr></thead><tbody>${pred.map(r=>`<tr><td><b>${esc(r['단어'])}</b></td><td>${esc(r['동의어'])}</td><td>${esc(r['예상근거'])}</td><td>${esc(r['우선순위'])}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty"><code>schools/${id}/predicted.csv</code>에 예상 단어를 추가하세요 (재출연 단어, 동의어 그룹을 근거로).</div>`;
+  return h;
+}
+function tabGrammar(id,d){
+  if(!d.grammar.length)return `<div class="empty">문법 기출 기록이 없습니다. <code>schools/${id}/grammar.csv</code>에 문항별로 학년도·파트·문항수를 추가하면 5개년 분포표가 만들어집니다.</div>`;
+  const ys=[...new Set(d.grammar.map(r=>r['학년도']))].sort();
+  const parts=[...new Set([...GRAMMAR_PARTS,...d.grammar.map(r=>r['파트'])])];
+  const body=parts.map(p=>{const rs=d.grammar.filter(r=>r['파트']===p);const cnt=ys.map(y=>rs.filter(r=>r['학년도']===y).reduce((t,r)=>t+(num(r['문항수'])||0),0));
+    const yrs=cnt.filter(c=>c>0).length;const tot=cnt.reduce((a,b)=>a+b,0);
+    const memo=[...new Set(rs.map(r=>r['필수암기']).filter(Boolean))].join(' / ');
+    return {p,cnt,yrs,tot,memo}}).filter(x=>x.tot>0).sort((a,b)=>b.yrs-a.yrs||b.tot-a.tot);
+  return `<div class="tbl"><table><thead><tr><th>파트</th>${ys.map(y=>`<th class="n">${esc(y)}</th>`).join('')}<th class="n">합계</th><th class="n">출제 연도 수</th><th>필수 암기</th></tr></thead><tbody>
+  ${body.map(x=>`<tr><td><b>${esc(x.p)}</b> ${x.yrs>=3?'<span class="pill hot">반복</span>':''}</td>${x.cnt.map(c=>`<td class="heat${c?' on':''}">${c||''}</td>`).join('')}<td class="n">${x.tot}</td><td class="n">${x.yrs}/${ys.length}</td><td>${esc(x.memo)}</td></tr>`).join('')}</tbody></table></div><p class="muted">3개 연도 이상 출제된 파트에 '반복' 표시가 붙습니다.</p>`;
+}
+function tally(rows,key,filter){
+  const m=new Map();rows.filter(filter||(()=>true)).forEach(r=>{const k=r[key]||'(미입력)';m.set(k,(m.get(k)||0)+1)});
+  return [...m].sort((a,b)=>b[1]-a[1]);
+}
+function tallyTbl(title,t){
+  if(!t.length)return `<h3>${title}</h3><div class="empty">해당 기록이 없습니다.</div>`;
+  const tot=t.reduce((a,b)=>a+b[1],0);
+  return `<h3>${title}</h3><div class="tbl"><table><tbody>${t.map(([k,n])=>`<tr><td style="width:34%">${esc(k)}</td><td style="width:14%" class="n">${n}건 (${Math.round(n/tot*100)}%)</td><td><div class="bar"><i style="width:${n/tot*100}%"></i></div></td></tr>`).join('')}</tbody></table></div>`;
+}
+function tabReading(id,d){
+  if(!d.reading.length)return `<div class="empty">독해 기출 기록이 없습니다. <code>schools/${id}/reading.csv</code>에 문제별로 한 줄씩 추가하면 유형 비율, 근거 위치, 선지 순서가 집계됩니다.</div>`;
+  const isMain=r=>/제목|요지|주제|목적/.test(r['문제유형']||'');const isTF=r=>/일치|불일치|True|NOT/i.test(r['문제유형']||'');
+  return tallyTbl('문제 유형 비율',tally(d.reading,'문제유형'))+tallyTbl('지문 장르',tally(d.reading,'장르'))
+   +tallyTbl('제목·요지·목적 근거 위치',tally(d.reading,'근거위치',isMain))
+   +tallyTbl('일치·불일치 선지 순서 (선지 1→4가 지문 순서와 같은지)',tally(d.reading,'선지순서',isTF));
+}
+function tabOverview(s,d){
+  const kv=[['원서접수',s.open],['서류제출',s.docs],['고사장 확인',s.venue],['필기고사',s.exam],['1단계 발표',s.stage1],['합격자 발표',s.final],['전형료',won(s.fee)+(s.fee_note?'\n'+s.fee_note:'')],['모집(경영)',s.hc.biz],['모집(경제)',s.hc.econ],['모집(종교)',s.hc.rel],['유사학과',s.hc.similar],['인원 비고',s.hc.note]];
+  const a=appOf(s.id);
+  return `<dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}<dt>내 지원</dt><dd>${applied(s.id)?'지원 · '+esc(a['지원학과']||'')+' · 결제 '+esc(a['결제']):'미지원'}</dd></dl>
+  <h3>경쟁률</h3>${compTable(S.comp.filter(r=>r['학교ID']===s.id),false)}
+  <h3>시험 개요 메모</h3><div class="md">${md(d.overview)}</div>`;
+}
+function tabTips(d){return `<div class="md">${md(d.tips)}</div>`}
+const TABS=[['overview','개요'],['vocab','어휘·동의어'],['grammar','문법'],['reading','독해'],['tips','풀이 팁'],['quiz','연습문제']];
+async function viewSchool(id){
+  const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
+  const d=await loadSchool(id);
+  return `<a class="back" href="#home">← 홈</a><div class="row"><h2 style="margin:0">${esc(s.name)}</h2>${applied(id)?'<span class="pill ok">지원</span>':''}${ddayPill(s.exam_date)}</div>
+  <div class="tabs" role="tablist">${TABS.map(([k,l],i)=>`<button class="tab" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
+}
+function bindSchool(id){
+  const s=sch(id),d=S.cache[id];const body=$('#tabBody');if(!body)return;
+  const show=k=>{document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.t===k));
+    body.innerHTML={overview:()=>tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),quiz:()=>'<div id="quizBox"></div>'}[k]();
+    if(k==='quiz')runQuiz($('#quizBox'),[...(S.common.practice||[]),...d.practice]);};
+  document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.t));show('overview');
+}
+
+/* ---------- 연습문제 ---------- */
+function runQuiz(box,all){
+  if(!all.length){box.innerHTML='<div class="empty">문제가 없습니다. <code>practice.json</code>에 문제를 추가하세요.</div>';return}
+  const types=['전체',...new Set(all.map(q=>q.type))];let type='전체',i=0,score=0,done=new Set(),items=all;
+  const draw=()=>{
+    items=type==='전체'?all:all.filter(q=>q.type===type);if(i>=items.length)i=0;const q=items[i];
+    box.innerHTML=`<div class="row" style="margin-bottom:12px">${types.map(t=>`<button class="chip" aria-pressed="${t===type}" data-ty="${esc(t)}">${esc(t)}</button>`).join('')}</div>
+    <div class="q"><div class="row"><span class="pill">${esc(q.type)}</span><span class="muted">${i+1} / ${items.length} · 맞힌 문제 ${score}개</span></div>
+    ${q.passage?`<div class="passage">${esc(q.passage)}</div>`:''}<p><b>${esc(q.question)}</b></p>
+    ${q.choices.map((c,k)=>`<button class="opt" data-k="${k}">${'①②③④⑤'[k]} ${esc(c)}</button>`).join('')}
+    <div id="fb"></div><div class="row" style="margin-top:10px"><button class="btn" id="prev">이전</button><button class="btn primary" id="next">다음</button></div></div>`;
+    box.querySelectorAll('[data-ty]').forEach(b=>b.onclick=()=>{type=b.dataset.ty;i=0;draw()});
+    box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+      if(box.querySelector('.opt.right,.opt.wrong'))return;const k=+b.dataset.k,ok=k===q.answer;
+      b.classList.add(ok?'right':'wrong');if(!ok)box.querySelectorAll('.opt')[q.answer].classList.add('right');
+      if(ok&&!done.has(q.id)){score++;done.add(q.id)}
+      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`});
+    $('#next').onclick=()=>{i=(i+1)%items.length;draw()};$('#prev').onclick=()=>{i=(i-1+items.length)%items.length;draw()};
+  };draw();
+}
+function viewQuiz(){return `<a class="back" href="#home">← 홈</a><h2>연습문제</h2><p class="muted">공통 문제입니다. 학교별 문제는 각 학교 페이지의 '연습문제' 탭에서 풀 수 있고, <code>schools/학교ID/practice.json</code>에 추가합니다.</p><div id="quizBox"></div>`}
+
+/* ---------- 라우터 ---------- */
+async function route(){
+  const h=(location.hash||'#home').slice(1);const app=$('#app');
+  try{
+    let html;
+    if(h.startsWith('school-')){const id=h.slice(7);html=await viewSchool(id);app.innerHTML=html;bindSchool(id);window.scrollTo(0,0);return}
+    html={home:viewHome,schools:viewSchools,schedule:viewSchedule,headcount:viewHeadcount,competition:viewCompetition,vocab:viewVocab,grammar:()=>viewMd('문법 체크리스트','grammar'),genres:()=>viewMd('독해 지문 장르 가이드','genres'),quiz:viewQuiz}[h];
+    app.innerHTML=(html||viewHome)();
+    if(h==='schools')bindSchools();
+    if(h==='quiz')runQuiz($('#quizBox'),S.common.practice||[]);
+    window.scrollTo(0,0);
+  }catch(e){app.innerHTML=`<div class="empty">화면을 그리지 못했습니다: ${esc(e.message)}</div>`;console.error(e)}
+}
+async function init(){
+  try{
+    const [sj,ap,cp,v,pr,g,ge]=await Promise.all([txt('data/schools.json'),tryTxt('data/application.csv'),tryTxt('data/competition.csv'),tryTxt('common/vocab-core.csv'),tryTxt('common/practice.json'),tryTxt('common/grammar-checklist.md'),tryTxt('common/reading-genres.md')]);
+    S.schools=JSON.parse(sj);parseCSV(ap).forEach(r=>S.app[r['학교ID']]=r);S.comp=parseCSV(cp);
+    S.common={vocab:parseCSV(v),practice:JSON.parse(pr||'[]'),grammar:g,genres:ge};
+  }catch(e){
+    $('#app').innerHTML=`<div class="empty">자료를 읽지 못했습니다 (${esc(e.message)}). 파일을 직접 열지 말고 웹 주소(GitHub Pages)나 <code>python3 -m http.server</code>로 여세요.</div>`;return}
+  window.addEventListener('hashchange',route);route();
+}
+init();

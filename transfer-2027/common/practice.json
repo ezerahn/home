@@ -1,0 +1,200 @@
+[
+ {
+  "id": "v1",
+  "type": "동의어",
+  "school": "common",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The committee decided to curtail the budget.",
+  "choices": [
+   "expand",
+   "reduce",
+   "approve",
+   "conceal"
+  ],
+  "answer": 1,
+  "explanation": "curtail은 줄이다(reduce)는 뜻입니다."
+ },
+ {
+  "id": "v2",
+  "type": "동의어",
+  "school": "common",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: Her candid remarks surprised the audience.",
+  "choices": [
+   "frank",
+   "vague",
+   "rude",
+   "polite"
+  ],
+  "answer": 0,
+  "explanation": "candid는 솔직한(frank)입니다."
+ },
+ {
+  "id": "v3",
+  "type": "동의어",
+  "school": "common",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The new policy will mitigate the damage.",
+  "choices": [
+   "worsen",
+   "alleviate",
+   "ignore",
+   "predict"
+  ],
+  "answer": 1,
+  "explanation": "mitigate는 완화하다(alleviate)입니다."
+ },
+ {
+  "id": "v4",
+  "type": "동의어",
+  "school": "common",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: He gave an ambiguous answer.",
+  "choices": [
+   "clear",
+   "unclear",
+   "false",
+   "lengthy"
+  ],
+  "answer": 1,
+  "explanation": "ambiguous는 모호한(unclear)입니다."
+ },
+ {
+  "id": "v5",
+  "type": "동의어",
+  "school": "common",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The meager profits disappointed investors.",
+  "choices": [
+   "huge",
+   "scanty",
+   "stable",
+   "hidden"
+  ],
+  "answer": 1,
+  "explanation": "meager는 빈약한(scanty)입니다."
+ },
+ {
+  "id": "g1",
+  "type": "문법",
+  "school": "common",
+  "question": "빈칸에 알맞은 것: Neither the manager nor the employees ___ aware of the change.",
+  "choices": [
+   "was",
+   "were",
+   "has been",
+   "is"
+  ],
+  "answer": 1,
+  "explanation": "neither A nor B는 B(employees, 복수)에 동사를 일치시킵니다."
+ },
+ {
+  "id": "g2",
+  "type": "문법",
+  "school": "common",
+  "question": "빈칸에 알맞은 것: If I ___ you, I would accept the offer.",
+  "choices": [
+   "am",
+   "was",
+   "were",
+   "have been"
+  ],
+  "answer": 2,
+  "explanation": "가정법 과거에서 be동사는 were를 씁니다."
+ },
+ {
+  "id": "g3",
+  "type": "문법",
+  "school": "common",
+  "question": "빈칸에 알맞은 것: The report, together with the charts, ___ been submitted.",
+  "choices": [
+   "have",
+   "has",
+   "are",
+   "were"
+  ],
+  "answer": 1,
+  "explanation": "주어는 The report(단수). together with 뒤 어구는 수에 영향을 주지 않습니다."
+ },
+ {
+  "id": "g4",
+  "type": "문법",
+  "school": "common",
+  "question": "빈칸에 알맞은 것: Not only ___ the exam, but she also won a scholarship.",
+  "choices": [
+   "she passed",
+   "did she pass",
+   "she did pass",
+   "passed she"
+  ],
+  "answer": 1,
+  "explanation": "부정어 Not only가 문두에 오면 주어와 조동사가 도치됩니다."
+ },
+ {
+  "id": "g5",
+  "type": "문법",
+  "school": "common",
+  "question": "빈칸에 알맞은 것: The doctor suggested that the surgery ___ postponed.",
+  "choices": [
+   "is",
+   "was",
+   "be",
+   "being"
+  ],
+  "answer": 2,
+  "explanation": "제안·요구 동사 뒤 that절은 동사원형(should 생략)을 씁니다."
+ },
+ {
+  "id": "l1",
+  "type": "논리",
+  "school": "common",
+  "question": "빈칸에 알맞은 연결어: He studied hard; ___, he failed the exam.",
+  "choices": [
+   "Therefore",
+   "Moreover",
+   "Nevertheless",
+   "Similarly"
+  ],
+  "answer": 2,
+  "explanation": "열심히 했지만 떨어졌으므로 양보·역접의 Nevertheless입니다."
+ },
+ {
+  "id": "l2",
+  "type": "논리",
+  "school": "common",
+  "question": "빈칸에 알맞은 연결어: Prices rose sharply. ___, demand fell.",
+  "choices": [
+   "Consequently",
+   "However",
+   "Likewise",
+   "Instead"
+  ],
+  "answer": 0,
+  "explanation": "가격 상승의 결과로 수요가 줄었으므로 인과의 Consequently입니다."
+ },
+ {
+  "id": "r1",
+  "type": "독해",
+  "school": "common",
+  "question": "윗글의 요지로 가장 알맞은 것은?",
+  "choices": [
+   "Parks harm local business.",
+   "Replacing parking lots with parks may not damage local commerce.",
+   "Drivers spend more than walkers.",
+   "Cities should ban cars."
+  ],
+  "answer": 1,
+  "explanation": "Yet 뒤 마지막 문장이 핵심입니다. 전환어(Yet) 뒤에 주장이 오는 구조를 확인하세요.",
+  "passage": "Many cities have begun to replace parking lots with parks. Supporters claim that green space reduces summer heat and improves residents' mood. Critics argue that fewer parking spaces hurt local shops. Yet recent surveys show that shoppers who walk to stores often spend more over a month than drivers do."
+ },
+ {
+  "id": "r2",
+  "type": "독해",
+  "school": "common",
+  "question": "윗글의 내용과 일치하지 않는 것은?",
+  "choices": [
+   "Supporters say parks cool cities.",
+   "Critics worry about shops.",
+   "Surveys found walkers spend more over a month.",
+   "Surveys found drivers spend more per visit."
+  ],
+  "answer": 3,
+  "explanation": "①은 2번째 문장, ②는 3번째, ③은 4번째 문장에서 확인되고 ④는 지문에 없습니다. 선지 순서가 지문 순서와 같은 전형적인 구조입니다.",
+  "passage": "Many cities have begun to replace parking lots with parks. Supporters claim that green space reduces summer heat and improves residents' mood. Critics argue that fewer parking spaces hurt local shops. Yet recent surveys show that shoppers who walk to stores often spend more over a month than drivers do."
+ }
+]
