@@ -12,7 +12,13 @@
    "convene"
   ],
   "answer": 0,
-  "explanation": "정답: rescind 철회하다"
+  "explanation": "정답: rescind 철회하다",
+  "detail": {
+   "해석": "A: 부장님이 왜 새 방침을 갑자기 취소했죠? / B: 불만이 너무 많아서 이사회가 그것을 철회하기로 표결했어요.",
+   "선지": "(1) 철회하다 (2) 발산하다 (3) 즐기다 (4) 소집하다",
+   "근거": "빈칸 앞. A의 cancel = rescind.",
+   "함정": "(4) convene은 board·vote와 어울려 보이지만 목적어 it(방침)과 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s1-2",
@@ -27,7 +33,13 @@
    "deplete"
   ],
   "answer": 1,
-  "explanation": "정답: delegate 위임하다"
+  "explanation": "정답: delegate 위임하다",
+  "detail": {
+   "해석": "A: 제가 없는 동안 고객 회의를 맡아 줄 수 있어요? / B: 그럼요. 그 일은 저에게 맡기셔도 돼요.",
+   "선지": "(1) 몰수당하다 (2) 위임하다 (3) (고통을) 가하다 (4) 고갈시키다",
+   "근거": "빈칸 앞. handle … while I'm away(대신 맡다). delegate A to B.",
+   "함정": "(1) forfeit은 to me와 모양만 어울립니다."
+  }
  },
  {
   "id": "kyonggi-s1-3",
@@ -42,7 +54,13 @@
    "tarnish"
   ],
   "answer": 2,
-  "explanation": "정답: salvage 건져 내다"
+  "explanation": "정답: salvage 건져 내다",
+  "detail": {
+   "해석": "A: 소방관들이 그 집에서 뭐라도 건졌나요? / B: 가족사진 몇 장은 가까스로 건져 냈어요.",
+   "선지": "(1) 유발하다 (2) 흡수하다 (3) 건져 내다 (4) 더럽히다",
+   "근거": "빈칸 앞. save anything = salvage.",
+   "함정": "(4) tarnish는 photos와 이어질 듯하지만 managed to(가까스로 해내다)와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s1-4",
@@ -57,7 +75,13 @@
    "recalcitrant"
   ],
   "answer": 3,
-  "explanation": "정답: recalcitrant 말을 안 듣는"
+  "explanation": "정답: recalcitrant 말을 안 듣는",
+  "detail": {
+   "해석": "A: 아드님이 선생님 말씀을 통 안 듣죠? / B: 네. 요즘 꽤 반항적이에요.",
+   "선지": "(1) 관대한 (2) 민첩한 (3) 검소한 (4) 말을 안 듣는",
+   "근거": "빈칸 앞. never does what his teachers tell him.",
+   "함정": "(1) lenient는 교사·학생 맥락에서 떠오르기 쉬운 단어입니다(5번 정답)."
+  }
  },
  {
   "id": "kyonggi-s1-5",
@@ -72,7 +96,13 @@
    "vigilant"
   ],
   "answer": 0,
-  "explanation": "정답: lenient 관대한"
+  "explanation": "정답: lenient 관대한",
+  "detail": {
+   "해석": "A: 판사가 초범에게 엄했나요? / B: 전혀요. 놀랄 만큼 관대했어요.",
+   "선지": "(1) 관대한 (2) 뻔뻔한 (3) 지루한 (4) 경계하는",
+   "근거": "빈칸 앞, 반대. hard on을 Not at all로 부정했습니다.",
+   "함정": "A의 말과 같은 방향의 단어를 고르면 틀립니다. (4) vigilant는 judge와 어울려 보입니다."
+  }
  },
  {
   "id": "kyonggi-s1-6",
@@ -87,7 +117,13 @@
    "pristine"
   ],
   "answer": 2,
-  "explanation": "정답: brazen 뻔뻔한"
+  "explanation": "정답: brazen 뻔뻔한",
+  "detail": {
+   "해석": "A: 그는 눈 하나 깜짝 않고 위원회 전체에 거짓말을 했어요. / B: 그러게요. 뻔뻔한 거짓말이었죠.",
+   "선지": "(1) 솔직한 (2) 헛된 (3) 뻔뻔한 (4) 깨끗한",
+   "근거": "빈칸 앞. without even blinking.",
+   "함정": "(1) candid는 2024 기출 정답이라 눈에 익지만 lie와 정반대입니다."
+  }
  },
  {
   "id": "kyonggi-s1-7",
@@ -102,7 +138,13 @@
    "embarks"
   ],
   "answer": 1,
-  "explanation": "정답: encroach 침범하다"
+  "explanation": "정답: encroach 침범하다",
+  "detail": {
+   "해석": "A: 이웃들이 왜 새 울타리 때문에 화가 났죠? / B: 울타리가 자기네 땅을 침범한대요.",
+   "선지": "(1) 곰곰이 생각하다 (2) 침범하다 (3) 굴복하다 (4) 착수하다",
+   "근거": "빈칸 앞(upset about your new fence) + 뒤(on their property). encroach on.",
+   "함정": "(4) embark on도 on과 쓰이지만 뜻이 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s1-8",
@@ -117,7 +159,13 @@
    "subsumed"
   ],
   "answer": 3,
-  "explanation": "정답: subsume 흡수하다"
+  "explanation": "정답: subsume 흡수하다",
+  "detail": {
+   "해석": "A: 합병 뒤에도 그 작은 디자인팀은 독립적으로 남나요? / B: 아니요. 마케팅 부서에 흡수될 거예요.",
+   "선지": "(1) 유발된 (2) 누설된 (3) 바로잡힌 (4) 흡수된",
+   "근거": "빈칸 앞, 반대(stay independent ↔ No) + 뒤(into). be subsumed into.",
+   "함정": "(2)(3)은 into와 함께 쓰이지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s1-9",
@@ -132,7 +180,13 @@
    "verified"
   ],
   "answer": 0,
-  "explanation": "정답: provoke 유발하다"
+  "explanation": "정답: provoke 유발하다",
+  "detail": {
+   "해석": "A: 그 코미디언은 왜 사과했죠? / B: 그의 농담이 관객의 분노를 샀거든요.",
+   "선지": "(1) 유발했다 (2) 달랬다 (3) 회복했다 (4) 확인했다",
+   "근거": "빈칸 앞(apologize) + 뒤(an angry reaction). provoke a reaction.",
+   "함정": "(2) appeased는 2026 기출 정답이고 angry와 이어지지만 방향이 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s1-10",
@@ -147,7 +201,13 @@
    "solemn"
   ],
   "answer": 1,
-  "explanation": "정답: nimble 민첩한"
+  "explanation": "정답: nimble 민첩한",
+  "detail": {
+   "해석": "A: 할머니는 그 연세에 어떻게 그렇게 빨리 인파를 헤치고 가세요? / B: 아직도 놀랄 만큼 민첩 하세요.",
+   "선지": "(1) 느린 (2) 민첩한 (3) 모호한 (4) 엄숙한",
+   "근거": "빈칸 앞. get through the crowd so quickly.",
+   "함정": "(4) solemn은 at her age에서 떠올리기 쉬운 단어입니다."
+  }
  },
  {
   "id": "kyonggi-s1-11",
@@ -162,7 +222,13 @@
    "cede"
   ],
   "answer": 1,
-  "explanation": "정답: fortify 보강하다"
+  "explanation": "정답: fortify 보강하다",
+  "detail": {
+   "해석": "시는 그 낡은 다리가 더 무거운 교통량을 견딜 수 있도록 강철 보로 보강할 계획이다.",
+   "선지": "(1) 횡단하다 (2) 보강하다 (3) 피하다 (4) 양도하다",
+   "근거": "빈칸 뒤. so that it can carry heavier traffic.",
+   "함정": "(1) traverse는 bridge와 어울리지만 with steel beams와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s1-12",
@@ -177,7 +243,13 @@
    "frugal"
   ],
   "answer": 2,
-  "explanation": "정답: obscure 모호한"
+  "explanation": "정답: obscure 모호한",
+  "detail": {
+   "해석": "설명서가 너무 모호해서 선반 조립법을 알아낼 수 있는 고객이 거의 없었다.",
+   "선지": "(1) 실현 가능한 (2) 솔직한 (3) 모호한 (4) 검소한",
+   "근거": "빈칸 뒤. so ~ that 구문, few customers could figure out.",
+   "함정": "(1)(2)는 기출 정답 단어라 손이 가기 쉽습니다."
+  }
  },
  {
   "id": "kyonggi-s1-13",
@@ -192,7 +264,13 @@
    "pander"
   ],
   "answer": 0,
-  "explanation": "정답: traverse 횡단하다"
+  "explanation": "정답: traverse 횡단하다",
+  "detail": {
+   "해석": "탐험가들이 걸어서 사막을 횡단하는 데 3주가 필요했다.",
+   "선지": "(1) 횡단하다 (2) 퇴위하다 (3) 명예를 훼손하다 (4) 영합하다",
+   "근거": "빈칸 뒤. the desert on foot(목적어).",
+   "함정": "나머지는 장소를 목적어로 받지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s1-14",
@@ -207,7 +285,13 @@
    "proliferate"
   ],
   "answer": 3,
-  "explanation": "정답: proliferate 퍼지다"
+  "explanation": "정답: proliferate 퍼지다",
+  "detail": {
+   "해석": "그 은행이 어렵다는 소문이 소셜 미디어에서 퍼지기 시작했고, 몇 시간 만에 수천 명의 고객이 예금을 인출했다.",
+   "선지": "(1) 삼가다 (2) 기대어 눕다 (3) 한가로이 걷다 (4) 급속히 퍼지다",
+   "근거": "빈칸 뒤. and 뒤의 결과(within hours thousands … withdrawn).",
+   "함정": "(1) abstain은 withdrawn과 연상되지만 주어가 Rumors입니다."
+  }
  },
  {
   "id": "kyonggi-s1-15",
@@ -222,7 +306,13 @@
    "append"
   ],
   "answer": 1,
-  "explanation": "정답: abdicate 퇴위하다"
+  "explanation": "정답: abdicate 퇴위하다",
+  "detail": {
+   "해석": "왕은 건강이 나쁜 채로 통치하느니 딸에게 왕위를 물려주고 물러나는 쪽을 택했다.",
+   "선지": "(1) 요청하다 (2) 퇴위하다 (3) 휘말리게 하다 (4) 덧붙이다",
+   "근거": "빈칸 앞(Rather than rule) + 뒤(the throne in favor of).",
+   "함정": "(1) solicit은 다음 문항 정답, (3)은 모양이 비슷한 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s1-16",
@@ -237,7 +327,13 @@
    "erode"
   ],
   "answer": 0,
-  "explanation": "정답: solicit 요청하다"
+  "explanation": "정답: solicit 요청하다",
+  "detail": {
+   "해석": "그 자선단체는 수재민을 위한 기부금을 요청하려고 자원봉사자들을 집집마다 보냈다.",
+   "선지": "(1) 요청하다 (2) 포기하다 (3) 흩어지게 하다 (4) 침식하다",
+   "근거": "빈칸 뒤. donations(목적어), door to door.",
+   "함정": "(2)(3)은 donations와 붙으면 뜻이 반대가 됩니다."
+  }
  },
  {
   "id": "kyonggi-s1-17",
@@ -252,7 +348,13 @@
    "prolific"
   ],
   "answer": 2,
-  "explanation": "정답: innocuous 악의 없는"
+  "explanation": "정답: innocuous 악의 없는",
+  "detail": {
+   "해석": "그 말은 당시에는 악의 없어 보였지만 나중에 두 친구 사이에 심각한 불화를 일으켰다.",
+   "선지": "(1) 전능한 (2) 의무적인 (3) 악의 없는 (4) 다작의",
+   "근거": "빈칸 뒤, 반대. Though + later caused a serious rift.",
+   "함정": "Though를 놓치면 부정적인 단어를 찾게 됩니다."
+  }
  },
  {
   "id": "kyonggi-s1-18",
@@ -267,7 +369,13 @@
    "equivocal"
   ],
   "answer": 3,
-  "explanation": "정답: equivocal 애매한"
+  "explanation": "정답: equivocal 애매한",
+  "detail": {
+   "해석": "그 상원의원은 너무 애매하게 답해서 기자들은 그녀가 법안을 지지하는지 반대하는지 알 수 없었다.",
+   "선지": "(1) 본질적인 (2) 영향받지 않는 (3) 힘든 (4) 애매한",
+   "근거": "빈칸 뒤. could not tell whether ~ or ~.",
+   "함정": "(2) impervious는 2026 기출 정답이라 넣은 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s1-19",
@@ -282,7 +390,13 @@
    "erudite"
   ],
   "answer": 0,
-  "explanation": "정답: ulterior 숨은"
+  "explanation": "정답: ulterior 숨은",
+  "detail": {
+   "해석": "판매원의 후한 인심에 숨은 동기가 있다고 의심한 부부는 무료 선물을 거절했다.",
+   "선지": "(1) 숨은 (2) 상냥한 (3) 호화로운 (4) 박식한",
+   "근거": "빈칸 앞(Suspecting) + 뒤(declined the free gift). ulterior motive.",
+   "함정": "(2) amiable은 generosity와 같은 방향이라 Suspecting과 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s1-20",
@@ -297,7 +411,13 @@
    "audacious"
   ],
   "answer": 1,
-  "explanation": "정답: anodyne 무난한"
+  "explanation": "정답: anodyne 무난한",
+  "detail": {
+   "해석": "평론가들은 그 영화의 결말이 무난하기만 하다고 깎아내리며, 누구의 기분도 상하게 하거나 감 동시키지 못할 만큼 밋밋하다고 불평했다.",
+   "선지": "(1) 선동적인 (2) 무난한 (3) 가슴 아픈 (4) 대담한",
+   "근거": "빈칸 뒤. too bland to offend or move anyone.",
+   "함정": "(1)(3)(4)는 모두 '자극이 있다'는 쪽이라 정반대입니다."
+  }
  },
  {
   "id": "kyonggi-s1-21",
@@ -312,7 +432,12 @@
    "To choose"
   ],
   "answer": 2,
-  "explanation": "포인트: 문두 분사구문(수동 p.p.)"
+  "explanation": "포인트: 문두 분사구문(수동 p.p.)",
+  "detail": {
+   "해석": "위원회에 의해 최우수작으로 선정된 그 젊은 건축가의 설계는 내년에 지어질 것이다.",
+   "근거": "문두 분사구문. 주어 design은 선정되는 대상이므로 p.p. by the committee가 수동의 신호.",
+   "함정": "(2) Choosing은 design이 무언가를 고른다는 뜻이 됩니다."
+  }
  },
  {
   "id": "kyonggi-s1-22",
@@ -327,7 +452,12 @@
    "lowered"
   ],
   "answer": 1,
-  "explanation": "포인트: consider + -ing"
+  "explanation": "포인트: consider + -ing",
+  "detail": {
+   "해석": "시장은 쇼핑객을 더 끌어들이기 위해 도심 주차 요금을 내리는 것을 고려하고 있다.",
+   "근거": "consider + -ing (2023·2025 기출과 같은 포인트).",
+   "함정": "(3) to lower. 뒤의 to attract 때문에 자연스러워 보입니다."
+  }
  },
  {
   "id": "kyonggi-s1-23",
@@ -342,7 +472,12 @@
    "will have reached"
   ],
   "answer": 0,
-  "explanation": "포인트: By the time + 현재"
+  "explanation": "포인트: By the time + 현재",
+  "detail": {
+   "해석": "구조대가 마을에 도착할 때쯤이면 홍수 물은 빠져 있을 것이다.",
+   "근거": "By the time 절은 미래를 현재시제로 씁니다. 주절이 will have receded.",
+   "함정": "(3)(4). 뜻이 미래라서 고르기 쉽습니다."
+  }
  },
  {
   "id": "kyonggi-s1-24",
@@ -357,7 +492,12 @@
    "would be revised"
   ],
   "answer": 2,
-  "explanation": "포인트: recommend that + 동사원형"
+  "explanation": "포인트: recommend that + 동사원형",
+  "detail": {
+   "해석": "위원회는 그 제안서를 월말 전에 수정할 것을 권고했다.",
+   "근거": "recommend that + 주어 + (should) 동사원형, 수동이라 be p.p.",
+   "함정": "(2) was revised는 주절 시제에 맞춘 것처럼 보이는 오답입니다."
+  }
  },
  {
   "id": "kyonggi-s1-25",
@@ -372,7 +512,12 @@
    "what"
   ],
   "answer": 1,
-  "explanation": "포인트: 전치사 + 관계대명사"
+  "explanation": "포인트: 전치사 + 관계대명사",
+  "detail": {
+   "해석": "그 백신이 처음 개발된 실험실은 그 뒤 박물관이 되었다.",
+   "근거": "빈칸 뒤가 완전한 절(the vaccine was first developed) → 전치사 + 관계대명사.",
+   "함정": "(1)(3)은 뒤에 불완전한 절이 와야 합니다."
+  }
  },
  {
   "id": "kyonggi-s1-26",
@@ -387,7 +532,12 @@
    "has risen"
   ],
   "answer": 3,
-  "explanation": "포인트: The number of + 단수동사"
+  "explanation": "포인트: The number of + 단수동사",
+  "detail": {
+   "해석": "의대에 지원하는 학생 수는 지난 5년 동안 급격히 늘었다.",
+   "근거": "The number of ~는 단수, over the past five years는 현재완료.",
+   "함정": "(1) have risen. 바로 앞 복수명사 schools에 끌립니다."
+  }
  },
  {
   "id": "kyonggi-s1-27",
@@ -402,7 +552,12 @@
    "did the pianist had left"
   ],
   "answer": 1,
-  "explanation": "포인트: Hardly 도치"
+  "explanation": "포인트: Hardly 도치",
+  "detail": {
+   "해석": "피아니스트가 무대를 떠나자마자 청중이 박수갈채를 터뜨렸다.",
+   "근거": "Hardly + had + 주어 + p.p. ~ when 도치.",
+   "함정": "(1)은 도치가 안 된 어순, (4)는 did와 had를 겹쳐 썼습니다."
+  }
  },
  {
   "id": "kyonggi-s1-28",
@@ -417,7 +572,12 @@
    "at"
   ],
   "answer": 0,
-  "explanation": "포인트: in search of"
+  "explanation": "포인트: in search of",
+  "detail": {
+   "해석": "자원봉사자들은 생존자를 찾아 집집마다 다녔다.",
+   "근거": "in search of (2024 기출 29번과 같은 표현).",
+   "함정": "(3) for. 동사 search for가 떠오릅니다."
+  }
  },
  {
   "id": "kyonggi-s1-29",
@@ -432,7 +592,12 @@
    "to accept"
   ],
   "answer": 3,
-  "explanation": "포인트: agree + to V"
+  "explanation": "포인트: agree + to V",
+  "detail": {
+   "해석": "몇 시간의 협상 끝에 노조는 마침내 회사의 제안을 받아들이는 데 동의했다.",
+   "근거": "agree + to V.",
+   "함정": "(2) accepting. 22번 consider + -ing와 짝으로 묻는 포인트입니다."
+  }
  },
  {
   "id": "kyonggi-s1-30",
@@ -447,7 +612,12 @@
    "its budget limited was"
   ],
   "answer": 2,
-  "explanation": "포인트: Despite + 명사구"
+  "explanation": "포인트: Despite + 명사구",
+  "detail": {
+   "해석": "한정된 예산에도 불구하고 그 팀은 일정대로 프로젝트를 끝냈다.",
+   "근거": "Despite는 전치사 → 뒤에 명사구(소유격 + 형용사 + 명사).",
+   "함정": "(1)은 절이라 Despite 뒤에 올 수 없습니다."
+  }
  },
  {
   "id": "kyonggi-s1-31",
@@ -463,7 +633,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "Tardigrades, tiny eight-legged animals often called water bears, can survive conditions that would kill almost any other creature. When their surroundings dry out, they pull in their legs, lose nearly all the water in their bodies, and enter a dormant state known as a tun. In this state, their metabolism slows to a tiny fraction of its normal rate. Once water returns, the animals revive within hours and resume their normal activities, sometimes after decades."
+  "passage": "Tardigrades, tiny eight-legged animals often called water bears, can survive conditions that would kill almost any other creature. When their surroundings dry out, they pull in their legs, lose nearly all the water in their bodies, and enter a dormant state known as a tun. In this state, their metabolism slows to a tiny fraction of its normal rate. Once water returns, the animals revive within hours and resume their normal activities, sometimes after decades.",
+  "detail": {
+   "선지": "(1) 완보동물이 건조한 환경에서 물을 찾는 방법 (2) 완보동물이 휴면 상태가 됨으로써 극심한 건조를 견디는 방법 (3) 완보동물의 신진대사가 다른 동물보다 빠른 이유 (4) 완보동물이 여덟 개의 다리로 움직이는 방법",
+   "근거": "①(살아남는다) + ②(dry out → dormant state). 첫 두 문장.",
+   "함정": "(1) 물을 '찾는' 내용은 없음. (3) ③을 뒤집음(느려진다고 했음). (4) ①의 eight-legged라는 단어만 가져옴."
+  },
+  "passage_ko": "① 흔히 물곰이라 불리는 다리 여덟 개의 작은 동물인 완보동물은 다른 거의 모든 생물을 죽일 만한 조건에서도 살아남을 수 있다. ② 주변이 마르면 다리를 몸 안으로 끌어들이고 몸속 수분을 거의 다 잃은 뒤 '툰'이라는 휴면 상태에 들어간다. ③ 이 상태에서는 신진대사가 평소의 극히 일부로 느려진다. ④ 물이 다시 생기면 몇 시간 안에 되살아나 정상 활동을 재개하는데, 때로는 수십 년 뒤에도 그렇다."
  },
  {
   "id": "kyonggi-s1-32",
@@ -479,7 +655,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "City gardens are often short of pollinating insects, and many fruit trees there produce little as a result. Some city governments believe that rooftop beehives can help solve this problem. Bees kept on rooftops visit flowers within several kilometers, improving harvests in community gardens. The hives also produce honey that can be sold to cover their costs. For these reasons, cities such as Paris and Toronto now encourage residents to keep bees on their roofs."
+  "passage": "City gardens are often short of pollinating insects, and many fruit trees there produce little as a result. Some city governments believe that rooftop beehives can help solve this problem. Bees kept on rooftops visit flowers within several kilometers, improving harvests in community gardens. The hives also produce honey that can be sold to cover their costs. For these reasons, cities such as Paris and Toronto now encourage residents to keep bees on their roofs.",
+  "detail": {
+   "선지": "(1) 도시 정원은 시골 농장보다 과일 생산이 적다. (2) 옥상 꿀은 수익성이 매우 높은 사업이 되고 있다. (3) 옥상 벌통이 도시의 꽃가루받이를 개선하는 방법으로 장려되고 있다. (4) 파리와 토론토는 전문 양봉가를 유치하려고 경쟁하고 있다.",
+   "근거": "②(해결책 제시) + ⑤(결론). ①은 문제 상황일 뿐. 문제 → 해결 구조에서는 둘째 문장이 주제.",
+   "함정": "(1) ①을 농촌과의 비교로 바꿈. (2) ④의 세부(비용 충당)를 부풀림. (4) 경쟁은 언급 없음."
+  },
+  "passage_ko": "① 도시 정원에는 꽃가루를 옮기는 곤충이 부족한 경우가 많고, 그 결과 그곳의 많은 과일 나무가 열매를 거의 맺지 못한다. ② 일부 시 당국은 옥상 벌통이 이 문제를 해결하는 데 도움이 될 수 있다고 본다. ③ 옥상에서 기르는 벌은 수 킬로미터 안의 꽃을 찾아다니며 공동체 텃밭의 수확을 늘린다. ④ 벌통에서는 꿀도 나와서 팔아 비용을 충당할 수 있다. ⑤ 이런 이유로 파리와 토론토 같은 도 시는 이제 주민들이 옥상에서 벌을 기르도록 장려한다."
  },
  {
   "id": "kyonggi-s1-33",
@@ -495,7 +677,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "Completed in 1825, the Erie Canal connected the Hudson River with Lake Erie across 584 kilometers of New York State. Before the canal opened, moving a ton of grain from Buffalo to New York City took about three weeks by wagon; afterward, it took roughly eight days and cost a small fraction as much. Critics had mocked the project as a waste of public money, but tolls repaid the entire construction cost within a decade. The canal's commercial importance declined only after railroads spread in the late 19th century."
+  "passage": "Completed in 1825, the Erie Canal connected the Hudson River with Lake Erie across 584 kilometers of New York State. Before the canal opened, moving a ton of grain from Buffalo to New York City took about three weeks by wagon; afterward, it took roughly eight days and cost a small fraction as much. Critics had mocked the project as a waste of public money, but tolls repaid the entire construction cost within a decade. The canal's commercial importance declined only after railroads spread in the late 19th century.",
+  "detail": {
+   "선지": "(1) 기존 철도 노선을 대체하려고 지어졌다. (2) 곡물 운송의 시간과 비용을 모두 줄였다. (3) 처 음부터 현명한 투자라고 칭찬받았다. (4) 건설에 든 돈을 끝내 회수하지 못했다.",
+   "근거": "②(three weeks → eight days, cost a small fraction).",
+   "함정": "(1) ④의 철도를 순서를 뒤집어 씀(철도가 나중). (3) ③의 mocked와 반대. (4) ③의 repaid와 반대."
+  },
+  "passage_ko": "① 1825년에 완공된 이리 운하는 뉴욕주를 가로질러 584킬로미터에 걸쳐 허드슨강과 이 리호를 연결했다. ② 운하가 열리기 전에는 곡물 1톤을 버펄로에서 뉴욕시까지 마차로 옮기는 데 약 3주가 걸렸지만, 그 뒤에는 약 8일이 걸렸고 비용도 극히 일부만 들었다. ③ 비판자들은 이 사업을 공금 낭비라고 조롱했지만 통행료로 10년 안에 건설비 전액을 회수했다. ④ 운하의 상업적 중요성은 19세기 후반 철도가 퍼진 뒤에야 줄어들었다."
  },
  {
   "id": "kyonggi-s1-34",
@@ -511,7 +699,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "Many smartphone users report feeling their phone vibrate in a pocket when no call or message has arrived. Researchers call this experience phantom vibration. Surveys of university students suggest that most have felt it at least occasionally. The sensation seems to arise because the brain, expecting a notification, misreads ordinary signals such as clothing rubbing against the skin. People who check their phones very often and those who feel anxious about missing messages report it more frequently, but few say that it bothers them much."
+  "passage": "Many smartphone users report feeling their phone vibrate in a pocket when no call or message has arrived. Researchers call this experience phantom vibration. Surveys of university students suggest that most have felt it at least occasionally. The sensation seems to arise because the brain, expecting a notification, misreads ordinary signals such as clothing rubbing against the skin. People who check their phones very often and those who feel anxious about missing messages report it more frequently, but few say that it bothers them much.",
+  "detail": {
+   "선지": "(1) 전화기 하드웨어의 결함 때문에 생긴다. (2) 주로 전화기를 거의 쓰지 않는 사람에게 나타난다. (3) 겪는 사람 대부분이 심각한 문제로 여긴다. (4) 메시지를 얼마나 강하게 기대하는지와 관련이 있다.",
+   "근거": "④(expecting a notification) + ⑤(자주 확인하고 불안한 사람이 더 자주 겪음).",
+   "함정": "(1) 원인은 기기가 아니라 뇌. (2) ⑤와 반대. (3) ⑤의 few say it bothers them과 반대."
+  },
+  "passage_ko": "① 많은 스마트폰 사용자가 전화나 메시지가 오지 않았는데도 주머니 속 전화기가 진동하는 것을 느꼈다고 말한다. ② 연구자들은 이 경험을 유령 진동이라 부른다. ③ 대학생 설문에 따르면 대부분이 적어도 가끔은 이를 느꼈다. ④ 이 감각은 알림을 기대하는 뇌가 옷이 피부에 스치는 것 같은 평범한 신호를 잘못 읽기 때문에 생기는 것으로 보인다. ⑤ 전화기를 매우 자주 확인하는 사람과 메시지를 놓칠까 불안해하는 사람이 이를 더 자주 겪지만, 많이 신경 쓰인다고 말하는 사람은 거의 없다."
  },
  {
   "id": "kyonggi-s1-35",
@@ -527,7 +721,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "When I moved to Lisbon for work, I spoke almost no Portuguese. For the first few months, I got by with English, since most of my colleagues spoke it well. But I felt left out whenever they chatted at lunch, and I hated having to ask a coworker to come along every time I visited a government office. So I signed up for evening classes at a language school near my apartment.\n\nThe classes were harder than I had expected. I often arrived tired, and I failed my first test. Still, I kept going three nights a week. A year later, I can follow most conversations at lunch and handle paperwork on my own. I still make plenty of mistakes, and my accent makes people smile, but I no longer feel like an outsider."
+  "passage": "When I moved to Lisbon for work, I spoke almost no Portuguese. For the first few months, I got by with English, since most of my colleagues spoke it well. But I felt left out whenever they chatted at lunch, and I hated having to ask a coworker to come along every time I visited a government office. So I signed up for evening classes at a language school near my apartment.\n\nThe classes were harder than I had expected. I often arrived tired, and I failed my first test. Still, I kept going three nights a week. A year later, I can follow most conversations at lunch and handle paperwork on my own. I still make plenty of mistakes, and my accent makes people smile, but I no longer feel like an outsider.",
+  "detail": {
+   "선지": "(1) 글쓴이가 리스본에서 일하기로 한 이유 (2) 글쓴이의 동료들이 영어를 배운 방법 (3) 글쓴이가 포르투갈어 공부를 시작하게 된 계기 (4) 글쓴이가 어학원을 싫어한 이유",
+   "근거": "③(소외감·불편)이 원인, ④(So I signed up)가 결과. 문단 끝의 So 문장이 주제를 정합니다.",
+   "함정": "(1) ①의 for work만 보고 고르는 선지. (2) ②를 비튼 선지. (4) 2문단 내용이고 싫어했다는 말도 없음."
+  },
+  "passage_ko": "[1문단] ① 일 때문에 리스본으로 이사했을 때 나는 포르투갈어를 거의 하지 못했다. ② 처음 몇 달은 동료 대부분이 영어를 잘해서 영어로 버텼다. ③ 하지만 그들이 점심때 수다를 떨 때마다 소외감을 느꼈고, 관공서에 갈 때마다 동료에게 같이 가 달라고 부탁해야 하는 것이 싫었다. ④ 그래서 아파트 근처 어학원의 저녁반에 등록했다.\n\n[2문단] ⑤ 수업은 예상보다 어려웠다. ⑥ 나는 자주 지친 채로 갔고 첫 시험에서 떨어졌다. ⑦ 그래도 일주일에 사흘 밤씩 계속 다녔다. ⑧ 1년이 지난 지금 나는 점심 대화를 대부분 알아듣고 서류 업 무를 혼자 처리할 수 있다. ⑨ 여전히 실수가 많고 내 억양에 사람들이 웃지만, 더는 이방인처럼 느끼지 않는다."
  },
  {
   "id": "kyonggi-s1-36",
@@ -543,7 +743,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "When I moved to Lisbon for work, I spoke almost no Portuguese. For the first few months, I got by with English, since most of my colleagues spoke it well. But I felt left out whenever they chatted at lunch, and I hated having to ask a coworker to come along every time I visited a government office. So I signed up for evening classes at a language school near my apartment.\n\nThe classes were harder than I had expected. I often arrived tired, and I failed my first test. Still, I kept going three nights a week. A year later, I can follow most conversations at lunch and handle paperwork on my own. I still make plenty of mistakes, and my accent makes people smile, but I no longer feel like an outsider."
+  "passage": "When I moved to Lisbon for work, I spoke almost no Portuguese. For the first few months, I got by with English, since most of my colleagues spoke it well. But I felt left out whenever they chatted at lunch, and I hated having to ask a coworker to come along every time I visited a government office. So I signed up for evening classes at a language school near my apartment.\n\nThe classes were harder than I had expected. I often arrived tired, and I failed my first test. Still, I kept going three nights a week. A year later, I can follow most conversations at lunch and handle paperwork on my own. I still make plenty of mistakes, and my accent makes people smile, but I no longer feel like an outsider.",
+  "detail": {
+   "선지": "(1) 리스본으로 이사하기 전에 포르투갈어를 공부했다. (2) 동료들이 그녀와 영어로 말하기를 거부했다. (3) 어학원의 첫 시험에 합격했다. (4) 이제 공문서를 혼자 처리할 수 있다.",
+   "근거": "⑧(handle paperwork on my own). paperwork → official documents, on my own → by herself.",
+   "함정": "(1) ①과 반대. (2) ②와 반대. (3) ⑥과 반대. 선지 순서가 지문 순서(①→②→⑥→⑧)와 같습니다."
+  },
+  "passage_ko": "[1문단] ① 일 때문에 리스본으로 이사했을 때 나는 포르투갈어를 거의 하지 못했다. ② 처음 몇 달은 동료 대부분이 영어를 잘해서 영어로 버텼다. ③ 하지만 그들이 점심때 수다를 떨 때마다 소외감을 느꼈고, 관공서에 갈 때마다 동료에게 같이 가 달라고 부탁해야 하는 것이 싫었다. ④ 그래서 아파트 근처 어학원의 저녁반에 등록했다.\n\n[2문단] ⑤ 수업은 예상보다 어려웠다. ⑥ 나는 자주 지친 채로 갔고 첫 시험에서 떨어졌다. ⑦ 그래도 일주일에 사흘 밤씩 계속 다녔다. ⑧ 1년이 지난 지금 나는 점심 대화를 대부분 알아듣고 서류 업 무를 혼자 처리할 수 있다. ⑨ 여전히 실수가 많고 내 억양에 사람들이 웃지만, 더는 이방인처럼 느끼지 않는다."
  },
  {
   "id": "kyonggi-s1-37",
@@ -559,7 +765,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "In 1945, Dutch authorities arrested the painter Han van Meegeren for selling a national treasure—a painting attributed to Johannes Vermeer—to a high-ranking Nazi official. The charge was collaboration with the enemy, a crime punishable by death. Van Meegeren's defense astonished the court: the painting was not a Vermeer at all, he said, because he had painted it himself.\n\nTo test this claim, officials had him paint another \"Vermeer\" under guard. The result impressed the experts, and later chemical analysis confirmed that his paintings contained a modern resin unknown in the 17th century. The treason charge was dropped. Van Meegeren was instead convicted of forgery and sentenced to one year in prison, though he died before serving it. Having fooled a hated enemy, he was regarded by many of the Dutch public as something of a folk hero."
+  "passage": "In 1945, Dutch authorities arrested the painter Han van Meegeren for selling a national treasure—a painting attributed to Johannes Vermeer—to a high-ranking Nazi official. The charge was collaboration with the enemy, a crime punishable by death. Van Meegeren's defense astonished the court: the painting was not a Vermeer at all, he said, because he had painted it himself.\n\nTo test this claim, officials had him paint another \"Vermeer\" under guard. The result impressed the experts, and later chemical analysis confirmed that his paintings contained a modern resin unknown in the 17th century. The treason charge was dropped. Van Meegeren was instead convicted of forgery and sentenced to one year in prison, though he died before serving it. Having fooled a hated enemy, he was regarded by many of the Dutch public as something of a folk hero.",
+  "detail": {
+   "선지": "(1) 처음에 위조 혐의로 체포되었다. (2) 감시받는 가운데 새 그림을 그려 자신의 주장을 뒷받침했다. (3) 화학 검사 결과 그의 그림에는 17세기 재료만 쓰였다. (4) 자신의 죄로 1년간 복역했다.",
+   "근거": "④(paint another \"Vermeer\" under guard). under guard → while being watched.",
+   "함정": "(1) ①②와 다름(처음 혐의는 적과의 협력). (3) ⑤와 반대. (4) ⑦의 뒷부분(died before serving it)을 놓치게 하는 선지."
+  },
+  "passage_ko": "[1문단] ① 1945년 네덜란드 당국은 요하네스 페르메이르의 작품으로 알려진 국보급 그 림을 나치 고위 관리에게 판 혐의로 화가 한 판 메이헤런을 체포했다. ② 혐의는 사형에 처할 수 있는 범죄인 적과의 협력이었다. ③ 판 메이헤런의 변론은 법정을 놀라게 했다. 그 그림은 자신이 직접 그 렸으므로 페르메이르의 작품이 전혀 아니라는 것이었다.\n\n[2문단] ④ 이 주장을 검증하기 위해 당국은 감시하에 그에게 또 하나의 '페르메이르'를 그리게 했다. ⑤ 그 결과물은 전문가들에게 깊은 인상을 주었고, 이후 화학 분석으로 그의 그림에 17세기에는 없던 현대식 수지가 들어 있음이 확인되었다. ⑥ 반역 혐의는 취하되었다. ⑦ 판 메이헤런은 대신 위조죄로 유죄 판결을 받고 징역 1년을 선고받았으나 복역하기 전에 사망했다. ⑧ 미움받던 적을 속였기 때 문에 많은 네덜란드인은 그를 일종의 민중 영웅으로 여겼다."
  },
  {
   "id": "kyonggi-s1-38",
@@ -575,7 +787,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "In 1945, Dutch authorities arrested the painter Han van Meegeren for selling a national treasure—a painting attributed to Johannes Vermeer—to a high-ranking Nazi official. The charge was collaboration with the enemy, a crime punishable by death. Van Meegeren's defense astonished the court: the painting was not a Vermeer at all, he said, because he had painted it himself.\n\nTo test this claim, officials had him paint another \"Vermeer\" under guard. The result impressed the experts, and later chemical analysis confirmed that his paintings contained a modern resin unknown in the 17th century. The treason charge was dropped. Van Meegeren was instead convicted of forgery and sentenced to one year in prison, though he died before serving it. Having fooled a hated enemy, he was regarded by many of the Dutch public as something of a folk hero."
+  "passage": "In 1945, Dutch authorities arrested the painter Han van Meegeren for selling a national treasure—a painting attributed to Johannes Vermeer—to a high-ranking Nazi official. The charge was collaboration with the enemy, a crime punishable by death. Van Meegeren's defense astonished the court: the painting was not a Vermeer at all, he said, because he had painted it himself.\n\nTo test this claim, officials had him paint another \"Vermeer\" under guard. The result impressed the experts, and later chemical analysis confirmed that his paintings contained a modern resin unknown in the 17th century. The treason charge was dropped. Van Meegeren was instead convicted of forgery and sentenced to one year in prison, though he died before serving it. Having fooled a hated enemy, he was regarded by many of the Dutch public as something of a folk hero.",
+  "detail": {
+   "선지": "(1) 전문가들은 오래전부터 그 그림이 진짜 페르메이르인지 의심했다. (2) 나치 관리는 자신이 가짜를 사고 있음을 알았다. (3) 위조를 인정함으로써 훨씬 무거운 혐의를 피할 수 있었다. (4) 네덜 란드 대중은 미술 전문가를 속인 그를 원망했다.",
+   "근거": "②(사형 가능한 혐의) → ③(내가 그렸다) → ⑥⑦(반역 취하, 위조 1년). 세 문장을 이어야 나옵니다.",
+   "함정": "(1) 의심했다는 말이 없음. (2) ⑧의 fooled와 반대. (4) ⑧의 folk hero와 반대."
+  },
+  "passage_ko": "[1문단] ① 1945년 네덜란드 당국은 요하네스 페르메이르의 작품으로 알려진 국보급 그 림을 나치 고위 관리에게 판 혐의로 화가 한 판 메이헤런을 체포했다. ② 혐의는 사형에 처할 수 있는 범죄인 적과의 협력이었다. ③ 판 메이헤런의 변론은 법정을 놀라게 했다. 그 그림은 자신이 직접 그 렸으므로 페르메이르의 작품이 전혀 아니라는 것이었다.\n\n[2문단] ④ 이 주장을 검증하기 위해 당국은 감시하에 그에게 또 하나의 '페르메이르'를 그리게 했다. ⑤ 그 결과물은 전문가들에게 깊은 인상을 주었고, 이후 화학 분석으로 그의 그림에 17세기에는 없던 현대식 수지가 들어 있음이 확인되었다. ⑥ 반역 혐의는 취하되었다. ⑦ 판 메이헤런은 대신 위조죄로 유죄 판결을 받고 징역 1년을 선고받았으나 복역하기 전에 사망했다. ⑧ 미움받던 적을 속였기 때 문에 많은 네덜란드인은 그를 일종의 민중 영웅으로 여겼다."
  },
  {
   "id": "kyonggi-s1-39",
@@ -591,7 +809,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "In the summer of 1858, hot weather turned the River Thames—then an open sewer for London's two million residents—into the source of a smell so foul that it became known as the Great Stink. For years, engineers had warned that the city needed a new sewer system, but Parliament had refused to pay for one. That changed when the smell reached the Houses of Parliament, which stand beside the river. Lawmakers hung curtains soaked in chemicals over the windows and even discussed moving to another city. Within eighteen days, they approved the funds.\n\nThe engineer Joseph Bazalgette then built a vast network of sewers that carried waste far downstream. At the time, most doctors believed that diseases such as cholera were spread by bad air, so the project was meant to remove the smell. In fact, cholera spreads through contaminated water. By keeping sewage out of the drinking supply, the new system ended London's cholera epidemics for a reason its builders had not understood."
+  "passage": "In the summer of 1858, hot weather turned the River Thames—then an open sewer for London's two million residents—into the source of a smell so foul that it became known as the Great Stink. For years, engineers had warned that the city needed a new sewer system, but Parliament had refused to pay for one. That changed when the smell reached the Houses of Parliament, which stand beside the river. Lawmakers hung curtains soaked in chemicals over the windows and even discussed moving to another city. Within eighteen days, they approved the funds.\n\nThe engineer Joseph Bazalgette then built a vast network of sewers that carried waste far downstream. At the time, most doctors believed that diseases such as cholera were spread by bad air, so the project was meant to remove the smell. In fact, cholera spreads through contaminated water. By keeping sewage out of the drinking supply, the new system ended London's cholera epidemics for a reason its builders had not understood.",
+  "detail": {
+   "선지": "(1) 의원들 사이의 콜레라 발병 (2) 기술자들이 제출한 새 보고서 (3) 의원들이 직접 그 냄새에 노출된 것 (4) 의회 밖의 대중 시위",
+   "근거": "③(That changed when the smell reached the Houses of Parliament) + ④⑤. 질문의 finally는 ③의 That changed에 대응.",
+   "함정": "(2) ②의 기술자 경고를 가져왔지만 그 경고는 거부당했음. (1)(4)는 언급 없음."
+  },
+  "passage_ko": "[1문단] ① 1858년 여름, 더운 날씨는 당시 런던 주민 200만 명의 노천 하수도였던 템스강을 '대악취'로 알려질 만큼 지독한 냄새의 근원으로 만들었다. ② 여러 해 동안 기술자들은 새 하수도가 필요하다고 경고했지만 의회는 비용 지출을 거부해 왔다. ③ 냄새가 강가에 있는 국회의사당에 닿자 상황이 바뀌었다. ④ 의원들은 화학약품에 적신 커튼을 창에 걸었고 다른 도시로 옮기는 것까지 논의했다. ⑤ 18일 만에 그들은 예산을 승인했다.\n\n[2문단] ⑥ 그 뒤 기술자 조지프 배절제트는 오물을 멀리 하류로 보내는 방대한 하수도망을 건설했다. ⑦ 당시 대부분의 의사는 콜레라 같은 병이 나쁜 공기로 퍼진다고 믿었으므로 이 사업은 냄새를 없애려는 것이었다. ⑧ 사실 콜레라는 오염된 물로 퍼진다. ⑨ 새 하수도는 오수가 식수에 섞이지 않 게 함으로써, 건설자들이 이해하지 못한 이유로 런던의 콜레라 유행을 끝냈다."
  },
  {
   "id": "kyonggi-s1-40",
@@ -607,7 +831,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "In the summer of 1858, hot weather turned the River Thames—then an open sewer for London's two million residents—into the source of a smell so foul that it became known as the Great Stink. For years, engineers had warned that the city needed a new sewer system, but Parliament had refused to pay for one. That changed when the smell reached the Houses of Parliament, which stand beside the river. Lawmakers hung curtains soaked in chemicals over the windows and even discussed moving to another city. Within eighteen days, they approved the funds.\n\nThe engineer Joseph Bazalgette then built a vast network of sewers that carried waste far downstream. At the time, most doctors believed that diseases such as cholera were spread by bad air, so the project was meant to remove the smell. In fact, cholera spreads through contaminated water. By keeping sewage out of the drinking supply, the new system ended London's cholera epidemics for a reason its builders had not understood."
+  "passage": "In the summer of 1858, hot weather turned the River Thames—then an open sewer for London's two million residents—into the source of a smell so foul that it became known as the Great Stink. For years, engineers had warned that the city needed a new sewer system, but Parliament had refused to pay for one. That changed when the smell reached the Houses of Parliament, which stand beside the river. Lawmakers hung curtains soaked in chemicals over the windows and even discussed moving to another city. Within eighteen days, they approved the funds.\n\nThe engineer Joseph Bazalgette then built a vast network of sewers that carried waste far downstream. At the time, most doctors believed that diseases such as cholera were spread by bad air, so the project was meant to remove the smell. In fact, cholera spreads through contaminated water. By keeping sewage out of the drinking supply, the new system ended London's cholera epidemics for a reason its builders had not understood.",
+  "detail": {
+   "선지": "(1) 배절제트는 수인성 감염을 막으려고 하수도를 설계했다. (2) 하수도는 잘못된 이론에 근거 했는데도 공중 보건을 개선했다. (3) 의회는 공사 기간에 다른 도시로 옮겼다. (4) 당시 의사들은 콜 레라가 어떻게 퍼지는지 정확히 이해했다.",
+   "근거": "⑦(나쁜 공기 이론) + ⑧(In fact, 실제 원인은 물) + ⑨(for a reason its builders had not understood). 마지막 문장이 결정적.",
+   "함정": "(1) ⑨와 반대(의도한 것이 아님). (3) ④의 discussed moving을 실제로 옮긴 것으로 바꿈. (4) ⑦⑧과 반대."
+  },
+  "passage_ko": "[1문단] ① 1858년 여름, 더운 날씨는 당시 런던 주민 200만 명의 노천 하수도였던 템스강을 '대악취'로 알려질 만큼 지독한 냄새의 근원으로 만들었다. ② 여러 해 동안 기술자들은 새 하수도가 필요하다고 경고했지만 의회는 비용 지출을 거부해 왔다. ③ 냄새가 강가에 있는 국회의사당에 닿자 상황이 바뀌었다. ④ 의원들은 화학약품에 적신 커튼을 창에 걸었고 다른 도시로 옮기는 것까지 논의했다. ⑤ 18일 만에 그들은 예산을 승인했다.\n\n[2문단] ⑥ 그 뒤 기술자 조지프 배절제트는 오물을 멀리 하류로 보내는 방대한 하수도망을 건설했다. ⑦ 당시 대부분의 의사는 콜레라 같은 병이 나쁜 공기로 퍼진다고 믿었으므로 이 사업은 냄새를 없애려는 것이었다. ⑧ 사실 콜레라는 오염된 물로 퍼진다. ⑨ 새 하수도는 오수가 식수에 섞이지 않 게 함으로써, 건설자들이 이해하지 못한 이유로 런던의 콜레라 유행을 끝냈다."
  },
  {
   "id": "kyonggi-s2-1",
@@ -622,7 +852,13 @@
    "clinch"
   ],
   "answer": 2,
-  "explanation": "정답: divulge 누설하다"
+  "explanation": "정답: divulge 누설하다",
+  "detail": {
+   "해석": "A: 그 증인이 결국 누가 돈을 줬는지 경찰에 말했나요? / B: 아니요. 이름을 밝히기를 거부했어요.",
+   "선지": "(1) 강화하다 (2) 변이하다 (3) 누설하다, 밝히다 (4) 확정 짓다",
+   "근거": "빈칸 앞. tell the police who paid him = divulge the name.",
+   "함정": "(4) clinch는 2026 기출 정답이라 눈에 익지만 '승리·계약을 확정 짓다'는 뜻입니다."
+  }
  },
  {
   "id": "kyonggi-s2-2",
@@ -637,7 +873,13 @@
    "loiter"
   ],
   "answer": 1,
-  "explanation": "정답: pacify 달래다"
+  "explanation": "정답: pacify 달래다",
+  "detail": {
+   "해석": "A: 그 아기가 비행 내내 울었어요. / B: 네. 부모가 무엇을 해도 아기를 달래지 못했죠.",
+   "선지": "(1) 명예를 훼손하다 (2) 달래다 (3) 드러내다 (4) 어슬렁거리다",
+   "근거": "빈칸 앞. cried all through the flight → 우는 아기를 달래다.",
+   "함정": "선지 세 개가 모두 2026 기출 오답 단어라 뜻을 모르면 헷갈립니다."
+  }
  },
  {
   "id": "kyonggi-s2-3",
@@ -652,7 +894,13 @@
    "exuded"
   ],
   "answer": 2,
-  "explanation": "정답: embroiled 휘말린"
+  "explanation": "정답: embroiled 휘말린",
+  "detail": {
+   "해석": "A: 두 장관이 이제 서로 말도 안 한다는 게 사실인가요? / B: 네. 예산을 두고 격한 분쟁에 휘말렸어요.",
+   "선지": "(1) 덧붙여진 (2) 회복한 (3) 휘말린 (4) 발산한",
+   "근거": "빈칸 뒤. in a bitter dispute. become embroiled in = ~에 휘말리다.",
+   "함정": "(2) recuperated는 2026 기출 정답 단어이지만 in a dispute와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s2-4",
@@ -667,7 +915,13 @@
    "feasible"
   ],
   "answer": 1,
-  "explanation": "정답: superfluous 불필요한"
+  "explanation": "정답: superfluous 불필요한",
+  "detail": {
+   "해석": "A: 이 노트북의 연장 보증을 사야 할까요? / B: 저라면 안 사요. 기본 보증이 이미 다 보장하니까 불필요해요.",
+   "선지": "(1) 검소한 (2) 불필요한 (3) 영향받지 않는 (4) 실현 가능한",
+   "근거": "빈칸 앞. already covers everything, so → 필요 없다.",
+   "함정": "(1) frugal은 돈 이야기라 떠오르지만 주어 it(보증)을 설명하지 못합니다."
+  }
  },
  {
   "id": "kyonggi-s2-5",
@@ -682,7 +936,13 @@
    "ensue"
   ],
   "answer": 0,
-  "explanation": "정답: abstain 삼가다"
+  "explanation": "정답: abstain 삼가다",
+  "detail": {
+   "해석": "A: 왜 디저트를 안 드세요? / B: 이번 달에는 설탕을 삼가려고요.",
+   "선지": "(1) 삼가다 (2) 영합하다 (3) 무단 침입하다 (4) 뒤따르다",
+   "근거": "빈칸 앞(won't have any dessert) + 뒤(from). abstain from.",
+   "함정": "나머지는 from과 함께 쓰이지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s2-6",
@@ -697,7 +957,13 @@
    "pompous"
   ],
   "answer": 2,
-  "explanation": "정답: resilient 회복력 있는"
+  "explanation": "정답: resilient 회복력 있는",
+  "detail": {
+   "해석": "A: 마을 사람들이 지진 뒤에 어떻게 그리 빨리 회복했죠? / B: 회복력이 강한 사람들이에요. 전에도 여러 번 다시 일어섰거든요.",
+   "선지": "(1) 변덕스러운 (2) 잘 속는 (3) 회복력 있는 (4) 거만한",
+   "근거": "빈칸 앞(recover so quickly) + 뒤(rebuilt many times).",
+   "함정": "모두 사람의 성격을 나타내는 형용사라 뜻을 정확히 알아야 합니다."
+  }
  },
  {
   "id": "kyonggi-s2-7",
@@ -712,7 +978,13 @@
    "dilute"
   ],
   "answer": 1,
-  "explanation": "정답: cede 양도하다"
+  "explanation": "정답: cede 양도하다",
+  "detail": {
+   "해석": "A: 땅 주인이 강둑에 대한 권리를 포기했다면서요. / B: 네. 시에 양도하기로 했어요.",
+   "선지": "(1) 곪다, 악화되다 (2) 양도하다 (3) 꾸짖다 (4) 희석하다",
+   "근거": "빈칸 앞. gave up his claim = cede it to the city.",
+   "함정": "(1) fester는 2026 기출 정답이라 넣은 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s2-8",
@@ -727,7 +999,13 @@
    "vacillates"
   ],
   "answer": 3,
-  "explanation": "정답: vacillate 망설이다"
+  "explanation": "정답: vacillate 망설이다",
+  "detail": {
+   "해석": "A: 부장님은 덕 부러지게 된다 안 된다를 말하는 법이 없어요. / B: 맞아요. 결정이 필요할 때마다 망설이죠.",
+   "선지": "(1) 소집하다 (2) 뛰어나다 (3) 번창하다 (4) 망설이다",
+   "근거": "빈칸 앞. never gives a straight yes or no.",
+   "함정": "(1) convenes는 decision·manager와 어울려 보이는 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s2-9",
@@ -742,7 +1020,13 @@
    "rebuke"
   ],
   "answer": 3,
-  "explanation": "정답: rebuke 꾸짖다"
+  "explanation": "정답: rebuke 꾸짖다",
+  "detail": {
+   "해석": "A: 코치가 경기 끝나고 왜 톰에게 그렇게 날카롭게 말했죠? / B: 심판에게 대든 것을 꾸짖으려고요.",
+   "선지": "(1) 눈감아 주다 (2) 유혹하다 (3) 북돋우다 (4) 꾸짖다",
+   "근거": "빈칸 앞(speak so sharply) + 뒤(for arguing). rebuke A for B.",
+   "함정": "(1) condone은 정반대입니다."
+  }
  },
  {
   "id": "kyonggi-s2-10",
@@ -757,7 +1041,13 @@
    "seamless"
   ],
   "answer": 1,
-  "explanation": "정답: slipshod 엉성한"
+  "explanation": "정답: slipshod 엉성한",
+  "detail": {
+   "해석": "A: 보고서를 하룻밤에 다 끝냈다고요? / B: 네, 그런데 좀 엉성해요. 일부는 다시 해야 해요.",
+   "선지": "(1) 꼼꼼한 (2) 엉성한 (3) 명료한 (4) 매끄러운",
+   "근거": "빈칸 앞(but) + 뒤(I need to redo parts of it).",
+   "함정": "but을 놓치면 긍정적인 (1)(3)(4)를 고르게 됩니다."
+  }
  },
  {
   "id": "kyonggi-s2-11",
@@ -772,7 +1062,13 @@
    "usher"
   ],
   "answer": 0,
-  "explanation": "정답: curb 억제하다"
+  "explanation": "정답: curb 억제하다",
+  "detail": {
+   "해석": "물가 상승을 억제하기 위해 중앙은행은 올해 세 번째로 금리를 올렸다.",
+   "선지": "(1) 억제하다 (2) 과시하다 (3) 비축하다 (4) 안내하다",
+   "근거": "빈칸 뒤. rising prices(목적어) + raised interest rates(수단).",
+   "함정": "(3) hoard는 돈·물가 맥락에서 떠오르는 단어입니다."
+  }
  },
  {
   "id": "kyonggi-s2-12",
@@ -787,7 +1083,13 @@
    "replenished"
   ],
   "answer": 2,
-  "explanation": "정답: deride 조롱하다"
+  "explanation": "정답: deride 조롱하다",
+  "detail": {
+   "해석": "그 과학자의 이론은 처음에는 동료들에게 조롱받았지만, 이후 실험이 그녀가 옳았음을 입증했다.",
+   "선지": "(1) 칭찬받은 (2) 모방된 (3) 조롱받은 (4) 보충된",
+   "근거": "빈칸 뒤, 반대. initially ~ but later … proved her right.",
+   "함정": "(1) lauded. but을 놓치면 고릅니다."
+  }
  },
  {
   "id": "kyonggi-s2-13",
@@ -802,7 +1104,13 @@
    "relinquish"
   ],
   "answer": 3,
-  "explanation": "정답: relinquish 포기하다"
+  "explanation": "정답: relinquish 포기하다",
+  "detail": {
+   "해석": "그 조약은 양국이 분쟁 섬에 대한 영유권 주장을 포기할 것을 요구한다.",
+   "선지": "(1) 악화시키다 (2) 날조하다 (3) 영속시키다 (4) 포기하다",
+   "근거": "빈칸 뒤. their claims(목적어) + The treaty requires. relinquish a claim.",
+   "함정": "(3) perpetuate는 claims와 이어지지만 조약의 목적과 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s2-14",
@@ -817,7 +1125,13 @@
    "mutated"
   ],
   "answer": 1,
-  "explanation": "정답: dwindle 줄어들다"
+  "explanation": "정답: dwindle 줄어들다",
+  "detail": {
+   "해석": "공장이 문을 닫은 뒤 그 마을의 인구는 천 명 미만으로 줄어들었다.",
+   "선지": "(1) 급증했다 (2) 줄어들었다 (3) 모였다 (4) 변이했다",
+   "근거": "빈칸 앞(Since the factory closed) + 뒤(to fewer than a thousand).",
+   "함정": "(1) surged는 정반대. fewer than을 봐야 합니다."
+  }
  },
  {
   "id": "kyonggi-s2-15",
@@ -832,7 +1146,13 @@
    "lavish"
   ],
   "answer": 0,
-  "explanation": "정답: illegible 읽기 어려운"
+  "explanation": "정답: illegible 읽기 어려운",
+  "detail": {
+   "해석": "교수의 글씨가 너무 알아보기 어려워서 학생들은 코멘트를 소리 내어 읽어 달라고 부탁해야 했다.",
+   "선지": "(1) 읽기 어려운 (2) 달변의 (3) 진짜의 (4) 호화로운",
+   "근거": "빈칸 뒤. so ~ that, had to ask her to read her comments aloud.",
+   "함정": "(2) eloquent는 professor와 어울리지만 handwriting을 꾸미지 못합니다."
+  }
  },
  {
   "id": "kyonggi-s2-16",
@@ -847,7 +1167,13 @@
    "commemorate"
   ],
   "answer": 2,
-  "explanation": "정답: downplay 축소하다"
+  "explanation": "정답: downplay 축소하다",
+  "detail": {
+   "해석": "그 회사는 금요일 밤늦게 짧은 성명만 내는 방식으로 그 스캔들을 축소하려 했다.",
+   "선지": "(1) 선동하다 (2) 정당성을 입증하다 (3) 축소하다 (4) 기념하다",
+   "근거": "빈칸 뒤. only a brief statement late on a Friday night(눈에 띄지 않게).",
+   "함정": "(2) vindicate는 scandal과 어울리지만 '혐의를 벗기다'라는 뜻이라 목적어가 사람이어야 합니다."
+  }
  },
  {
   "id": "kyonggi-s2-17",
@@ -862,7 +1188,13 @@
    "nurture"
   ],
   "answer": 1,
-  "explanation": "정답: disperse 해산시키다"
+  "explanation": "정답: disperse 해산시키다",
+  "detail": {
+   "해석": "경찰은 경기장 밖에 모인 군중을 해산시키려고 물대포를 사용했다.",
+   "선지": "(1) 요청하다 (2) 해산시키다 (3) 지지하다 (4) 기르다",
+   "근거": "빈칸 앞(water cannons) + 뒤(the crowd that had gathered). gathered의 반대.",
+   "함정": "없음에 가까운 쉬운 문항입니다."
+  }
  },
  {
   "id": "kyonggi-s2-18",
@@ -877,7 +1209,13 @@
    "pandering"
   ],
   "answer": 3,
-  "explanation": "정답: pander 영합하다"
+  "explanation": "정답: pander 영합하다",
+  "detail": {
+   "해석": "많은 유권자는 그 후보가 보통 사람들의 관심사를 다루기보다 부유한 기부자들의 비위만 맞추고 있다고 느꼈다.",
+   "선지": "(1) 퇴위하는 (2) 어슬렁거리는 (3) 기대어 눕는 (4) 영합하는",
+   "근거": "빈칸 뒤. to wealthy donors instead of addressing ordinary people's concerns. pander to.",
+   "함정": "네 개 모두 2026 기출 오답 단어입니다. to와 어울리는 것은 pander뿐."
+  }
  },
  {
   "id": "kyonggi-s2-19",
@@ -892,7 +1230,13 @@
    "forfeit"
   ],
   "answer": 0,
-  "explanation": "정답: evince 드러내다"
+  "explanation": "정답: evince 드러내다",
+  "detail": {
+   "해석": "증인의 증언은 피고에 대한 적의를 전혀 드러내지 않았다. 오히려 그녀는 그에 대해 따뜻하게 말했다.",
+   "선지": "(1) 드러내다 (2) 철회하다 (3) 달래다 (4) 몰수당하다",
+   "근거": "빈칸 뒤, 반대. on the contrary, she spoke of him warmly.",
+   "함정": "(3) placate는 hostility와 이어지지만 did not과 합치면 뜻이 어색해집니다."
+  }
  },
  {
   "id": "kyonggi-s2-20",
@@ -907,7 +1251,13 @@
    "tentative"
   ],
   "answer": 2,
-  "explanation": "정답: curt 짧고 퉁명스러운"
+  "explanation": "정답: curt 짧고 퉁명스러운",
+  "detail": {
+   "해석": "인질 문제를 논의하기를 거부한 그 외교관의 짧고 퉁명스러운 태도는 긴 설명을 기대했던 기자들을 놀라게 했다.",
+   "선지": "(1) 장황한 (2) 감정이 넘치는 (3) 짧고 퉁명스러운 (4) 잠정적인",
+   "근거": "빈칸 뒤, 반대. who had expected a lengthy explanation.",
+   "함정": "(1) verbose는 lengthy와 같은 뜻이라 surprised와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s2-21",
@@ -922,7 +1272,12 @@
    "driven"
   ],
   "answer": 2,
-  "explanation": "포인트: avoid + -ing"
+  "explanation": "포인트: avoid + -ing",
+  "detail": {
+   "해석": "많은 주민은 출퇴근 시간에 시내에서 운전하는 것을 피한다.",
+   "근거": "avoid + -ing.",
+   "함정": "(2) to drive."
+  }
  },
  {
   "id": "kyonggi-s2-22",
@@ -937,7 +1292,12 @@
    "To write"
   ],
   "answer": 0,
-  "explanation": "포인트: 문두 분사구문(Written)"
+  "explanation": "포인트: 문두 분사구문(Written)",
+  "detail": {
+   "해석": "쉬운 말로 쓰여 있어서 그 설명서는 처음 쓰는 사람도 이해할 수 있다.",
+   "근거": "문두 분사구문. 주어 the manual은 '쓰이는' 대상 → p.p.",
+   "함정": "(3) Having written은 설명서가 무언가를 썼다는 뜻이 됩니다."
+  }
  },
  {
   "id": "kyonggi-s2-23",
@@ -952,7 +1312,12 @@
    "had lost"
   ],
   "answer": 3,
-  "explanation": "포인트: By the time + 과거 → had p.p."
+  "explanation": "포인트: By the time + 과거 → had p.p.",
+  "detail": {
+   "해석": "구급차가 도착했을 때쯤 다친 자전거 운전자는 이미 의식을 잃은 상태였다.",
+   "근거": "By the time + 과거(arrived) → 주절은 과거완료. 세트 1의 23번(현재 → will have p.p.)과 짝입니다.",
+   "함정": "(2) has lost. 현재완료는 과거 시점과 함께 쓸 수 없습니다."
+  }
  },
  {
   "id": "kyonggi-s2-24",
@@ -967,7 +1332,12 @@
    "would pay"
   ],
   "answer": 1,
-  "explanation": "포인트: insist that + 동사원형"
+  "explanation": "포인트: insist that + 동사원형",
+  "detail": {
+   "해석": "집주인은 세입자가 매달 5일까지 집세를 내야 한다고 요구했다.",
+   "근거": "insist that + 주어 + (should) 동사원형.",
+   "함정": "(1) pays(3인칭 단수), (3) paid(시제 일치)가 자연스러워 보입니다."
+  }
  },
  {
   "id": "kyonggi-s2-25",
@@ -982,7 +1352,12 @@
    "in which"
   ],
   "answer": 2,
-  "explanation": "포인트: 목적격 관계대명사 that"
+  "explanation": "포인트: 목적격 관계대명사 that",
+  "detail": {
+   "해석": "그 박물관은 역사학자들이 사라졌다고 믿어 온 편지 몇 통을 전시하고 있다.",
+   "근거": "빈칸 뒤에 believed의 목적어가 빠진 불완전한 절 → 목적격 관계대명사.",
+   "함정": "(4) in which는 뒤가 완전한 절일 때 씁니다. 세트 1의 25번과 반대 경우입니다."
+  }
  },
  {
   "id": "kyonggi-s2-26",
@@ -997,7 +1372,12 @@
    "has been"
   ],
   "answer": 1,
-  "explanation": "포인트: neither A nor B는 B에 수일치"
+  "explanation": "포인트: neither A nor B는 B에 수일치",
+  "detail": {
+   "해석": "감독도 배우들도 오늘 아침까지 일정 변경을 알지 못했다.",
+   "근거": "neither A nor B는 B(the actors)에 수일치, until this morning은 과거.",
+   "함정": "(1) was. 앞의 the director에 맞추면 틀립니다."
+  }
  },
  {
   "id": "kyonggi-s2-27",
@@ -1012,7 +1392,12 @@
    "Were"
   ],
   "answer": 0,
-  "explanation": "포인트: Should 도치"
+  "explanation": "포인트: Should 도치",
+  "detail": {
+   "해석": "추가 정보가 필요하시면 저희 웹사이트를 방문해 주십시오.",
+   "근거": "If you should need → Should you need(도치). 2024 기출 25번과 같은 포인트.",
+   "함정": "(3) Had는 뒤에 p.p., (4) Were는 뒤에 to V가 와야 합니다."
+  }
  },
  {
   "id": "kyonggi-s2-28",
@@ -1027,7 +1412,12 @@
    "until"
   ],
   "answer": 3,
-  "explanation": "포인트: until further notice"
+  "explanation": "포인트: until further notice",
+  "detail": {
+   "해석": "그 다리는 추후 공지가 있을 때까지 폐쇄된다.",
+   "근거": "until further notice(추후 통지가 있을 때까지).",
+   "함정": "(1) by. '계속'의 뜻인 remain과는 until이 어울립니다."
+  }
  },
  {
   "id": "kyonggi-s2-29",
@@ -1042,7 +1432,12 @@
    "repeated"
   ],
   "answer": 2,
-  "explanation": "포인트: be made + to V"
+  "explanation": "포인트: be made + to V",
+  "detail": {
+   "해석": "그 증인은 배심원단 앞에서 진술을 되풀이하도록 요구받았다.",
+   "근거": "사역동사 make의 수동태: be made + to V.",
+   "함정": "(1) repeat. 능동(make + 목적어 + 원형)과 혼동하게 합니다."
+  }
  },
  {
   "id": "kyonggi-s2-30",
@@ -1057,7 +1452,12 @@
    "so a strict supervisor"
   ],
   "answer": 0,
-  "explanation": "포인트: as + 형용사 + a + 명사"
+  "explanation": "포인트: as + 형용사 + a + 명사",
+  "detail": {
+   "해석": "새 부장은 전임자만큼 엄격한 관리자는 아니다.",
+   "근거": "as + 형용사 + a + 명사 + as.",
+   "함정": "(3) as a strict supervisor. 평소 어순(a + 형용사 + 명사)대로 고르면 틀립니다."
+  }
  },
  {
   "id": "kyonggi-s2-31",
@@ -1073,7 +1473,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "The mimic octopus, discovered off the coast of Indonesia in 1998, protects itself in an unusual way. Rather than simply blending into the background, it imitates other sea animals. By changing its color and the position of its arms, it can take on the appearance of a poisonous lionfish, a flatfish, or a sea snake. Scientists have observed that it chooses which animal to copy depending on the predator that is nearby."
+  "passage": "The mimic octopus, discovered off the coast of Indonesia in 1998, protects itself in an unusual way. Rather than simply blending into the background, it imitates other sea animals. By changing its color and the position of its arms, it can take on the appearance of a poisonous lionfish, a flatfish, or a sea snake. Scientists have observed that it chooses which animal to copy depending on the predator that is nearby.",
+  "detail": {
+   "선지": "(1) 흉내문어가 독이 있는 물고기를 사냥하는 방법 (2) 흉내문어가 인도네시아 근처에만 사는 이유 (3) 포식자가 흉내문어를 알아보게 되는 방법 (4) 흉내문어가 다른 동물을 흉내 내어 자신을 지 키는 방법",
+   "근거": "①(protects itself) + ②(imitates other sea animals). 첫 두 문장.",
+   "함정": "(1) ③의 poisonous lionfish를 사냥 대상으로 바꿈. (2) ①의 Indonesia만 가져옴. (3) ④의 predator를 주어로 뒤집음."
+  },
+  "passage_ko": "① 1998년 인도네시아 연안에서 발견된 흉내문어는 독특한 방식으로 자신을 보호한다. ② 단순히 배경에 섞여 들기보다 다른 바다 동물을 흉내 낸다. ③ 몸 색깔과 다리 위치를 바꾸어 독이 있는 쏨배감포, 넕치류, 바다뱀의 모습을 띄 수 있다. ④ 과학자들은 이 문어가 근처에 있는 포식자에 따라 어떤 동물을 흉내 낼지 고른다는 것을 관찰했다."
  },
  {
   "id": "kyonggi-s2-32",
@@ -1089,7 +1495,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "Before the printing press arrived in England in 1476, English spelling varied widely from one region and one writer to the next. Printers, who needed to sell the same book across the country, gradually settled on fixed spellings. Because many of these spellings were fixed before major changes in pronunciation had finished, they preserved sounds that speakers later dropped. This is why English words such as knight and through are spelled so differently from the way they are pronounced today."
+  "passage": "Before the printing press arrived in England in 1476, English spelling varied widely from one region and one writer to the next. Printers, who needed to sell the same book across the country, gradually settled on fixed spellings. Because many of these spellings were fixed before major changes in pronunciation had finished, they preserved sounds that speakers later dropped. This is why English words such as knight and through are spelled so differently from the way they are pronounced today.",
+  "detail": {
+   "선지": "(1) 인쇄업자들이 일찍 고정했고, 그것이 발음과의 불일치를 설명한다. (2) 지금도 지역마다 크 게 다르다. (3) 초기 인쇄업자들이 일부러 어렵게 만들었다. (4) 발음보다 더 빨리 변해 왔다.",
+   "근거": "②(printers … settled on fixed spellings) + ③④(Because … This is why). 마지막 문 장 This is why가 결론.",
+   "함정": "(2) ①은 인쇄기 이전 이야기. (3) 의도적이라는 말은 없음. (4) ③과 반대(발음이 변하고 철자는 그대로)."
+  },
+  "passage_ko": "① 1476년 인쇄기가 영국에 들어오기 전에는 영어 철자가 지역마다, 필자마다 크게 달랐다. ② 같은 책을 전국에 팔아야 했던 인쇄업자들이 점차 고정된 철자를 정착시켰다. ③ 이 철자의 상 당수가 발음의 큰 변화가 끝나기 전에 고정되었기 때문에, 화자들이 나중에 발음하지 않게 된 소리를 그대로 보존했다. ④ knight나 through 같은 영어 단어의 철자가 오늘날의 발음과 그토록 다른 것은 이 때문이다."
  },
  {
   "id": "kyonggi-s2-33",
@@ -1105,7 +1517,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "In the 1950s, the American geologist Marie Tharp drew the first detailed maps of the Atlantic Ocean floor. Because women were not then allowed on research ships, she worked from depth measurements collected by her colleague Bruce Heezen. Her maps revealed a deep valley running along the middle of an underwater mountain range, which suggested that the seafloor was pulling apart. Heezen at first dismissed the idea, but he changed his mind after earthquake data matched the valley's location. The discovery became key evidence for the theory of continental drift."
+  "passage": "In the 1950s, the American geologist Marie Tharp drew the first detailed maps of the Atlantic Ocean floor. Because women were not then allowed on research ships, she worked from depth measurements collected by her colleague Bruce Heezen. Her maps revealed a deep valley running along the middle of an underwater mountain range, which suggested that the seafloor was pulling apart. Heezen at first dismissed the idea, but he changed his mind after earthquake data matched the valley's location. The discovery became key evidence for the theory of continental drift.",
+  "detail": {
+   "선지": "(1) 연구선에 타서 수심을 측정했다. (2) 그녀의 지도는 해저가 대체로 평평함을 보여 주었다. (3) 그녀의 해석은 나중에 지진 자료로 뒷받침되었다. (4) 히즌은 지도를 보자마자 그녀의 생각을 받 아들였다.",
+   "근거": "④(earthquake data matched the valley's location).",
+   "함정": "(1) ②와 반대. (2) ③과 반대(깊은 계곡). (4) ④의 at first dismissed와 반대. 선지 순서가 지문 순서(②→③→④→④)와 같습니다."
+  },
+  "passage_ko": "① 1950년대에 미국 지질학자 마리 사프는 대서양 해저의 첫 상세 지도를 그렸다. ② 당시 여성은 연구선에 탈 수 없었기 때문에 그녀는 동료 브루스 히즌이 수집한 수심 측정값으로 작업했다. ③ 그녀의 지도는 해저 산맥 한가운데를 따라 난 깊은 계곡을 드러냈고, 이는 해저가 갈라지고 있음을 시사했다. ④ 히즌은 처음에 그 생각을 무시했지만 지진 자료가 계곡의 위치와 일치하자 생각을 바꾸었다. ⑤ 이 발견은 대륙 이동설의 핵심 증거가 되었다."
  },
  {
   "id": "kyonggi-s2-34",
@@ -1121,7 +1539,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "Sourdough bread rises without commercial yeast. Instead, bakers use a starter, a mixture of flour and water in which wild yeast and bacteria have been allowed to grow. The yeast produces the gas that makes the dough rise, while the bacteria produce acids that give the bread its sour taste. These acids also slow the growth of mold, so sourdough stays fresh longer than most other breads. A starter can be kept alive for years as long as it is regularly fed with fresh flour and water."
+  "passage": "Sourdough bread rises without commercial yeast. Instead, bakers use a starter, a mixture of flour and water in which wild yeast and bacteria have been allowed to grow. The yeast produces the gas that makes the dough rise, while the bacteria produce acids that give the bread its sour taste. These acids also slow the growth of mold, so sourdough stays fresh longer than most other breads. A starter can be kept alive for years as long as it is regularly fed with fresh flour and water.",
+  "detail": {
+   "선지": "(1) 반죽을 부풀리는 가스를 만든다. (2) 빵에 맛을 주고 더 오래 보관되게 한다. (3) 빵에 생기는 곰팡이를 먹는다. (4) 제빵사에게 필요한 밀가루 양을 줄인다.",
+   "근거": "③ 뒷부분(acids … sour taste) + ④(slow the growth of mold … stays fresh longer).",
+   "함정": "(1)은 ③ 앞부분의 효모가 하는 일. 주어를 바꿔치기한 대표적인 함정입니다. (3) 곰팡이를 '먹는다'는 말은 없음."
+  },
+  "passage_ko": "① 사워도우 빵은 시판 이스트 없이 부푼다. ② 대신 제빵사는 야생 효모와 박테리아를 자 라게 한 밀가루와 물의 혼합물인 스타터를 쓴다. ③ 효모는 반죽을 부풀리는 가스를 만들고, 박테리 아는 빵에 신맛을 주는 산을 만든다. ④ 이 산은 곰팡이의 성장도 늦춰서 사워도우는 다른 대부분의 빵보다 오래 신선하다. ⑤ 스타터는 새 밀가루와 물을 규칙적으로 먹이기만 하면 몇 년이고 살려 둘 수 있다."
  },
  {
   "id": "kyonggi-s2-35",
@@ -1137,7 +1561,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "Last spring, my neighbor asked me to look after her vegetable garden while she spent two months abroad. I had never grown anything, and I agreed mainly because I didn't know how to say no. She left me a page of instructions, which I promptly lost. For the first two weeks, I watered everything every day, and several tomato plants turned yellow.\n\nEmbarrassed, I borrowed a gardening book from the library and learned that I had been giving the plants far too much water. I cut back, pulled the weeds, and tied the tomato plants to stakes. By the time my neighbor returned, the garden was full of ripe vegetables. She insisted that I keep half of them. This year, I have planted a small garden of my own on my balcony."
+  "passage": "Last spring, my neighbor asked me to look after her vegetable garden while she spent two months abroad. I had never grown anything, and I agreed mainly because I didn't know how to say no. She left me a page of instructions, which I promptly lost. For the first two weeks, I watered everything every day, and several tomato plants turned yellow.\n\nEmbarrassed, I borrowed a gardening book from the library and learned that I had been giving the plants far too much water. I cut back, pulled the weeds, and tied the tomato plants to stakes. By the time my neighbor returned, the garden was full of ripe vegetables. She insisted that I keep half of them. This year, I have planted a small garden of my own on my balcony.",
+  "detail": {
+   "선지": "(1) 채소 기르는 법을 배우고 싶었다. (2) 부탁을 거절하기가 어려웠다. (3) 채소를 나눠 받기로 약속받았다. (4) 토마토를 길러 본 경험이 있었다.",
+   "근거": "②(I agreed mainly because I didn't know how to say no).",
+   "함정": "(3) ⑧의 '절반을 가지라'는 나중 일이지 사전 약속이 아님. (4) ②와 반대."
+  },
+  "passage_ko": "[1문단] ① 지난봄 이웃이 두 달간 해외에 나가 있는 동안 텃밭을 돌봐 달라고 부탁했다. ② 나는 무언가를 길러 본 적이 없었고, 거절하는 법을 몰라서 승낙했다. ③ 그녀가 설명서 한 장을 남겼지만 나는 곧바로 잃어버렸다. ④ 처음 2주 동안 매일 모든 것에 물을 주었고 토마토 몇 포기가 노랗 게 변했다.\n\n[2문단] ⑤ 창피해진 나는 도서관에서 원예 책을 빌려 물을 너무 많이 주고 있었음을 알게 되었다. ⑥ 물을 줄이고 잡초를 뽑고 토마토를 지지대에 묶었다. ⑦ 이웃이 돌아왔을 때 텃밭은 잘 익은 채소로 가득했다. ⑧ 그녀는 내게 절반을 가지라고 고집했다. ⑨ 올해 나는 베란다에 나만의 작은 텃밭을 가 꾸었다."
  },
  {
   "id": "kyonggi-s2-36",
@@ -1153,7 +1583,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "Last spring, my neighbor asked me to look after her vegetable garden while she spent two months abroad. I had never grown anything, and I agreed mainly because I didn't know how to say no. She left me a page of instructions, which I promptly lost. For the first two weeks, I watered everything every day, and several tomato plants turned yellow.\n\nEmbarrassed, I borrowed a gardening book from the library and learned that I had been giving the plants far too much water. I cut back, pulled the weeds, and tied the tomato plants to stakes. By the time my neighbor returned, the garden was full of ripe vegetables. She insisted that I keep half of them. This year, I have planted a small garden of my own on my balcony."
+  "passage": "Last spring, my neighbor asked me to look after her vegetable garden while she spent two months abroad. I had never grown anything, and I agreed mainly because I didn't know how to say no. She left me a page of instructions, which I promptly lost. For the first two weeks, I watered everything every day, and several tomato plants turned yellow.\n\nEmbarrassed, I borrowed a gardening book from the library and learned that I had been giving the plants far too much water. I cut back, pulled the weeds, and tied the tomato plants to stakes. By the time my neighbor returned, the garden was full of ripe vegetables. She insisted that I keep half of them. This year, I have planted a small garden of my own on my balcony.",
+  "detail": {
+   "선지": "(1) 이웃이 써 준 설명서를 꼼꼼히 따랐다. (2) 물을 너무 적게 줘서 토마토가 노랗게 변했다. (3) 이웃은 돌아와서 텃밭을 보고 실망했다. (4) 이 경험으로 원예에 흥미가 생겼다.",
+   "근거": "⑨(This year, I have planted a small garden of my own). 마지막 문장.",
+   "함정": "(1) ③과 반대(잃어버림). (2) ⑤와 반대(far too much water). (3) ⑦⑧과 반대."
+  },
+  "passage_ko": "[1문단] ① 지난봄 이웃이 두 달간 해외에 나가 있는 동안 텃밭을 돌봐 달라고 부탁했다. ② 나는 무언가를 길러 본 적이 없었고, 거절하는 법을 몰라서 승낙했다. ③ 그녀가 설명서 한 장을 남겼지만 나는 곧바로 잃어버렸다. ④ 처음 2주 동안 매일 모든 것에 물을 주었고 토마토 몇 포기가 노랗 게 변했다.\n\n[2문단] ⑤ 창피해진 나는 도서관에서 원예 책을 빌려 물을 너무 많이 주고 있었음을 알게 되었다. ⑥ 물을 줄이고 잡초를 뽑고 토마토를 지지대에 묶었다. ⑦ 이웃이 돌아왔을 때 텃밭은 잘 익은 채소로 가득했다. ⑧ 그녀는 내게 절반을 가지라고 고집했다. ⑨ 올해 나는 베란다에 나만의 작은 텃밭을 가 꾸었다."
  },
  {
   "id": "kyonggi-s2-37",
@@ -1169,7 +1605,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "Daylight saving time (DST)—the practice of moving clocks forward in spring—is often said to have been created to help farmers. In fact, farmers were among its strongest opponents. Their work followed the sun, not the clock, and the change forced them to deliver milk and crops earlier to meet train schedules.\n\nDST was first adopted nationally by Germany in 1916 as a way to save coal during World War I, and Britain and the United States soon followed. After the war, the US repealed its national law under pressure from farm groups, although some cities kept the practice. The result was decades of confusion, with neighboring towns sometimes keeping different times, until Congress standardized DST in 1966. Whether it actually saves energy remains disputed: some studies suggest that any savings in lighting are offset by greater use of heating and air conditioning."
+  "passage": "Daylight saving time (DST)—the practice of moving clocks forward in spring—is often said to have been created to help farmers. In fact, farmers were among its strongest opponents. Their work followed the sun, not the clock, and the change forced them to deliver milk and crops earlier to meet train schedules.\n\nDST was first adopted nationally by Germany in 1916 as a way to save coal during World War I, and Britain and the United States soon followed. After the war, the US repealed its national law under pressure from farm groups, although some cities kept the practice. The result was decades of confusion, with neighboring towns sometimes keeping different times, until Congress standardized DST in 1966. Whether it actually saves energy remains disputed: some studies suggest that any savings in lighting are offset by greater use of heating and air conditioning.",
+  "detail": {
+   "선지": "(1) 농부들은 어떻게 일광절약시간제를 발명했나 (2) 일광절약시간제의 진짜 기원과 불확실한 효과 (3) 독일은 왜 일광절약시간제를 버렸나 (4) 에너지 절감이 입증된 일광절약시간제",
+   "근거": "①②(통념과 사실, In fact) + ④(진짜 기원) + ⑦(remains disputed). 1문단과 2문단을 합쳐야 합니다.",
+   "함정": "(1) ①의 통념을 그대로 옮긴 선지(②가 부정). (4) ⑦과 반대."
+  },
+  "passage_ko": "[1문단] ① 봄에 시계를 앞당기는 관행인 일광절약시간제(DST)는 흔히 농부를 돕기 위해 만들어졌다고 한다. ② 사실 농부들은 가장 강하게 반대한 집단에 속했다. ③ 그들의 일은 시계가 아 니라 해를 따랐고, 이 변화로 기차 시간에 맞추려면 우유와 작물을 더 일찍 납품해야 했다.\n\n[2문단] ④ DST는 1916년 독일이 1차 대전 중 석탄을 아끼려고 처음으로 전국적으로 채택했고 영국과 미국이 곧 뒤따랐다. ⑤ 전쟁이 끝난 뒤 미국은 농업 단체의 압력으로 연방법을 폐지했지만 일부 도시는 이 관행을 유지했다. ⑥ 그 결과 이웃한 마을이 서로 다른 시간을 쓰기도 하는 혼란이 수십 년 이어졌고, 1966년 의회가 DST를 표준화했다. ⑦ 실제로 에너지를 절약하는지는 여전히 논란이다. 일부 연구는 조명에서 아낀 만큼 냉난방 사용이 늘어 상쇄된다고 본다."
  },
  {
   "id": "kyonggi-s2-38",
@@ -1185,7 +1627,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "Daylight saving time (DST)—the practice of moving clocks forward in spring—is often said to have been created to help farmers. In fact, farmers were among its strongest opponents. Their work followed the sun, not the clock, and the change forced them to deliver milk and crops earlier to meet train schedules.\n\nDST was first adopted nationally by Germany in 1916 as a way to save coal during World War I, and Britain and the United States soon followed. After the war, the US repealed its national law under pressure from farm groups, although some cities kept the practice. The result was decades of confusion, with neighboring towns sometimes keeping different times, until Congress standardized DST in 1966. Whether it actually saves energy remains disputed: some studies suggest that any savings in lighting are offset by greater use of heating and air conditioning."
+  "passage": "Daylight saving time (DST)—the practice of moving clocks forward in spring—is often said to have been created to help farmers. In fact, farmers were among its strongest opponents. Their work followed the sun, not the clock, and the change forced them to deliver milk and crops earlier to meet train schedules.\n\nDST was first adopted nationally by Germany in 1916 as a way to save coal during World War I, and Britain and the United States soon followed. After the war, the US repealed its national law under pressure from farm groups, although some cities kept the practice. The result was decades of confusion, with neighboring towns sometimes keeping different times, until Congress standardized DST in 1966. Whether it actually saves energy remains disputed: some studies suggest that any savings in lighting are offset by greater use of heating and air conditioning.",
+  "detail": {
+   "선지": "(1) 농부들은 대체로 DST 도입을 환영했다. (2) 미국이 DST를 전국적으로 채택한 첫 나라였다. (3) 연방법이 폐지된 뒤에도 일부 미국 도시는 DST를 계속 지켰다. (4) 연구들은 DST가 에너지 소비를 크게 줄인다는 데 동의한다.",
+   "근거": "⑤(although some cities kept the practice).",
+   "함정": "(1) ②와 반대. (2) ④와 반대(독일이 처음). (4) ⑦과 반대. 선지 순서가 지문 순서와 같습니다."
+  },
+  "passage_ko": "[1문단] ① 봄에 시계를 앞당기는 관행인 일광절약시간제(DST)는 흔히 농부를 돕기 위해 만들어졌다고 한다. ② 사실 농부들은 가장 강하게 반대한 집단에 속했다. ③ 그들의 일은 시계가 아 니라 해를 따랐고, 이 변화로 기차 시간에 맞추려면 우유와 작물을 더 일찍 납품해야 했다.\n\n[2문단] ④ DST는 1916년 독일이 1차 대전 중 석탄을 아끼려고 처음으로 전국적으로 채택했고 영국과 미국이 곧 뒤따랐다. ⑤ 전쟁이 끝난 뒤 미국은 농업 단체의 압력으로 연방법을 폐지했지만 일부 도시는 이 관행을 유지했다. ⑥ 그 결과 이웃한 마을이 서로 다른 시간을 쓰기도 하는 혼란이 수십 년 이어졌고, 1966년 의회가 DST를 표준화했다. ⑦ 실제로 에너지를 절약하는지는 여전히 논란이다. 일부 연구는 조명에서 아낀 만큼 냉난방 사용이 늘어 상쇄된다고 본다."
  },
  {
   "id": "kyonggi-s2-39",
@@ -1201,7 +1649,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "In the 1960s, the psychologist Walter Mischel offered preschool children a choice: eat one marshmallow now, or wait about fifteen minutes and receive two. Follow-up studies reported that the children who had waited went on to earn higher test scores and cope better with stress as teenagers. The experiment became famous as proof that self- control in early childhood predicts success later in life.\n\nMore recent research has complicated this picture. A 2018 study repeated the test with more than 900 children from a much wider range of family backgrounds; the original participants had mostly been children of university staff. Once the researchers took into account family income and the mother's education, the link between waiting and later achievement nearly disappeared. The authors suggested that children from poorer homes may have good reason not to wait, since in their experience promised rewards do not always arrive."
+  "passage": "In the 1960s, the psychologist Walter Mischel offered preschool children a choice: eat one marshmallow now, or wait about fifteen minutes and receive two. Follow-up studies reported that the children who had waited went on to earn higher test scores and cope better with stress as teenagers. The experiment became famous as proof that self- control in early childhood predicts success later in life.\n\nMore recent research has complicated this picture. A 2018 study repeated the test with more than 900 children from a much wider range of family backgrounds; the original participants had mostly been children of university staff. Once the researchers took into account family income and the mother's education, the link between waiting and later achievement nearly disappeared. The authors suggested that children from poorer homes may have good reason not to wait, since in their experience promised rewards do not always arrive.",
+  "detail": {
+   "선지": "(1) 미취학 아동의 자제력은 측정할 수 없다. (2) 요즘 아이들은 1960년대 아이들보다 더 오래 기다릴 수 있다. (3) 원래 실험의 결과는 조작된 것이었다. (4) 가정 배경을 고려하면 기다림이 훗날의 성공을 예측하는 정도가 훨씬 약해졌다.",
+   "근거": "⑥(Once … took into account family income … the link … nearly disappeared).",
+   "함정": "(3) complicated(복잡하게 만들었다)를 '조작'으로 과장한 선지. (1)(2)는 언급 없음."
+  },
+  "passage_ko": "[1문단] ① 1960년대에 심리학자 월터 미셸은 미취학 아동에게 선택을 주었다. 마시멜로 하나를 지금 먹거나, 15분쯤 기다려 두 개를 받는 것이었다. ② 후속 연구는 기다렸던 아이들이 십 대가 되어 시험 점수가 더 높고 스트레스에 더 잘 대처했다고 보고했다. ③ 이 실험은 유아기의 자제력 이 훗날의 성공을 예측한다는 증거로 유명해졌다.\n\n[2문단] ④ 더 최근의 연구는 이 그림을 복잡하게 만들었다. ⑤ 2018년의 한 연구는 훨씬 다양한 가정 배경의 아동 900여 명을 대상으로 실험을 반복했다. 원래 참가자는 대부분 대학 교직원의 자녀였다. ⑥ 연구자들이 가정 소득과 어머니의 학력을 고려하자, 기다림과 훗날 성취 사이의 관련성은 거의 사라졌다. ⑦ 저자들은 더 가난한 집 아이들에게는 기다리지 않을 만한 이유가 있을 수 있다고 보았다. 그들의 경험에서는 약속된 보상이 늘 주어지지는 않기 때문이다."
  },
  {
   "id": "kyonggi-s2-40",
@@ -1217,7 +1671,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "In the 1960s, the psychologist Walter Mischel offered preschool children a choice: eat one marshmallow now, or wait about fifteen minutes and receive two. Follow-up studies reported that the children who had waited went on to earn higher test scores and cope better with stress as teenagers. The experiment became famous as proof that self- control in early childhood predicts success later in life.\n\nMore recent research has complicated this picture. A 2018 study repeated the test with more than 900 children from a much wider range of family backgrounds; the original participants had mostly been children of university staff. Once the researchers took into account family income and the mother's education, the link between waiting and later achievement nearly disappeared. The authors suggested that children from poorer homes may have good reason not to wait, since in their experience promised rewards do not always arrive."
+  "passage": "In the 1960s, the psychologist Walter Mischel offered preschool children a choice: eat one marshmallow now, or wait about fifteen minutes and receive two. Follow-up studies reported that the children who had waited went on to earn higher test scores and cope better with stress as teenagers. The experiment became famous as proof that self- control in early childhood predicts success later in life.\n\nMore recent research has complicated this picture. A 2018 study repeated the test with more than 900 children from a much wider range of family backgrounds; the original participants had mostly been children of university staff. Once the researchers took into account family income and the mother's education, the link between waiting and later achievement nearly disappeared. The authors suggested that children from poorer homes may have good reason not to wait, since in their experience promised rewards do not always arrive.",
+  "detail": {
+   "선지": "(1) 기다리지 않는 선택은 약한 자제력이 아니라 아이가 처한 환경을 반영할 수 있다. (2) 미셸의 원래 참가자들은 매우 다양한 배경 출신이었다. (3) 부유한 가정의 아이는 절대 즉각적인 보상을 고 르지 않는다. (4) 가정 소득은 시험 점수와 아무 관련이 없다.",
+   "근거": "⑦(may have good reason not to wait, since … promised rewards do not always arrive). 마지막 문장.",
+   "함정": "(2) ⑤와 반대(대부분 대학 교직원 자녀). (3) never라는 극단어. (4) ⑥과 반대(소득이 성취와 관련됨을 전제)."
+  },
+  "passage_ko": "[1문단] ① 1960년대에 심리학자 월터 미셸은 미취학 아동에게 선택을 주었다. 마시멜로 하나를 지금 먹거나, 15분쯤 기다려 두 개를 받는 것이었다. ② 후속 연구는 기다렸던 아이들이 십 대가 되어 시험 점수가 더 높고 스트레스에 더 잘 대처했다고 보고했다. ③ 이 실험은 유아기의 자제력 이 훗날의 성공을 예측한다는 증거로 유명해졌다.\n\n[2문단] ④ 더 최근의 연구는 이 그림을 복잡하게 만들었다. ⑤ 2018년의 한 연구는 훨씬 다양한 가정 배경의 아동 900여 명을 대상으로 실험을 반복했다. 원래 참가자는 대부분 대학 교직원의 자녀였다. ⑥ 연구자들이 가정 소득과 어머니의 학력을 고려하자, 기다림과 훗날 성취 사이의 관련성은 거의 사라졌다. ⑦ 저자들은 더 가난한 집 아이들에게는 기다리지 않을 만한 이유가 있을 수 있다고 보았다. 그들의 경험에서는 약속된 보상이 늘 주어지지는 않기 때문이다."
  },
  {
   "id": "kyonggi-s3-1",
@@ -1232,7 +1692,13 @@
    "frail"
   ],
   "answer": 0,
-  "explanation": "정답: viable 실행 가능한"
+  "explanation": "정답: viable 실행 가능한",
+  "detail": {
+   "해석": "A: 만 아래로 터널을 뚫는 계획이 될 것 같아요? / B: 기술자들은 실행 가능하다고 하지만 돈이 엄청나게 들 거예요.",
+   "선지": "(1) 실행 가능한 (2) 온순한 (3) 시무룩한 (4) 허약한",
+   "근거": "빈칸 앞(will work) + 뒤(but it will cost a fortune). work = viable.",
+   "함정": "(4) frail은 but 뒤의 부정적 내용만 보고 고르는 선지입니다. but 앞은 긍정이어야 합니다."
+  }
  },
  {
   "id": "kyonggi-s3-2",
@@ -1247,7 +1713,13 @@
    "revoke"
   ],
   "answer": 3,
-  "explanation": "정답: revoke 취소하다"
+  "explanation": "정답: revoke 취소하다",
+  "detail": {
+   "해석": "A: 그 식당은 왜 이제 술을 못 팔죠? / B: 위반이 반복되자 시에서 면허를 취소하기로 했어요.",
+   "선지": "(1) 즐기다 (2) 달래다 (3) 꾸미다 (4) 취소하다",
+   "근거": "빈칸 앞(can't serve alcohol anymore) + 뒤(its license). revoke a license.",
+   "함정": "(2) placate는 2025 기출 정답이라 눈에 익지만 목적어가 사람이어야 합니다."
+  }
  },
  {
   "id": "kyonggi-s3-3",
@@ -1262,7 +1734,13 @@
    "elaborate"
   ],
   "answer": 2,
-  "explanation": "정답: procrastinate 미루다"
+  "explanation": "정답: procrastinate 미루다",
+  "detail": {
+   "해석": "A: 리사는 치과 예약을 계속 미뤄요. / B: 싫은 일이 끼면 늘 미루는 편이죠.",
+   "선지": "(1) 즉흥적으로 하다 (2) 보답하다 (3) 미루다 (4) 자세히 설명하다",
+   "근거": "빈칸 앞. keeps putting off = procrastinate.",
+   "함정": "선지가 모두 -ate로 끝나 모양이 비슷합니다. 뜻으로 구별해야 합니다."
+  }
  },
  {
   "id": "kyonggi-s3-4",
@@ -1277,7 +1755,13 @@
    "dingy"
   ],
   "answer": 3,
-  "explanation": "정답: dingy 우중충한"
+  "explanation": "정답: dingy 우중충한",
+  "detail": {
+   "해석": "A: 호텔이 웹사이트에서 본 것만큼 좋았나요? / B: 전혀요. 방이 어둡고 우중충했어요.",
+   "선지": "(1) 호화로운 (2) 깨끗한 (3) 화려하게 장식된 (4) 우중충한",
+   "근거": "빈칸 앞, 반대. as nice as를 Far from it으로 부정 + dark and.",
+   "함정": "(1)(2)(3)은 모두 좋은 뜻이라 A의 말과 같은 방향입니다."
+  }
  },
  {
   "id": "kyonggi-s3-5",
@@ -1292,7 +1776,13 @@
    "placid"
   ],
   "answer": 1,
-  "explanation": "정답: dubious 수상한"
+  "explanation": "정답: dubious 수상한",
+  "detail": {
+   "해석": "A: 그 이메일이 사기인 줄 어떻게 알았어요? / B: 보낸 사람 주소가 수상해 보였어요.",
+   "선지": "(1) 무해한 (2) 수상한 (3) 독실한 (4) 차분한",
+   "근거": "빈칸 앞. a scam → 의심스러운.",
+   "함정": "(1) benign은 정반대 뜻입니다."
+  }
  },
  {
   "id": "kyonggi-s3-6",
@@ -1307,7 +1797,13 @@
    "replenished"
   ],
   "answer": 2,
-  "explanation": "정답: devastate 황폐화하다"
+  "explanation": "정답: devastate 황폐화하다",
+  "detail": {
+   "해석": "A: 폭풍이 농장에 피해를 많이 줬나요? / B: 네. 밀밭을 완전히 망가뜨렸어요.",
+   "선지": "(1) 불붙였다 (2) 달랬다 (3) 황폐하게 했다 (4) 다시 채웠다",
+   "근거": "빈칸 앞. do much damage + Yes, completely.",
+   "함정": "(4) replenished는 fields와 어울려 보이지만 뜻이 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s3-7",
@@ -1322,7 +1818,13 @@
    "indignant"
   ],
   "answer": 0,
-  "explanation": "정답: composed 침착한"
+  "explanation": "정답: composed 침착한",
+  "detail": {
+   "해석": "A: 내일 면접인데 긴장한 것 같지 않네요. / B: 준비를 잘해서 꽤 침착해요.",
+   "선지": "(1) 침착한 (2) 메스꺼운 (3) 무모한 (4) 분개한",
+   "근거": "빈칸 앞(don't seem nervous) + B의 so(I've prepared well, so).",
+   "함정": "(3) reckless는 '걱정 없는'과 혼동하기 쉽지만 '무모한'이라는 부정적 뜻입니다."
+  }
  },
  {
   "id": "kyonggi-s3-8",
@@ -1337,7 +1839,13 @@
    "flouted"
   ],
   "answer": 3,
-  "explanation": "정답: flout 어기다, 무시하다"
+  "explanation": "정답: flout 어기다, 무시하다",
+  "detail": {
+   "해석": "A: 사장님이 왜 영업팀에 그렇게 화가 났죠? / B: 할인을 해 주지 말라는 직접 지시를 무시했거 든요.",
+   "선지": "(1) 따랐다 (2) 초안을 썼다 (3) 칭찬했다 (4) 무시하고 어겼다",
+   "근거": "빈칸 앞(so angry) + 뒤(his direct order). flout an order.",
+   "함정": "(1) heeded는 order와 가장 흔히 쓰이는 동사지만 angry와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s3-9",
@@ -1352,7 +1860,13 @@
    "candid"
   ],
   "answer": 0,
-  "explanation": "정답: stingy 인색한"
+  "explanation": "정답: stingy 인색한",
+  "detail": {
+   "해석": "A: 삼촌은 돈을 후하게 쓰세요? / B: 전혀요. 가족에게조차 인색하세요.",
+   "선지": "(1) 인색한 (2) 사교적인 (3) 상냥한 (4) 솔직한",
+   "근거": "빈칸 앞, 반대. generous with money를 Not at all로 부정.",
+   "함정": "(2)(3)은 성격을 칭찬하는 말이라 generous와 같은 방향입니다."
+  }
  },
  {
   "id": "kyonggi-s3-10",
@@ -1367,7 +1881,13 @@
    "morose"
   ],
   "answer": 2,
-  "explanation": "정답: elated 신이 난"
+  "explanation": "정답: elated 신이 난",
+  "detail": {
+   "해석": "A: 아이들이 여행 소식에 어떻게 반응했어요? / B: 신이 났어요. 계속 뛰어다녔죠.",
+   "선지": "(1) 기운 없는 (2) 경계하는 (3) 신이 난 (4) 시무룩한",
+   "근거": "빈칸 뒤. couldn't stop jumping around.",
+   "함정": "(1)(4)는 정반대, (2)는 새 소식에 대한 반응으로 그럴듯해 보이는 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s3-11",
@@ -1382,7 +1902,13 @@
    "enumerate"
   ],
   "answer": 1,
-  "explanation": "정답: eradicate 근절하다"
+  "explanation": "정답: eradicate 근절하다",
+  "detail": {
+   "해석": "보건 당국은 5년 안에 그 지역에서 그 병을 근절하겠다고 약속했다.",
+   "선지": "(1) 모방하다 (2) 근절하다 (3) 길게 늘이다 (4) 열거하다",
+   "근거": "빈칸 뒤. the disease from the region. eradicate A from B.",
+   "함정": "모두 e-로 시작하고 -ate로 끝납니다. 단국대 기출의 반복 오답 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s3-12",
@@ -1397,7 +1923,13 @@
    "vacated"
   ],
   "answer": 0,
-  "explanation": "정답: venerate 숭배하다"
+  "explanation": "정답: venerate 숭배하다",
+  "detail": {
+   "해석": "그 오래된 사원은 순례자들에게 숭배받는데, 그들은 그곳에서 기도하려고 수천 킬로미터를 여 행한다.",
+   "선지": "(1) 숭배받는 (2) 환기되는 (3) 정당성이 입증된 (4) 비워진",
+   "근거": "빈칸 뒤. pilgrims, who travel thousands of kilometers to pray.",
+   "함정": "모두 v-로 시작합니다. (3) vindicated를 '존경받는'으로 착각하기 쉽습니다."
+  }
  },
  {
   "id": "kyonggi-s3-13",
@@ -1412,7 +1944,13 @@
    "sporadic"
   ],
   "answer": 3,
-  "explanation": "정답: sporadic 산발적인"
+  "explanation": "정답: sporadic 산발적인",
+  "detail": {
+   "해석": "그 병의 발병은 산발적이어서 지난 10년 동안 몇 번밖에 일어나지 않았다.",
+   "선지": "(1) 만연한 (2) 해마다 반복되는 (3) 끊임없는 (4) 산발적인",
+   "근거": "빈칸 뒤. occurring only a few times.",
+   "함정": "(1)(2)(3)은 모두 '자주, 계속'이라는 뜻이라 정반대입니다."
+  }
  },
  {
   "id": "kyonggi-s3-14",
@@ -1427,7 +1965,13 @@
    "impetuous"
   ],
   "answer": 1,
-  "explanation": "정답: impartial 공정한"
+  "explanation": "정답: impartial 공정한",
+  "detail": {
+   "해석": "판사는 공정해야 하며 분쟁의 어느 쪽도 편들어서는 안 된다.",
+   "선지": "(1) 편파적인 (2) 공정한 (3) 경솔한 (4) 충동적인",
+   "근거": "빈칸 뒤. and must not favor either side. and로 같은 뜻을 되풀이합니다.",
+   "함정": "(1) partisan은 favor와 뜻이 통하지만 must remain 뒤에는 반대가 와야 합니다."
+  }
  },
  {
   "id": "kyonggi-s3-15",
@@ -1442,7 +1986,13 @@
    "alternate"
   ],
   "answer": 2,
-  "explanation": "정답: deteriorate 악화되다"
+  "explanation": "정답: deteriorate 악화되다",
+  "detail": {
+   "해석": "폭우로 도로 상태가 급격히 나빠져 당국은 고속도로를 폐쇄해야 했다.",
+   "선지": "(1) 개선되다 (2) 절정에 이르다 (3) 악화되다 (4) 번갈아 일어나다",
+   "근거": "빈칸 앞(Heavy rains) + 뒤(forcing officials to close the highway).",
+   "함정": "(1) ameliorate는 2025 기출 정답이라 넣은 선지이며 뜻이 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s3-16",
@@ -1457,7 +2007,13 @@
    "ambivalent"
   ],
   "answer": 0,
-  "explanation": "정답: avaricious 탐욕스러운"
+  "explanation": "정답: avaricious 탐욕스러운",
+  "detail": {
+   "해석": "그 백만장자는 너무 탐욕스러워서 지역 병원에 적은 돈조차 기부하기를 거부했다.",
+   "선지": "(1) 탐욕스러운 (2) 이타적인 (3) 상서로운 (4) 마음이 엇갈리는",
+   "근거": "빈칸 뒤. so ~ that he refused to donate even a small sum.",
+   "함정": "(2) altruistic은 donate에서 연상되지만 refused와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s3-17",
@@ -1472,7 +2028,13 @@
    "premeditated"
   ],
   "answer": 3,
-  "explanation": "정답: premeditated 계획적인"
+  "explanation": "정답: premeditated 계획적인",
+  "detail": {
+   "해석": "검사들은 피고가 일주일 전에 산 도구를 지적하며 그 범행이 계획된 것이었다고 주장했다.",
+   "선지": "(1) 즉흥적인 (2) 혐의를 벗은 (3) 우연한 (4) 계획된",
+   "근거": "빈칸 뒤. the tools … bought a week earlier(미리 준비).",
+   "함정": "(1)(3)은 정반대. (2) exonerated는 법정 맥락이라 넣은 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s3-18",
@@ -1487,7 +2049,13 @@
    "refute"
   ],
   "answer": 2,
-  "explanation": "정답: perpetuate 영속시키다"
+  "explanation": "정답: perpetuate 영속시키다",
+  "detail": {
+   "해석": "미디어 속 고정관념은 편견을 정상적인 것으로 보여 줌으로써 그것을 영속시킬 수 있다.",
+   "선지": "(1) 없애다 (2) 줄이다 (3) 영속시키다 (4) 반박하다",
+   "근거": "빈칸 뒤. by presenting it as normal.",
+   "함정": "(1)(2)(4)는 모두 편견을 '없애는' 쪽이라 by 이하와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s3-19",
@@ -1502,7 +2070,13 @@
    "insolence"
   ],
   "answer": 0,
-  "explanation": "정답: reticence 과묵함"
+  "explanation": "정답: reticence 과묵함",
+  "detail": {
+   "해석": "과묵함으로 알려진 그 대통령은 인터뷰를 거의 하지 않았고 최측근에게도 말을 아꼈다.",
+   "선지": "(1) 과묵함 (2) 달변 (3) 넘치는 활기 (4) 무례함",
+   "근거": "빈칸 뒤. rarely gave interviews and said little.",
+   "함정": "(2) eloquence는 president와 어울리지만 said little과 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s3-20",
@@ -1517,7 +2091,13 @@
    "tenacious"
   ],
   "answer": 1,
-  "explanation": "정답: lethargic 무기력한"
+  "explanation": "정답: lethargic 무기력한",
+  "detail": {
+   "해석": "오랜 병으로 무기력해진 탓에, 한때 활기 넘쳤던 그 무용수는 침대에서 일어나기도 힘들었다.",
+   "선지": "(1) 쾌활한 (2) 무기력한 (3) 발랄한 (4) 끈질긴",
+   "근거": "빈칸 뒤. could barely get out of bed + once-energetic(과거와 대조).",
+   "함정": "(1)(3)은 once-energetic과 같은 뜻이라 지금 상태로는 틀립니다."
+  }
  },
  {
   "id": "kyonggi-s3-21",
@@ -1532,7 +2112,12 @@
    "entered"
   ],
   "answer": 2,
-  "explanation": "포인트: deny + -ing(having p.p.)"
+  "explanation": "포인트: deny + -ing(having p.p.)",
+  "detail": {
+   "해석": "용의자는 강도 사건이 난 밤에 그 가게에 들어간 것을 부인했다.",
+   "근거": "deny + -ing. 부인하는 시점보다 앞선 일이라 having p.p.",
+   "함정": "(2) to enter. deny는 to부정사를 목적어로 받지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s3-22",
@@ -1547,7 +2132,12 @@
    "To have read"
   ],
   "answer": 1,
-  "explanation": "포인트: 완료 분사구문"
+  "explanation": "포인트: 완료 분사구문",
+  "detail": {
+   "해석": "설명서를 꼼꼼히 읽은 뒤 그 기술자는 기계를 수리하기 시작했다.",
+   "근거": "문두 분사구문. 주어 technician이 직접 읽었고(능동), 수리보다 먼저 일어난 일이라 완료형.",
+   "함정": "(3) Being read는 기술자가 읽힌다는 뜻이 됩니다."
+  }
  },
  {
   "id": "kyonggi-s3-23",
@@ -1562,7 +2152,12 @@
    "are living"
   ],
   "answer": 0,
-  "explanation": "포인트: 미래완료"
+  "explanation": "포인트: 미래완료",
+  "detail": {
+   "해석": "내년 6월이면 그 부부는 같은 집에서 30년을 산 셈이 된다.",
+   "근거": "By next June(미래 시점) + for thirty years(기간) → 미래완료.",
+   "함정": "(2) have lived. for 기간만 보고 현재완료를 고르면 틀립니다."
+  }
  },
  {
   "id": "kyonggi-s3-24",
@@ -1577,7 +2172,12 @@
    "wear"
   ],
   "answer": 3,
-  "explanation": "포인트: It is essential that + 동사원형"
+  "explanation": "포인트: It is essential that + 동사원형",
+  "detail": {
+   "해석": "모든 승객이 이륙 중에 안전벨트를 매는 것이 필수적이다.",
+   "근거": "It is essential that + 주어 + (should) 동사원형.",
+   "함정": "(1) wears. every passenger가 단수라서 고르기 쉽습니다."
+  }
  },
  {
   "id": "kyonggi-s3-25",
@@ -1592,7 +2192,12 @@
    "which"
   ],
   "answer": 1,
-  "explanation": "포인트: 소유격 관계대명사 whose"
+  "explanation": "포인트: 소유격 관계대명사 whose",
+  "detail": {
+   "해석": "최근 소설로 국가상을 받은 그 작가가 축제에서 강연할 것이다.",
+   "근거": "빈칸 뒤에 명사(latest novel)가 바로 옴 → 소유격 관계대명사.",
+   "함정": "(1) who. 선행사가 사람이라는 것만 보고 고르면 틀립니다."
+  }
  },
  {
   "id": "kyonggi-s3-26",
@@ -1607,7 +2212,12 @@
    "have been"
   ],
   "answer": 2,
-  "explanation": "포인트: Each of + 단수동사"
+  "explanation": "포인트: Each of + 단수동사",
+  "detail": {
+   "해석": "지원자는 각자 추천서 두 통을 제출해야 한다.",
+   "근거": "Each of + 복수명사는 단수 취급.",
+   "함정": "(1) are. 바로 앞 applicants에 끌립니다."
+  }
  },
  {
   "id": "kyonggi-s3-27",
@@ -1622,7 +2232,12 @@
    "realized the public"
   ],
   "answer": 0,
-  "explanation": "포인트: Not until 도치"
+  "explanation": "포인트: Not until 도치",
+  "detail": {
+   "해석": "결과가 발표되고 나서야 대중은 문제가 얼마나 심각한지 깨달았다.",
+   "근거": "Not until ~이 문두에 오면 주절이 도치(did + 주어 + 원형).",
+   "함정": "(2)는 도치가 안 된 어순, (3)은 did 위치가 틀렸습니다."
+  }
  },
  {
   "id": "kyonggi-s3-28",
@@ -1637,7 +2252,12 @@
    "into"
   ],
   "answer": 3,
-  "explanation": "포인트: come into effect"
+  "explanation": "포인트: come into effect",
+  "detail": {
+   "해석": "새 규정은 내년 초에 발효될 것이다.",
+   "근거": "come into effect(발효되다).",
+   "함정": "(1) on. 날짜 표현 때문에 떠오르지만 effect 앞은 into입니다."
+  }
  },
  {
   "id": "kyonggi-s3-29",
@@ -1652,7 +2272,12 @@
    "seen"
   ],
   "answer": 1,
-  "explanation": "포인트: excited + to V"
+  "explanation": "포인트: excited + to V",
+  "detail": {
+   "해석": "아이들은 동물원에서 대왕판다를 보게 되어 신이 났다.",
+   "근거": "감정 형용사(excited) + to V(감정의 원인).",
+   "함정": "(4) seen. were 뒤라서 수동태처럼 보입니다."
+  }
  },
  {
   "id": "kyonggi-s3-30",
@@ -1667,7 +2292,12 @@
    "considering too it costly"
   ],
   "answer": 2,
-  "explanation": "포인트: 분사구문 어순(consider + 목적어 + 형용사)"
+  "explanation": "포인트: 분사구문 어순(consider + 목적어 + 형용사)",
+  "detail": {
+   "해석": "시의회는 그 제안이 너무 비용이 많이 든다고 보고 거부했다.",
+   "근거": "분사구문 + consider + 목적어 + 형용사 어순.",
+   "함정": "(1)(2)(4)는 단어는 같고 순서만 다릅니다. consider 바로 뒤에 목적어 it이 와야 합니다."
+  }
  },
  {
   "id": "kyonggi-s3-31",
@@ -1683,7 +2313,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "Newly hatched sea turtles find the ocean by heading toward the brightest horizon, which on a natural beach is the moonlit sea. Artificial lights from hotels and roads can lead them inland instead, where many die. To address this problem, several coastal towns in Florida now require beachfront buildings to use dim, amber-colored lamps that turtles cannot easily see during nesting season. Since the rules took effect, the share of hatchlings reaching the water on these beaches has risen sharply."
+  "passage": "Newly hatched sea turtles find the ocean by heading toward the brightest horizon, which on a natural beach is the moonlit sea. Artificial lights from hotels and roads can lead them inland instead, where many die. To address this problem, several coastal towns in Florida now require beachfront buildings to use dim, amber-colored lamps that turtles cannot easily see during nesting season. Since the rules took effect, the share of hatchlings reaching the water on these beaches has risen sharply.",
+  "detail": {
+   "선지": "(1) 바다거북은 늘 달빛에 의지해 길을 찾아 왔다. (2) 해안 도시의 조명 규정이 새끼 거북이 바 다에 도달하도록 돕고 있다. (3) 플로리다의 호텔들이 새 조명 규제에 반대하고 있다. (4) 호박색 등은 일반 등보다 운영비가 싸다.",
+   "근거": "③(To address this problem, 해결책) + ④(결과). ①②는 배경과 문제입니다.",
+   "함정": "(1) ①의 배경만 말한 선지. (3)(4)는 언급 없음."
+  },
+  "passage_ko": "① 갓 부화한 바다거북은 가장 밝은 수평선 쪽으로 향함으로써 바다를 찾는데, 자연 그대 로의 해변에서는 그것이 달빛 비친 바다다. ② 호텔과 도로의 인공조명은 새끼들을 내륙으로 이끌 수 있고, 그곳에서 많은 수가 죽는다. ③ 이 문제에 대처하기 위해 플로리다의 몇몇 해안 도시는 이제 산 란기 동안 해변가 건물이 거북이 잘 보지 못하는 어두운 호박색 등을 쓰도록 요구한다. ④ 이 규정이 시행된 뒤 이 해변들에서 물에 도달하는 새끼의 비율이 크게 올랐다."
  },
  {
   "id": "kyonggi-s3-32",
@@ -1699,7 +2335,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "Kintsugi is the Japanese practice of repairing broken ceramics with lacquer mixed with powdered gold. Instead of hiding the cracks, the method makes them the most noticeable part of the object. The practice reflects the idea that damage and repair are part of an object's history and need not be concealed. Many collectors prize a bowl mended in this way more highly than an unbroken one."
+  "passage": "Kintsugi is the Japanese practice of repairing broken ceramics with lacquer mixed with powdered gold. Instead of hiding the cracks, the method makes them the most noticeable part of the object. The practice reflects the idea that damage and repair are part of an object's history and need not be concealed. Many collectors prize a bowl mended in this way more highly than an unbroken one.",
+  "detail": {
+   "선지": "(1) 손상을 숨기지 않고 드러내는 수리 기법 (2) 일본 도자기 생산에서 금의 쓰임 (3) 오래된 도 자기가 쉽게 깨지는 이유 (4) 수리된 물건을 사기를 점점 꺼리는 수집가들",
+   "근거": "①(정의) + ②(Instead of hiding the cracks). 첫 두 문장.",
+   "함정": "(2) ①의 gold만 가져옴(생산이 아니라 수리). (4) ④와 반대."
+  },
+  "passage_ko": "① 긴쓰기는 깨진 도자기를 금가루 섞은 옻으로 수리하는 일본의 관습이다. ② 이 방법은 금을 감추는 대신 그것을 물건에서 가장 눈에 띄는 부분으로 만든다. ③ 이 관습은 손상과 수리가 물 건의 역사의 일부이며 숨길 필요가 없다는 생각을 반영한다. ④ 많은 수집가는 이렇게 고친 그릇을 깨지지 않은 그릇보다 더 높이 친다."
  },
  {
   "id": "kyonggi-s3-33",
@@ -1715,7 +2357,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "Hedy Lamarr was known in the 1940s as a Hollywood film star, but she also worked as an inventor. During World War II, she and the composer George Antheil designed a radio guidance system for torpedoes that switched rapidly among frequencies so that enemies could not jam the signal. The US Navy received their patent in 1942 but did not use the design during the war. Decades later, the same principle became a basis for technologies such as Wi-Fi and Bluetooth. Lamarr received little recognition for the invention until the 1990s."
+  "passage": "Hedy Lamarr was known in the 1940s as a Hollywood film star, but she also worked as an inventor. During World War II, she and the composer George Antheil designed a radio guidance system for torpedoes that switched rapidly among frequencies so that enemies could not jam the signal. The US Navy received their patent in 1942 but did not use the design during the war. Decades later, the same principle became a basis for technologies such as Wi-Fi and Bluetooth. Lamarr received little recognition for the invention until the 1990s.",
+  "detail": {
+   "선지": "(1) 발명가가 되려고 연기를 그만두었다. (2) 유도 장치를 완전히 혼자서 개발했다. (3) 그녀의 설계는 2차 대전 중 해군이 사용했다. (4) 그녀의 아이디어는 훗날 무선 통신 기술에 기여했다.",
+   "근거": "④(the same principle became a basis for … Wi-Fi and Bluetooth).",
+   "함정": "(1) ①의 also와 다름(둘 다 함). (2) ②의 she and … Antheil과 반대. (3) ③과 반대. 선지 순서가 지문 순서와 같습니다."
+  },
+  "passage_ko": "① 헤디 라마는 1940년대에 할리우드 영화배우로 알려졌지만 발명가로도 일했다. ② 2차 대전 중 그녀와 작곡가 조지 앤타일은 적이 신호를 교란할 수 없도록 주파수를 빠르게 바꾸는 어뢰용 무선 유도 장치를 설계했다. ③ 미 해군은 1942년에 그들의 특허를 받았지만 전쟁 중에는 그 설계를 쓰지 않았다. ④ 수십 년 뒤 같은 원리가 와이파이와 블루투스 같은 기술의 기초가 되었다. ⑤ 라마는 1990년대까지 그 발명으로 거의 인정받지 못했다."
  },
  {
   "id": "kyonggi-s3-34",
@@ -1731,7 +2379,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "In 1964, newspapers reported that 38 people had watched a murder in New York without calling the police. The story inspired psychologists to study what they named the bystander effect: the more people who witness an emergency, the less likely each is to help, because everyone assumes that someone else will act. Later investigations showed that the newspaper account was greatly exaggerated—far fewer people saw the attack, and some did call for help. Laboratory experiments, however, have repeatedly confirmed the effect itself."
+  "passage": "In 1964, newspapers reported that 38 people had watched a murder in New York without calling the police. The story inspired psychologists to study what they named the bystander effect: the more people who witness an emergency, the less likely each is to help, because everyone assumes that someone else will act. Later investigations showed that the newspaper account was greatly exaggerated—far fewer people saw the attack, and some did call for help. Laboratory experiments, however, have repeatedly confirmed the effect itself.",
+  "detail": {
+   "선지": "(1) 방관자 효과는 이제 반증되었다. (2) 부정확한 뉴스 보도가 연구를 낳았지만 그 연구 결과는 여전히 유효했다. (3) 목격자는 혼자 있을 때 거의 돕지 않는다. (4) 신문 보도를 과장한 것은 심리학 자들이었다.",
+   "근거": "②(inspired psychologists) + ③(greatly exaggerated) + ④(however, repeatedly confirmed). 마지막 문장의 however가 결정적.",
+   "함정": "(1) ③만 읽고 ④를 놓치면 고르는 선지. (3) ②와 반대(사람이 많을수록 덜 도움). (4) 과장한 것은 신문."
+  },
+  "passage_ko": "① 1964년 신문들은 뉴욕에서 38명이 살인을 지켜보고도 경찰에 신고하지 않았다고 보도했다. ② 이 이야기에 자극받아 심리학자들은 방관자 효과라 이름 붙인 현상을 연구했다. 긴급 상황을 목격하는 사람이 많을수록 각자가 도울 가능성은 낮아지는데, 누군가 다른 사람이 나설 것이라고 모두가 생각하기 때문이다. ③ 이후 조사에서 그 신문 보도는 크게 과장된 것으로 밝혀졌다. 공격을 본 사람은 훨씬 적었고 일부는 도움을 요청했다. ④ 그러나 실험실 실험은 그 효과 자체를 거듭 확인했다."
  },
  {
   "id": "kyonggi-s3-35",
@@ -1747,7 +2401,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "I started taking the bus to work two years ago, when my car broke down and I couldn't afford to fix it right away. At first, I resented it. The ride took twice as long as driving, and I had to leave home before seven. I counted the days until I could get the car repaired.\n\nBut something changed after a few weeks. I began using the ride to read—something I had not found time for in years. I finished eleven novels in the first three months. I also got to know a few of the regular passengers, including a retired teacher who now saves me a seat. When I finally had enough money for the repair, I spent it on a new bookshelf instead and sold the car for parts."
+  "passage": "I started taking the bus to work two years ago, when my car broke down and I couldn't afford to fix it right away. At first, I resented it. The ride took twice as long as driving, and I had to leave home before seven. I counted the days until I could get the car repaired.\n\nBut something changed after a few weeks. I began using the ride to read—something I had not found time for in years. I finished eleven novels in the first three months. I also got to know a few of the regular passengers, including a retired teacher who now saves me a seat. When I finally had enough money for the repair, I spent it on a new bookshelf instead and sold the car for parts.",
+  "detail": {
+   "선지": "(1) 글쓴이가 차 수리비를 감당할 수 없었던 이유 (2) 글쓴이가 버스 통근의 좋은 점을 알게 된 과정 (3) 글쓴이가 즐겨 읽는 소설의 종류 (4) 글쓴이가 은퇴한 교사와 친구가 된 과정",
+   "근거": "⑤(But something changed) + ⑥⑧(독서, 사람들) + ⑨(차를 팖). 문단 첫 문장의 But이 주 제를 알립니다.",
+   "함정": "(1) 1문단 내용. (3)(4)는 ⑦⑧의 세부 하나만 말한 선지."
+  },
+  "passage_ko": "[1문단] ① 나는 2년 전 차가 고장 났는데 바로 고칠 형편이 안 되어 버스로 출근하기 시작했다. ② 처음에는 그게 싫었다. ③ 운전할 때보다 두 배나 걸렸고 7시 전에 집을 나서야 했다. ④ 차를 고칠 수 있을 때까지 날짜를 셌다.\n\n[2문단] ⑤ 하지만 몇 주 뒤 무언가 달라졌다. ⑥ 버스에서 책을 읽기 시작했는데, 몇 년 동안 시간을 내지 못했던 일이었다. ⑦ 첫 석 달 동안 소설 열한 권을 읽었다. ⑧ 단골 승객 몇 명과도 알게 되었고, 그중 은퇴한 교사 한 분은 이제 내 자리를 맡아 주신다. ⑨ 마침내 수리비가 모였을 때 나는 그 돈으로 새 책장을 샀고 차는 부품용으로 팔았다."
  },
  {
   "id": "kyonggi-s3-36",
@@ -1763,7 +2423,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "I started taking the bus to work two years ago, when my car broke down and I couldn't afford to fix it right away. At first, I resented it. The ride took twice as long as driving, and I had to leave home before seven. I counted the days until I could get the car repaired.\n\nBut something changed after a few weeks. I began using the ride to read—something I had not found time for in years. I finished eleven novels in the first three months. I also got to know a few of the regular passengers, including a retired teacher who now saves me a seat. When I finally had enough money for the repair, I spent it on a new bookshelf instead and sold the car for parts."
+  "passage": "I started taking the bus to work two years ago, when my car broke down and I couldn't afford to fix it right away. At first, I resented it. The ride took twice as long as driving, and I had to leave home before seven. I counted the days until I could get the car repaired.\n\nBut something changed after a few weeks. I began using the ride to read—something I had not found time for in years. I finished eleven novels in the first three months. I also got to know a few of the regular passengers, including a retired teacher who now saves me a seat. When I finally had enough money for the repair, I spent it on a new bookshelf instead and sold the car for parts.",
+  "detail": {
+   "선지": "(1) 환경을 보호하려고 버스를 타기로 했다. (2) 버스가 운전보다 시간이 덜 걸렸다. (3) 결국 차를 수리했다. (4) 이제 차를 가지고 있지 않다.",
+   "근거": "⑨(sold the car for parts). 마지막 문장.",
+   "함정": "(1) ①과 다름(차 고장). (2) ③과 반대. (3) ⑨의 앞부분(had enough money for the repair) 만 읽으면 고르는 선지. instead를 봐야 합니다."
+  },
+  "passage_ko": "[1문단] ① 나는 2년 전 차가 고장 났는데 바로 고칠 형편이 안 되어 버스로 출근하기 시작했다. ② 처음에는 그게 싫었다. ③ 운전할 때보다 두 배나 걸렸고 7시 전에 집을 나서야 했다. ④ 차를 고칠 수 있을 때까지 날짜를 셌다.\n\n[2문단] ⑤ 하지만 몇 주 뒤 무언가 달라졌다. ⑥ 버스에서 책을 읽기 시작했는데, 몇 년 동안 시간을 내지 못했던 일이었다. ⑦ 첫 석 달 동안 소설 열한 권을 읽었다. ⑧ 단골 승객 몇 명과도 알게 되었고, 그중 은퇴한 교사 한 분은 이제 내 자리를 맡아 주신다. ⑨ 마침내 수리비가 모였을 때 나는 그 돈으로 새 책장을 샀고 차는 부품용으로 팔았다."
  },
  {
   "id": "kyonggi-s3-37",
@@ -1779,7 +2445,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "For decades, Easter Island was presented as a warning about environmental self- destruction. According to the popular account, the islanders cut down all their trees to move their giant stone statues, which caused soil erosion, famine, and a collapse of the population before Europeans arrived in 1722.\n\nMore recent research challenges this story. Archaeologists have found that many seeds of the island's palm trees show bite marks from rats, which arrived with the first settlers and had no predators. The rats likely ate so many seeds that the forests could not regrow. Moreover, studies of farming sites suggest that the islanders adapted, using stone- covered gardens to protect crops from wind, and that the population remained stable until contact with outsiders. The sharp decline came later, from diseases and slave raids in the 19th century."
+  "passage": "For decades, Easter Island was presented as a warning about environmental self- destruction. According to the popular account, the islanders cut down all their trees to move their giant stone statues, which caused soil erosion, famine, and a collapse of the population before Europeans arrived in 1722.\n\nMore recent research challenges this story. Archaeologists have found that many seeds of the island's palm trees show bite marks from rats, which arrived with the first settlers and had no predators. The rats likely ate so many seeds that the forests could not regrow. Moreover, studies of farming sites suggest that the islanders adapted, using stone- covered gardens to protect crops from wind, and that the population remained stable until contact with outsiders. The sharp decline came later, from diseases and slave raids in the 19th century.",
+  "detail": {
+   "선지": "(1) 이스터섬 붕괴를 다시 생각하기 (2) 이스터섬의 석상은 어떻게 옮겨졌나 (3) 이스터섬 첫 정 착민의 기원 (4) 유럽인은 어떻게 이스터섬을 구했나",
+   "근거": "①②(통설) → ③(Recent research challenges this story). 둘째 문단 첫 문장이 글의 방향을 정합니다.",
+   "함정": "(2) ②의 statues만 가져옴. (4) ⑦과 반대(유럽인 접촉 뒤 감소)."
+  },
+  "passage_ko": "[1문단] ① 수십 년 동안 이스터섬은 환경적 자멸에 대한 경고로 제시되었다. ② 널리 알려진 설명에 따르면 섬사람들은 거대한 석상을 옮기려고 나무를 모두 베었고, 그 때문에 1722년 유럽 인이 오기 전에 토양 침식과 기근, 인구 붕괴가 일어났다.\n\n[2문단] ③ 더 최근의 연구는 이 이야기에 이의를 제기한다. ④ 고고학자들은 섬의 야자나무 씨앗 다 수에 쥐가 갉은 자국이 있음을 발견했는데, 쥐는 첫 정착민과 함께 들어왔고 천적이 없었다. ⑤ 쥐가 씨앗을 너무 많이 먹어 숲이 다시 자랄 수 없었을 가능성이 크다. ⑥ 게다가 농경지 연구는 섬사람들 이 돌로 덮은 밭으로 바람에서 작물을 보호하며 적응했고, 외부인과 접촉하기 전까지 인구가 안정적 이었음을 시사한다. ⑦ 급격한 감소는 나중에, 19세기의 질병과 노예사냥 때문에 일어났다."
  },
  {
   "id": "kyonggi-s3-38",
@@ -1795,7 +2467,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "For decades, Easter Island was presented as a warning about environmental self- destruction. According to the popular account, the islanders cut down all their trees to move their giant stone statues, which caused soil erosion, famine, and a collapse of the population before Europeans arrived in 1722.\n\nMore recent research challenges this story. Archaeologists have found that many seeds of the island's palm trees show bite marks from rats, which arrived with the first settlers and had no predators. The rats likely ate so many seeds that the forests could not regrow. Moreover, studies of farming sites suggest that the islanders adapted, using stone- covered gardens to protect crops from wind, and that the population remained stable until contact with outsiders. The sharp decline came later, from diseases and slave raids in the 19th century."
+  "passage": "For decades, Easter Island was presented as a warning about environmental self- destruction. According to the popular account, the islanders cut down all their trees to move their giant stone statues, which caused soil erosion, famine, and a collapse of the population before Europeans arrived in 1722.\n\nMore recent research challenges this story. Archaeologists have found that many seeds of the island's palm trees show bite marks from rats, which arrived with the first settlers and had no predators. The rats likely ate so many seeds that the forests could not regrow. Moreover, studies of farming sites suggest that the islanders adapted, using stone- covered gardens to protect crops from wind, and that the population remained stable until contact with outsiders. The sharp decline came later, from diseases and slave raids in the 19th century.",
+  "detail": {
+   "선지": "(1) 섬사람들은 주로 석상을 옮기려고 나무를 베었다. (2) 인구는 유럽인이 오기 전에 붕괴했다. (3) 쥐가 숲의 소실에 큰 역할을 했다. (4) 섬사람들은 나무가 사라진 데 적응하지 못했다.",
+   "근거": "④⑤(rats … ate so many seeds that the forests could not regrow).",
+   "함정": "(1)(2)는 ②의 통설 내용. 질문이 'recent research'를 묻는다는 점을 놓치면 고릅니다. (4) ⑥ 과 반대."
+  },
+  "passage_ko": "[1문단] ① 수십 년 동안 이스터섬은 환경적 자멸에 대한 경고로 제시되었다. ② 널리 알려진 설명에 따르면 섬사람들은 거대한 석상을 옮기려고 나무를 모두 베었고, 그 때문에 1722년 유럽 인이 오기 전에 토양 침식과 기근, 인구 붕괴가 일어났다.\n\n[2문단] ③ 더 최근의 연구는 이 이야기에 이의를 제기한다. ④ 고고학자들은 섬의 야자나무 씨앗 다 수에 쥐가 갉은 자국이 있음을 발견했는데, 쥐는 첫 정착민과 함께 들어왔고 천적이 없었다. ⑤ 쥐가 씨앗을 너무 많이 먹어 숲이 다시 자랄 수 없었을 가능성이 크다. ⑥ 게다가 농경지 연구는 섬사람들 이 돌로 덮은 밭으로 바람에서 작물을 보호하며 적응했고, 외부인과 접촉하기 전까지 인구가 안정적 이었음을 시사한다. ⑦ 급격한 감소는 나중에, 19세기의 질병과 노예사냥 때문에 일어났다."
  },
  {
   "id": "kyonggi-s3-39",
@@ -1811,7 +2489,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "In 1847, the Hungarian doctor Ignaz Semmelweis noticed that women giving birth in the ward run by doctors at his Vienna hospital died of fever far more often than those in the ward run by midwives. He observed that the doctors often came directly from examining dead bodies, while the midwives did not. When he required doctors to wash their hands in a chlorine solution, the death rate in their ward fell dramatically. Despite these results, most of his colleagues rejected his conclusion. The idea that doctors themselves were carrying disease offended them, and Semmelweis could not explain why handwashing worked, since germs had not yet been shown to cause illness. He responded by attacking his critics in angry public letters, which only isolated him further. He lost his post and died in 1865, a few years before the work of Louis Pasteur made his findings widely accepted."
+  "passage": "In 1847, the Hungarian doctor Ignaz Semmelweis noticed that women giving birth in the ward run by doctors at his Vienna hospital died of fever far more often than those in the ward run by midwives. He observed that the doctors often came directly from examining dead bodies, while the midwives did not. When he required doctors to wash their hands in a chlorine solution, the death rate in their ward fell dramatically. Despite these results, most of his colleagues rejected his conclusion. The idea that doctors themselves were carrying disease offended them, and Semmelweis could not explain why handwashing worked, since germs had not yet been shown to cause illness. He responded by attacking his critics in angry public letters, which only isolated him further. He lost his post and died in 1865, a few years before the work of Louis Pasteur made his findings widely accepted.",
+  "detail": {
+   "선지": "(1) 두 병동 사이의 사망률 차이 (2) 루이 파스퇴르의 발표된 연구 (3) 병원 조산사들의 불만 (4) 실험실에서의 염소 실험",
+   "근거": "①(noticed that women … in the ward run by doctors … died … far more often).",
+   "함정": "(2) ⑦의 파스퇴르는 그가 죽은 뒤. (4) ③의 chlorine은 의심한 뒤의 조치이지 계기가 아님."
+  },
+  "passage_ko": "[1문단] ① 1847년 헝가리 의사 이그나즈 제멜바이스는 빈의 병원에서 의사가 운영하는 병동의 산모가 조산사가 운영하는 병동의 산모보다 열병으로 훨씬 자주 죽는다는 것을 알아챘다. ② 그는 의사들이 시신을 검사하다가 곧바로 오는 일이 많고 조산사들은 그렇지 않다는 것을 관찰했다. ③ 의사들에게 염소 용액으로 손을 씻게 하자 그 병동의 사망률이 크게 떨어졌다.\n\n[2문단] ④ 이런 결과에도 불구하고 동료 대부분은 그의 결론을 거부했다. ⑤ 의사 자신이 병을 옮긴다는 생각이 그들의 기분을 상하게 했고, 세균이 병을 일으킨다는 것이 아직 밝혀지지 않았기 때문에 제멜바이스는 손 씻기가 왜 효과가 있는지 설명할 수 없었다. ⑥ 그는 공개 편지로 비판자들을 화난 어조로 공격했고, 이는 그를 더 고립시켰을 뿐이다. ⑦ 그는 자리를 잃었고 1865년에 죽었는데, 루이 파스퇴르의 연구로 그의 발견이 널리 받아들여지기 몇 해 전이었다."
  },
  {
   "id": "kyonggi-s3-40",
@@ -1827,7 +2511,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "In 1847, the Hungarian doctor Ignaz Semmelweis noticed that women giving birth in the ward run by doctors at his Vienna hospital died of fever far more often than those in the ward run by midwives. He observed that the doctors often came directly from examining dead bodies, while the midwives did not. When he required doctors to wash their hands in a chlorine solution, the death rate in their ward fell dramatically. Despite these results, most of his colleagues rejected his conclusion. The idea that doctors themselves were carrying disease offended them, and Semmelweis could not explain why handwashing worked, since germs had not yet been shown to cause illness. He responded by attacking his critics in angry public letters, which only isolated him further. He lost his post and died in 1865, a few years before the work of Louis Pasteur made his findings widely accepted."
+  "passage": "In 1847, the Hungarian doctor Ignaz Semmelweis noticed that women giving birth in the ward run by doctors at his Vienna hospital died of fever far more often than those in the ward run by midwives. He observed that the doctors often came directly from examining dead bodies, while the midwives did not. When he required doctors to wash their hands in a chlorine solution, the death rate in their ward fell dramatically. Despite these results, most of his colleagues rejected his conclusion. The idea that doctors themselves were carrying disease offended them, and Semmelweis could not explain why handwashing worked, since germs had not yet been shown to cause illness. He responded by attacking his critics in angry public letters, which only isolated him further. He lost his post and died in 1865, a few years before the work of Louis Pasteur made his findings widely accepted.",
+  "detail": {
+   "선지": "(1) 동료들은 결과가 불분명했기 때문에 그의 생각을 거부했다. (2) 그는 조산사들에게서 손 씻 기를 배웠다. (3) 비판자에게 대응한 방식이 그의 생각을 받아들이기 더 어렵게 만들었다. (4) 그는 살아서 자신의 발견이 널리 받아들여지는 것을 보았다.",
+   "근거": "⑥(attacking his critics in angry public letters, which only isolated him further).",
+   "함정": "(1) ④의 Despite these results와 반대(결과는 분명했음). (4) ⑦과 반대(죽은 뒤)."
+  },
+  "passage_ko": "[1문단] ① 1847년 헝가리 의사 이그나즈 제멜바이스는 빈의 병원에서 의사가 운영하는 병동의 산모가 조산사가 운영하는 병동의 산모보다 열병으로 훨씬 자주 죽는다는 것을 알아챘다. ② 그는 의사들이 시신을 검사하다가 곧바로 오는 일이 많고 조산사들은 그렇지 않다는 것을 관찰했다. ③ 의사들에게 염소 용액으로 손을 씻게 하자 그 병동의 사망률이 크게 떨어졌다.\n\n[2문단] ④ 이런 결과에도 불구하고 동료 대부분은 그의 결론을 거부했다. ⑤ 의사 자신이 병을 옮긴다는 생각이 그들의 기분을 상하게 했고, 세균이 병을 일으킨다는 것이 아직 밝혀지지 않았기 때문에 제멜바이스는 손 씻기가 왜 효과가 있는지 설명할 수 없었다. ⑥ 그는 공개 편지로 비판자들을 화난 어조로 공격했고, 이는 그를 더 고립시켰을 뿐이다. ⑦ 그는 자리를 잃었고 1865년에 죽었는데, 루이 파스퇴르의 연구로 그의 발견이 널리 받아들여지기 몇 해 전이었다."
  },
  {
   "id": "kyonggi-s4-1",
@@ -1842,7 +2532,13 @@
    "adamant"
   ],
   "answer": 3,
-  "explanation": "정답: adamant 단호한"
+  "explanation": "정답: adamant 단호한",
+  "detail": {
+   "해석": "A: 그 상원의원이 자기가 틀렸다고 인정했나요? / B: 아니요. 단호한 태도를 유지하며 입장을 바 꾸기를 거부했어요.",
+   "선지": "(1) 고분고분한 (2) 유쾌한 (3) 검소한 (4) 단호한",
+   "근거": "빈칸 뒤. and refused to change his position. 앞의 admit를 No로 부정.",
+   "함정": "(1) pliant는 정반대입니다. admit만 보고 고르면 틀립니다."
+  }
  },
  {
   "id": "kyonggi-s4-2",
@@ -1857,7 +2553,13 @@
    "replicate"
   ],
   "answer": 1,
-  "explanation": "정답: elucidate 설명하다"
+  "explanation": "정답: elucidate 설명하다",
+  "detail": {
+   "해석": "A: 이 계약서는 전문 용어투성이네요. / B: 그러게요. 변호사에게 어려운 부분을 설명해 달라고 할게요.",
+   "선지": "(1) 흐리게 하다 (2) 알기 쉽게 설명하다 (3) 위협하다 (4) 복제하다",
+   "근거": "빈칸 앞(full of technical terms) + 뒤(the difficult parts).",
+   "함정": "(1) obfuscate는 정반대 뜻인데 모양이 비슷해 혼동하기 쉽습니다."
+  }
  },
  {
   "id": "kyonggi-s4-3",
@@ -1872,7 +2574,13 @@
    "woo"
   ],
   "answer": 0,
-  "explanation": "정답: oust 몰아내다"
+  "explanation": "정답: oust 몰아내다",
+  "detail": {
+   "해석": "A: 그 회사는 왜 새 CEO를 찾고 있죠? / B: 손실이 난 뒤 이사회가 전임자를 몰아내기로 표결했어요.",
+   "선지": "(1) 몰아내다 (2) 귀담아듣다 (3) 칭찬하다 (4) 환심을 사려 하다",
+   "근거": "빈칸 앞(looking for a new CEO) + 뒤(after the losses).",
+   "함정": "(3) laud는 CEO와 어울리지만 after the losses와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s4-4",
@@ -1887,7 +2595,13 @@
    "concise"
   ],
   "answer": 3,
-  "explanation": "정답: concise 간결한"
+  "explanation": "정답: concise 간결한",
+  "detail": {
+   "해석": "A: 발표가 20분이나 초과됐어요. / B: 알아요. 더 간결하게 했어야 했는데.",
+   "선지": "(1) 장황한 (2) 호화로운 (3) 정교한, 상세한 (4) 간결한",
+   "근거": "빈칸 앞, 반대. ran twenty minutes over + should have been more(후회).",
+   "함정": "(1) verbose는 실제로 있었던 상태이지 '그랬어야 했던' 상태가 아닙니다."
+  }
  },
  {
   "id": "kyonggi-s4-5",
@@ -1902,7 +2616,13 @@
    "adept"
   ],
   "answer": 0,
-  "explanation": "정답: ambivalent 마음이 엇갈리는"
+  "explanation": "정답: ambivalent 마음이 엇갈리는",
+  "detail": {
+   "해석": "A: 그 일자리를 받아들일지 결정을 못 하겠어요. / B: 정말 마음이 반반인 것 같네요. 뭐가 걸리세요?",
+   "선지": "(1) 마음이 엇갈리는 (2) 활기 넘치는 (3) 경계하는 (4) 능숙한",
+   "근거": "빈칸 앞. can't decide whether.",
+   "함정": "ambivalent를 모르면 (3) vigilant를 고르기 쉽습니다. 끝소리가 비슷합니다."
+  }
  },
  {
   "id": "kyonggi-s4-6",
@@ -1917,7 +2637,13 @@
    "serene"
   ],
   "answer": 1,
-  "explanation": "정답: strenuous 힘든"
+  "explanation": "정답: strenuous 힘든",
+  "detail": {
+   "해석": "A: 그 등산로는 어렵나요? / B: 네, 오르막이 꽤 힘들어요. 물을 넉넉히 가져가세요.",
+   "선지": "(1) 여유로운 (2) 힘든 (3) 사소한 (4) 고요한",
+   "근거": "빈칸 앞(difficult + Yes) + 뒤(Bring plenty of water).",
+   "함정": "(4) serene은 등산로에 어울리는 단어이지만 Yes와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s4-7",
@@ -1932,7 +2658,13 @@
    "blunt"
   ],
   "answer": 1,
-  "explanation": "정답: obsequious 아첨하는"
+  "explanation": "정답: obsequious 아첨하는",
+  "detail": {
+   "해석": "A: 샘은 상사가 무슨 말을 하든 동의해요. / B: 네. 너무 아첨을 해서 보기 민망할 정도예요.",
+   "선지": "(1) 반항적인 (2) 아첨하는 (3) 냉담한 (4) 무뚝뚝한",
+   "근거": "빈칸 앞. agrees with whatever the boss says.",
+   "함정": "(1) defiant는 정반대입니다."
+  }
  },
  {
   "id": "kyonggi-s4-8",
@@ -1947,7 +2679,13 @@
    "incurred"
   ],
   "answer": 2,
-  "explanation": "정답: alleviate 완화하다"
+  "explanation": "정답: alleviate 완화하다",
+  "detail": {
+   "해석": "A: 그 약이 두통에 도움이 됐나요? / B: 네. 몇 분 만에 통증을 가라앉혔어요.",
+   "선지": "(1) 악화시켰다 (2) 유발했다 (3) 완화했다 (4) (손해를) 입었다",
+   "근거": "빈칸 앞. help your headache + Yes.",
+   "함정": "(1)(2)는 pain과 자주 쓰이지만 Yes와 반대 방향입니다."
+  }
  },
  {
   "id": "kyonggi-s4-9",
@@ -1962,7 +2700,13 @@
    "humble"
   ],
   "answer": 0,
-  "explanation": "정답: tactless 눈치 없는"
+  "explanation": "정답: tactless 눈치 없는",
+  "detail": {
+   "해석": "A: 나이에 대한 그의 말에 기분이 상했어요? / B: 조금요. 좀 눈치 없는 말이라고 생각했어요.",
+   "선지": "(1) 눈치 없는 (2) 신중한 (3) 다정한 (4) 겸손한",
+   "근거": "빈칸 앞. offended + A little.",
+   "함정": "(2)(3)(4)는 모두 긍정적인 뜻이라 offended와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s4-10",
@@ -1977,7 +2721,13 @@
    "stoic"
   ],
   "answer": 1,
-  "explanation": "정답: gullible 잘 속는"
+  "explanation": "정답: gullible 잘 속는",
+  "detail": {
+   "해석": "A: 그 소문이 왜 그렇게 빨리 퍼졌다고 생각해요? / B: 사람들이 잘 속으니까요. 온라인에서 읽은 건 뭐든 믿어요.",
+   "선지": "(1) 의심 많은 (2) 잘 속는 (3) 영리한 (4) 극기심 강한",
+   "근거": "빈칸 뒤. They believe anything they read online.",
+   "함정": "(1) skeptical, (3) shrewd는 정반대입니다."
+  }
  },
  {
   "id": "kyonggi-s4-11",
@@ -1992,7 +2742,13 @@
    "forfeited"
   ],
   "answer": 2,
-  "explanation": "정답: corroborate 입증하다"
+  "explanation": "정답: corroborate 입증하다",
+  "detail": {
+   "해석": "그 목격자의 진술은 보안 카메라 영상으로 뒷받침되었는데, 영상은 그녀가 묘사한 그대로를 보여 주었다.",
+   "선지": "(1) 반박된 (2) 빛을 잃은 (3) 뒷받침된 (4) 몰수된",
+   "근거": "빈칸 뒤. which showed exactly what she had described.",
+   "함정": "(1) refuted는 정반대. which 이하를 안 읽으면 둘 다 가능해 보입니다."
+  }
  },
  {
   "id": "kyonggi-s4-12",
@@ -2007,7 +2763,13 @@
    "redundant"
   ],
   "answer": 0,
-  "explanation": "정답: contradictory 모순되는"
+  "explanation": "정답: contradictory 모순되는",
+  "detail": {
+   "해석": "두 보고서가 서로 모순되었기 때문에 조사관들은 어느 쪽 설명이 정확한지 판단할 수 없었다.",
+   "선지": "(1) 모순되는 (2) 동일한 (3) 투명한 (4) 중복되는",
+   "근거": "빈칸 뒤. could not determine which version … was accurate.",
+   "함정": "(2) identical이면 어느 쪽이 맞는지 고민할 이유가 없습니다."
+  }
  },
  {
   "id": "kyonggi-s4-13",
@@ -2022,7 +2784,13 @@
    "liberate"
   ],
   "answer": 1,
-  "explanation": "정답: burden 부담을 주다"
+  "explanation": "정답: burden 부담을 주다",
+  "detail": {
+   "해석": "새 세금은 소기업에 부담을 줄 것으로 예상되는데, 그중 다수는 이미 어려움을 겪고 있다.",
+   "선지": "(1) 북돋우다 (2) 부담을 주다 (3) 달래다 (4) 해방하다",
+   "근거": "빈칸 앞(new tax) + 뒤(already struggling). already가 '더 나빠진다'는 신호.",
+   "함정": "(1) bolster는 small businesses와 자주 쓰이지만 tax와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s4-14",
@@ -2037,7 +2805,13 @@
    "precipitated"
   ],
   "answer": 3,
-  "explanation": "정답: precipitate 촉발하다"
+  "explanation": "정답: precipitate 촉발하다",
+  "detail": {
+   "해석": "그 CEO의 사임은 몇 달간의 이익 감소와 대중의 비판으로 촉발되었다.",
+   "선지": "(1) 피한 (2) 모방된 (3) 용인된 (4) 촉발된",
+   "근거": "빈칸 뒤. by months of falling profits and public criticism(원인).",
+   "함정": "(1) averted는 '막았다'는 뜻이라 원인과 반대 방향입니다."
+  }
  },
  {
   "id": "kyonggi-s4-15",
@@ -2052,7 +2826,13 @@
    "vindictive"
   ],
   "answer": 0,
-  "explanation": "정답: versatile 다재다능한"
+  "explanation": "정답: versatile 다재다능한",
+  "detail": {
+   "해석": "그 배우는 다재다능해서 한 영화에서는 악역을, 다음 영화에서는 코믹한 주인공을 연기할 수 있다.",
+   "선지": "(1) 다재다능한 (2) 변덕스러운, 불안정한 (3) 취약한 (4) 앙심을 품은",
+   "근거": "빈칸 뒤. so ~ that he can play a villain … and a comic hero.",
+   "함정": "모두 v-로 시작합니다. (2) volatile을 '다양한'으로 착각하기 쉽습니다."
+  }
  },
  {
   "id": "kyonggi-s4-16",
@@ -2067,7 +2847,13 @@
    "console"
   ],
   "answer": 2,
-  "explanation": "정답: outmaneuver 허를 찌르다"
+  "explanation": "정답: outmaneuver 허를 찌르다",
+  "detail": {
+   "해석": "경쟁사들의 허를 찌르려고 그 회사는 출시 당일까지 신제품을 비밀에 부쳤다.",
+   "선지": "(1) 모방하다 (2) 마음껏 하게 하다 (3) 허를 찌르다 (4) 위로하다",
+   "근거": "빈칸 뒤. kept its new product secret until the day of the launch.",
+   "함정": "(1) emulate는 rivals와 어울리지만 비밀로 한 이유가 되지 못합니다."
+  }
  },
  {
   "id": "kyonggi-s4-17",
@@ -2082,7 +2868,13 @@
    "rugged"
   ],
   "answer": 1,
-  "explanation": "정답: fertile 비옥한"
+  "explanation": "정답: fertile 비옥한",
+  "detail": {
+   "해석": "그 계곡의 비옥한 토양은 1년에 세 번 수확을 낸다.",
+   "선지": "(1) 건조한 (2) 비옥한 (3) 불모의 (4) 험준한",
+   "근거": "빈칸 뒤. yields three harvests a year.",
+   "함정": "(1)(3)(4)는 모두 농사에 나쁜 땅을 가리킵니다."
+  }
  },
  {
   "id": "kyonggi-s4-18",
@@ -2097,7 +2889,13 @@
    "absolute"
   ],
   "answer": 3,
-  "explanation": "정답: absolute 절대적인"
+  "explanation": "정답: absolute 절대적인",
+  "detail": {
+   "해석": "그 독재자는 절대적인 권한으로 통치했고, 어떤 법원이나 의회도 그의 결정을 뒤집을 수 없었다.",
+   "선지": "(1) 명목상의 (2) 미약한 (3) 순식간의 (4) 절대적인",
+   "근거": "빈칸 뒤. no court or parliament could overturn his decisions.",
+   "함정": "(1)(2)(3)은 모두 권한이 약하다는 뜻입니다."
+  }
  },
  {
   "id": "kyonggi-s4-19",
@@ -2112,7 +2910,13 @@
    "pretext"
   ],
   "answer": 0,
-  "explanation": "정답: penchant 애호, 성향"
+  "explanation": "정답: penchant 애호, 성향",
+  "detail": {
+   "해석": "세부 사항을 챙기는 성향 덕분에 그녀는 훌륭한 편집자가 되었는데, 아주 작은 오류도 거의 놓치지 않았기 때문이다.",
+   "선지": "(1) 애호, 성향 (2) 경멸 (3) 후회 (4) 구실",
+   "근거": "빈칸 뒤. for detail + as she rarely missed even the smallest error. penchant for.",
+   "함정": "(2) disdain도 for와 쓰이지만 excellent editor와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s4-20",
@@ -2127,7 +2931,13 @@
    "candid"
   ],
   "answer": 2,
-  "explanation": "정답: abstruse 난해한"
+  "explanation": "정답: abstruse 난해한",
+  "detail": {
+   "해석": "그 학자의 글은 너무 난해해서 전문가들조차 그의 논증을 따라가기 힘들어한다.",
+   "선지": "(1) 명료한 (2) 간결한 (3) 난해한 (4) 솔직한",
+   "근거": "빈칸 뒤. so ~ that even specialists struggle to follow.",
+   "함정": "(1)(2)는 글을 칭찬하는 말이라 struggle과 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s4-21",
@@ -2142,7 +2952,12 @@
    "hired"
   ],
   "answer": 2,
-  "explanation": "포인트: afford + to V"
+  "explanation": "포인트: afford + to V",
+  "detail": {
+   "해석": "그 회사는 올해 직원을 더 채용할 여유가 없다.",
+   "근거": "afford + to V.",
+   "함정": "(2) hiring. afford는 동명사를 목적어로 받지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s4-22",
@@ -2157,7 +2972,12 @@
    "Having neglected"
   ],
   "answer": 1,
-  "explanation": "포인트: 문두 분사구문(Neglected)"
+  "explanation": "포인트: 문두 분사구문(Neglected)",
+  "detail": {
+   "해석": "수십 년간 방치되어 그 저택은 무너질 위험에 처해 있었다.",
+   "근거": "문두 분사구문. 주어 the mansion은 방치되는 대상 → p.p.",
+   "함정": "(4) Having neglected는 저택이 무언가를 방치했다는 뜻이 됩니다."
+  }
  },
  {
   "id": "kyonggi-s4-23",
@@ -2172,7 +2992,12 @@
    "will have waited"
   ],
   "answer": 0,
-  "explanation": "포인트: 과거완료진행"
+  "explanation": "포인트: 과거완료진행",
+  "detail": {
+   "해석": "간호사가 마침내 이름을 불렀을 때 그 환자는 두 시간째 기다리고 있었다.",
+   "근거": "과거 시점(called)까지 계속된 일 → 과거완료진행.",
+   "함정": "(2) has been waiting. for two hours만 보고 현재완료를 고르면 틀립니다."
+  }
  },
  {
   "id": "kyonggi-s4-24",
@@ -2187,7 +3012,12 @@
    "be postponed"
   ],
   "answer": 3,
-  "explanation": "포인트: propose that + 동사원형"
+  "explanation": "포인트: propose that + 동사원형",
+  "detail": {
+   "해석": "이사회는 합병을 내년까지 연기하자고 제안했다.",
+   "근거": "propose that + 주어 + (should) 동사원형, 수동.",
+   "함정": "(3) was postponed. 주절이 과거라서 고르기 쉽습니다."
+  }
  },
  {
   "id": "kyonggi-s4-25",
@@ -2202,7 +3032,12 @@
    "at that"
   ],
   "answer": 1,
-  "explanation": "포인트: at which"
+  "explanation": "포인트: at which",
+  "detail": {
+   "해석": "그 바이러스가 퍼지는 속도는 보건 당국을 놀라게 했다.",
+   "근거": "at a speed에서 온 전치사. 빈칸 뒤가 완전한 절(the virus spread).",
+   "함정": "(1) which는 뒤에 불완전한 절이 와야 합니다."
+  }
  },
  {
   "id": "kyonggi-s4-26",
@@ -2217,7 +3052,12 @@
    "were"
   ],
   "answer": 0,
-  "explanation": "포인트: 긴 주어의 수일치(The quality … has)"
+  "explanation": "포인트: 긴 주어의 수일치(The quality … has)",
+  "detail": {
+   "해석": "새 공장이 문을 연 뒤 그 회사 제품의 품질은 상당히 좋아졌다.",
+   "근거": "주어의 핵심은 The quality(단수), since → 현재완료.",
+   "함정": "(2) have. 바로 앞 products에 끌립니다."
+  }
  },
  {
   "id": "kyonggi-s4-27",
@@ -2232,7 +3072,12 @@
    "the farmer did know"
   ],
   "answer": 2,
-  "explanation": "포인트: Little 도치"
+  "explanation": "포인트: Little 도치",
+  "detail": {
+   "해석": "그 농부는 부엌에 걸려 있던 그림이 수백만 달러짜리라는 것을 전혀 몰랐다.",
+   "근거": "Little이 문두에 오면 도치(did + 주어 + 원형).",
+   "함정": "(1)은 도치가 안 된 어순, (2)는 일반동사를 그대로 앞에 둔 형태."
+  }
  },
  {
   "id": "kyonggi-s4-28",
@@ -2247,7 +3092,12 @@
    "at"
   ],
   "answer": 3,
-  "explanation": "포인트: at odds"
+  "explanation": "포인트: at odds",
+  "detail": {
+   "해석": "두 나라는 수십 년간 어업권을 두고 대립해 왔다.",
+   "근거": "be at odds over(~을 두고 다투다).",
+   "함정": "(3) with. at odds with + 상대가 떠오르지만 빈칸은 odds 앞입니다."
+  }
  },
  {
   "id": "kyonggi-s4-29",
@@ -2262,7 +3112,12 @@
    "revising"
   ],
   "answer": 1,
-  "explanation": "포인트: have + 목적어 + 동사원형"
+  "explanation": "포인트: have + 목적어 + 동사원형",
+  "detail": {
+   "해석": "교사는 학생들이 에세이를 제출하기 전에 수정하게 했다.",
+   "근거": "사역동사 have + 목적어(사람) + 동사원형.",
+   "함정": "(1) to revise. 세트 2의 29번(be made to V)과 짝입니다. (3) revised는 목적어가 사물일때."
+  }
  },
  {
   "id": "kyonggi-s4-30",
@@ -2277,7 +3132,12 @@
    "too severe that"
   ],
   "answer": 0,
-  "explanation": "포인트: so + 형용사 + that"
+  "explanation": "포인트: so + 형용사 + that",
+  "detail": {
+   "해석": "폭풍이 너무 심해서 축제를 취소해야 했다.",
+   "근거": "so + 형용사 + that.",
+   "함정": "(2) such는 뒤에 명사가 와야 하고, (4) too는 to V와 짝입니다."
+  }
  },
  {
   "id": "kyonggi-s4-31",
@@ -2293,7 +3153,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "Hummingbirds burn energy faster than almost any other warm-blooded animal, and they cannot feed at night. To avoid starving before morning, many species enter a state called torpor after dark. Their body temperature drops sharply, and their heart rate falls from more than a thousand beats per minute to as few as fifty. In this way, the birds greatly reduce their energy use until they can feed again at dawn."
+  "passage": "Hummingbirds burn energy faster than almost any other warm-blooded animal, and they cannot feed at night. To avoid starving before morning, many species enter a state called torpor after dark. Their body temperature drops sharply, and their heart rate falls from more than a thousand beats per minute to as few as fifty. In this way, the birds greatly reduce their energy use until they can feed again at dawn.",
+  "detail": {
+   "선지": "(1) 벌새가 낮에만 먹이를 먹는 이유 (2) 벌새가 새벽에 먹이를 찾는 방법 (3) 벌새가 밤사이 에 너지를 아끼는 방법 (4) 벌새의 심장 박동이 유난히 빠른 이유",
+   "근거": "②(To avoid starving … enter torpor) + ④(In this way … reduce their energy use). 둘째 문장과 마지막 문장.",
+   "함정": "(1) ①의 배경만 말함. (4) ③의 heart rate만 가져옴."
+  },
+  "passage_ko": "① 벌새는 거의 모든 온혈동물보다 에너지를 빨리 태우며 밤에는 먹이를 먹을 수 없다. ② 아침이 오기 전에 굶어 죽지 않으려고 많은 종이 어두워진 뒤 토퍼라는 상태에 들어간다. ③ 체온이 급격히 떨어지고 심박수는 분당 천 번 이상에서 쉰 번까지 내려간다. ④ 이렇게 해서 새들은 새벽에 다시 먹이를 먹을 수 있을 때까지 에너지 사용을 크게 줄인다."
  },
  {
   "id": "kyonggi-s4-32",
@@ -2309,7 +3175,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "The Dutch \"tulip mania\" of the 1630s is often described as an economic disaster in which people of every social class lost their fortunes speculating on flower bulbs. Historians who have examined records from the period tell a different story. Trading in the most expensive bulbs was limited to a small group of wealthy merchants, and few of them went bankrupt when prices fell. Much of the dramatic legend comes from moralizing pamphlets published afterward to warn against greed."
+  "passage": "The Dutch \"tulip mania\" of the 1630s is often described as an economic disaster in which people of every social class lost their fortunes speculating on flower bulbs. Historians who have examined records from the period tell a different story. Trading in the most expensive bulbs was limited to a small group of wealthy merchants, and few of them went bankrupt when prices fell. Much of the dramatic legend comes from moralizing pamphlets published afterward to warn against greed.",
+  "detail": {
+   "선지": "(1) 그 피해는 후대의 기록에 의해 과장되었다. (2) 모든 계층의 사람을 파멸시켰다. (3) 투기를 부추긴 소책자 때문에 일어났다. (4) 구근 가격이 떨어지지 않은 채 끝났다.",
+   "근거": "②(tell a different story, 전환) + ③④. ①은 통념(often described as)일 뿐입니다.",
+   "함정": "(2) ①의 통념을 그대로 옮긴 선지. (3) ④의 pamphlets를 원인으로 바꿈(실제로는 사후 경고). (4) ③의 when prices fell과 반대."
+  },
+  "passage_ko": "① 1630년대 네덜란드의 '튤립 광풍'은 흔히 모든 계층의 사람들이 구근에 투기하다 재산을 잃은 경제적 재앙으로 묘사된다. ② 당시 기록을 조사한 역사가들은 다른 이야기를 한다. ③ 가장 비싼 구근의 거래는 소수의 부유한 상인에 한정되었고, 가격이 떨어졌을 때 파산한 사람은 거의 없었다. ④ 극적인 전설의 상당 부분은 탐욕을 경고하려고 나중에 나온 교훈적 소책자에서 비롯되었다."
  },
  {
   "id": "kyonggi-s4-33",
@@ -2325,7 +3197,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "In 1901, divers exploring an ancient shipwreck near the Greek island of Antikythera recovered a lump of corroded bronze. For decades it attracted little attention, but X-ray studies later revealed more than thirty interlocking gears inside. Researchers now believe that the device, built around the second century BC, was used to predict the positions of the sun and moon and the dates of eclipses. Nothing of comparable mechanical complexity is known to have been made for more than a thousand years afterward."
+  "passage": "In 1901, divers exploring an ancient shipwreck near the Greek island of Antikythera recovered a lump of corroded bronze. For decades it attracted little attention, but X-ray studies later revealed more than thirty interlocking gears inside. Researchers now believe that the device, built around the second century BC, was used to predict the positions of the sun and moon and the dates of eclipses. Nothing of comparable mechanical complexity is known to have been made for more than a thousand years afterward.",
+  "detail": {
+   "선지": "(1) 고대 무덤 안에서 발견되었다. (2) 발견되자마자 용도가 파악되었다. (3) 배에 실은 교역품을 기록하는 데 쓰였다. (4) 같은 시대의 알려진 다른 장치보다 훨씬 복잡했다.",
+   "근거": "④(Nothing of comparable mechanical complexity … for more than a thousand years afterward).",
+   "함정": "(1) ①과 다름(난파선). (2) ②와 반대(수십 년 방치). (3) ③과 다름(천체 예측). 선지 순서가 지문 순서와 같습니다."
+  },
+  "passage_ko": "① 1901년 그리스 안티키테라섬 근처의 고대 난파선을 탐사하던 잠수부들이 부식된 청동 덩어리를 건져 올렸다. ② 수십 년 동안 거의 주목받지 못했지만 이후 X선 연구로 그 안에 서로 맞물린 톱니바퀴가 서른 개 넘게 있음이 드러났다. ③ 연구자들은 이제 기원전 2세기경 만들어진 이 장치가 해와 달의 위치, 일식·월식 날짜를 예측하는 데 쓰였다고 본다. ④ 그에 비견할 만한 기계적 복잡성을 지닌 것은 그 뒤 천 년 넘게 만들어진 적이 없는 것으로 알려져 있다."
  },
  {
   "id": "kyonggi-s4-34",
@@ -2341,7 +3219,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "When a movie theater sells a small popcorn for $3 and a large for $7, most customers choose the small. But if the theater adds a medium for $6.50, many more choose the large, which now looks like a bargain by comparison. Marketers call the medium a decoy: an option that few people are expected to buy but that changes how the other options are judged. The same technique is used in pricing magazine subscriptions, phone plans, and coffee sizes."
+  "passage": "When a movie theater sells a small popcorn for $3 and a large for $7, most customers choose the small. But if the theater adds a medium for $6.50, many more choose the large, which now looks like a bargain by comparison. Marketers call the medium a decoy: an option that few people are expected to buy but that changes how the other options are judged. The same technique is used in pricing magazine subscriptions, phone plans, and coffee sizes.",
+  "detail": {
+   "선지": "(1) 대부분의 손님이 결국 사는 선택지다. (2) 더 비싼 선택지의 판매를 늘리려는 것이다. (3) 대 개 판매자의 총이익을 낮춘다. (4) 손님이 각 가격을 따로따로 판단하기 때문에 효과가 있다.",
+   "근거": "②(many more choose the large) + ③(changes how the other options are judged).",
+   "함정": "(1) ③의 few people are expected to buy와 반대. (4) ②의 by comparison과 반대(비교해서 판단함)."
+  },
+  "passage_ko": "① 영화관이 작은 팝콘을 3달러, 큰 팝콘을 7달러에 팔면 대부분의 손님은 작은 것을 고른다. ② 그러나 6.5달러짜리 중간 크기를 추가하면 훨씬 많은 사람이 큰 것을 고르는데, 이제 큰 것이 비교적 싸 보이기 때문이다. ③ 마케터들은 중간 크기를 미끼라고 부른다. 살 사람은 거의 없을 것으로 예상되지만 다른 선택지에 대한 판단을 바꾸는 선택지다. ④ 같은 기법이 잡지 구독료, 휴대폰 요 금제, 커피 크기의 가격 책정에 쓰인다."
  },
  {
   "id": "kyonggi-s4-35",
@@ -2357,7 +3241,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "At forty-five, I decided to learn to swim. I had avoided water ever since I nearly drowned in a river as a child, and I was tired of sitting on the beach while my family played in the waves. I signed up for a beginners' class at the community pool, half hoping that it would be full.\n\nOn the first day, I was the oldest student by twenty years. I could not even put my face in the water without panicking. My instructor, a patient college student, had me spend three whole lessons just floating while holding the wall. Progress was slow, but by the end of the summer I swam one full length of the pool. I cried when I touched the wall. Next month, I'm joining my daughters on a snorkeling trip."
+  "passage": "At forty-five, I decided to learn to swim. I had avoided water ever since I nearly drowned in a river as a child, and I was tired of sitting on the beach while my family played in the waves. I signed up for a beginners' class at the community pool, half hoping that it would be full.\n\nOn the first day, I was the oldest student by twenty years. I could not even put my face in the water without panicking. My instructor, a patient college student, had me spend three whole lessons just floating while holding the wall. Progress was slow, but by the end of the summer I swam one full length of the pool. I cried when I touched the wall. Next month, I'm joining my daughters on a snorkeling trip.",
+  "detail": {
+   "선지": "(1) 어린 시절 무서운 경험을 했다. (2) 가족 일로 너무 바빴다. (3) 가족이 해변에 가기를 싫어했다. (4) 집 근처에 수영장이 없었다.",
+   "근거": "②(ever since I nearly drowned in a river as a child). nearly drowned → a frightening experience.",
+   "함정": "(3) ② 뒷부분과 반대(가족은 파도 속에서 놀았음). (4) ③의 community pool과 반대."
+  },
+  "passage_ko": "[1문단] ① 마흔다섯 살에 나는 수영을 배우기로 했다. ② 어릴 때 강에서 빠져 죽을 뻔한 뒤로 물을 피해 왔고, 가족이 파도 속에서 노는 동안 해변에 앉아 있는 것에 지쳤다. ③ 주민 수영장의 초보반에 등록하면서도 반쯤은 정원이 찼기를 바랐다.\n\n[2문단] ④ 첫날 나는 다른 수강생보다 스무 살이 많았다. ⑤ 공포에 질리지 않고는 얼굴을 물에 넣지도 못했다. ⑥ 참을성 있는 대학생 강사는 내가 세 번의 수업 내내 벽을 잡고 뜨기만 하게 했다. ⑦ 진 도는 느렸지만 여름이 끝날 무렵 수영장 한 길이를 헤엄쳤다. ⑧ 벽에 손이 닿았을 때 나는 울었다. ⑨ 다음 달에는 딸들과 함께 스노클링 여행을 간다."
  },
  {
   "id": "kyonggi-s4-36",
@@ -2373,7 +3263,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "At forty-five, I decided to learn to swim. I had avoided water ever since I nearly drowned in a river as a child, and I was tired of sitting on the beach while my family played in the waves. I signed up for a beginners' class at the community pool, half hoping that it would be full.\n\nOn the first day, I was the oldest student by twenty years. I could not even put my face in the water without panicking. My instructor, a patient college student, had me spend three whole lessons just floating while holding the wall. Progress was slow, but by the end of the summer I swam one full length of the pool. I cried when I touched the wall. Next month, I'm joining my daughters on a snorkeling trip."
+  "passage": "At forty-five, I decided to learn to swim. I had avoided water ever since I nearly drowned in a river as a child, and I was tired of sitting on the beach while my family played in the waves. I signed up for a beginners' class at the community pool, half hoping that it would be full.\n\nOn the first day, I was the oldest student by twenty years. I could not even put my face in the water without panicking. My instructor, a patient college student, had me spend three whole lessons just floating while holding the wall. Progress was slow, but by the end of the summer I swam one full length of the pool. I cried when I touched the wall. Next month, I'm joining my daughters on a snorkeling trip.",
+  "detail": {
+   "선지": "(1) 같은 반 사람들보다 수영을 빨리 배웠다. (2) 강사가 그녀에게 조바심을 냈다. (3) 수업에 등 록하면서도 여전히 내키지 않았다. (4) 바다에서는 수영하지 않기로 했다.",
+   "근거": "③(half hoping that it would be full). 정원이 차서 못 듣게 되기를 바랐다는 것은 망설임의 표현.",
+   "함정": "(1) ⑦의 Progress was slow와 반대. (2) ⑥의 patient와 반대. (4) ⑨와 반대(스노클링 예정)."
+  },
+  "passage_ko": "[1문단] ① 마흔다섯 살에 나는 수영을 배우기로 했다. ② 어릴 때 강에서 빠져 죽을 뻔한 뒤로 물을 피해 왔고, 가족이 파도 속에서 노는 동안 해변에 앉아 있는 것에 지쳤다. ③ 주민 수영장의 초보반에 등록하면서도 반쯤은 정원이 찼기를 바랐다.\n\n[2문단] ④ 첫날 나는 다른 수강생보다 스무 살이 많았다. ⑤ 공포에 질리지 않고는 얼굴을 물에 넣지도 못했다. ⑥ 참을성 있는 대학생 강사는 내가 세 번의 수업 내내 벽을 잡고 뜨기만 하게 했다. ⑦ 진 도는 느렸지만 여름이 끝날 무렵 수영장 한 길이를 헤엄쳤다. ⑧ 벽에 손이 닿았을 때 나는 울었다. ⑨ 다음 달에는 딸들과 함께 스노클링 여행을 간다."
  },
  {
   "id": "kyonggi-s4-37",
@@ -2389,7 +3285,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "In the 1960s, the plant scientist Norman Borlaug developed short, sturdy varieties of wheat that produced far more grain than traditional types when given fertilizer and irrigation. Introduced in Mexico, India, and Pakistan, these varieties helped double wheat harvests within a few years. Borlaug received the Nobel Peace Prize in 1970 and is often credited with saving vast numbers of people from starvation.\n\nThe Green Revolution, as this transformation was called, also had costs. The new varieties required large amounts of water and chemical fertilizer, which drained underground water supplies and polluted rivers. Farmers who could not afford these inputs fell behind wealthier neighbors, and many sold their land. Because a few high-yield varieties replaced thousands of local ones, crops also became more vulnerable to disease. Borlaug himself acknowledged these problems but argued that they were preferable to famine."
+  "passage": "In the 1960s, the plant scientist Norman Borlaug developed short, sturdy varieties of wheat that produced far more grain than traditional types when given fertilizer and irrigation. Introduced in Mexico, India, and Pakistan, these varieties helped double wheat harvests within a few years. Borlaug received the Nobel Peace Prize in 1970 and is often credited with saving vast numbers of people from starvation.\n\nThe Green Revolution, as this transformation was called, also had costs. The new varieties required large amounts of water and chemical fertilizer, which drained underground water supplies and polluted rivers. Farmers who could not afford these inputs fell behind wealthier neighbors, and many sold their land. Because a few high-yield varieties replaced thousands of local ones, crops also became more vulnerable to disease. Borlaug himself acknowledged these problems but argued that they were preferable to famine.",
+  "detail": {
+   "선지": "(1) 노먼 볼로그가 노벨 평화상을 받은 경위 (2) 녹색 혁명의 성과와 부작용 (3) 재래종 밀이 현대 품종보다 우수한 이유 (4) 멕시코, 인도, 파키스탄의 기근 원인",
+   "근거": "1문단(성과) + ④(also had costs, 2문단 첫 문장). 두 문단을 합쳐야 합니다.",
+   "함정": "(1) ③의 세부 하나. (3) 글의 방향과 반대."
+  },
+  "passage_ko": "[1문단] ① 1960년대에 식물학자 노먼 볼로그는 비료와 관개를 해 주면 재래종보다 훨씬 많은 알곡을 맺는 키 작고 튼튼한 밀 품종을 개발했다. ② 멕시코, 인도, 파키스탄에 도입된 이 품종들은 몇 해 만에 밀 수확을 두 배로 늘리는 데 기여했다. ③ 볼로그는 1970년 노벨 평화상을 받았고, 수 많은 사람을 굶주림에서 구했다는 평가를 자주 받는다.\n\n[2문단] ④ 녹색 혁명이라 불린 이 변화에는 대가도 있었다. ⑤ 새 품종은 많은 물과 화학 비료가 필 요했고, 이는 지하수를 고갈시키고 강을 오염시켰다. ⑥ 이런 투입물을 감당할 수 없는 농부들은 더 부유한 이웃에 뒤처졌고 많은 이가 땅을 팔았다. ⑦ 소수의 다수확 품종이 수천 가지 토종 품종을 대 체했기 때문에 작물은 병에도 더 취약해졌다. ⑧ 볼로그 자신도 이런 문제를 인정했지만 기근보다는 낫다고 주장했다."
  },
  {
   "id": "kyonggi-s4-38",
@@ -2405,7 +3307,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "In the 1960s, the plant scientist Norman Borlaug developed short, sturdy varieties of wheat that produced far more grain than traditional types when given fertilizer and irrigation. Introduced in Mexico, India, and Pakistan, these varieties helped double wheat harvests within a few years. Borlaug received the Nobel Peace Prize in 1970 and is often credited with saving vast numbers of people from starvation.\n\nThe Green Revolution, as this transformation was called, also had costs. The new varieties required large amounts of water and chemical fertilizer, which drained underground water supplies and polluted rivers. Farmers who could not afford these inputs fell behind wealthier neighbors, and many sold their land. Because a few high-yield varieties replaced thousands of local ones, crops also became more vulnerable to disease. Borlaug himself acknowledged these problems but argued that they were preferable to famine."
+  "passage": "In the 1960s, the plant scientist Norman Borlaug developed short, sturdy varieties of wheat that produced far more grain than traditional types when given fertilizer and irrigation. Introduced in Mexico, India, and Pakistan, these varieties helped double wheat harvests within a few years. Borlaug received the Nobel Peace Prize in 1970 and is often credited with saving vast numbers of people from starvation.\n\nThe Green Revolution, as this transformation was called, also had costs. The new varieties required large amounts of water and chemical fertilizer, which drained underground water supplies and polluted rivers. Farmers who could not afford these inputs fell behind wealthier neighbors, and many sold their land. Because a few high-yield varieties replaced thousands of local ones, crops also became more vulnerable to disease. Borlaug himself acknowledged these problems but argued that they were preferable to famine.",
+  "detail": {
+   "선지": "(1) 지하수 고갈 (2) 농부들 사이의 불평등 심화 (3) 작물 다양성 감소 (4) 밀의 영양가 하락",
+   "근거": "(1)은 ⑤, (2)는 ⑥, (3)은 ⑦에 있고 (4)만 없습니다. 선지 (1)→(3)이 지문 순서와 같습니다.",
+   "함정": "NOT 문제는 지문에 있는 것 세 개를 지워 가야 합니다. drained underground water → depletion처럼 바꿔 쓴 표현에 주의."
+  },
+  "passage_ko": "[1문단] ① 1960년대에 식물학자 노먼 볼로그는 비료와 관개를 해 주면 재래종보다 훨씬 많은 알곡을 맺는 키 작고 튼튼한 밀 품종을 개발했다. ② 멕시코, 인도, 파키스탄에 도입된 이 품종들은 몇 해 만에 밀 수확을 두 배로 늘리는 데 기여했다. ③ 볼로그는 1970년 노벨 평화상을 받았고, 수 많은 사람을 굶주림에서 구했다는 평가를 자주 받는다.\n\n[2문단] ④ 녹색 혁명이라 불린 이 변화에는 대가도 있었다. ⑤ 새 품종은 많은 물과 화학 비료가 필 요했고, 이는 지하수를 고갈시키고 강을 오염시켰다. ⑥ 이런 투입물을 감당할 수 없는 농부들은 더 부유한 이웃에 뒤처졌고 많은 이가 땅을 팔았다. ⑦ 소수의 다수확 품종이 수천 가지 토종 품종을 대 체했기 때문에 작물은 병에도 더 취약해졌다. ⑧ 볼로그 자신도 이런 문제를 인정했지만 기근보다는 낫다고 주장했다."
  },
  {
   "id": "kyonggi-s4-39",
@@ -2421,7 +3329,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "Long before Europeans crossed the Atlantic, Polynesian sailors had settled islands scattered across the vast Pacific. They did so without compasses or maps. Navigators memorized the rising and setting points of hundreds of stars, read the direction of ocean swells from the motion of the canoe, and watched for birds that fly out to sea in the morning and return to land at night.\n\nFor much of the 20th century, many Western scholars doubted that such voyages could have been intentional and proposed that the islands had been settled by canoes blown off course. In 1976, a group in Hawaii set out to test the question. They built a traditional double-hulled canoe and sailed it from Hawaii to Tahiti, guided only by a master navigator from Micronesia using traditional methods. The canoe arrived safely about a month later. The voyage also inspired a revival of traditional navigation across the Pacific."
+  "passage": "Long before Europeans crossed the Atlantic, Polynesian sailors had settled islands scattered across the vast Pacific. They did so without compasses or maps. Navigators memorized the rising and setting points of hundreds of stars, read the direction of ocean swells from the motion of the canoe, and watched for birds that fly out to sea in the morning and return to land at night.\n\nFor much of the 20th century, many Western scholars doubted that such voyages could have been intentional and proposed that the islands had been settled by canoes blown off course. In 1976, a group in Hawaii set out to test the question. They built a traditional double-hulled canoe and sailed it from Hawaii to Tahiti, guided only by a master navigator from Micronesia using traditional methods. The canoe arrived safely about a month later. The voyage also inspired a revival of traditional navigation across the Pacific.",
+  "detail": {
+   "선지": "(1) 아직 정착되지 않은 섬을 찾는 것 (2) 전통 카누와 현대 선박을 비교하는 것 (3) 전통 방식으로 의도적인 장거리 항해가 가능함을 보여 주는 것 (4) 태평양 횡단 속도 기록을 세우는 것",
+   "근거": "④(의도적일 리 없다는 의심) + ⑤(set out to test the question). the question이 ④를 가 리킵니다.",
+   "함정": "(2) ⑥의 traditional canoe만 가져옴. (4) ⑦의 기간을 기록 경쟁으로 바꿈."
+  },
+  "passage_ko": "[1문단] ① 유럽인이 대서양을 건너기 훨씬 전에 폴리네시아 항해자들은 광대한 태평양에 흩어진 섬들에 정착했다. ② 그들은 나침반이나 지도 없이 그렇게 했다. ③ 항해사들은 수백 개 별이 뜨고 지는 지점을 외웠고, 카누의 움직임으로 너울의 방향을 읽었으며, 아침에 바다로 나갔다가 밤에 육지로 돌아오는 새를 살폈다.\n\n[2문단] ④ 20세기의 상당 기간 동안 많은 서구 학자는 그런 항해가 의도적이었을 리 없다고 의심했고, 항로를 벗어난 카누에 의해 섬들이 정착되었다고 주장했다. ⑤ 1976년 하와이의 한 단체가 이 문 제를 시험해 보기로 했다. ⑥ 그들은 전통적인 쌍동선 카누를 만들어, 전통 방식을 쓰는 미크로네시아 출신 명인 항해사의 안내만으로 하와이에서 타히티까지 항해했다. ⑦ 카누는 약 한 달 뒤 무사히 도착했다. ⑧ 이 항해는 태평양 전역에서 전통 항해술의 부활도 이끌었다."
  },
  {
   "id": "kyonggi-s4-40",
@@ -2437,7 +3351,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "Long before Europeans crossed the Atlantic, Polynesian sailors had settled islands scattered across the vast Pacific. They did so without compasses or maps. Navigators memorized the rising and setting points of hundreds of stars, read the direction of ocean swells from the motion of the canoe, and watched for birds that fly out to sea in the morning and return to land at night.\n\nFor much of the 20th century, many Western scholars doubted that such voyages could have been intentional and proposed that the islands had been settled by canoes blown off course. In 1976, a group in Hawaii set out to test the question. They built a traditional double-hulled canoe and sailed it from Hawaii to Tahiti, guided only by a master navigator from Micronesia using traditional methods. The canoe arrived safely about a month later. The voyage also inspired a revival of traditional navigation across the Pacific."
+  "passage": "Long before Europeans crossed the Atlantic, Polynesian sailors had settled islands scattered across the vast Pacific. They did so without compasses or maps. Navigators memorized the rising and setting points of hundreds of stars, read the direction of ocean swells from the motion of the canoe, and watched for birds that fly out to sea in the morning and return to land at night.\n\nFor much of the 20th century, many Western scholars doubted that such voyages could have been intentional and proposed that the islands had been settled by canoes blown off course. In 1976, a group in Hawaii set out to test the question. They built a traditional double-hulled canoe and sailed it from Hawaii to Tahiti, guided only by a master navigator from Micronesia using traditional methods. The canoe arrived safely about a month later. The voyage also inspired a revival of traditional navigation across the Pacific.",
+  "detail": {
+   "선지": "(1) 폴리네시아 항해사들은 별, 파도, 새에 대한 관찰에 의존했다. (2) 서구 학자들은 항해가 의 도적이었다는 것을 늘 받아들였다. (3) 1976년 항해의 항해사는 하와이 출신이었다. (4) 1976년 항해의 선원들은 예비로 나침반을 가져갔다.",
+   "근거": "③(stars, ocean swells, birds).",
+   "함정": "(2) ④와 반대. (3) ⑥의 from Micronesia와 반대(단체가 하와이). (4) ⑥의 guided only by 와 반대. 선지 순서가 지문 순서와 같습니다."
+  },
+  "passage_ko": "[1문단] ① 유럽인이 대서양을 건너기 훨씬 전에 폴리네시아 항해자들은 광대한 태평양에 흩어진 섬들에 정착했다. ② 그들은 나침반이나 지도 없이 그렇게 했다. ③ 항해사들은 수백 개 별이 뜨고 지는 지점을 외웠고, 카누의 움직임으로 너울의 방향을 읽었으며, 아침에 바다로 나갔다가 밤에 육지로 돌아오는 새를 살폈다.\n\n[2문단] ④ 20세기의 상당 기간 동안 많은 서구 학자는 그런 항해가 의도적이었을 리 없다고 의심했고, 항로를 벗어난 카누에 의해 섬들이 정착되었다고 주장했다. ⑤ 1976년 하와이의 한 단체가 이 문 제를 시험해 보기로 했다. ⑥ 그들은 전통적인 쌍동선 카누를 만들어, 전통 방식을 쓰는 미크로네시아 출신 명인 항해사의 안내만으로 하와이에서 타히티까지 항해했다. ⑦ 카누는 약 한 달 뒤 무사히 도착했다. ⑧ 이 항해는 태평양 전역에서 전통 항해술의 부활도 이끌었다."
  },
  {
   "id": "kyonggi-s5-1",
@@ -2452,7 +3372,13 @@
    "intimidated"
   ],
   "answer": 1,
-  "explanation": "정답: exonerate 혐의를 벗기다"
+  "explanation": "정답: exonerate 혐의를 벗기다",
+  "detail": {
+   "해석": "A: 새 증거로 용의자의 혐의가 풀렸나요? / B: 네. 완전히 무죄임을 밝혀 주었어요.",
+   "선지": "(1) 연루시켰다 (2) 혐의를 벗겨 주었다 (3) 체포했다 (4) 위협했다",
+   "근거": "빈칸 앞. clear the suspect + Yes. clear = exonerate.",
+   "함정": "(1) implicated는 정반대, (3) apprehended는 suspect와 자주 쓰여 끌리는 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s5-2",
@@ -2467,7 +3393,13 @@
    "hostile"
   ],
   "answer": 0,
-  "explanation": "정답: eloquent 설득력 있는"
+  "explanation": "정답: eloquent 설득력 있는",
+  "detail": {
+   "해석": "A: 왜 다들 제인의 연설을 칭찬하죠? / B: 워낙 설득력 있고 유창해서 반대편 사람들까지 감동했 거든요.",
+   "선지": "(1) 유창한, 설득력 있는 (2) 지루한 (3) 앞뒤가 안 맞는 (4) 적대적인",
+   "근거": "빈칸 뒤. so ~ that even her opponents were moved + 앞의 praising.",
+   "함정": "(4) hostile은 opponents에서 연상되는 단어일 뿐입니다."
+  }
  },
  {
   "id": "kyonggi-s5-3",
@@ -2482,7 +3414,13 @@
    "obsolete"
   ],
   "answer": 3,
-  "explanation": "정답: obsolete 낡은"
+  "explanation": "정답: obsolete 낡은",
+  "detail": {
+   "해석": "A: 이 오래된 안내서를 믿어도 될까요? / B: 글쎄요. 정보의 상당 부분이 낡았어요.",
+   "선지": "(1) 온전한 (2) 수익성 좋은 (3) 흠잡을 데 없는 (4) 낡은, 더는 쓰이지 않는",
+   "근거": "빈칸 앞. old guidebook + I doubt it.",
+   "함정": "(1)(3)은 좋은 뜻이라 I doubt it과 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s5-4",
@@ -2497,7 +3435,13 @@
    "fragile"
   ],
   "answer": 2,
-  "explanation": "정답: tolerant 참을성 있는"
+  "explanation": "정답: tolerant 참을성 있는",
+  "detail": {
+   "해석": "A: 이웃이 매일 밤 음악을 크게 틀어요. / B: 참 잘 참으셨네요. 저라면 진작 항의했을 거예요.",
+   "선지": "(1) 성급한 (2) 옹졸한 (3) 참을성 있는 (4) 깨지기 쉬운",
+   "근거": "빈칸 앞(every night) + 뒤(I would have complained long ago). '나라면 항의했다'는 말은 상대가 참았다는 뜻.",
+   "함정": "(2) petty는 complained에서 연상되지만 칭찬하는 문맥과 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s5-5",
@@ -2512,7 +3456,13 @@
    "wage"
   ],
   "answer": 1,
-  "explanation": "정답: pose (위험을) 제기하다"
+  "explanation": "정답: pose (위험을) 제기하다",
+  "detail": {
+   "해석": "A: 그 가게는 왜 그 장난감을 진열대에서 뺐죠? / B: 검사 결과 어린아이에게 위험을 줄 수 있다고 나왔거든요.",
+   "선지": "(1) 귀담아듣다 (2) (위험을) 제기하다 (3) 흘리다, 벗다 (4) (전쟁을) 벌이다",
+   "근거": "빈칸 앞(take that toy off its shelves) + 뒤(a danger). pose a danger.",
+   "함정": "네 선지 모두 4글자 동사입니다. (4) wage는 war와 짝입니다."
+  }
  },
  {
   "id": "kyonggi-s5-6",
@@ -2527,7 +3477,13 @@
    "fluctuate"
   ],
   "answer": 0,
-  "explanation": "정답: mediate 중재하다"
+  "explanation": "정답: mediate 중재하다",
+  "detail": {
+   "해석": "A: 양측이 합의에 이를 수 있을까요? / B: 아마도요. 중립적인 누군가가 중재해 준다면요.",
+   "선지": "(1) 중재하다 (2) 보복하다 (3) 벗어나다 (4) 오르내리다",
+   "근거": "빈칸 앞. reach an agreement + someone neutral.",
+   "함정": "모두 -ate로 끝납니다. (2) retaliate는 two sides에서 연상되지만 neutral과 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s5-7",
@@ -2542,7 +3498,13 @@
    "digressing"
   ],
   "answer": 3,
-  "explanation": "정답: digress 주제에서 벗어나다"
+  "explanation": "정답: digress 주제에서 벗어나다",
+  "detail": {
+   "해석": "A: 그 강의는 영영 안 끝나는 줄 알았어요. / B: 저도요. 강연자가 계속 주제에서 벗어났어요.",
+   "선지": "(1) 삼가는 (2) 자제하는 (3) 회복하는 (4) 주제에서 벗어나는",
+   "근거": "빈칸 뒤. from the topic. digress from.",
+   "함정": "(1)(2)도 from과 쓰이지만 '~을 하지 않다'는 뜻이라 강의가 길어진 이유가 못 됩니다."
+  }
  },
  {
   "id": "kyonggi-s5-8",
@@ -2557,7 +3519,13 @@
    "gloomy"
   ],
   "answer": 2,
-  "explanation": "정답: persuasive 설득을 잘하는"
+  "explanation": "정답: persuasive 설득을 잘하는",
+  "detail": {
+   "해석": "A: 톰은 경력도 없는데 어떻게 그 일자리를 얻었죠? / B: 설득을 아주 잘해요. 누구든 뭐든 하게 만들 수 있거든요.",
+   "선지": "(1) 소심한 (2) 서투른 (3) 설득을 잘하는 (4) 우울한",
+   "근거": "빈칸 뒤. He can talk anyone into anything.",
+   "함정": "(1)(2)는 no experience에서 연상되는 선지입니다."
+  }
  },
  {
   "id": "kyonggi-s5-9",
@@ -2572,7 +3540,13 @@
    "bleak"
   ],
   "answer": 1,
-  "explanation": "정답: quaint 예스럽고 아담한"
+  "explanation": "정답: quaint 예스럽고 아담한",
+  "detail": {
+   "해석": "A: 그 카페는 큰 현대식 체인점이었나요? / B: 아니요. 오래된 나무 가구가 있는 예스럽고 아담 한 곳이었어요.",
+   "선지": "(1) 소란스러운 (2) 예스럽고 아담한 (3) 광대한 (4) 황량한",
+   "근거": "빈칸 앞, 반대. big modern chains를 No로 부정 + 뒤(little place with old wooden furniture).",
+   "함정": "(3) vast는 big과 같은 방향. (4) bleak은 old에서 연상되지만 부정적인 뜻입니다."
+  }
  },
  {
   "id": "kyonggi-s5-10",
@@ -2587,7 +3561,13 @@
    "whim"
   ],
   "answer": 0,
-  "explanation": "정답: flaw 결함"
+  "explanation": "정답: flaw 결함",
+  "detail": {
+   "해석": "A: 왜 재킷을 반품했어요? / B: 바느질에 결함이 있더라고요.",
+   "선지": "(1) 결함 (2) 위업 (3) 탄원 (4) 변덕",
+   "근거": "빈칸 앞(return) + 뒤(in the stitching).",
+   "함정": "네 선지 모두 4글자 명사입니다. 모양이 아니라 뜻으로 골라야 합니다."
+  }
  },
  {
   "id": "kyonggi-s5-11",
@@ -2602,7 +3582,13 @@
    "exacerbated"
   ],
   "answer": 3,
-  "explanation": "정답: exacerbate 악화시키다"
+  "explanation": "정답: exacerbate 악화시키다",
+  "detail": {
+   "해석": "가뭄은 그 지역의 물 부족을 악화시켜 저수지 수위가 사상 최저가 되었다.",
+   "선지": "(1) 완화했다 (2) 막았다 (3) 숨겼다 (4) 악화시켰다",
+   "근거": "빈칸 뒤. leaving reservoirs at record lows.",
+   "함정": "(1) alleviated는 세트 4의 정답이었던 단어로 정반대입니다. shortage와 자주 쓰여 끌립니다."
+  }
  },
  {
   "id": "kyonggi-s5-12",
@@ -2617,7 +3603,13 @@
    "trivial"
   ],
   "answer": 1,
-  "explanation": "정답: overwhelming 압도적인"
+  "explanation": "정답: overwhelming 압도적인",
+  "detail": {
+   "해석": "자신에게 불리한 압도적인 증거에도 불구하고 피고는 계속 무죄를 주장했다.",
+   "선지": "(1) 부족한 (2) 압도적인 (3) 모호한 (4) 사소한",
+   "근거": "문두 Despite(대조) + 빈칸 뒤(continued to insist on his innocence). 증거가 강해야 대 조가 됩니다.",
+   "함정": "(1)(3)(4)는 증거가 약하다는 뜻이라 Despite와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s5-13",
@@ -2632,7 +3624,13 @@
    "waive"
   ],
   "answer": 0,
-  "explanation": "정답: pool 모으다"
+  "explanation": "정답: pool 모으다",
+  "detail": {
+   "해석": "경쟁 관계인 두 회사는 백신을 더 빨리 개발하기 위해 자원을 한데 모으기로 합의했다.",
+   "선지": "(1) 한데 모으다 (2) 고갈시키다 (3) 압수하다 (4) 포기하다",
+   "근거": "빈칸 뒤. their resources in order to develop the vaccine more quickly. pool resources.",
+   "함정": "pool을 명사(수영장)로만 알면 고르지 못합니다. (2) drain은 resources와 쓰이지만 목적과 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s5-14",
@@ -2647,7 +3645,13 @@
    "supplanting"
   ],
   "answer": 2,
-  "explanation": "정답: integrate 통합하다"
+  "explanation": "정답: integrate 통합하다",
+  "detail": {
+   "해석": "그 건축가의 설계는 현대적인 재료를 전통적인 형태와 통합했다는 점에서 찬사를 받았다.",
+   "선지": "(1) 끊는 (2) 고갈시키는 (3) 통합하는 (4) 대체하는",
+   "근거": "빈칸 뒤. modern materials with traditional forms. integrate A with B.",
+   "함정": "(4) supplanting은 '대신하다'라는 뜻이라 with와 짝이 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s5-15",
@@ -2662,7 +3666,13 @@
    "induce"
   ],
   "answer": 1,
-  "explanation": "정답: deter 막다"
+  "explanation": "정답: deter 막다",
+  "detail": {
+   "해석": "새 법은 기업이 강에 폐기물을 버리지 못하게 막으려는 것이다.",
+   "선지": "(1) 자격을 주다 (2) 막다 (3) 면제하다 (4) 유도하다",
+   "근거": "빈칸 뒤. companies from dumping. deter A from -ing.",
+   "함정": "(3) exempt도 from과 쓰이지만 '면제하다'라는 뜻이라 법의 취지와 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s5-16",
@@ -2677,7 +3687,13 @@
    "distance"
   ],
   "answer": 3,
-  "explanation": "정답: distance 거리를 두다"
+  "explanation": "정답: distance 거리를 두다",
+  "detail": {
+   "해석": "추문이 터진 뒤 그 장관은 체포된 관리들과 거리를 두려고 했다.",
+   "선지": "(1) 같은 편에 서다 (2) 알게 하다 (3) 맡기다 (4) 거리를 두다",
+   "근거": "빈칸 앞(After the scandal broke) + 뒤(himself from the officials who had been arrested). distance oneself from.",
+   "함정": "(1) align은 with와 쓰이고 뜻도 반대입니다."
+  }
  },
  {
   "id": "kyonggi-s5-17",
@@ -2692,7 +3708,13 @@
    "biased"
   ],
   "answer": 0,
-  "explanation": "정답: vivid 생생한"
+  "explanation": "정답: vivid 생생한",
+  "detail": {
+   "해석": "그 탐험가의 여행 기록은 너무 생생해서 독자들은 자신이 직접 그곳에 다녀온 것처럼 느꼈다.",
+   "선지": "(1) 생생한 (2) 모호한 (3) 간결하고 퉁명스러운 (4) 편향된",
+   "근거": "빈칸 뒤. so ~ that readers felt as if they had been there themselves.",
+   "함정": "(2) vague는 v-로 시작해 모양이 비슷하지만 정반대입니다."
+  }
  },
  {
   "id": "kyonggi-s5-18",
@@ -2707,7 +3729,13 @@
    "cosmopolitan"
   ],
   "answer": 2,
-  "explanation": "정답: underprivileged 혜택받지 못한"
+  "explanation": "정답: underprivileged 혜택받지 못한",
+  "detail": {
+   "해석": "그 재단은 그렇지 않으면 대학에 다닐 형편이 안 되는, 혜택받지 못한 환경의 학생들에게 장학금을 준다.",
+   "선지": "(1) 부유한 (2) 저명한 (3) 혜택받지 못한 (4) 세계적인",
+   "근거": "빈칸 뒤. who could not otherwise afford university.",
+   "함정": "(1) affluent는 정반대입니다."
+  }
  },
  {
   "id": "kyonggi-s5-19",
@@ -2722,7 +3750,13 @@
    "salient"
   ],
   "answer": 1,
-  "explanation": "정답: specious 그럴듯하지만 틀린"
+  "explanation": "정답: specious 그럴듯하지만 틀린",
+  "detail": {
+   "해석": "판사는 그 주장이 그럴듯해 보일 뿐 틀렸다고 판단하면서, 설득력 있게 들리지만 명백한 논리 오 류에 기대고 있다고 지적했다.",
+   "선지": "(1) 설득력 있는 (2) 그럴듯하지만 틀린 (3) 솔직한 (4) 두드러진",
+   "근거": "빈칸 뒤. although it sounded convincing, it rested on an obvious error of logic. 이 부 분 전체가 specious의 뜻풀이입니다.",
+   "함정": "(1) cogent는 sounded convincing까지만 읽으면 고르는 선지입니다. although 뒤 주절이 결론입니다."
+  }
  },
  {
   "id": "kyonggi-s5-20",
@@ -2737,7 +3771,13 @@
    "astute"
   ],
   "answer": 3,
-  "explanation": "정답: astute 기민한"
+  "explanation": "정답: astute 기민한",
+  "detail": {
+   "해석": "그 장군의 부대는 수적으로 크게 밀렸지만 그의 기민한 전술 덕분에 이길 수 있었다.",
+   "선지": "(1) 진부한 (2) 약한 (3) 꾸물거리는 (4) 기민한, 빈틈없는",
+   "근거": "문두 Although(대조) + 빈칸 뒤(allowed them to win).",
+   "함정": "(2) feeble은 outnumbered와 같은 방향이라 Although와 맞지 않습니다."
+  }
  },
  {
   "id": "kyonggi-s5-21",
@@ -2752,7 +3792,12 @@
    "visited"
   ],
   "answer": 1,
-  "explanation": "포인트: look forward to + -ing"
+  "explanation": "포인트: look forward to + -ing",
+  "detail": {
+   "해석": "아이들은 다음 주에 조부모님을 찾아뵙기를 고대하고 있다.",
+   "근거": "look forward to의 to는 전치사 → 동명사.",
+   "함정": "(1) visit. to를 부정사로 착각하면 고릅니다. 편입 문법의 대표 함정입니다."
+  }
  },
  {
   "id": "kyonggi-s5-22",
@@ -2767,7 +3812,12 @@
    "Having received"
   ],
   "answer": 3,
-  "explanation": "포인트: 완료 분사구문(Having received)"
+  "explanation": "포인트: 완료 분사구문(Having received)",
+  "detail": {
+   "해석": "항의에 대한 답을 받지 못하자 그 고객은 매니저에게 직접 연락하기로 했다.",
+   "근거": "문두 분사구문. 주어 the customer가 받는 주체(능동)이고 뒤에 목적어 no reply가 있음. 결 정보다 먼저 일어난 일이라 완료형.",
+   "함정": "(1) Received는 뒤에 목적어가 올 수 없습니다. (3) Being received도 수동입니다."
+  }
  },
  {
   "id": "kyonggi-s5-23",
@@ -2782,7 +3832,12 @@
    "have been finished"
   ],
   "answer": 0,
-  "explanation": "포인트: By the time + 현재 → will have p.p."
+  "explanation": "포인트: By the time + 현재 → will have p.p.",
+  "detail": {
+   "해석": "손님들이 도착할 무렵이면 우리는 저녁 준비를 끝냈을 것이다.",
+   "근거": "By the time + 현재(arrive) → 주절은 미래완료.",
+   "함정": "(3) had finished는 By the time + 과거일 때 씁니다. 세트 2의 23번과 짝입니다."
+  }
  },
  {
   "id": "kyonggi-s5-24",
@@ -2797,7 +3852,12 @@
    "would go"
   ],
   "answer": 2,
-  "explanation": "포인트: suggest that + 동사원형"
+  "explanation": "포인트: suggest that + 동사원형",
+  "detail": {
+   "해석": "의사는 그녀에게 저염식을 하라고 권했다.",
+   "근거": "suggest that + 주어 + (should) 동사원형.",
+   "함정": "(1) goes는 she에 끌려서, (2) went는 suggested의 시제에 끌려서 고릅니다."
+  }
  },
  {
   "id": "kyonggi-s5-25",
@@ -2812,7 +3872,12 @@
    "where"
   ],
   "answer": 3,
-  "explanation": "포인트: 관계부사 where"
+  "explanation": "포인트: 관계부사 where",
+  "detail": {
+   "해석": "이곳이 그 작곡가가 어린 시절을 보낸 도시다.",
+   "근거": "빈칸 뒤가 완전한 절(the composer spent his childhood) → 관계부사.",
+   "함정": "(1)(2) which, that은 뒤에 불완전한 절이 와야 합니다. spent의 목적어 his childhood가 이미 있습니다."
+  }
  },
  {
   "id": "kyonggi-s5-26",
@@ -2827,7 +3892,12 @@
    "have been"
   ],
   "answer": 0,
-  "explanation": "포인트: Most of + 불가산명사 → 단수동사"
+  "explanation": "포인트: Most of + 불가산명사 → 단수동사",
+  "detail": {
+   "해석": "그 보고서에 있는 정보의 대부분은 오래된 것이다.",
+   "근거": "Most of + 불가산명사(the information) → 단수동사.",
+   "함정": "(2) are. Most를 복수로 착각하면 고릅니다. of 뒤 명사가 수를 정합니다."
+  }
  },
  {
   "id": "kyonggi-s5-27",
@@ -2842,7 +3912,12 @@
    "will have been avoided"
   ],
   "answer": 1,
-  "explanation": "포인트: 가정법 과거완료 도치"
+  "explanation": "포인트: 가정법 과거완료 도치",
+  "detail": {
+   "해석": "운전자가 경고 표지판을 알아챘더라면 그 사고는 피할 수 있었을 것이다.",
+   "근거": "Had + 주어 + p.p.(= If the driver had noticed) → 주절은 would have p.p., 사고는 피해지는 대상이라 수동.",
+   "함정": "(1) would be avoided는 가정법 과거의 주절입니다."
+  }
  },
  {
   "id": "kyonggi-s5-28",
@@ -2857,7 +3932,12 @@
    "under"
   ],
   "answer": 2,
-  "explanation": "포인트: on the decline"
+  "explanation": "포인트: on the decline",
+  "detail": {
+   "해석": "최근 판매 수치에 따르면 그 가수의 인기는 하락세다.",
+   "근거": "on the decline(하락세인).",
+   "함정": "(1) in. in decline은 the 없이 씁니다."
+  }
  },
  {
   "id": "kyonggi-s5-29",
@@ -2872,7 +3952,12 @@
    "having changed"
   ],
   "answer": 1,
-  "explanation": "포인트: be believed + to have p.p."
+  "explanation": "포인트: be believed + to have p.p.",
+  "detail": {
+   "해석": "그 새 증거가 재판의 흐름을 바꾼 것으로 여겨진다.",
+   "근거": "be believed + to V. 믿는 시점보다 먼저 일어난 일이라 to have p.p.",
+   "함정": "(4) having changed. 완료형이라는 점은 같지만 be believed 뒤에는 to부정사가 옵니다."
+  }
  },
  {
   "id": "kyonggi-s5-30",
@@ -2887,7 +3972,12 @@
    "why the shipment was delayed"
   ],
   "answer": 3,
-  "explanation": "포인트: 간접의문문 어순"
+  "explanation": "포인트: 간접의문문 어순",
+  "detail": {
+   "해석": "매니저는 배송이 왜 늦어졌는지 알고 싶어 했다.",
+   "근거": "간접의문문은 의문사 + 주어 + 동사 어순.",
+   "함정": "(1)은 직접의문문 어순(의문사 + 동사 + 주어)입니다."
+  }
  },
  {
   "id": "kyonggi-s5-31",
@@ -2903,7 +3993,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "Leafcutter ants do not eat the leaves they carry. Instead, they bring the leaf pieces to underground chambers, chew them into a paste, and use it to grow a fungus. The fungus is the colony's main food. The ants weed out harmful molds, and they even carry bacteria on their bodies that produce chemicals to protect the crop. In effect, these insects were practicing agriculture millions of years before humans did."
+  "passage": "Leafcutter ants do not eat the leaves they carry. Instead, they bring the leaf pieces to underground chambers, chew them into a paste, and use it to grow a fungus. The fungus is the colony's main food. The ants weed out harmful molds, and they even carry bacteria on their bodies that produce chemicals to protect the crop. In effect, these insects were practicing agriculture millions of years before humans did.",
+  "detail": {
+   "선지": "(1) 가위개미가 먹이로 쓸 균류를 재배하는 방법 (2) 가위개미가 특정한 잎을 좋아하는 이유 (3) 세균이 가위개미의 둥지를 해치는 방식 (4) 인간이 개미를 관찰해 농업을 배운 과정",
+   "근거": "②(use it to grow a fungus) + ③(main food) + ⑤(practicing agriculture). 글 전체가 '재배'를 설명합니다.",
+   "함정": "(3) ④와 반대(세균은 작물을 보호함). (4) ⑤의 humans만 가져옴(인간보다 먼저 했다는 뜻일뿐)."
+  },
+  "passage_ko": "① 가위개미는 자기가 나르는 잎을 먹지 않는다. ② 대신 잎 조각을 땅속 방으로 가져가 씹 어서 반죽으로 만들고, 그것으로 균류를 기른다. ③ 그 균류가 군체의 주된 먹이다. ④ 개미들은 해로운 곰팡이를 솎아 내고, 작물을 보호하는 화학 물질을 만드는 세균을 몸에 지니고 다니기까지 한다. ⑤ 사실상 이 곤충은 인간보다 수백만 년 앞서 농사를 짓고 있었던 것이다."
  },
  {
   "id": "kyonggi-s5-32",
@@ -2919,7 +4015,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "Many employers assume that shorter working hours mean lower output. A trial conducted in Britain in 2022 suggests otherwise. About sixty companies moved their staff to a four- day week with no cut in pay. After six months, most firms reported that productivity had stayed the same or improved, and employees reported less stress and fewer sick days. Nearly all of the participating companies chose to continue the schedule after the trial ended."
+  "passage": "Many employers assume that shorter working hours mean lower output. A trial conducted in Britain in 2022 suggests otherwise. About sixty companies moved their staff to a four- day week with no cut in pay. After six months, most firms reported that productivity had stayed the same or improved, and employees reported less stress and fewer sick days. Nearly all of the participating companies chose to continue the schedule after the trial ended.",
+  "detail": {
+   "선지": "(1) 영국 노동자들이 근무 시간 단축을 요구하고 있다. (2) 주 4일 근무는 필연적으로 임금 하락으로 이어진다. (3) 새 근무 일정의 시범 사업은 6개월보다 길어야 한다. (4) 한 시범 사업은 주 4일 근무가 생산량을 유지하면서 노동자에게 이로울 수 있음을 시사한다.",
+   "근거": "②(suggests otherwise, 전환) + ④(productivity stayed the same or improved / less stress). ①은 통념입니다.",
+   "함정": "(2) ③의 with no cut in pay와 반대. (3) ④의 six months만 가져옴."
+  },
+  "passage_ko": "① 많은 고용주는 근무 시간이 줄면 생산량도 준다고 생각한다. ② 2022년 영국에서 실시된 한 시범 사업은 그렇지 않음을 시사한다. ③ 약 60개 회사가 임금 삭감 없이 직원들을 주 4일 근무로 전환했다. ④ 6개월 뒤 대부분의 회사는 생산성이 그대로이거나 향상되었다고 보고했고, 직원들은 스트레스가 줄고 병가가 줄었다고 보고했다. ⑤ 참여한 회사 거의 전부가 시범 사업이 끝난 뒤에도 그 일정을 유지하기로 했다."
  },
  {
   "id": "kyonggi-s5-33",
@@ -2935,7 +4037,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "Violins made by Antonio Stradivari in the early 18th century sell for millions of dollars, and many musicians insist that their sound cannot be matched. Researchers have attributed this supposed superiority to the dense wood of the period or to chemicals in the varnish. In a series of blind tests, however, professional violinists wearing dark goggles played both old Italian violins and high-quality modern ones. Most could not tell them apart, and the instrument they preferred most often was a modern one."
+  "passage": "Violins made by Antonio Stradivari in the early 18th century sell for millions of dollars, and many musicians insist that their sound cannot be matched. Researchers have attributed this supposed superiority to the dense wood of the period or to chemicals in the varnish. In a series of blind tests, however, professional violinists wearing dark goggles played both old Italian violins and high-quality modern ones. Most could not tell them apart, and the instrument they preferred most often was a modern one.",
+  "detail": {
+   "선지": "(1) 스트라디바리는 19세기에 바이올린을 만들었다. (2) 연구자들은 그 바이올린 소리에 대해 하나의 설명에 동의한다. (3) 블라인드 테스트에서 대부분의 연주자는 옛 바이올린과 새 바이올린을 구별하지 못했다. (4) 블라인드 테스트의 연주자들은 스트라디바리를 가장 자주 선호했다.",
+   "근거": "④(Most could not tell them apart).",
+   "함정": "(1) ①의 18th century와 다름. (2) ②의 or(두 가지 설명)와 다름. (4) ④ 뒷부분과 반대(현대 악기). 선지 순서가 지문 순서와 같습니다."
+  },
+  "passage_ko": "① 18세기 초 안토니오 스트라디바리가 만든 바이올린은 수백만 달러에 팔리며, 많은 연주 자는 그 소리를 따라올 수 없다고 주장한다. ② 연구자들은 이른바 그 우수성의 원인을 당시의 밀도 높은 목재나 바니시 속 화학 물질에서 찾아 왔다. ③ 그러나 일련의 블라인드 테스트에서 어두운 고 글을 쓴 전문 바이올리니스트들이 오래된 이탈리아 바이올린과 품질 좋은 현대 바이올린을 모두 연 주했다. ④ 대부분은 둘을 구별하지 못했고, 그들이 가장 자주 선호한 악기는 현대 악기였다."
  },
  {
   "id": "kyonggi-s5-34",
@@ -2951,7 +4059,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "Many Roman harbors and buildings have stood for two thousand years, while modern concrete often cracks within decades. Scientists studying samples of Roman concrete have found small white lumps of lime that were long dismissed as signs of careless mixing. Recent experiments suggest that these lumps were deliberate: when a crack forms and water seeps in, the lime dissolves and then hardens again, sealing the gap. Engineers are now testing whether the same approach can make modern concrete last longer."
+  "passage": "Many Roman harbors and buildings have stood for two thousand years, while modern concrete often cracks within decades. Scientists studying samples of Roman concrete have found small white lumps of lime that were long dismissed as signs of careless mixing. Recent experiments suggest that these lumps were deliberate: when a crack forms and water seeps in, the lime dissolves and then hardens again, sealing the gap. Engineers are now testing whether the same approach can make modern concrete last longer.",
+  "detail": {
+   "선지": "(1) 로마의 건축가들은 콘크리트를 대충 섞었다. (2) 한때 결함으로 여겨진 특징이 로마 콘크리 트의 내구성을 설명해 줄 수 있다. (3) 현대 콘크리트는 이미 로마의 제조법으로 만들어진다. (4) 물은 로마 콘크리트를 꾸준히 약하게 만든다.",
+   "근거": "②(long dismissed as signs of careless mixing) + ③(these lumps were deliberate … sealing the gap).",
+   "함정": "(1) ②의 옛 견해를 그대로 옮긴 선지로, ③에서 뒤집힙니다. (3) ④의 are now testing과 반대. (4) ③과 반대(물이 닿으면 틈이 메워짐)."
+  },
+  "passage_ko": "① 로마의 많은 항구와 건물은 2천 년을 버텨 왔지만 현대 콘크리트는 수십 년 안에 금이 가는 일이 많다. ② 로마 콘크리트 표본을 연구한 과학자들은 작고 흰 석회 덩어리를 발견했는데, 이는 오랫동안 대충 섞은 흔적으로 무시되었다. ③ 최근 실험은 이 덩어리가 의도된 것이었음을 시사한다. 금이 생겨 물이 스며들면 석회가 녹았다가 다시 굳으면서 틈을 메운다. ④ 기술자들은 이제 같은 방식으로 현대 콘크리트를 더 오래가게 할 수 있는지 시험하고 있다."
  },
  {
   "id": "kyonggi-s5-35",
@@ -2967,7 +4081,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "For years, I told myself that I was too busy to volunteer. Then my company began giving employees one paid day a month for community service, and I ran out of excuses. I chose an adult literacy program at the public library, mostly because it was close to my office.\n\nMy first student was a sixty-year-old truck driver named Ray who had hidden his inability to read for most of his life. We met every other Thursday. Some days we got through only a single page. But eight months later, Ray read a birthday card from his granddaughter aloud to me, and I realized that I looked forward to those Thursdays more than to anything at work. When the company ended the paid-day program last year, I kept going on my own time."
+  "passage": "For years, I told myself that I was too busy to volunteer. Then my company began giving employees one paid day a month for community service, and I ran out of excuses. I chose an adult literacy program at the public library, mostly because it was close to my office.\n\nMy first student was a sixty-year-old truck driver named Ray who had hidden his inability to read for most of his life. We met every other Thursday. Some days we got through only a single page. But eight months later, Ray read a birthday card from his granddaughter aloud to me, and I realized that I looked forward to those Thursdays more than to anything at work. When the company ended the paid-day program last year, I kept going on my own time.",
+  "detail": {
+   "선지": "(1) 위치가 편리했다. (2) 늘 가르치는 일을 하고 싶었다. (3) 동료가 추천했다. (4) 레이가 도움을 청했다.",
+   "근거": "③(mostly because it was close to my office). close to my office → convenient location.",
+   "함정": "(4) 레이는 프로그램을 고른 뒤에 만난 학생입니다(④). (2)(3)은 언급 없음."
+  },
+  "passage_ko": "[1문단] ① 여러 해 동안 나는 너무 바빠서 봉사활동을 할 수 없다고 스스로에게 말했다. ② 그러다 회사가 직원들에게 한 달에 하루 유급 봉사일을 주기 시작했고, 나는 핑계가 없어졌다. ③ 나는 공공도서관의 성인 문해 프로그램을 골랐는데, 주로 사무실에서 가까웠기 때문이다.\n\n[2문단] ④ 내 첫 학생은 레이라는 예순 살 트럭 운전사였는데, 그는 평생의 대부분 동안 글을 읽지 못한다는 사실을 숨겨 왔다. ⑤ 우리는 격주 목요일에 만났다. ⑥ 어떤 날은 한 쪽밖에 나가지 못했다. ⑦ 하지만 여덟 달 뒤 레이는 손녀가 보낸 생일 카드를 내게 소리 내어 읽어 주었고, 나는 내가 회사의 어떤 일보다 그 목요일을 기다린다는 것을 깨달았다. ⑧ 지난해 회사가 유급 봉사일 제도를 없앴을 때에도 나는 내 시간을 써서 계속 다녔다."
  },
  {
   "id": "kyonggi-s5-36",
@@ -2983,7 +4103,13 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "For years, I told myself that I was too busy to volunteer. Then my company began giving employees one paid day a month for community service, and I ran out of excuses. I chose an adult literacy program at the public library, mostly because it was close to my office.\n\nMy first student was a sixty-year-old truck driver named Ray who had hidden his inability to read for most of his life. We met every other Thursday. Some days we got through only a single page. But eight months later, Ray read a birthday card from his granddaughter aloud to me, and I realized that I looked forward to those Thursdays more than to anything at work. When the company ended the paid-day program last year, I kept going on my own time."
+  "passage": "For years, I told myself that I was too busy to volunteer. Then my company began giving employees one paid day a month for community service, and I ran out of excuses. I chose an adult literacy program at the public library, mostly because it was close to my office.\n\nMy first student was a sixty-year-old truck driver named Ray who had hidden his inability to read for most of his life. We met every other Thursday. Some days we got through only a single page. But eight months later, Ray read a birthday card from his granddaughter aloud to me, and I realized that I looked forward to those Thursdays more than to anything at work. When the company ended the paid-day program last year, I kept going on my own time.",
+  "detail": {
+   "선지": "(1) 회사 제도가 시작되기 전부터 여러 해 동안 봉사활동을 했다. (2) 몇 주 만에 레이에게 읽기를 가르쳤다. (3) 회사 제도가 끝나자 가르치는 일을 그만두었다. (4) 회사가 그 시간에 대한 급여를 주지 않게 된 뒤에도 가르치는 일을 계속했다.",
+   "근거": "⑧(I kept going on my own time). 마지막 문장.",
+   "함정": "(1) ①과 반대. (2) ⑦의 eight months later와 반대. (3) ⑧과 정반대. 선지 순서가 지문 순서와 같습니다."
+  },
+  "passage_ko": "[1문단] ① 여러 해 동안 나는 너무 바빠서 봉사활동을 할 수 없다고 스스로에게 말했다. ② 그러다 회사가 직원들에게 한 달에 하루 유급 봉사일을 주기 시작했고, 나는 핑계가 없어졌다. ③ 나는 공공도서관의 성인 문해 프로그램을 골랐는데, 주로 사무실에서 가까웠기 때문이다.\n\n[2문단] ④ 내 첫 학생은 레이라는 예순 살 트럭 운전사였는데, 그는 평생의 대부분 동안 글을 읽지 못한다는 사실을 숨겨 왔다. ⑤ 우리는 격주 목요일에 만났다. ⑥ 어떤 날은 한 쪽밖에 나가지 못했다. ⑦ 하지만 여덟 달 뒤 레이는 손녀가 보낸 생일 카드를 내게 소리 내어 읽어 주었고, 나는 내가 회사의 어떤 일보다 그 목요일을 기다린다는 것을 깨달았다. ⑧ 지난해 회사가 유급 봉사일 제도를 없앴을 때에도 나는 내 시간을 써서 계속 다녔다."
  },
  {
   "id": "kyonggi-s5-37",
@@ -2999,7 +4125,13 @@
   ],
   "answer": 1,
   "explanation": "",
-  "passage": "During the 1930s, enormous dust storms swept across the southern Great Plains of the United States, burying farms and forcing hundreds of thousands of people to leave the region. The disaster, known as the Dust Bowl, is often blamed on a severe drought. Drought was indeed the trigger, but the deeper cause lay in how the land had been farmed.\n\nIn the preceding decades, high wheat prices and new tractors had encouraged farmers to plow up vast areas of native grassland. The deep roots of these grasses had held the soil in place through earlier dry periods. Once they were gone, nothing anchored the soil when the rains failed, and the wind simply carried it away. In response, the federal government paid farmers to plant grass and trees and to adopt methods such as plowing along the contours of the land. When drought returned in the 1950s, the damage was far less severe."
+  "passage": "During the 1930s, enormous dust storms swept across the southern Great Plains of the United States, burying farms and forcing hundreds of thousands of people to leave the region. The disaster, known as the Dust Bowl, is often blamed on a severe drought. Drought was indeed the trigger, but the deeper cause lay in how the land had been farmed.\n\nIn the preceding decades, high wheat prices and new tractors had encouraged farmers to plow up vast areas of native grassland. The deep roots of these grasses had held the soil in place through earlier dry periods. Once they were gone, nothing anchored the soil when the rains failed, and the wind simply carried it away. In response, the federal government paid farmers to plant grass and trees and to adopt methods such as plowing along the contours of the land. When drought returned in the 1950s, the damage was far less severe.",
+  "detail": {
+   "선지": "(1) 가뭄만으로 일어났다. (2) 경작 방식 때문에 땅이 가뭄을 견디지 못하게 되었다. (3) 정부 정 책이 먼지 폭풍의 원인이었다. (4) 트랙터는 대평원 농사에 적합하지 않았다.",
+   "근거": "③(Drought was indeed the trigger, but the deeper cause lay in how the land had been farmed). 1문단 마지막 문장의 but 뒤.",
+   "함정": "(1) ②의 통념(often blamed on)을 옮긴 선지. (3) ⑦과 반대(정부는 대응한 쪽). (4) ④의 tractors만 가져와 지나치게 넓힌 선지."
+  },
+  "passage_ko": "[1문단] ① 1930년대에 거대한 먼지 폭풍이 미국 남부 대평원을 휩쓸어 농장을 파묻고 수 십만 명이 그 지역을 떠나게 만들었다. ② 더스트 볼이라 불리는 이 재난은 흔히 심한 가뭄 탓으로 여 겨진다. ③ 가뭄이 실제로 방아쇠였지만 더 깊은 원인은 땅을 경작해 온 방식에 있었다.\n\n[2문단] ④ 그 이전 수십 년 동안 높은 밀 가격과 새 트랙터는 농부들이 광대한 토종 초원을 갈아엎도록 부추겼다. ⑤ 이 풀들의 깊은 뿌리가 이전의 건조기에는 흙을 붙잡아 주었다. ⑥ 풀이 사라지자 비가 오지 않을 때 흙을 붙들어 줄 것이 없었고, 바람이 흙을 그대로 실어 갔다. ⑦ 이에 대응해 연방 정 부는 농부들에게 돈을 주어 풀과 나무를 심고 등고선을 따라 밭을 가는 것 같은 방법을 쓰게 했다. ⑧ 1950년대에 가뭄이 다시 왔을 때 피해는 훨씬 덜했다."
  },
  {
   "id": "kyonggi-s5-38",
@@ -3015,7 +4147,13 @@
   ],
   "answer": 0,
   "explanation": "",
-  "passage": "During the 1930s, enormous dust storms swept across the southern Great Plains of the United States, burying farms and forcing hundreds of thousands of people to leave the region. The disaster, known as the Dust Bowl, is often blamed on a severe drought. Drought was indeed the trigger, but the deeper cause lay in how the land had been farmed.\n\nIn the preceding decades, high wheat prices and new tractors had encouraged farmers to plow up vast areas of native grassland. The deep roots of these grasses had held the soil in place through earlier dry periods. Once they were gone, nothing anchored the soil when the rains failed, and the wind simply carried it away. In response, the federal government paid farmers to plant grass and trees and to adopt methods such as plowing along the contours of the land. When drought returned in the 1950s, the damage was far less severe."
+  "passage": "During the 1930s, enormous dust storms swept across the southern Great Plains of the United States, burying farms and forcing hundreds of thousands of people to leave the region. The disaster, known as the Dust Bowl, is often blamed on a severe drought. Drought was indeed the trigger, but the deeper cause lay in how the land had been farmed.\n\nIn the preceding decades, high wheat prices and new tractors had encouraged farmers to plow up vast areas of native grassland. The deep roots of these grasses had held the soil in place through earlier dry periods. Once they were gone, nothing anchored the soil when the rains failed, and the wind simply carried it away. In response, the federal government paid farmers to plant grass and trees and to adopt methods such as plowing along the contours of the land. When drought returned in the 1950s, the damage was far less severe.",
+  "detail": {
+   "선지": "(1) 1930년대 이후 도입된 보전 조치는 효과가 있었다. (2) 더스트 볼 이전 수십 년 동안 밀 가격은 낮았다. (3) 토종 풀은 뿌리가 얕았다. (4) 떠난 농부 대부분은 나중에 그 지역으로 돌아왔다.",
+   "근거": "⑦(정부의 조치) + ⑧(When drought returned in the 1950s, the damage was far less severe). 마지막 두 문장을 이어야 합니다.",
+   "함정": "(2) ④의 high wheat prices와 반대. (3) ⑤의 deep roots와 반대. (4) 언급 없음."
+  },
+  "passage_ko": "[1문단] ① 1930년대에 거대한 먼지 폭풍이 미국 남부 대평원을 휩쓸어 농장을 파묻고 수 십만 명이 그 지역을 떠나게 만들었다. ② 더스트 볼이라 불리는 이 재난은 흔히 심한 가뭄 탓으로 여 겨진다. ③ 가뭄이 실제로 방아쇠였지만 더 깊은 원인은 땅을 경작해 온 방식에 있었다.\n\n[2문단] ④ 그 이전 수십 년 동안 높은 밀 가격과 새 트랙터는 농부들이 광대한 토종 초원을 갈아엎도록 부추겼다. ⑤ 이 풀들의 깊은 뿌리가 이전의 건조기에는 흙을 붙잡아 주었다. ⑥ 풀이 사라지자 비가 오지 않을 때 흙을 붙들어 줄 것이 없었고, 바람이 흙을 그대로 실어 갔다. ⑦ 이에 대응해 연방 정 부는 농부들에게 돈을 주어 풀과 나무를 심고 등고선을 따라 밭을 가는 것 같은 방법을 쓰게 했다. ⑧ 1950년대에 가뭄이 다시 왔을 때 피해는 훨씬 덜했다."
  },
  {
   "id": "kyonggi-s5-39",
@@ -3031,7 +4169,13 @@
   ],
   "answer": 2,
   "explanation": "",
-  "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill. Doctors have long known that patients who believe they are receiving real medicine often feel better, and it was assumed that this effect depended on deception. If patients knew the pill was fake, the reasoning went, it would stop working.\n\nA series of studies beginning in 2010 has challenged that assumption. In one, patients with chronic stomach pain were given pills from a bottle clearly labeled \"placebo\" and were told that the pills contained no medicine. After three weeks, they reported significantly greater relief than patients who received no treatment. Researchers suspect that the routine of taking a pill and the attention of a caring clinician trigger the body's own responses, regardless of what the patient believes. The findings are limited to symptoms such as pain and fatigue; no one claims that placebos can shrink tumors or cure infections."
+  "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill. Doctors have long known that patients who believe they are receiving real medicine often feel better, and it was assumed that this effect depended on deception. If patients knew the pill was fake, the reasoning went, it would stop working.\n\nA series of studies beginning in 2010 has challenged that assumption. In one, patients with chronic stomach pain were given pills from a bottle clearly labeled \"placebo\" and were told that the pills contained no medicine. After three weeks, they reported significantly greater relief than patients who received no treatment. Researchers suspect that the routine of taking a pill and the attention of a caring clinician trigger the body's own responses, regardless of what the patient believes. The findings are limited to symptoms such as pain and fatigue; no one claims that placebos can shrink tumors or cure infections.",
+  "detail": {
+   "선지": "(1) 플라세보는 해롭지 않다는 것 (2) 환자들이 플라세보보다 진짜 약을 선호한다는 것 (3) 플라 세보는 환자가 자신이 무엇을 먹는지 모를 때만 효과가 있다는 것 (4) 만성 통증은 치료할 수 없다는 것",
+   "근거": "②(this effect depended on deception) + ③ → ④(challenged that assumption). that이 가리키는 내용을 앞 문단에서 찾아야 합니다.",
+   "함정": "(4) ⑤의 chronic stomach pain만 가져옴. (1)(2)는 언급 없음."
+  },
+  "passage_ko": "[1문단] ① 플라세보는 설탕 알약처럼 유효 성분이 없는 치료다. ② 의사들은 진짜 약을 받고 있다고 믿는 환자가 흔히 호전된다는 것을 오래전부터 알았고, 이 효과는 속임수에 달려 있다고 여겨졌다. ③ 환자가 그 약이 가짜라는 것을 알면 효과가 사라질 것이라는 논리였다.\n\n[2문단] ④ 2010년에 시작된 일련의 연구는 그 가정에 이의를 제기했다. ⑤ 한 연구에서 만성 복통 환자들은 '플라세보'라고 분명히 적힌 병에 든 알약을 받았고, 그 약에 약 성분이 없다는 말을 들었다. ⑥ 3주 뒤 그들은 아무 치료도 받지 않은 환자들보다 통증이 훨씬 크게 줄었다고 보고했다. ⑦ 연구자들은 약을 먹는 일상적 절차와 배려하는 의료진의 관심이, 환자가 무엇을 믿든 상관없이 몸 자체의 반응을 일으킨다고 추측한다. ⑧ 이 결과는 통증이나 피로 같은 증상에 한정된다. 플라세보가 종양을 줄이거나 감염을 치료할 수 있다고 주장하는 사람은 없다."
  },
  {
   "id": "kyonggi-s5-40",
@@ -3047,6 +4191,12 @@
   ],
   "answer": 3,
   "explanation": "",
-  "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill. Doctors have long known that patients who believe they are receiving real medicine often feel better, and it was assumed that this effect depended on deception. If patients knew the pill was fake, the reasoning went, it would stop working.\n\nA series of studies beginning in 2010 has challenged that assumption. In one, patients with chronic stomach pain were given pills from a bottle clearly labeled \"placebo\" and were told that the pills contained no medicine. After three weeks, they reported significantly greater relief than patients who received no treatment. Researchers suspect that the routine of taking a pill and the attention of a caring clinician trigger the body's own responses, regardless of what the patient believes. The findings are limited to symptoms such as pain and fatigue; no one claims that placebos can shrink tumors or cure infections."
+  "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill. Doctors have long known that patients who believe they are receiving real medicine often feel better, and it was assumed that this effect depended on deception. If patients knew the pill was fake, the reasoning went, it would stop working.\n\nA series of studies beginning in 2010 has challenged that assumption. In one, patients with chronic stomach pain were given pills from a bottle clearly labeled \"placebo\" and were told that the pills contained no medicine. After three weeks, they reported significantly greater relief than patients who received no treatment. Researchers suspect that the routine of taking a pill and the attention of a caring clinician trigger the body's own responses, regardless of what the patient believes. The findings are limited to symptoms such as pain and fatigue; no one claims that placebos can shrink tumors or cure infections.",
+  "detail": {
+   "선지": "(1) 연구의 환자들은 그 알약이 진짜 약이라는 말을 들었다. (2) 플라세보 집단은 치료받지 않은 집단보다 나을 것이 없었다. (3) 연구자들은 플라세보가 감염을 치료할 수 있다고 믿는다. (4) 공개적으로 준 플라세보의 효과는 특정 종류의 증상에 한정되는 것으로 보인다.",
+   "근거": "⑧(The findings are limited to symptoms such as pain and fatigue). 마지막 문장.",
+   "함정": "(1) ⑤와 반대. (2) ⑥과 반대. (3) ⑧ 뒷부분과 반대. 선지 순서가 지문 순서와 같습니다."
+  },
+  "passage_ko": "[1문단] ① 플라세보는 설탕 알약처럼 유효 성분이 없는 치료다. ② 의사들은 진짜 약을 받고 있다고 믿는 환자가 흔히 호전된다는 것을 오래전부터 알았고, 이 효과는 속임수에 달려 있다고 여겨졌다. ③ 환자가 그 약이 가짜라는 것을 알면 효과가 사라질 것이라는 논리였다.\n\n[2문단] ④ 2010년에 시작된 일련의 연구는 그 가정에 이의를 제기했다. ⑤ 한 연구에서 만성 복통 환자들은 '플라세보'라고 분명히 적힌 병에 든 알약을 받았고, 그 약에 약 성분이 없다는 말을 들었다. ⑥ 3주 뒤 그들은 아무 치료도 받지 않은 환자들보다 통증이 훨씬 크게 줄었다고 보고했다. ⑦ 연구자들은 약을 먹는 일상적 절차와 배려하는 의료진의 관심이, 환자가 무엇을 믿든 상관없이 몸 자체의 반응을 일으킨다고 추측한다. ⑧ 이 결과는 통증이나 피로 같은 증상에 한정된다. 플라세보가 종양을 줄이거나 감염을 치료할 수 있다고 주장하는 사람은 없다."
  }
 ]

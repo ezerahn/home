@@ -244,7 +244,8 @@ function runQuiz(box,all){
       if(box.querySelector('.opt.right,.opt.wrong'))return;const k=+b.dataset.k,ok=k===q.answer;
       b.classList.add(ok?'right':'wrong');if(!ok)box.querySelectorAll('.opt')[q.answer].classList.add('right');
       if(ok&&!done.has(q.id)){score++;done.add(q.id)}
-      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`});
+      const d=q.detail||{};const rows=[['해석',d['해석']],['선지 뜻',d['선지']],['근거',d['근거']],['함정',d['함정']]].filter(r=>r[1]);
+      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`+(rows.length?`<dl class="expl">${rows.map(r=>`<dt class="k-${r[0][0]}">${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`:'')+(q.passage_ko?`<details class="pko"><summary>지문 해석 보기 (①②③은 문장 순서)</summary><div>${esc(q.passage_ko)}</div></details>`:'')});
     $('#next').onclick=()=>{i=(i+1)%items.length;draw()};$('#prev').onclick=()=>{i=(i-1+items.length)%items.length;draw()};
   };draw();
 }
