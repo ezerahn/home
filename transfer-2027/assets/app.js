@@ -53,8 +53,8 @@ const applied=id=>appOf(id)['지원여부']==='Y';
 const paid=id=>appOf(id)['결제']==='완료';
 
 /* ---------- 홈 ---------- */
-function card(href,ico,title,sub,hot,go='열기'){
-  return `<a class="card${hot?' hot':''}" href="#${href}"><span class="ico">${ico}</span><span class="body"><b>${esc(title)}</b><span class="sub">${sub}</span></span><span class="go">${go}</span></a>`;
+function card(href,ico,title,sub,hot,go='열기',sid=''){
+  return `<a class="card${hot?' hot':''}" href="#${href}"><span class="ico">${ico}</span><span class="body"><b>${esc(title)}</b><span class="sub">${sub}</span>${sid?`<span class="badges" data-sid="${sid}"></span>`:''}</span><span class="go">${go}</span></a>`;
 }
 function viewHome(){
   const now=new Date(),w=['일','월','화','수','목','금','토'][now.getDay()];
@@ -73,7 +73,8 @@ function viewHome(){
    ${card('competition','📈','경쟁률 3개년 비교','2025 · 2026 · 2027학년도')}
   </div>
   <div class="sec">학교별 분석<small>어휘·동의어 · 문법 · 독해 · 팁 · 연습문제</small></div>
-  <div class="grid">${S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date)).map(s=>card('school-'+s.id,applied(s.id)?'✅':'🏫',s.name,`필기 ${esc(s.exam_date.slice(5).replace('-','.'))} · ${ddayTxt(s.exam_date)}${applied(s.id)?' · 지원':''}`,applied(s.id))).join('')}</div>
+  <div class="grid">${S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date)).map(s=>card('school-'+s.id,applied(s.id)?'✅':'🏫',s.name,`필기 ${esc(s.exam_date.slice(5).replace('-','.'))} · ${ddayTxt(s.exam_date)}${applied(s.id)?' · 지원':''}`,applied(s.id),'열기',s.id)).join('')}</div>
+  <p class="muted legend"><span class="bdg b1">기출 분석</span> 어휘·문법·독해 분석이 들어 있음 <span class="bdg b2">예상문제</span> 풀 수 있는 세트 문항 수 <span class="bdg b3">해설</span> 문항별 해석·근거·함정 포함 · 표시가 없는 학교는 일정·인원 정보만 있습니다.</p>
   <div class="sec">공통 학습</div>
   <div class="grid">
    ${card('vocab','🔤','필수 어휘 · 동의어','학교 구분 없이 외울 것')}
@@ -84,6 +85,20 @@ function viewHome(){
   <p class="muted" style="margin-top:40px">자료 추가·수정 방법은 <a href="${REPO_URL}" target="_blank" rel="noopener">저장소의 README</a>를 보세요.</p>`;
 }
 
+S.meta={};
+async function schoolMeta(id){
+  if(S.meta[id])return S.meta[id];
+  const [vm,pr]=await Promise.all([tryTxt(`schools/${id}/vocab.md`),tryTxt(`schools/${id}/practice.json`)]);
+  let q=[];try{q=JSON.parse(pr||'[]')}catch(e){}
+  const sets=q.filter(x=>x.set);
+  return S.meta[id]={analysis:!!vm.trim(),nq:sets.length,nsets:new Set(sets.map(x=>x.set)).size,detail:sets.some(x=>x.detail)};
+}
+function fillBadges(){
+  document.querySelectorAll('.badges[data-sid]').forEach(async el=>{
+    const m=await schoolMeta(el.dataset.sid);
+    el.innerHTML=(m.analysis?'<span class="bdg b1">기출 분석</span>':'')+(m.nq?`<span class="bdg b2">예상문제 ${m.nsets}세트 · ${m.nq}문항</span>`:'')+(m.detail?'<span class="bdg b3">해설</span>':'');
+  });
+}
 /* ---------- 목록류 ---------- */
 function viewSchools(){
   const list=S.schools.slice().sort((a,b)=>(a.deadline||'9').localeCompare(b.deadline||'9'));
@@ -265,6 +280,7 @@ async function route(){
     if(h.startsWith('school-')){const id=h.slice(7);html=await viewSchool(id);app.innerHTML=html;bindSchool(id);window.scrollTo(0,0);return}
     html={home:viewHome,schools:viewSchools,schedule:viewSchedule,headcount:viewHeadcount,competition:viewCompetition,vocab:viewVocab,grammar:()=>viewMd('문법 체크리스트','grammar'),genres:()=>viewMd('독해 지문 장르 가이드','genres'),quiz:viewQuiz}[h];
     app.innerHTML=(html||viewHome)();
+    if(!html||h==='home')fillBadges();
     if(h==='schools')bindSchools();
     if(h==='quiz')runQuiz($('#quizBox'),S.common.practice||[]);
     window.scrollTo(0,0);

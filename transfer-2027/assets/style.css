@@ -97,3 +97,10 @@ table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
 .expl dt{font-weight:700;color:var(--muted)} .expl dd{margin:0}
 .expl dt.k-근{color:var(--ok)} .expl dt.k-함{color:var(--accent)}
 .pko{margin-top:10px;font-size:14px} .pko summary{cursor:pointer;color:var(--muted)} .pko div{white-space:pre-line;margin-top:8px;padding:12px 14px;border:1px solid var(--line);border-radius:10px}
+
+.badges{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.badges:empty{display:none}
+.bdg{display:inline-block;font-size:11px;font-weight:600;border-radius:6px;padding:1px 7px;white-space:nowrap}
+.bdg.b1{background:#e4ecf7;color:#2c5a9a} .bdg.b2{background:var(--ok-soft);color:var(--ok)} .bdg.b3{background:#efe3f5;color:#7a3f98}
+.legend{font-size:13px;margin-top:12px} .legend .bdg{margin-left:6px}
+.legend .bdg:first-child{margin-left:0}
