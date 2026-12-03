@@ -104,3 +104,4 @@ table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
 .bdg.b1{background:#e4ecf7;color:#2c5a9a} .bdg.b2{background:var(--ok-soft);color:var(--ok)} .bdg.b3{background:#efe3f5;color:#7a3f98}
 .legend{font-size:13px;margin-top:12px} .legend .bdg{margin-left:6px}
 .legend .bdg:first-child{margin-left:0}
+.expl dt.k-단{color:var(--ok)}
