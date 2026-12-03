@@ -244,6 +244,10 @@ function bindSchool(id){
 }
 
 /* ---------- 연습문제 ---------- */
+function mark(h,q){
+  if(/\(D\)/.test(h)&&!/밑줄|어법|문맥/.test(q.type+q.question))return h;
+  return h.replace(/\(([A-E])\) ?([A-Za-z][\w\-']*)/g,'($1) <u>$2</u>');
+}
 function runQuiz(box,all){
   if(!all.length){box.innerHTML='<div class="empty">문제가 없습니다. <code>practice.json</code>에 문제를 추가하세요.</div>';return}
   const types=['전체',...new Set(all.map(q=>q.type))];const sets=[...new Set(all.map(q=>q.set).filter(Boolean))];let type='전체',set='전체',i=0,score=0,done=new Set(),items=all;
@@ -251,7 +255,7 @@ function runQuiz(box,all){
     items=all.filter(q=>(type==='전체'||q.type===type)&&(set==='전체'||q.set===set));if(!items.length){set='전체';items=all.filter(q=>type==='전체'||q.type===type)}if(i>=items.length)i=0;const q=items[i];
     box.innerHTML=`<div class="filters"><div class="row"><span class="flabel">유형</span>${types.map(t=>`<button class="chip" aria-pressed="${t===type}" data-ty="${esc(t)}">${esc(t)}</button>`).join('')}</div>${sets.length?`<div class="row"><span class="flabel">예상문제</span>${['전체',...sets].map(t=>`<button class="chip set" aria-pressed="${t===set}" data-st="${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}</div>
     <div class="q"><div class="row"><span class="pill">${esc(q.type)}</span>${q.set?`<span class="pill warn">${esc(q.set)} · ${q.no}번</span>`:''}<span class="muted">${i+1} / ${items.length} · 맞힌 문제 ${score}개</span></div>
-    ${q.passage?`<div class="passage">${esc(q.passage).replace(/\(([A-C])\)([A-Za-z][\w\-]*)/g,'($1)<u>$2</u>')}</div>`:''}<p class="qtext">${esc(q.question).replace(/\*\*(.+?)\*\*/g,'<u>$1</u>')}</p>
+    ${q.passage?`<div class="passage">${mark(esc(q.passage),q)}</div>`:''}<p class="qtext">${mark(esc(q.question),q).replace(/\*\*(.+?)\*\*/g,'<u>$1</u>')}</p>
     ${q.choices.map((c,k)=>`<button class="opt" data-k="${k}">${/^[①②③④⑤]/.test(c)?'':'①②③④⑤'[k]+' '}${esc(c)}</button>`).join('')}
     <div id="fb"></div><div class="row" style="margin-top:10px"><button class="btn" id="prev">이전</button><button class="btn primary" id="next">다음</button></div></div>`;
     box.querySelectorAll('[data-ty]').forEach(b=>b.onclick=()=>{type=b.dataset.ty;i=0;draw()});box.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{set=b.dataset.st;i=0;draw()});
