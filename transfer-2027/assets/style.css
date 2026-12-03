@@ -78,3 +78,8 @@ table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
 .md .tbl.mdt{margin:10px 0 16px}
 .md .mdt td:first-child{white-space:nowrap;font-weight:600}
 .md .mdt table{font-size:13.5px}
+.topnav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.topnav .in{max-width:1360px;margin:0 auto;padding:10px 20px;display:flex;gap:8px;justify-content:flex-end}
+.topnav a{text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 14px;font-size:14px;white-space:nowrap}
+.topnav a:hover{border-color:var(--accent)}
+.topnav a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
