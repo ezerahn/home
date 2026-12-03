@@ -6,7 +6,7 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.55}
-.wrap{max-width:1100px;margin:0 auto;padding:36px 20px 80px}
+.wrap{max-width:1360px;margin:0 auto;padding:36px 20px 80px}
 a{color:inherit}
 h1{font-size:44px;margin:6px 0 4px;letter-spacing:-.02em}
 h2{font-size:22px;margin:0 0 12px}
@@ -67,3 +67,10 @@ code{background:#f1e9db;padding:1px 6px;border-radius:6px;font-size:13px}
 
 #schTbl tr[data-ap="1"] td{background:var(--applied)}
 #schTbl tr[data-ap="1"] td:first-child{box-shadow:inset 4px 0 0 var(--ok)}
+
+table.nw td,table.nw th{white-space:nowrap}
+td a b{white-space:nowrap}
+td .sub{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+table.nw{font-size:13.5px}
+table.nw th,table.nw td{padding:9px 10px}
+table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
