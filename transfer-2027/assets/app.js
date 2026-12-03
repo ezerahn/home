@@ -236,8 +236,8 @@ function runQuiz(box,all){
     items=all.filter(q=>(type==='전체'||q.type===type)&&(set==='전체'||q.set===set));if(!items.length){set='전체';items=all.filter(q=>type==='전체'||q.type===type)}if(i>=items.length)i=0;const q=items[i];
     box.innerHTML=`<div class="row" style="margin-bottom:12px">${types.map(t=>`<button class="chip" aria-pressed="${t===type}" data-ty="${esc(t)}">${esc(t)}</button>`).join('')}</div>${sets.length?`<div class="row" style="margin-bottom:12px"><span class="muted">예상문제</span>${['전체',...sets].map(t=>`<button class="chip" aria-pressed="${t===set}" data-st="${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}
     <div class="q"><div class="row"><span class="pill">${esc(q.type)}</span>${q.set?`<span class="pill warn">${esc(q.set)} · ${q.no}번</span>`:''}<span class="muted">${i+1} / ${items.length} · 맞힌 문제 ${score}개</span></div>
-    ${q.passage?`<div class="passage">${esc(q.passage)}</div>`:''}<p style="white-space:pre-line"><b>${esc(q.question)}</b></p>
-    ${q.choices.map((c,k)=>`<button class="opt" data-k="${k}">${'①②③④⑤'[k]} ${esc(c)}</button>`).join('')}
+    ${q.passage?`<div class="passage">${esc(q.passage)}</div>`:''}<p class="qtext">${esc(q.question).replace(/\*\*(.+?)\*\*/g,'<u>$1</u>')}</p>
+    ${q.choices.map((c,k)=>`<button class="opt" data-k="${k}">${/^[①②③④⑤]/.test(c)?'':'①②③④⑤'[k]+' '}${esc(c)}</button>`).join('')}
     <div id="fb"></div><div class="row" style="margin-top:10px"><button class="btn" id="prev">이전</button><button class="btn primary" id="next">다음</button></div></div>`;
     box.querySelectorAll('[data-ty]').forEach(b=>b.onclick=()=>{type=b.dataset.ty;i=0;draw()});box.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{set=b.dataset.st;i=0;draw()});
     box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{

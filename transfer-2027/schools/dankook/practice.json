@@ -1,1 +1,3102 @@
-[]
+[
+ {
+  "id": "dankook-s1-1",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 1,
+  "question": "The new regulations are intended to **attenuate** the impact of aircraft noise on nearby residents.",
+  "choices": [
+   "amplify",
+   "weaken",
+   "assess",
+   "prolong"
+  ],
+  "answer": 1,
+  "explanation": "정답: attenuate 약화시키다 = weaken"
+ },
+ {
+  "id": "dankook-s1-2",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 2,
+  "question": "Critics **castigated** the director for the film's many historical inaccuracies.",
+  "choices": [
+   "berated",
+   "praised",
+   "consulted",
+   "imitated"
+  ],
+  "answer": 0,
+  "explanation": "정답: castigate 혹평하다 = berate"
+ },
+ {
+  "id": "dankook-s1-3",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 3,
+  "question": "The clay remains **malleable** until it is fired in a kiln.",
+  "choices": [
+   "fragile",
+   "moist",
+   "pliable",
+   "opaque"
+  ],
+  "answer": 2,
+  "explanation": "정답: malleable 유연한 = pliable"
+ },
+ {
+  "id": "dankook-s1-4",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 4,
+  "question": "The banquet was an **opulent** affair, with gold-rimmed plates and imported flowers on every table.",
+  "choices": [
+   "modest",
+   "tedious",
+   "hasty",
+   "sumptuous"
+  ],
+  "answer": 3,
+  "explanation": "정답: opulent 호화로운 = sumptuous"
+ },
+ {
+  "id": "dankook-s1-5",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 5,
+  "question": "Despite repeated appeals, the board remained **obdurate** in its refusal to reopen the case.",
+  "choices": [
+   "unyielding",
+   "hesitant",
+   "impartial",
+   "secretive"
+  ],
+  "answer": 0,
+  "explanation": "정답: obdurate 완고한 = unyielding"
+ },
+ {
+  "id": "dankook-s1-6",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 6,
+  "question": "The court granted the company a temporary **reprieve** while new evidence was examined.",
+  "choices": [
+   "penalty",
+   "respite",
+   "verdict",
+   "hearing"
+  ],
+  "answer": 1,
+  "explanation": "정답: reprieve 유예 = respite"
+ },
+ {
+  "id": "dankook-s1-7",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 7,
+  "question": "After the long illness he felt **lethargic** and could hardly leave his bed.",
+  "choices": [
+   "restless",
+   "feverish",
+   "torpid",
+   "irritable"
+  ],
+  "answer": 2,
+  "explanation": "정답: lethargic 무기력한 = torpid"
+ },
+ {
+  "id": "dankook-s1-8",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 8,
+  "question": "The village elders are **venerated** for their knowledge of the old traditions.",
+  "choices": [
+   "consulted",
+   "supported",
+   "imitated",
+   "revered"
+  ],
+  "answer": 3,
+  "explanation": "정답: venerate 존경하다 = revere"
+ },
+ {
+  "id": "dankook-s1-9",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 9,
+  "question": "Public funding for the arts has **dwindled** over the past decade.",
+  "choices": [
+   "fluctuated",
+   "diminished",
+   "stabilized",
+   "doubled"
+  ],
+  "answer": 1,
+  "explanation": "정답: dwindle 줄다 = diminish"
+ },
+ {
+  "id": "dankook-s1-10",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 10,
+  "question": "The treaty was meant to **eradicate** the illegal trade in ivory.",
+  "choices": [
+   "extirpate",
+   "regulate",
+   "expose",
+   "postpone"
+  ],
+  "answer": 0,
+  "explanation": "정답: eradicate 근절하다 = extirpate"
+ },
+ {
+  "id": "dankook-s1-11",
+  "type": "어법 빈칸",
+  "set": "세트 1",
+  "no": 11,
+  "question": "The principle _______________ the experiment is based was first proposed in the nineteenth century.",
+  "choices": [
+   "which",
+   "on which",
+   "in that",
+   "what"
+  ],
+  "answer": 1,
+  "explanation": "포인트: on which(be based on)"
+ },
+ {
+  "id": "dankook-s1-12",
+  "type": "어법 빈칸",
+  "set": "세트 1",
+  "no": 12,
+  "question": "_______________ in 1889 for the World's Fair, the Eiffel Tower was originally meant to stand for only twenty years.",
+  "choices": [
+   "Building",
+   "Having built",
+   "Built",
+   "To build"
+  ],
+  "answer": 2,
+  "explanation": "포인트: 문두 분사구문 Built"
+ },
+ {
+  "id": "dankook-s1-13",
+  "type": "어법 빈칸",
+  "set": "세트 1",
+  "no": 13,
+  "question": "The number of languages spoken in the region _______________ steadily since the 1950s.",
+  "choices": [
+   "has declined",
+   "have declined",
+   "are declining",
+   "were declined"
+  ],
+  "answer": 0,
+  "explanation": "포인트: The number of + 단수, since + 현재완료"
+ },
+ {
+  "id": "dankook-s1-14",
+  "type": "어법 빈칸",
+  "set": "세트 1",
+  "no": 14,
+  "question": "Scarcely _______________ the announcement when the stock price began to fall.",
+  "choices": [
+   "the company made",
+   "the company had made",
+   "did the company made",
+   "had the company made"
+  ],
+  "answer": 3,
+  "explanation": "포인트: Scarcely had + 주어 + p.p."
+ },
+ {
+  "id": "dankook-s1-15",
+  "type": "어법 빈칸",
+  "set": "세트 1",
+  "no": 15,
+  "question": "The committee demanded that the report _______________ made public without delay.",
+  "choices": [
+   "is",
+   "be",
+   "was",
+   "would be"
+  ],
+  "answer": 1,
+  "explanation": "포인트: demand that + 동사원형"
+ },
+ {
+  "id": "dankook-s1-16",
+  "type": "어법 오류",
+  "set": "세트 1",
+  "no": 16,
+  "question": "The results of the survey, ①which was conducted ②among more than two thousand households, ③suggests that most families ④are spending less on food than before.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ suggests → suggest(주어 The results)"
+ },
+ {
+  "id": "dankook-s1-17",
+  "type": "어법 오류",
+  "set": "세트 1",
+  "no": 17,
+  "question": "The museum ①houses a collection of manuscripts ②dated from the twelfth century, many of ③which have never ④been displayed to the public.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② dated from → dating from"
+ },
+ {
+  "id": "dankook-s1-18",
+  "type": "어법 오류",
+  "set": "세트 1",
+  "no": 18,
+  "question": "Not only ①did the new policy reduce costs, ②but it also made ③easier for small firms ④to compete with larger rivals.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ easier → it easier(가목적어)"
+ },
+ {
+  "id": "dankook-s1-19",
+  "type": "어법 오류",
+  "set": "세트 1",
+  "no": 19,
+  "question": "The scientist, along with two of her assistants, ①were awarded the prize for ②discovering a method ③of storing energy ④more efficiently.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① were → was(주어 The scientist)"
+ },
+ {
+  "id": "dankook-s1-20",
+  "type": "어법 오류",
+  "set": "세트 1",
+  "no": 20,
+  "question": "The more carefully the instructions ①are written, the ②less likely users are ③to make mistakes when ④install the software.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ install → installing"
+ },
+ {
+  "id": "dankook-s1-21",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 21,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "Accordingly",
+   "Nevertheless",
+   "For instance",
+   "In the meantime"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "When people work in groups, individuals often put in less effort than they would if working alone. Psychologists call this tendency social loafing. In a classic experiment, participants were asked to pull on a rope as hard as they could, first alone and then in teams. As the size of the team grew, the force contributed by each member fell. One explanation is that individuals in a group feel less personally responsible for the outcome, since their own contribution cannot easily be identified. _______________, social loafing tends to disappear when each member's output is measured separately or when the task is one that members find personally meaningful."
+ },
+ {
+  "id": "dankook-s1-22",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 22,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Individuals pulled harder as the teams became larger.",
+   "Social loafing occurs to the same degree whatever the task.",
+   "People feel more accountable in groups than when alone.",
+   "Making individual contributions identifiable reduces social loafing."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "When people work in groups, individuals often put in less effort than they would if working alone. Psychologists call this tendency social loafing. In a classic experiment, participants were asked to pull on a rope as hard as they could, first alone and then in teams. As the size of the team grew, the force contributed by each member fell. One explanation is that individuals in a group feel less personally responsible for the outcome, since their own contribution cannot easily be identified. _______________, social loafing tends to disappear when each member's output is measured separately or when the task is one that members find personally meaningful."
+ },
+ {
+  "id": "dankook-s1-23",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 23,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "Why trade requires a common language",
+   "How children turn pidgins into full languages",
+   "The gradual decline of creole languages",
+   "The limited vocabulary of pidgins"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "A pidgin is a simplified language that develops when groups with no common language need to communicate, typically for trade. It has a small vocabulary and little grammar, and it is no one's native tongue. When children grow up hearing a pidgin as their main language, however, something remarkable happens. They expand it, adding consistent rules for tense, word order, and sentence structure that the original lacked. The result, called a creole, is a full language as complex as any other. Linguists regard this process as evidence that children do not simply copy the speech around them but bring to it an inborn capacity for grammar."
+ },
+ {
+  "id": "dankook-s1-24",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 24,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "A pidgin has only limited grammar.",
+   "A pidgin is the mother tongue of the people who first use it.",
+   "A creole has consistent grammatical rules.",
+   "Creoles are cited as evidence of an innate ability for language."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "A pidgin is a simplified language that develops when groups with no common language need to communicate, typically for trade. It has a small vocabulary and little grammar, and it is no one's native tongue. When children grow up hearing a pidgin as their main language, however, something remarkable happens. They expand it, adding consistent rules for tense, word order, and sentence structure that the original lacked. The result, called a creole, is a full language as complex as any other. Linguists regard this process as evidence that children do not simply copy the speech around them but bring to it an inborn capacity for grammar."
+ },
+ {
+  "id": "dankook-s1-25",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 25,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Sleep plays an active role in consolidating memory.",
+   "The hippocampus is where long-term memories are kept.",
+   "Students should study for more hours before examinations.",
+   "Deep sleep interferes with the learning of new tasks."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Sleep was once regarded as a passive state in which the brain simply rested. Research over the past few decades has overturned this view. During deep sleep, the brain replays the day's experiences, transferring information from the hippocampus, where new memories are first stored, to the cortex, where they are kept for the long term. Studies show that people who sleep after learning a task perform better on it the next day than those who stay awake for the same number of hours. Sleep also appears to be selective: memories tagged as important, such as those linked to a reward, are strengthened more than trivial ones. For students, the implication is clear. Staying up all night before an examination may add a few hours of study, but it deprives the brain of the very process that makes study last."
+ },
+ {
+  "id": "dankook-s1-26",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 26,
+  "question": "Which is the closest meaning to the word \"selective\"?",
+  "choices": [
+   "random",
+   "discriminating",
+   "exhaustive",
+   "temporary"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Sleep was once regarded as a passive state in which the brain simply rested. Research over the past few decades has overturned this view. During deep sleep, the brain replays the day's experiences, transferring information from the hippocampus, where new memories are first stored, to the cortex, where they are kept for the long term. Studies show that people who sleep after learning a task perform better on it the next day than those who stay awake for the same number of hours. Sleep also appears to be selective: memories tagged as important, such as those linked to a reward, are strengthened more than trivial ones. For students, the implication is clear. Staying up all night before an examination may add a few hours of study, but it deprives the brain of the very process that makes study last."
+ },
+ {
+  "id": "dankook-s1-27",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 27,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "The brain is inactive during deep sleep.",
+   "New memories are first stored in the cortex.",
+   "People who slept after learning outperformed those who stayed awake.",
+   "Trivial memories are strengthened more than important ones."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Sleep was once regarded as a passive state in which the brain simply rested. Research over the past few decades has overturned this view. During deep sleep, the brain replays the day's experiences, transferring information from the hippocampus, where new memories are first stored, to the cortex, where they are kept for the long term. Studies show that people who sleep after learning a task perform better on it the next day than those who stay awake for the same number of hours. Sleep also appears to be selective: memories tagged as important, such as those linked to a reward, are strengthened more than trivial ones. For students, the implication is clear. Staying up all night before an examination may add a few hours of study, but it deprives the brain of the very process that makes study last."
+ },
+ {
+  "id": "dankook-s1-28",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 28,
+  "question": "According to the passage, which is NOT a characteristic of third places?",
+  "choices": [
+   "They are open to people of different backgrounds.",
+   "Conversation is central to them.",
+   "Regular visitors shape their character.",
+   "They are organized around formal membership."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The sociologist Ray Oldenburg used the term \"third place\" for informal gathering spots that are neither home (the first place) nor work (the second). Cafés, barbershops, public libraries, and neighborhood pubs are typical examples. In such places, people of different ages and incomes meet on roughly equal terms, conversation is the main activity, and regular visitors give the place its character. Oldenburg argued that third places are essential to community life because they allow neighbors to form the loose ties on which trust and cooperation depend. He warned that suburban development in the United States, built around private cars and large houses, was eliminating these spaces and leaving residents isolated. Some researchers now ask whether online forums can serve the same function, though critics note that online groups tend to bring together people who already think alike."
+ },
+ {
+  "id": "dankook-s1-29",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 29,
+  "question": "Why did Oldenburg criticize suburban development?",
+  "choices": [
+   "It raised the cost of housing.",
+   "It removed the informal spaces where neighbors meet.",
+   "It increased people's use of online forums.",
+   "It led to too many cafés and pubs."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The sociologist Ray Oldenburg used the term \"third place\" for informal gathering spots that are neither home (the first place) nor work (the second). Cafés, barbershops, public libraries, and neighborhood pubs are typical examples. In such places, people of different ages and incomes meet on roughly equal terms, conversation is the main activity, and regular visitors give the place its character. Oldenburg argued that third places are essential to community life because they allow neighbors to form the loose ties on which trust and cooperation depend. He warned that suburban development in the United States, built around private cars and large houses, was eliminating these spaces and leaving residents isolated. Some researchers now ask whether online forums can serve the same function, though critics note that online groups tend to bring together people who already think alike."
+ },
+ {
+  "id": "dankook-s1-30",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 30,
+  "question": "According to the passage, which can be inferred about online forums?",
+  "choices": [
+   "They have fully replaced third places.",
+   "They were first proposed by Oldenburg.",
+   "They may lack the mix of differing people found in third places.",
+   "They are more equal than physical gathering spots."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The sociologist Ray Oldenburg used the term \"third place\" for informal gathering spots that are neither home (the first place) nor work (the second). Cafés, barbershops, public libraries, and neighborhood pubs are typical examples. In such places, people of different ages and incomes meet on roughly equal terms, conversation is the main activity, and regular visitors give the place its character. Oldenburg argued that third places are essential to community life because they allow neighbors to form the loose ties on which trust and cooperation depend. He warned that suburban development in the United States, built around private cars and large houses, was eliminating these spaces and leaving residents isolated. Some researchers now ask whether online forums can serve the same function, though critics note that online groups tend to bring together people who already think alike."
+ },
+ {
+  "id": "dankook-s1-31",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 31,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "even though",
+   "unless",
+   "so that",
+   "precisely because"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Suppose you have paid a large, non-refundable fee for a concert, and on the night of the performance you feel ill. Many people would go anyway, reasoning that otherwise the money would be wasted. Economists point out that this reasoning is flawed. The money is gone whether you attend or not; the only question that matters is which choice will make the rest of your evening better. A cost that has already been paid and cannot be recovered is called a sunk cost, and the tendency to let such costs influence decisions is known as the sunk cost fallacy. The fallacy is not limited to small personal choices. Governments continue to fund failing projects, and companies keep investing in unsuccessful products, _______________ so much has already been spent."
+ },
+ {
+  "id": "dankook-s1-32",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 32,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Economists advise people to take past payments into account.",
+   "A sunk cost is one that can still be recovered.",
+   "Sound decisions rest on future outcomes rather than on unrecoverable costs.",
+   "The sunk cost fallacy affects only individuals."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Suppose you have paid a large, non-refundable fee for a concert, and on the night of the performance you feel ill. Many people would go anyway, reasoning that otherwise the money would be wasted. Economists point out that this reasoning is flawed. The money is gone whether you attend or not; the only question that matters is which choice will make the rest of your evening better. A cost that has already been paid and cannot be recovered is called a sunk cost, and the tendency to let such costs influence decisions is known as the sunk cost fallacy. The fallacy is not limited to small personal choices. Governments continue to fund failing projects, and companies keep investing in unsuccessful products, _______________ so much has already been spent."
+ },
+ {
+  "id": "dankook-s1-33",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 33,
+  "question": "Which is the most appropriate order for (A), (B), and (C)?",
+  "choices": [
+   "(A) - (B) - (C)",
+   "(B) - (A) - (C)",
+   "(B) - (C) - (A)",
+   "(C) - (A) - (B)"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Cities are usually warmer than the countryside around them, a phenomenon known as the urban heat island effect.\n\n(A) These materials absorb sunlight during the day and release it slowly as heat at night, so that city temperatures stay high long after sunset.\n\n(B) The main cause is the replacement of vegetation and soil with dark surfaces such as asphalt and concrete.\n\n(C) Waste heat from vehicles, factories, and air conditioners adds further to the problem.\n\nTo counter the effect, many cities are planting trees, which cool the air through shade and evaporation, and painting roofs white so that they reflect rather than absorb sunlight."
+ },
+ {
+  "id": "dankook-s1-34",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 34,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Dark surfaces release their stored heat mainly at midday.",
+   "Vegetation is a major source of urban heat.",
+   "Air conditioners help to reduce the heat island effect.",
+   "White roofs are intended to reflect sunlight."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Cities are usually warmer than the countryside around them, a phenomenon known as the urban heat island effect.\n\n(A) These materials absorb sunlight during the day and release it slowly as heat at night, so that city temperatures stay high long after sunset.\n\n(B) The main cause is the replacement of vegetation and soil with dark surfaces such as asphalt and concrete.\n\n(C) Waste heat from vehicles, factories, and air conditioners adds further to the problem.\n\nTo counter the effect, many cities are planting trees, which cool the air through shade and evaporation, and painting roofs white so that they reflect rather than absorb sunlight."
+ },
+ {
+  "id": "dankook-s1-35",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 35,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "In contrast ─ whereas",
+   "Similarly ─ because",
+   "As a result ─ unless",
+   "In addition ─ although"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "When we observe other people's behavior, we tend to explain it in terms of their character rather than their circumstances. If a driver cuts in front of us, we conclude that he is rude or reckless; we rarely consider that he may be rushing to a hospital. Social psychologists call this bias the fundamental attribution error. (A)_______________, when we explain our own behavior, we are quick to point to the situation: we were late, the road was confusing, the other car was in our blind spot.\n\nOne reason for the difference is a matter of perspective. When we watch others, the person is the center of our attention, and the surrounding situation fades into the background. When we act ourselves, our attention is directed outward, toward the circumstances we must deal with. Culture also plays a part. Studies comparing newspaper reports of the same crimes found that American articles emphasized the personal traits of the offender, (B)_______________ Chinese articles gave more weight to the offender's relationships and social environment. The error, then, is less a fixed feature of the human mind than a habit that some societies encourage more than others. Being aware of it can make us slower to judge and more willing to ask what pressures another person may be facing."
+ },
+ {
+  "id": "dankook-s1-36",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 36,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "People tend to explain strangers' behavior by their character.",
+   "People tend to explain their own behavior by circumstances.",
+   "The bias is equally strong in all cultures.",
+   "Where attention is focused helps to explain the bias."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "When we observe other people's behavior, we tend to explain it in terms of their character rather than their circumstances. If a driver cuts in front of us, we conclude that he is rude or reckless; we rarely consider that he may be rushing to a hospital. Social psychologists call this bias the fundamental attribution error. (A)_______________, when we explain our own behavior, we are quick to point to the situation: we were late, the road was confusing, the other car was in our blind spot.\n\nOne reason for the difference is a matter of perspective. When we watch others, the person is the center of our attention, and the surrounding situation fades into the background. When we act ourselves, our attention is directed outward, toward the circumstances we must deal with. Culture also plays a part. Studies comparing newspaper reports of the same crimes found that American articles emphasized the personal traits of the offender, (B)_______________ Chinese articles gave more weight to the offender's relationships and social environment. The error, then, is less a fixed feature of the human mind than a habit that some societies encourage more than others. Being aware of it can make us slower to judge and more willing to ask what pressures another person may be facing."
+ },
+ {
+  "id": "dankook-s1-37",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 37,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "The dangers of reckless driving",
+   "The ways in which newspapers report crime",
+   "The tendency to overemphasize personality in explaining others' behavior",
+   "Cultural differences in crime rates"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "When we observe other people's behavior, we tend to explain it in terms of their character rather than their circumstances. If a driver cuts in front of us, we conclude that he is rude or reckless; we rarely consider that he may be rushing to a hospital. Social psychologists call this bias the fundamental attribution error. (A)_______________, when we explain our own behavior, we are quick to point to the situation: we were late, the road was confusing, the other car was in our blind spot.\n\nOne reason for the difference is a matter of perspective. When we watch others, the person is the center of our attention, and the surrounding situation fades into the background. When we act ourselves, our attention is directed outward, toward the circumstances we must deal with. Culture also plays a part. Studies comparing newspaper reports of the same crimes found that American articles emphasized the personal traits of the offender, (B)_______________ Chinese articles gave more weight to the offender's relationships and social environment. The error, then, is less a fixed feature of the human mind than a habit that some societies encourage more than others. Being aware of it can make us slower to judge and more willing to ask what pressures another person may be facing."
+ },
+ {
+  "id": "dankook-s1-38",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 38,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "Eventually ─ which",
+   "However ─ what",
+   "For example ─ that",
+   "Instead ─ who"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The earliest known writing emerged in Mesopotamia around 3300 BC, and its origins appear to lie not in storytelling or religion but in accounting. For several thousand years before that, farmers and temple officials had kept track of goods with small clay tokens of different shapes: a cone might stand for a measure of grain, a cylinder for an animal. To record a transaction, the tokens were sealed inside a hollow clay ball. Because the ball had to be broken to check its contents, officials began pressing the tokens into its soft surface before sealing it, leaving marks that showed what was inside. (A)__________, people realized that the marks alone carried all the necessary information, and the tokens themselves became unnecessary. Flat clay tablets bearing impressed signs replaced the hollow balls. Scribes then began to scratch signs with a pointed reed instead of pressing tokens, which allowed many more signs to be created. A crucial further step came when signs were used to represent sounds rather than objects, (B)__________ made it possible to write personal names and, eventually, whole sentences of the spoken language. Writing thus developed gradually out of a practical need to count, and only later became a tool for recording laws, letters, and literature."
+ },
+ {
+  "id": "dankook-s1-39",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 39,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "The earliest writing was used to record religious stories.",
+   "Tokens of different shapes stood for different goods.",
+   "The contents of a clay ball could be checked without breaking it.",
+   "Signs for sounds were used before signs for objects."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The earliest known writing emerged in Mesopotamia around 3300 BC, and its origins appear to lie not in storytelling or religion but in accounting. For several thousand years before that, farmers and temple officials had kept track of goods with small clay tokens of different shapes: a cone might stand for a measure of grain, a cylinder for an animal. To record a transaction, the tokens were sealed inside a hollow clay ball. Because the ball had to be broken to check its contents, officials began pressing the tokens into its soft surface before sealing it, leaving marks that showed what was inside. (A)__________, people realized that the marks alone carried all the necessary information, and the tokens themselves became unnecessary. Flat clay tablets bearing impressed signs replaced the hollow balls. Scribes then began to scratch signs with a pointed reed instead of pressing tokens, which allowed many more signs to be created. A crucial further step came when signs were used to represent sounds rather than objects, (B)__________ made it possible to write personal names and, eventually, whole sentences of the spoken language. Writing thus developed gradually out of a practical need to count, and only later became a tool for recording laws, letters, and literature."
+ },
+ {
+  "id": "dankook-s1-40",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 40,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Writing grew out of the practice of keeping records of goods.",
+   "Mesopotamian farmers were the first people to read literature.",
+   "Clay was a better writing material than reed.",
+   "Recording literature was the earliest use of writing."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The earliest known writing emerged in Mesopotamia around 3300 BC, and its origins appear to lie not in storytelling or religion but in accounting. For several thousand years before that, farmers and temple officials had kept track of goods with small clay tokens of different shapes: a cone might stand for a measure of grain, a cylinder for an animal. To record a transaction, the tokens were sealed inside a hollow clay ball. Because the ball had to be broken to check its contents, officials began pressing the tokens into its soft surface before sealing it, leaving marks that showed what was inside. (A)__________, people realized that the marks alone carried all the necessary information, and the tokens themselves became unnecessary. Flat clay tablets bearing impressed signs replaced the hollow balls. Scribes then began to scratch signs with a pointed reed instead of pressing tokens, which allowed many more signs to be created. A crucial further step came when signs were used to represent sounds rather than objects, (B)__________ made it possible to write personal names and, eventually, whole sentences of the spoken language. Writing thus developed gradually out of a practical need to count, and only later became a tool for recording laws, letters, and literature."
+ },
+ {
+  "id": "dankook-s2-1",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 1,
+  "question": "The senator's **reticence** about his finances only increased public suspicion.",
+  "choices": [
+   "arrogance",
+   "taciturnity",
+   "confusion",
+   "honesty"
+  ],
+  "answer": 1,
+  "explanation": "정답: reticence 과묵함 = taciturnity"
+ },
+ {
+  "id": "dankook-s2-2",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 2,
+  "question": "Violence in the region has been **sporadic** rather than continuous.",
+  "choices": [
+   "intermittent",
+   "brutal",
+   "widespread",
+   "predictable"
+  ],
+  "answer": 0,
+  "explanation": "정답: sporadic 산발적인 = intermittent"
+ },
+ {
+  "id": "dankook-s2-3",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 3,
+  "question": "The merchant was so **avaricious** that he begrudged his servants their meals.",
+  "choices": [
+   "cautious",
+   "gloomy",
+   "forgetful",
+   "covetous"
+  ],
+  "answer": 3,
+  "explanation": "정답: avaricious 탐욕스러운 = covetous"
+ },
+ {
+  "id": "dankook-s2-4",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 4,
+  "question": "Such images **perpetuate** the myth that poverty is a personal failing.",
+  "choices": [
+   "expose",
+   "challenge",
+   "sustain",
+   "invent"
+  ],
+  "answer": 2,
+  "explanation": "정답: perpetuate 영속시키다 = sustain"
+ },
+ {
+  "id": "dankook-s2-5",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 5,
+  "question": "The agreement **alleviated** tensions along the border.",
+  "choices": [
+   "eased",
+   "concealed",
+   "revealed",
+   "renewed"
+  ],
+  "answer": 0,
+  "explanation": "정답: alleviate 완화하다 = ease"
+ },
+ {
+  "id": "dankook-s2-6",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 6,
+  "question": "Economic conditions **deteriorated** sharply after the currency collapsed.",
+  "choices": [
+   "recovered",
+   "worsened",
+   "fluctuated",
+   "stagnated"
+  ],
+  "answer": 1,
+  "explanation": "정답: deteriorate 악화되다 = worsen"
+ },
+ {
+  "id": "dankook-s2-7",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 7,
+  "question": "A referee must be **impartial** in applying the rules.",
+  "choices": [
+   "strict",
+   "alert",
+   "unbiased",
+   "lenient"
+  ],
+  "answer": 2,
+  "explanation": "정답: impartial 공정한 = unbiased"
+ },
+ {
+  "id": "dankook-s2-8",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 8,
+  "question": "The speech was meant to **agitate** the crowd against the new tax.",
+  "choices": [
+   "calm",
+   "inform",
+   "amuse",
+   "rouse"
+  ],
+  "answer": 3,
+  "explanation": "정답: agitate 선동하다 = rouse"
+ },
+ {
+  "id": "dankook-s2-9",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 9,
+  "question": "She was known as an **intrepid** reporter who had covered wars on three continents.",
+  "choices": [
+   "fearless",
+   "ruthless",
+   "tireless",
+   "careless"
+  ],
+  "answer": 0,
+  "explanation": "정답: intrepid 대담한 = fearless"
+ },
+ {
+  "id": "dankook-s2-10",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 10,
+  "question": "The committee issued a sharp **reproof** to the officials responsible.",
+  "choices": [
+   "reward",
+   "rebuke",
+   "reminder",
+   "request"
+  ],
+  "answer": 1,
+  "explanation": "정답: reproof 꾸지람 = rebuke"
+ },
+ {
+  "id": "dankook-s2-11",
+  "type": "어법 빈칸",
+  "set": "세트 2",
+  "no": 11,
+  "question": "The manuscript, _______________ had been missing for two centuries, was found in a private library.",
+  "choices": [
+   "that",
+   "what",
+   "which",
+   "whose"
+  ],
+  "answer": 2,
+  "explanation": "포인트: 계속적 용법 which"
+ },
+ {
+  "id": "dankook-s2-12",
+  "type": "어법 빈칸",
+  "set": "세트 2",
+  "no": 12,
+  "question": "Since the bridge opened in 2015, traffic in the old town _______________ by nearly half.",
+  "choices": [
+   "has fallen",
+   "fell",
+   "had fallen",
+   "falls"
+  ],
+  "answer": 0,
+  "explanation": "포인트: since + 현재완료"
+ },
+ {
+  "id": "dankook-s2-13",
+  "type": "어법 빈칸",
+  "set": "세트 2",
+  "no": 13,
+  "question": "The patient was advised to avoid _______________ heavy objects for six weeks.",
+  "choices": [
+   "lift",
+   "to lift",
+   "lifted",
+   "lifting"
+  ],
+  "answer": 3,
+  "explanation": "포인트: avoid + -ing"
+ },
+ {
+  "id": "dankook-s2-14",
+  "type": "어법 빈칸",
+  "set": "세트 2",
+  "no": 14,
+  "question": "_______________ the bridge been inspected regularly, the collapse might have been prevented.",
+  "choices": [
+   "If",
+   "Had",
+   "Were",
+   "Should"
+  ],
+  "answer": 1,
+  "explanation": "포인트: Had 도치(가정법 과거완료)"
+ },
+ {
+  "id": "dankook-s2-15",
+  "type": "어법 빈칸",
+  "set": "세트 2",
+  "no": 15,
+  "question": "The data _______________ in the first trial were later found to be unreliable.",
+  "choices": [
+   "collecting",
+   "were collected",
+   "collected",
+   "having collected"
+  ],
+  "answer": 2,
+  "explanation": "포인트: 과거분사 수식 collected"
+ },
+ {
+  "id": "dankook-s2-16",
+  "type": "어법 오류",
+  "set": "세트 2",
+  "no": 16,
+  "question": "Each of the participants ①was asked ②completing a questionnaire ③before the interview ④began.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② completing → to complete"
+ },
+ {
+  "id": "dankook-s2-17",
+  "type": "어법 오류",
+  "set": "세트 2",
+  "no": 17,
+  "question": "The city has ①less parks than ②any other capital in Europe, and most of ③them are ④too small to hold public events.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① less → fewer"
+ },
+ {
+  "id": "dankook-s2-18",
+  "type": "어법 오류",
+  "set": "세트 2",
+  "no": 18,
+  "question": "The author's latest novel, ①set in postwar Vienna, ②is considered ③to be more ambitious than ④that she wrote before.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ that → anything(those)"
+ },
+ {
+  "id": "dankook-s2-19",
+  "type": "어법 오류",
+  "set": "세트 2",
+  "no": 19,
+  "question": "①It was not until recently ②when an effective vaccine was developed, although scientists ③have long known that the disease ④is spread by mosquitoes.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② when → that(It was not until ~ that)"
+ },
+ {
+  "id": "dankook-s2-20",
+  "type": "어법 오류",
+  "set": "세트 2",
+  "no": 20,
+  "question": "The company attributes its success to ①investing in research, ②listening carefully to its customers, and ③hire talented graduates ④from local universities.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ hire → hiring(병렬)"
+ },
+ {
+  "id": "dankook-s2-21",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 21,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "immune",
+   "susceptible",
+   "indifferent",
+   "opposed"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In a well-known experiment, people were asked to write down the last two digits of their identification number and then to state how much they would pay for a bottle of wine. Those with high numbers offered far more than those with low ones, even though the digits had nothing to do with the wine's value. This is an example of anchoring: the tendency to rely too heavily on the first piece of information encountered when making a judgment. Anchoring explains why shops display an inflated \"original\" price beside the sale price, and why the first offer in a negotiation so often determines where the final figure lands. Even experts are _______________. In one study, experienced judges handed down longer sentences after rolling dice that showed a high number."
+ },
+ {
+  "id": "dankook-s2-22",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 22,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Participants with low numbers offered more for the wine.",
+   "Anchoring affects only people without experience.",
+   "An initial figure can shape later estimates even when it is irrelevant.",
+   "Shops avoid showing the original price of sale items."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In a well-known experiment, people were asked to write down the last two digits of their identification number and then to state how much they would pay for a bottle of wine. Those with high numbers offered far more than those with low ones, even though the digits had nothing to do with the wine's value. This is an example of anchoring: the tendency to rely too heavily on the first piece of information encountered when making a judgment. Anchoring explains why shops display an inflated \"original\" price beside the sale price, and why the first offer in a negotiation so often determines where the final figure lands. Even experts are _______________. In one study, experienced judges handed down longer sentences after rolling dice that showed a high number."
+ },
+ {
+  "id": "dankook-s2-23",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 23,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Sea otters are in danger of extinction.",
+   "Certain species have a disproportionate influence on their ecosystems.",
+   "Kelp forests should be harvested more carefully.",
+   "The most numerous species matter most to an ecosystem."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Some species affect their environment far more than their numbers would suggest. Ecologists call them keystone species, after the central stone that holds an arch together. The sea otter is a classic case. Otters eat sea urchins, which feed on kelp. Where otters were hunted to near extinction for their fur, urchin populations exploded and stripped the seabed of kelp, destroying the habitat of fish, crabs, and seals. When otters were later protected and returned, the kelp forests recovered within a few years. The lesson for conservation is that protecting an ecosystem may depend less on saving the most numerous species than on identifying those whose role cannot be filled by any other."
+ },
+ {
+  "id": "dankook-s2-24",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 24,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "Sea otters feed on sea urchins.",
+   "Urchin numbers rose where otters disappeared.",
+   "Kelp forests failed to recover after otters returned.",
+   "The term \"keystone\" is borrowed from architecture."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Some species affect their environment far more than their numbers would suggest. Ecologists call them keystone species, after the central stone that holds an arch together. The sea otter is a classic case. Otters eat sea urchins, which feed on kelp. Where otters were hunted to near extinction for their fur, urchin populations exploded and stripped the seabed of kelp, destroying the habitat of fish, crabs, and seals. When otters were later protected and returned, the kelp forests recovered within a few years. The lesson for conservation is that protecting an ecosystem may depend less on saving the most numerous species than on identifying those whose role cannot be filled by any other."
+ },
+ {
+  "id": "dankook-s2-25",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 25,
+  "question": "Which does the phrase \"This finding\" refer to?",
+  "choices": [
+   "That ability is fixed at birth",
+   "That praise for effort and praise for intelligence lead to different choices",
+   "That failure is harmful to young children",
+   "That teachers comment too often on students' work"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The psychologist Carol Dweck distinguishes two beliefs that students hold about intelligence. Those with a fixed mindset regard ability as something one simply has or lacks. Those with a growth mindset regard it as something that develops through effort. The difference shows itself most clearly after failure. Students with a fixed mindset tend to interpret a poor result as proof that they are not clever, and they avoid difficult tasks that might expose them again. Students with a growth mindset treat the same result as information about what to practice next. Dweck also found that the kind of praise children receive matters. Children praised for being \"smart\" later chose easier problems, while those praised for working hard chose harder ones. This finding has led many teachers to change the way they comment on students' work, although later studies suggest that the benefits of mindset programs in schools are smaller than first reported."
+ },
+ {
+  "id": "dankook-s2-26",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 26,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Students with a fixed mindset seek out difficult tasks.",
+   "Students with a growth mindset regard failure as final.",
+   "Later research has found the effects of school mindset programs to be modest.",
+   "Dweck recommends praising children for their intelligence."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The psychologist Carol Dweck distinguishes two beliefs that students hold about intelligence. Those with a fixed mindset regard ability as something one simply has or lacks. Those with a growth mindset regard it as something that develops through effort. The difference shows itself most clearly after failure. Students with a fixed mindset tend to interpret a poor result as proof that they are not clever, and they avoid difficult tasks that might expose them again. Students with a growth mindset treat the same result as information about what to practice next. Dweck also found that the kind of praise children receive matters. Children praised for being \"smart\" later chose easier problems, while those praised for working hard chose harder ones. This finding has led many teachers to change the way they comment on students' work, although later studies suggest that the benefits of mindset programs in schools are smaller than first reported."
+ },
+ {
+  "id": "dankook-s2-27",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 27,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "How beliefs about ability affect students' responses to difficulty",
+   "New methods of measuring intelligence",
+   "The declining use of praise in schools",
+   "The training of teachers in psychology"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The psychologist Carol Dweck distinguishes two beliefs that students hold about intelligence. Those with a fixed mindset regard ability as something one simply has or lacks. Those with a growth mindset regard it as something that develops through effort. The difference shows itself most clearly after failure. Students with a fixed mindset tend to interpret a poor result as proof that they are not clever, and they avoid difficult tasks that might expose them again. Students with a growth mindset treat the same result as information about what to practice next. Dweck also found that the kind of praise children receive matters. Children praised for being \"smart\" later chose easier problems, while those praised for working hard chose harder ones. This finding has led many teachers to change the way they comment on students' work, although later studies suggest that the benefits of mindset programs in schools are smaller than first reported."
+ },
+ {
+  "id": "dankook-s2-28",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 28,
+  "question": "Which is the closest meaning to the word \"resented\"?",
+  "choices": [
+   "celebrated",
+   "were indignant at",
+   "overlooked",
+   "profited from"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Until the late nineteenth century, every town set its clocks by the sun, so that noon in one city might be several minutes earlier or later than noon in a city a short distance away. This caused little trouble when travel was slow. The railways changed matters. A traveler crossing the United States by train in the 1870s passed through dozens of local times, and stations had to display several clocks. Timetables were nearly impossible to coordinate, and collisions occurred when trains running on different times used the same track. In 1883 the American railway companies, acting without any law, divided the country into four time zones. Many towns resented the change, complaining that \"railroad time\" had replaced \"God's time,\" and some kept two sets of clocks for years. Congress did not make the zones official until 1918."
+ },
+ {
+  "id": "dankook-s2-29",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 29,
+  "question": "According to the passage, why were time zones introduced?",
+  "choices": [
+   "Congress required a single national time.",
+   "Towns demanded that their clocks agree.",
+   "Local times made rail operations confusing and dangerous.",
+   "Clocks of the period were inaccurate."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Until the late nineteenth century, every town set its clocks by the sun, so that noon in one city might be several minutes earlier or later than noon in a city a short distance away. This caused little trouble when travel was slow. The railways changed matters. A traveler crossing the United States by train in the 1870s passed through dozens of local times, and stations had to display several clocks. Timetables were nearly impossible to coordinate, and collisions occurred when trains running on different times used the same track. In 1883 the American railway companies, acting without any law, divided the country into four time zones. Many towns resented the change, complaining that \"railroad time\" had replaced \"God's time,\" and some kept two sets of clocks for years. Congress did not make the zones official until 1918."
+ },
+ {
+  "id": "dankook-s2-30",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 30,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "Before the railways, differences in local time caused few problems.",
+   "The time zones were first established by private companies.",
+   "All towns immediately abandoned their local time.",
+   "Federal law recognized the zones only decades later."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Until the late nineteenth century, every town set its clocks by the sun, so that noon in one city might be several minutes earlier or later than noon in a city a short distance away. This caused little trouble when travel was slow. The railways changed matters. A traveler crossing the United States by train in the 1870s passed through dozens of local times, and stations had to display several clocks. Timetables were nearly impossible to coordinate, and collisions occurred when trains running on different times used the same track. In 1883 the American railway companies, acting without any law, divided the country into four time zones. Many towns resented the change, complaining that \"railroad time\" had replaced \"God's time,\" and some kept two sets of clocks for years. Congress did not make the zones official until 1918."
+ },
+ {
+  "id": "dankook-s2-31",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 31,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "Nevertheless",
+   "Consequently",
+   "Conversely",
+   "Otherwise"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Antibiotics do not create resistant bacteria; they select for them. In any large population of bacteria, a few individuals happen to carry mutations that allow them to survive a particular drug. When a patient takes the antibiotic, the vulnerable bacteria die, and the survivors multiply to take their place. The more often a drug is used, the more opportunities there are for this process to occur. _______________, the overuse of antibiotics—for viral infections against which they are useless, or in animal feed to make livestock grow faster—has accelerated the spread of resistance worldwide. Few new antibiotics are being developed, because drugs taken for only a week or two earn far less for pharmaceutical companies than medicines taken for life."
+ },
+ {
+  "id": "dankook-s2-32",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 32,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Antibiotics cause bacteria to mutate.",
+   "Antibiotics are effective against viral infections.",
+   "Drug companies have little financial incentive to develop new antibiotics.",
+   "The use of antibiotics in livestock slows the spread of resistance."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Antibiotics do not create resistant bacteria; they select for them. In any large population of bacteria, a few individuals happen to carry mutations that allow them to survive a particular drug. When a patient takes the antibiotic, the vulnerable bacteria die, and the survivors multiply to take their place. The more often a drug is used, the more opportunities there are for this process to occur. _______________, the overuse of antibiotics—for viral infections against which they are useless, or in animal feed to make livestock grow faster—has accelerated the spread of resistance worldwide. Few new antibiotics are being developed, because drugs taken for only a week or two earn far less for pharmaceutical companies than medicines taken for life."
+ },
+ {
+  "id": "dankook-s2-33",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 33,
+  "question": "Which is the most appropriate order for (A), (B), and (C)?",
+  "choices": [
+   "(A) - (C) - (B)",
+   "(B) - (A) - (C)",
+   "(B) - (C) - (A)",
+   "(C) - (B) - (A)"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In the 1950s, the psychologist Leon Festinger proposed that people feel discomfort when they hold two beliefs that conflict, or when their actions contradict their beliefs. He called this state cognitive dissonance.\n\n(A) Those paid only one dollar, however, had no such excuse, and so they reduced their discomfort by persuading themselves that the task had not been so dull after all.\n\n(B) In his best-known experiment, students performed an extremely boring task and were then paid either one dollar or twenty dollars to tell the next participant that it had been enjoyable.\n\n(C) Those paid twenty dollars could justify the lie by pointing to the money.\n\nWhen later asked for their honest opinion, the one-dollar group rated the task as far more interesting than the twenty-dollar group did."
+ },
+ {
+  "id": "dankook-s2-34",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 34,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Students who were paid more rated the task as more enjoyable.",
+   "People may change their beliefs to fit what they have done.",
+   "Festinger held that conflicting beliefs cause no discomfort.",
+   "All participants were paid the same amount."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In the 1950s, the psychologist Leon Festinger proposed that people feel discomfort when they hold two beliefs that conflict, or when their actions contradict their beliefs. He called this state cognitive dissonance.\n\n(A) Those paid only one dollar, however, had no such excuse, and so they reduced their discomfort by persuading themselves that the task had not been so dull after all.\n\n(B) In his best-known experiment, students performed an extremely boring task and were then paid either one dollar or twenty dollars to tell the next participant that it had been enjoyable.\n\n(C) Those paid twenty dollars could justify the lie by pointing to the money.\n\nWhen later asked for their honest opinion, the one-dollar group rated the task as far more interesting than the twenty-dollar group did."
+ },
+ {
+  "id": "dankook-s2-35",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 35,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "Instead ─ by contrast",
+   "Therefore ─ similarly",
+   "Moreover ─ for example",
+   "Indeed ─ as a result"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In 1973 the sociologist Mark Granovetter published a study of how people in a Boston suburb had found their jobs. He expected to learn that close friends and relatives had been the most helpful. (A)_______________, most of those who had heard about their job through a personal contact said that they saw that person only occasionally or rarely. Granovetter called such contacts \"weak ties\" and argued that they are more valuable than strong ones for obtaining new information.\n\nHis explanation was simple. Our close friends tend to know one another and to move in the same circles, so they mostly know what we already know. Acquaintances, (B)_______________, belong to circles we do not, and they act as bridges across which news of opportunities can travel. A person with few weak ties is therefore cut off from information circulating in distant parts of the social network.\n\nLater research using data from a large professional networking site has broadly confirmed the idea, finding that moderately weak ties were the most likely to lead to a new job. The finding has practical implications. People looking for work are often advised to rely on those closest to them, but they may do better to contact former colleagues or distant acquaintances."
+ },
+ {
+  "id": "dankook-s2-36",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 36,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Granovetter's results matched what he had expected.",
+   "Close friends supply the most novel information.",
+   "Acquaintances link people to social circles that are otherwise separate.",
+   "Later research has contradicted Granovetter's idea."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In 1973 the sociologist Mark Granovetter published a study of how people in a Boston suburb had found their jobs. He expected to learn that close friends and relatives had been the most helpful. (A)_______________, most of those who had heard about their job through a personal contact said that they saw that person only occasionally or rarely. Granovetter called such contacts \"weak ties\" and argued that they are more valuable than strong ones for obtaining new information.\n\nHis explanation was simple. Our close friends tend to know one another and to move in the same circles, so they mostly know what we already know. Acquaintances, (B)_______________, belong to circles we do not, and they act as bridges across which news of opportunities can travel. A person with few weak ties is therefore cut off from information circulating in distant parts of the social network.\n\nLater research using data from a large professional networking site has broadly confirmed the idea, finding that moderately weak ties were the most likely to lead to a new job. The finding has practical implications. People looking for work are often advised to rely on those closest to them, but they may do better to contact former colleagues or distant acquaintances."
+ },
+ {
+  "id": "dankook-s2-37",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 37,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Close friends matter most when looking for a job.",
+   "Casual acquaintances can be more useful than close friends as sources of new information.",
+   "Professional networking sites are harmful to friendships.",
+   "The labor market of Boston is unlike that of other cities."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In 1973 the sociologist Mark Granovetter published a study of how people in a Boston suburb had found their jobs. He expected to learn that close friends and relatives had been the most helpful. (A)_______________, most of those who had heard about their job through a personal contact said that they saw that person only occasionally or rarely. Granovetter called such contacts \"weak ties\" and argued that they are more valuable than strong ones for obtaining new information.\n\nHis explanation was simple. Our close friends tend to know one another and to move in the same circles, so they mostly know what we already know. Acquaintances, (B)_______________, belong to circles we do not, and they act as bridges across which news of opportunities can travel. A person with few weak ties is therefore cut off from information circulating in distant parts of the social network.\n\nLater research using data from a large professional networking site has broadly confirmed the idea, finding that moderately weak ties were the most likely to lead to a new job. The finding has practical implications. People looking for work are often advised to rely on those closest to them, but they may do better to contact former colleagues or distant acquaintances."
+ },
+ {
+  "id": "dankook-s2-38",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 38,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "however ─ Although",
+   "therefore ─ Because",
+   "for example ─ Unless",
+   "likewise ─ Since"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Does the language we speak shape the way we think? In its strongest form, the hypothesis associated with Edward Sapir and Benjamin Whorf holds that language determines thought: speakers of different languages live, in effect, in different mental worlds. Few linguists accept this version today. If it were true, translation would be impossible, and people could not form ideas for which their language lacked words—yet new words are invented precisely because ideas come first.\n\nA weaker version, (A)_______________, has found experimental support. Russian has separate basic words for light blue and dark blue, and Russian speakers are slightly faster than English speakers at telling apart shades that fall on either side of that boundary. Speakers of some Australian languages, which use compass directions such as \"north\" and \"east\" instead of \"left\" and \"right,\" remain oriented to an extraordinary degree even in unfamiliar buildings. Such findings suggest that language does not imprison thought but can train attention, making certain distinctions habitual.\n\nThe effects are real but modest. (B)_______________ the differences among languages may nudge perception and memory, they do not prevent speakers of any language from learning to notice what another language marks."
+ },
+ {
+  "id": "dankook-s2-39",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 39,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "Most linguists today reject the strong version of the hypothesis.",
+   "Russian speakers distinguish certain shades of blue slightly faster.",
+   "Speakers of some Australian languages have an unusually strong sense of direction.",
+   "The passage concludes that language makes some thoughts impossible."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Does the language we speak shape the way we think? In its strongest form, the hypothesis associated with Edward Sapir and Benjamin Whorf holds that language determines thought: speakers of different languages live, in effect, in different mental worlds. Few linguists accept this version today. If it were true, translation would be impossible, and people could not form ideas for which their language lacked words—yet new words are invented precisely because ideas come first.\n\nA weaker version, (A)_______________, has found experimental support. Russian has separate basic words for light blue and dark blue, and Russian speakers are slightly faster than English speakers at telling apart shades that fall on either side of that boundary. Speakers of some Australian languages, which use compass directions such as \"north\" and \"east\" instead of \"left\" and \"right,\" remain oriented to an extraordinary degree even in unfamiliar buildings. Such findings suggest that language does not imprison thought but can train attention, making certain distinctions habitual.\n\nThe effects are real but modest. (B)_______________ the differences among languages may nudge perception and memory, they do not prevent speakers of any language from learning to notice what another language marks."
+ },
+ {
+  "id": "dankook-s2-40",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 40,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "The history of color terms in Russian",
+   "The extent to which language influences thought",
+   "The difficulty of translating between languages",
+   "Methods of navigation used in Australia"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Does the language we speak shape the way we think? In its strongest form, the hypothesis associated with Edward Sapir and Benjamin Whorf holds that language determines thought: speakers of different languages live, in effect, in different mental worlds. Few linguists accept this version today. If it were true, translation would be impossible, and people could not form ideas for which their language lacked words—yet new words are invented precisely because ideas come first.\n\nA weaker version, (A)_______________, has found experimental support. Russian has separate basic words for light blue and dark blue, and Russian speakers are slightly faster than English speakers at telling apart shades that fall on either side of that boundary. Speakers of some Australian languages, which use compass directions such as \"north\" and \"east\" instead of \"left\" and \"right,\" remain oriented to an extraordinary degree even in unfamiliar buildings. Such findings suggest that language does not imprison thought but can train attention, making certain distinctions habitual.\n\nThe effects are real but modest. (B)_______________ the differences among languages may nudge perception and memory, they do not prevent speakers of any language from learning to notice what another language marks."
+ },
+ {
+  "id": "dankook-s3-1",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 1,
+  "question": "The dictator's speeches were full of **vitriolic** attacks on the press.",
+  "choices": [
+   "caustic",
+   "witty",
+   "lengthy",
+   "cautious"
+  ],
+  "answer": 0,
+  "explanation": "정답: vitriolic 신랄한 = caustic"
+ },
+ {
+  "id": "dankook-s3-2",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 2,
+  "question": "The two firms formed a **pact** to share the costs of research.",
+  "choices": [
+   "rivalry",
+   "accord",
+   "lawsuit",
+   "survey"
+  ],
+  "answer": 1,
+  "explanation": "정답: pact 협정 = accord"
+ },
+ {
+  "id": "dankook-s3-3",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 3,
+  "question": "Her **copious** notes on the lectures filled three notebooks.",
+  "choices": [
+   "careless",
+   "cryptic",
+   "abundant",
+   "concise"
+  ],
+  "answer": 2,
+  "explanation": "정답: copious 풍부한 = abundant"
+ },
+ {
+  "id": "dankook-s3-4",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 4,
+  "question": "The judge dismissed the complaint as **frivolous**.",
+  "choices": [
+   "urgent",
+   "valid",
+   "hostile",
+   "trifling"
+  ],
+  "answer": 3,
+  "explanation": "정답: frivolous 하찮은 = trifling"
+ },
+ {
+  "id": "dankook-s3-5",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 5,
+  "question": "The minister issued an **unequivocal** denial of the report.",
+  "choices": [
+   "unambiguous",
+   "reluctant",
+   "belated",
+   "partial"
+  ],
+  "answer": 0,
+  "explanation": "정답: unequivocal 명백한 = unambiguous"
+ },
+ {
+  "id": "dankook-s3-6",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 6,
+  "question": "The soldiers' **craven** retreat shocked their commander.",
+  "choices": [
+   "orderly",
+   "cowardly",
+   "sudden",
+   "strategic"
+  ],
+  "answer": 1,
+  "explanation": "정답: craven 비겁한 = cowardly"
+ },
+ {
+  "id": "dankook-s3-7",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 7,
+  "question": "The volunteers' **laudable** efforts saved the library from closure.",
+  "choices": [
+   "futile",
+   "costly",
+   "commendable",
+   "collective"
+  ],
+  "answer": 2,
+  "explanation": "정답: laudable 칭찬할 만한 = commendable"
+ },
+ {
+  "id": "dankook-s3-8",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 8,
+  "question": "The philosopher argued that any **sentient** creature deserves moral consideration.",
+  "choices": [
+   "domestic",
+   "primitive",
+   "fragile",
+   "conscious"
+  ],
+  "answer": 3,
+  "explanation": "정답: sentient 지각 있는 = conscious"
+ },
+ {
+  "id": "dankook-s3-9",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 9,
+  "question": "The plan to expand the port was **thwarted** by a lack of funds.",
+  "choices": [
+   "foiled",
+   "revised",
+   "inspired",
+   "praised"
+  ],
+  "answer": 0,
+  "explanation": "정답: thwart 좌절시키다 = foil"
+ },
+ {
+  "id": "dankook-s3-10",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 10,
+  "question": "The disease **proliferated** in the crowded camps.",
+  "choices": [
+   "originated",
+   "multiplied",
+   "subsided",
+   "mutated"
+  ],
+  "answer": 1,
+  "explanation": "정답: proliferate 급증하다 = multiply"
+ },
+ {
+  "id": "dankook-s3-11",
+  "type": "어법 빈칸",
+  "set": "세트 3",
+  "no": 11,
+  "question": "The conditions _______________ the workers lived were worse than anyone had imagined.",
+  "choices": [
+   "which",
+   "what",
+   "under which",
+   "whose"
+  ],
+  "answer": 2,
+  "explanation": "포인트: under which(live under conditions)"
+ },
+ {
+  "id": "dankook-s3-12",
+  "type": "어법 빈칸",
+  "set": "세트 3",
+  "no": 12,
+  "question": "Not until the nineteenth century _______________ widely available to ordinary households.",
+  "choices": [
+   "clean water became",
+   "did clean water become",
+   "clean water did become",
+   "became clean water"
+  ],
+  "answer": 1,
+  "explanation": "포인트: Not until 도치"
+ },
+ {
+  "id": "dankook-s3-13",
+  "type": "어법 빈칸",
+  "set": "세트 3",
+  "no": 13,
+  "question": "_______________ by the sudden noise, the horses bolted across the field.",
+  "choices": [
+   "Startled",
+   "Startling",
+   "To startle",
+   "Having startled"
+  ],
+  "answer": 0,
+  "explanation": "포인트: 문두 분사구문 Startled"
+ },
+ {
+  "id": "dankook-s3-14",
+  "type": "어법 빈칸",
+  "set": "세트 3",
+  "no": 14,
+  "question": "By the time the report is published next spring, the committee _______________ on it for three years.",
+  "choices": [
+   "has worked",
+   "worked",
+   "had been working",
+   "will have been working"
+  ],
+  "answer": 3,
+  "explanation": "포인트: 미래완료진행"
+ },
+ {
+  "id": "dankook-s3-15",
+  "type": "어법 빈칸",
+  "set": "세트 3",
+  "no": 15,
+  "question": "The government has neither the money _______________ the political will to rebuild the port.",
+  "choices": [
+   "or",
+   "and",
+   "nor",
+   "but"
+  ],
+  "answer": 2,
+  "explanation": "포인트: neither A nor B"
+ },
+ {
+  "id": "dankook-s3-16",
+  "type": "어법 오류",
+  "set": "세트 3",
+  "no": 16,
+  "question": "Many of the customs ①described in the book ②has disappeared, ③though a few ④survive in remote villages.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② has → have"
+ },
+ {
+  "id": "dankook-s3-17",
+  "type": "어법 오류",
+  "set": "세트 3",
+  "no": 17,
+  "question": "The new drug is ①as effective as, if not ②more effective than, the older one, and ③it causes ④fewer side effect.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ side effect → side effects"
+ },
+ {
+  "id": "dankook-s3-18",
+  "type": "어법 오류",
+  "set": "세트 3",
+  "no": 18,
+  "question": "①Surprising at the result, the researchers ②repeated the experiment ③to make sure that no error ④had been made.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① Surprising → Surprised"
+ },
+ {
+  "id": "dankook-s3-19",
+  "type": "어법 오류",
+  "set": "세트 3",
+  "no": 19,
+  "question": "The mayor promised ①to repair the roads, ②building two new schools, and ③to lower ④property taxes.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② building → to build(병렬)"
+ },
+ {
+  "id": "dankook-s3-20",
+  "type": "어법 오류",
+  "set": "세트 3",
+  "no": 20,
+  "question": "It is essential that every applicant ①submits the form ②by Friday, ③as late applications ④will not be considered.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① submits → submit"
+ },
+ {
+  "id": "dankook-s3-21",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 21,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "right",
+   "mistaken",
+   "popular",
+   "consistent"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "People do not weigh evidence evenly. They tend to notice, remember, and believe information that supports what they already think, and to overlook or explain away information that does not. This tendency, known as confirmation bias, operates even when nothing personal is at stake. In one study, participants were given a rule to discover and allowed to test examples; most tested only cases that they expected to fit their guess, and so never found out that their guess was wrong. The bias is especially strong on emotionally charged topics, where people who read the same mixed set of studies come away more convinced of their original position than before. The most reliable remedy is not greater intelligence, which often merely supplies better arguments for a favored view, but the deliberate habit of asking what evidence would prove oneself _______________."
+ },
+ {
+  "id": "dankook-s3-22",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 22,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "People recall supporting information more readily than opposing information.",
+   "The bias appears only when personal interests are involved.",
+   "Reading mixed evidence can strengthen a person's prior view.",
+   "High intelligence does not necessarily protect against the bias."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "People do not weigh evidence evenly. They tend to notice, remember, and believe information that supports what they already think, and to overlook or explain away information that does not. This tendency, known as confirmation bias, operates even when nothing personal is at stake. In one study, participants were given a rule to discover and allowed to test examples; most tested only cases that they expected to fit their guess, and so never found out that their guess was wrong. The bias is especially strong on emotionally charged topics, where people who read the same mixed set of studies come away more convinced of their original position than before. The most reliable remedy is not greater intelligence, which often merely supplies better arguments for a favored view, but the deliberate habit of asking what evidence would prove oneself _______________."
+ },
+ {
+  "id": "dankook-s3-23",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 23,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Visible disorder is the main cause of serious crime.",
+   "A once-celebrated theory of policing has been called into question.",
+   "Crime in New York rose throughout the 1990s.",
+   "The police should ignore minor offenses altogether."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The \"broken windows\" theory, proposed in 1982, holds that visible signs of disorder— broken windows, graffiti, litter—encourage more serious crime by signaling that no one is in control. On this basis, police in New York and other cities began in the 1990s to enforce laws against minor offenses strictly. Crime fell sharply, and the policy was widely credited. Later analysis has been less kind. Crime fell just as fast in cities that did not adopt the approach, which suggests that broader forces such as an improving economy were at work. Critics add that strict enforcement fell most heavily on poor and minority neighborhoods and damaged trust between residents and the police."
+ },
+ {
+  "id": "dankook-s3-24",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 24,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "The theory was first proposed in the 1990s.",
+   "Crime fell only in cities that used the approach.",
+   "Critics say the policy burdened some communities more than others.",
+   "Later analysts ruled out any role for the economy."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The \"broken windows\" theory, proposed in 1982, holds that visible signs of disorder— broken windows, graffiti, litter—encourage more serious crime by signaling that no one is in control. On this basis, police in New York and other cities began in the 1990s to enforce laws against minor offenses strictly. Crime fell sharply, and the policy was widely credited. Later analysis has been less kind. Crime fell just as fast in cities that did not adopt the approach, which suggests that broader forces such as an improving economy were at work. Critics add that strict enforcement fell most heavily on poor and minority neighborhoods and damaged trust between residents and the police."
+ },
+ {
+  "id": "dankook-s3-25",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 25,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "The roles of gut bacteria and the factors that shape them",
+   "The way antibiotics cure bowel disease",
+   "The dangers of a plant-based diet",
+   "The vitamins found in processed foods"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The human gut contains trillions of bacteria, collectively known as the microbiome. Far from being mere passengers, these microbes digest fibers that our own enzymes cannot break down, produce certain vitamins, and help train the immune system to distinguish harmless substances from threats. The composition of the microbiome differs greatly from one person to another and is shaped by diet, environment, and the use of antibiotics. A diet rich in varied plant foods tends to support a diverse community of microbes, while a diet dominated by processed foods tends to reduce that diversity. Low diversity has been linked to conditions such as obesity and inflammatory bowel disease. Researchers caution, however, that in most cases it is not yet clear whether an altered microbiome causes disease or merely results from it."
+ },
+ {
+  "id": "dankook-s3-26",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 26,
+  "question": "Which is the closest meaning to the phrase \"linked to\"?",
+  "choices": [
+   "blamed by",
+   "associated with",
+   "cured by",
+   "separated from"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The human gut contains trillions of bacteria, collectively known as the microbiome. Far from being mere passengers, these microbes digest fibers that our own enzymes cannot break down, produce certain vitamins, and help train the immune system to distinguish harmless substances from threats. The composition of the microbiome differs greatly from one person to another and is shaped by diet, environment, and the use of antibiotics. A diet rich in varied plant foods tends to support a diverse community of microbes, while a diet dominated by processed foods tends to reduce that diversity. Low diversity has been linked to conditions such as obesity and inflammatory bowel disease. Researchers caution, however, that in most cases it is not yet clear whether an altered microbiome causes disease or merely results from it."
+ },
+ {
+  "id": "dankook-s3-27",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 27,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "The microbiome is nearly identical from person to person.",
+   "Processed foods increase the diversity of gut microbes.",
+   "Gut microbes play no part in the immune system.",
+   "Whether changes in the microbiome cause disease remains uncertain."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The human gut contains trillions of bacteria, collectively known as the microbiome. Far from being mere passengers, these microbes digest fibers that our own enzymes cannot break down, produce certain vitamins, and help train the immune system to distinguish harmless substances from threats. The composition of the microbiome differs greatly from one person to another and is shaped by diet, environment, and the use of antibiotics. A diet rich in varied plant foods tends to support a diverse community of microbes, while a diet dominated by processed foods tends to reduce that diversity. Low diversity has been linked to conditions such as obesity and inflammatory bowel disease. Researchers caution, however, that in most cases it is not yet clear whether an altered microbiome causes disease or merely results from it."
+ },
+ {
+  "id": "dankook-s3-28",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 28,
+  "question": "Which is the closest meaning to the phrase \"all but ignored\"?",
+  "choices": [
+   "partly praised",
+   "almost entirely overlooked",
+   "openly criticized",
+   "carefully included"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In 1893 the historian Frederick Jackson Turner argued that the frontier—the moving line of settlement in the West—had shaped the American character. Life on the frontier, he claimed, stripped settlers of European habits and rewarded self-reliance, practicality, and a belief in equality. Since the census of 1890 had declared the frontier closed, Turner wondered what would sustain these qualities in the future. His thesis dominated the writing of American history for decades. Later historians have found much to criticize. Turner's account all but ignored Native Americans, whose land the settlers took, as well as the women, Mexican Americans, and Asian immigrants who also lived in the West. Nor was the frontier the land of independence he described: settlers relied heavily on the federal government for land grants, railways, and military protection."
+ },
+ {
+  "id": "dankook-s3-29",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 29,
+  "question": "According to Turner, what did frontier life foster?",
+  "choices": [
+   "Dependence on the federal government",
+   "Loyalty to European customs",
+   "Self-reliance and a belief in equality",
+   "The growth of large cities"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In 1893 the historian Frederick Jackson Turner argued that the frontier—the moving line of settlement in the West—had shaped the American character. Life on the frontier, he claimed, stripped settlers of European habits and rewarded self-reliance, practicality, and a belief in equality. Since the census of 1890 had declared the frontier closed, Turner wondered what would sustain these qualities in the future. His thesis dominated the writing of American history for decades. Later historians have found much to criticize. Turner's account all but ignored Native Americans, whose land the settlers took, as well as the women, Mexican Americans, and Asian immigrants who also lived in the West. Nor was the frontier the land of independence he described: settlers relied heavily on the federal government for land grants, railways, and military protection."
+ },
+ {
+  "id": "dankook-s3-30",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 30,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "Turner presented his thesis shortly after the frontier was declared closed.",
+   "His view was influential for many years.",
+   "Later historians point to groups that he left out.",
+   "Settlers in the West received little help from the federal government."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "In 1893 the historian Frederick Jackson Turner argued that the frontier—the moving line of settlement in the West—had shaped the American character. Life on the frontier, he claimed, stripped settlers of European habits and rewarded self-reliance, practicality, and a belief in equality. Since the census of 1890 had declared the frontier closed, Turner wondered what would sustain these qualities in the future. His thesis dominated the writing of American history for decades. Later historians have found much to criticize. Turner's account all but ignored Native Americans, whose land the settlers took, as well as the women, Mexican Americans, and Asian immigrants who also lived in the West. Nor was the frontier the land of independence he described: settlers relied heavily on the federal government for land grants, railways, and military protection."
+ },
+ {
+  "id": "dankook-s3-31",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 31,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "In other words",
+   "On the other hand",
+   "Even so",
+   "By chance"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In 1968 the biologist Garrett Hardin described what he called the tragedy of the commons. Imagine a pasture open to all. Each herder gains the full benefit of adding one more animal, while the cost of overgrazing is shared by everyone. Acting rationally, each adds animals until the pasture is ruined. Hardin concluded that shared resources must be either privatized or controlled by the state. The political scientist Elinor Ostrom showed that this conclusion was too pessimistic. Studying fishing villages, irrigation systems, and forests around the world, she found many communities that had managed common resources successfully for centuries. They did so through rules they had devised themselves, with clear boundaries, monitoring by members, and penalties for those who broke the rules. _______________, the tragedy is not inevitable; it depends on whether users can communicate and enforce agreements."
+ },
+ {
+  "id": "dankook-s3-32",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 32,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Hardin believed that communities manage shared resources well.",
+   "Ostrom found long-lasting examples of local management of shared resources.",
+   "Ostrom argued that state control is the only solution.",
+   "In Hardin's example, each herder alone bears the cost of overgrazing."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In 1968 the biologist Garrett Hardin described what he called the tragedy of the commons. Imagine a pasture open to all. Each herder gains the full benefit of adding one more animal, while the cost of overgrazing is shared by everyone. Acting rationally, each adds animals until the pasture is ruined. Hardin concluded that shared resources must be either privatized or controlled by the state. The political scientist Elinor Ostrom showed that this conclusion was too pessimistic. Studying fishing villages, irrigation systems, and forests around the world, she found many communities that had managed common resources successfully for centuries. They did so through rules they had devised themselves, with clear boundaries, monitoring by members, and penalties for those who broke the rules. _______________, the tragedy is not inevitable; it depends on whether users can communicate and enforce agreements."
+ },
+ {
+  "id": "dankook-s3-33",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 33,
+  "question": "Which is the most appropriate order for (A), (B), and (C)?",
+  "choices": [
+   "(A) - (C) - (B)",
+   "(B) - (A) - (C)",
+   "(C) - (B) - (A)",
+   "(B) - (C) - (A)"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Of the roughly 7,000 languages spoken today, about half are expected to disappear by the end of this century. (A) As a result, parents stop passing the old language to their children, and within two or three generations it survives only among the elderly.\n\n(B) Languages rarely die because their speakers die; more often, speakers abandon them.\n\n(C) They do so because a dominant language—of the state, the schools, or the marketplace—offers better prospects for work and social advancement.\n\nWith each language that vanishes, knowledge encoded in its vocabulary, such as names for local plants and their uses, is lost as well."
+ },
+ {
+  "id": "dankook-s3-34",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 34,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Languages vanish mainly when speakers shift to a dominant language, and knowledge is lost with them.",
+   "The number of languages in the world is steadily increasing.",
+   "Elderly speakers refuse to teach their languages to the young.",
+   "Schools should teach the names of local plants."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Of the roughly 7,000 languages spoken today, about half are expected to disappear by the end of this century. (A) As a result, parents stop passing the old language to their children, and within two or three generations it survives only among the elderly.\n\n(B) Languages rarely die because their speakers die; more often, speakers abandon them.\n\n(C) They do so because a dominant language—of the state, the schools, or the marketplace—offers better prospects for work and social advancement.\n\nWith each language that vanishes, knowledge encoded in its vocabulary, such as names for local plants and their uses, is lost as well."
+ },
+ {
+  "id": "dankook-s3-35",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 35,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "Rather ─ even though",
+   "Therefore ─ because",
+   "Likewise ─ so that",
+   "Otherwise ─ unless"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The psychologist Mihaly Csikszentmihalyi spent decades asking people when they felt most alive. Their answers surprised him. The best moments, they reported, did not come during rest or entertainment. (A)_______________, they came when a person was fully absorbed in a difficult but manageable task—a surgeon operating, a climber on a rock face, a musician working through a hard passage. He called this state flow.\n\nFlow has several marks. Attention is so completely taken up by the activity that awareness of time and of oneself fades. The goals are clear, and feedback is immediate: the climber knows at once whether a move has succeeded. Above all, the challenge of the task must match the person's skill. If the task is too easy, the result is boredom; if it is too hard, anxiety. Flow lies in the narrow channel between the two.\n\nOne consequence is that people often experience flow more at work than in their free time, (B)_______________ they say they would rather be at leisure. Work tends to supply goals, feedback, and challenges, while unstructured free time frequently does not. Csikszentmihalyi concluded that enjoyment is not something that happens to us but something we make happen, by seeking tasks that stretch our abilities."
+ },
+ {
+  "id": "dankook-s3-36",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 36,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Flow is most common during passive entertainment.",
+   "In a state of flow, people are highly conscious of themselves.",
+   "A task far beyond one's skill tends to produce anxiety rather than flow.",
+   "People report less flow at work than in their free time."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The psychologist Mihaly Csikszentmihalyi spent decades asking people when they felt most alive. Their answers surprised him. The best moments, they reported, did not come during rest or entertainment. (A)_______________, they came when a person was fully absorbed in a difficult but manageable task—a surgeon operating, a climber on a rock face, a musician working through a hard passage. He called this state flow.\n\nFlow has several marks. Attention is so completely taken up by the activity that awareness of time and of oneself fades. The goals are clear, and feedback is immediate: the climber knows at once whether a move has succeeded. Above all, the challenge of the task must match the person's skill. If the task is too easy, the result is boredom; if it is too hard, anxiety. Flow lies in the narrow channel between the two.\n\nOne consequence is that people often experience flow more at work than in their free time, (B)_______________ they say they would rather be at leisure. Work tends to supply goals, feedback, and challenges, while unstructured free time frequently does not. Csikszentmihalyi concluded that enjoyment is not something that happens to us but something we make happen, by seeking tasks that stretch our abilities."
+ },
+ {
+  "id": "dankook-s3-37",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 37,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Leisure is the main source of human happiness.",
+   "Deep enjoyment comes from absorbing challenges matched to one's skill.",
+   "Surgeons and climbers have similar personalities.",
+   "Working hours should be reduced."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The psychologist Mihaly Csikszentmihalyi spent decades asking people when they felt most alive. Their answers surprised him. The best moments, they reported, did not come during rest or entertainment. (A)_______________, they came when a person was fully absorbed in a difficult but manageable task—a surgeon operating, a climber on a rock face, a musician working through a hard passage. He called this state flow.\n\nFlow has several marks. Attention is so completely taken up by the activity that awareness of time and of oneself fades. The goals are clear, and feedback is immediate: the climber knows at once whether a move has succeeded. Above all, the challenge of the task must match the person's skill. If the task is too easy, the result is boredom; if it is too hard, anxiety. Flow lies in the narrow channel between the two.\n\nOne consequence is that people often experience flow more at work than in their free time, (B)_______________ they say they would rather be at leisure. Work tends to supply goals, feedback, and challenges, while unstructured free time frequently does not. Csikszentmihalyi concluded that enjoyment is not something that happens to us but something we make happen, by seeking tasks that stretch our abilities."
+ },
+ {
+  "id": "dankook-s3-38",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 38,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "Yet ─ a matter of debate",
+   "So ─ beyond doubt",
+   "Indeed ─ widely accepted",
+   "Thus ─ of little interest"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Children acquire their first language with an ease that adults learning a second language can only envy. This contrast has led many researchers to propose a critical period: a window in early life during which the brain is especially prepared to learn language, and after which the ability declines. The strongest evidence comes from people who were not exposed to any language in childhood. Deaf children born to hearing parents, for instance, sometimes do not encounter sign language until adolescence. Those who begin late rarely master its grammar fully, however many years they use it, whereas those exposed from infancy become fluent.\n\nFor second languages the picture is less clear-cut. Adults often learn vocabulary and basic grammar faster than children at first, because they can use study strategies and their knowledge of a first language. (A)__________, in the long run, those who start young are far more likely to end up with a native-like accent and an intuitive command of grammar. One very large study of learners of English found that the ability to learn grammar remains strong until the late teens and then declines steadily. Whether this decline reflects changes in the brain or simply changes in life—less time, less immersion, more interference from the first language—remains (B)__________."
+ },
+ {
+  "id": "dankook-s3-39",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 39,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "People who learn a first language late seldom master its grammar completely.",
+   "Adults may progress faster than children in the early stages of learning.",
+   "Those who start young are more likely to sound like native speakers.",
+   "The large study found that grammar-learning ability drops sharply at the age of five."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Children acquire their first language with an ease that adults learning a second language can only envy. This contrast has led many researchers to propose a critical period: a window in early life during which the brain is especially prepared to learn language, and after which the ability declines. The strongest evidence comes from people who were not exposed to any language in childhood. Deaf children born to hearing parents, for instance, sometimes do not encounter sign language until adolescence. Those who begin late rarely master its grammar fully, however many years they use it, whereas those exposed from infancy become fluent.\n\nFor second languages the picture is less clear-cut. Adults often learn vocabulary and basic grammar faster than children at first, because they can use study strategies and their knowledge of a first language. (A)__________, in the long run, those who start young are far more likely to end up with a native-like accent and an intuitive command of grammar. One very large study of learners of English found that the ability to learn grammar remains strong until the late teens and then declines steadily. Whether this decline reflects changes in the brain or simply changes in life—less time, less immersion, more interference from the first language—remains (B)__________."
+ },
+ {
+  "id": "dankook-s3-40",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 40,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "The evidence for, and the limits of, a critical period in language learning",
+   "Methods of teaching sign language to deaf children",
+   "The reasons adults cannot learn vocabulary",
+   "The history of English education"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Children acquire their first language with an ease that adults learning a second language can only envy. This contrast has led many researchers to propose a critical period: a window in early life during which the brain is especially prepared to learn language, and after which the ability declines. The strongest evidence comes from people who were not exposed to any language in childhood. Deaf children born to hearing parents, for instance, sometimes do not encounter sign language until adolescence. Those who begin late rarely master its grammar fully, however many years they use it, whereas those exposed from infancy become fluent.\n\nFor second languages the picture is less clear-cut. Adults often learn vocabulary and basic grammar faster than children at first, because they can use study strategies and their knowledge of a first language. (A)__________, in the long run, those who start young are far more likely to end up with a native-like accent and an intuitive command of grammar. One very large study of learners of English found that the ability to learn grammar remains strong until the late teens and then declines steadily. Whether this decline reflects changes in the brain or simply changes in life—less time, less immersion, more interference from the first language—remains (B)__________."
+ },
+ {
+  "id": "dankook-s4-1",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 1,
+  "question": "The scandal left an **indelible** stain on his reputation.",
+  "choices": [
+   "faint",
+   "permanent",
+   "unfair",
+   "sudden"
+  ],
+  "answer": 1,
+  "explanation": "정답: indelible 지울 수 없는 = permanent"
+ },
+ {
+  "id": "dankook-s4-2",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 2,
+  "question": "The manager tried to **placate** the angry customers by offering refunds.",
+  "choices": [
+   "mollify",
+   "ignore",
+   "warn",
+   "identify"
+  ],
+  "answer": 0,
+  "explanation": "정답: placate 달래다 = mollify"
+ },
+ {
+  "id": "dankook-s4-3",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 3,
+  "question": "The witness gave a **lucid** account of the accident.",
+  "choices": [
+   "biased",
+   "brief",
+   "emotional",
+   "clear"
+  ],
+  "answer": 3,
+  "explanation": "정답: lucid 명료한 = clear"
+ },
+ {
+  "id": "dankook-s4-4",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 4,
+  "question": "The region's **arid** climate makes farming difficult.",
+  "choices": [
+   "humid",
+   "variable",
+   "dry",
+   "mild"
+  ],
+  "answer": 2,
+  "explanation": "정답: arid 건조한 = dry"
+ },
+ {
+  "id": "dankook-s4-5",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 5,
+  "question": "The firm's **precarious** finances worried its investors.",
+  "choices": [
+   "unstable",
+   "secret",
+   "complex",
+   "improving"
+  ],
+  "answer": 0,
+  "explanation": "정답: precarious 불안정한 = unstable"
+ },
+ {
+  "id": "dankook-s4-6",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 6,
+  "question": "She has a **penchant** for collecting old maps.",
+  "choices": [
+   "talent",
+   "fondness",
+   "budget",
+   "reputation"
+  ],
+  "answer": 1,
+  "explanation": "정답: penchant 애호 = fondness"
+ },
+ {
+  "id": "dankook-s4-7",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 7,
+  "question": "The author's **terse** style leaves much unsaid.",
+  "choices": [
+   "ornate",
+   "humorous",
+   "concise",
+   "archaic"
+  ],
+  "answer": 2,
+  "explanation": "정답: terse 간결한 = concise"
+ },
+ {
+  "id": "dankook-s4-8",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 8,
+  "question": "Officials sought to **allay** public fears about the new vaccine.",
+  "choices": [
+   "exploit",
+   "measure",
+   "confirm",
+   "soothe"
+  ],
+  "answer": 3,
+  "explanation": "정답: allay 가라앉히다 = soothe"
+ },
+ {
+  "id": "dankook-s4-9",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 9,
+  "question": "The old law has long since fallen into **desuetude**.",
+  "choices": [
+   "disuse",
+   "dispute",
+   "favor",
+   "confusion"
+  ],
+  "answer": 0,
+  "explanation": "정답: desuetude 폐지 상태 = disuse"
+ },
+ {
+  "id": "dankook-s4-10",
+  "type": "동의어",
+  "set": "세트 4",
+  "no": 10,
+  "question": "The team's **tenacity** eventually wore down the opposition.",
+  "choices": [
+   "speed",
+   "perseverance",
+   "cunning",
+   "unity"
+  ],
+  "answer": 1,
+  "explanation": "정답: tenacity 끈기 = perseverance"
+ },
+ {
+  "id": "dankook-s4-11",
+  "type": "어법 빈칸",
+  "set": "세트 4",
+  "no": 11,
+  "question": "The scientist _______________ research led to the vaccine received little credit at the time.",
+  "choices": [
+   "who",
+   "whom",
+   "which",
+   "whose"
+  ],
+  "answer": 3,
+  "explanation": "포인트: whose"
+ },
+ {
+  "id": "dankook-s4-12",
+  "type": "어법 빈칸",
+  "set": "세트 4",
+  "no": 12,
+  "question": "The road _______________ for repairs since last Monday.",
+  "choices": [
+   "has been closed",
+   "was closed",
+   "is closing",
+   "had closed"
+  ],
+  "answer": 0,
+  "explanation": "포인트: since + 현재완료 수동"
+ },
+ {
+  "id": "dankook-s4-13",
+  "type": "어법 빈칸",
+  "set": "세트 4",
+  "no": 13,
+  "question": "_______________ the evidence, the jury had no choice but to acquit the defendant.",
+  "choices": [
+   "Given",
+   "Giving",
+   "To give",
+   "Gave"
+  ],
+  "answer": 0,
+  "explanation": "포인트: Given(…을 고려하면)"
+ },
+ {
+  "id": "dankook-s4-14",
+  "type": "어법 빈칸",
+  "set": "세트 4",
+  "no": 14,
+  "question": "So _______________ that the audience demanded three encores.",
+  "choices": [
+   "the performance was brilliant",
+   "was brilliant the performance",
+   "brilliant was the performance",
+   "brilliant the performance was"
+  ],
+  "answer": 2,
+  "explanation": "포인트: So + 형용사 + 동사 + 주어 도치"
+ },
+ {
+  "id": "dankook-s4-15",
+  "type": "어법 빈칸",
+  "set": "세트 4",
+  "no": 15,
+  "question": "The children were made _______________ their rooms before dinner.",
+  "choices": [
+   "clean",
+   "to clean",
+   "cleaning",
+   "cleaned"
+  ],
+  "answer": 1,
+  "explanation": "포인트: be made + to V"
+ },
+ {
+  "id": "dankook-s4-16",
+  "type": "어법 오류",
+  "set": "세트 4",
+  "no": 16,
+  "question": "The committee ①has decided ②to postpone ③discussing the proposal until all the members ④will be present.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ will be → are(시간 부사절)"
+ },
+ {
+  "id": "dankook-s4-17",
+  "type": "어법 오류",
+  "set": "세트 4",
+  "no": 17,
+  "question": "①Like many writers of his generation, Orwell was deeply ②concerning with the ③way in which language ④can be used to deceive.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② concerning → concerned"
+ },
+ {
+  "id": "dankook-s4-18",
+  "type": "어법 오류",
+  "set": "세트 4",
+  "no": 18,
+  "question": "The number of tourists ①visiting the island ②have doubled ③since the airport ④was built.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② have → has"
+ },
+ {
+  "id": "dankook-s4-19",
+  "type": "어법 오류",
+  "set": "세트 4",
+  "no": 19,
+  "question": "Rarely ①the public has been ②so divided ③over an issue that ④affects so few people directly.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① → has the public been(도치)"
+ },
+ {
+  "id": "dankook-s4-20",
+  "type": "어법 오류",
+  "set": "세트 4",
+  "no": 20,
+  "question": "The report recommends ①that the factory ②be closed, the workers ③retrained, and the site ④to clean up at the company's expense.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ to clean up → cleaned up(병렬)"
+ },
+ {
+  "id": "dankook-s4-21",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 21,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "who were promised the same bonus at the end of the year",
+   "who had received no training",
+   "who taught much larger classes",
+   "who had refused the bonus"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Most people would refuse a bet that offers an equal chance of winning $110 or losing $100, even though the odds favor them. The psychologists Daniel Kahneman and Amos Tversky explained such choices with the concept of loss aversion: losses hurt roughly twice as much as gains of the same size please. The idea accounts for many everyday puzzles. Investors hold on to falling shares because selling would make the loss real. Homeowners refuse reasonable offers below the price they originally paid. Loss aversion can also be put to good use. In one experiment, teachers who were given a bonus in advance and told that they would have to return it if their students did not improve achieved better results than teachers _______________."
+ },
+ {
+  "id": "dankook-s4-22",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 22,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Most people accept any bet whose odds favor them.",
+   "Gains are felt about twice as strongly as losses.",
+   "Reluctance to make a loss real can keep investors from selling.",
+   "Loss aversion cannot be used to motivate people."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Most people would refuse a bet that offers an equal chance of winning $110 or losing $100, even though the odds favor them. The psychologists Daniel Kahneman and Amos Tversky explained such choices with the concept of loss aversion: losses hurt roughly twice as much as gains of the same size please. The idea accounts for many everyday puzzles. Investors hold on to falling shares because selling would make the loss real. Homeowners refuse reasonable offers below the price they originally paid. Loss aversion can also be put to good use. In one experiment, teachers who were given a bonus in advance and told that they would have to return it if their students did not improve achieved better results than teachers _______________."
+ },
+ {
+  "id": "dankook-s4-23",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 23,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "The telegraph was too expensive for most newspapers.",
+   "The telegraph reshaped both the speed and the style of news reporting.",
+   "The Associated Press favored one political party.",
+   "News traveled slowly before the 1840s."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Before the telegraph, news traveled no faster than a horse or a ship. A battle fought in January might be reported in a distant capital in March. The telegraph, introduced in the 1840s, cut this delay to minutes, and newspapers quickly organized themselves around it. Because sending a message was charged by the word, reporters learned to put the most important facts first and to strip away ornament—the origin of the modern news style. Because the lines were expensive, newspapers pooled their resources in agencies such as the Associated Press, which supplied the same reports to papers of every political leaning and therefore had to keep them neutral in tone. A technology built for speed thus changed not only when readers learned of events but how those events were written."
+ },
+ {
+  "id": "dankook-s4-24",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 24,
+  "question": "According to the passage, why did agency reports adopt a neutral tone?",
+  "choices": [
+   "The government regulated their content.",
+   "Reporters of the time had no political opinions.",
+   "They were supplied to newspapers with differing political views.",
+   "The telegraph could not carry long messages."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Before the telegraph, news traveled no faster than a horse or a ship. A battle fought in January might be reported in a distant capital in March. The telegraph, introduced in the 1840s, cut this delay to minutes, and newspapers quickly organized themselves around it. Because sending a message was charged by the word, reporters learned to put the most important facts first and to strip away ornament—the origin of the modern news style. Because the lines were expensive, newspapers pooled their resources in agencies such as the Associated Press, which supplied the same reports to papers of every political leaning and therefore had to keep them neutral in tone. A technology built for speed thus changed not only when readers learned of events but how those events were written."
+ },
+ {
+  "id": "dankook-s4-25",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 25,
+  "question": "Which does the phrase \"A more promising approach\" refer to?",
+  "choices": [
+   "Relying on willpower",
+   "Changing the circumstances that trigger a habit",
+   "Increasing the reward for a behavior",
+   "Repeating an action more often"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Much of what we do each day is not decided but repeated. Researchers estimate that a large share of daily actions are habits—behaviors triggered automatically by a familiar cue, such as a time of day, a place, or a preceding action. Habits form because the brain is constantly looking for ways to save effort; once a sequence of actions has been repeated often enough in the same setting, control passes from the regions involved in deliberate choice to those that handle routine. This efficiency has a cost: habits persist even after the reward that created them has lost its value. People continue to eat stale popcorn in a cinema simply because they have always eaten popcorn there. For the same reason, willpower alone is a poor tool for changing behavior. A more promising approach is to alter the cue—by taking a different route home, for example, or keeping the phone in another room."
+ },
+ {
+  "id": "dankook-s4-26",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 26,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Nearly all daily actions result from deliberate decisions.",
+   "Habits disappear as soon as their rewards lose value.",
+   "The brain forms habits in order to conserve effort.",
+   "The popcorn example shows the strength of willpower."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Much of what we do each day is not decided but repeated. Researchers estimate that a large share of daily actions are habits—behaviors triggered automatically by a familiar cue, such as a time of day, a place, or a preceding action. Habits form because the brain is constantly looking for ways to save effort; once a sequence of actions has been repeated often enough in the same setting, control passes from the regions involved in deliberate choice to those that handle routine. This efficiency has a cost: habits persist even after the reward that created them has lost its value. People continue to eat stale popcorn in a cinema simply because they have always eaten popcorn there. For the same reason, willpower alone is a poor tool for changing behavior. A more promising approach is to alter the cue—by taking a different route home, for example, or keeping the phone in another room."
+ },
+ {
+  "id": "dankook-s4-27",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 27,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "How habits form and why they are hard to break",
+   "The nutritional value of cinema snacks",
+   "The regions of the brain that store memories",
+   "The decline of willpower in modern society"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Much of what we do each day is not decided but repeated. Researchers estimate that a large share of daily actions are habits—behaviors triggered automatically by a familiar cue, such as a time of day, a place, or a preceding action. Habits form because the brain is constantly looking for ways to save effort; once a sequence of actions has been repeated often enough in the same setting, control passes from the regions involved in deliberate choice to those that handle routine. This efficiency has a cost: habits persist even after the reward that created them has lost its value. People continue to eat stale popcorn in a cinema simply because they have always eaten popcorn there. For the same reason, willpower alone is a poor tool for changing behavior. A more promising approach is to alter the cue—by taking a different route home, for example, or keeping the phone in another room."
+ },
+ {
+  "id": "dankook-s4-28",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 28,
+  "question": "Which is the closest meaning to the phrase \"in disrepute\"?",
+  "choices": [
+   "widely discredited",
+   "newly popular",
+   "under revision",
+   "officially banned"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "When the German meteorologist Alfred Wegener proposed in 1912 that the continents had once been joined and had slowly drifted apart, he had striking evidence. The coastlines of South America and Africa fit together like pieces of a puzzle. Identical fossils of land animals were found on both sides of the Atlantic, and the same rock formations appeared on both shores. Most geologists nevertheless rejected the idea. Wegener was an outsider to their field, and, more seriously, he could not explain what force could move continents through solid ocean floor. The mechanism he suggested was easily shown to be far too weak. Wegener died on an expedition to Greenland in 1930, his theory still in disrepute. Only in the 1960s, when studies of the seafloor revealed that new crust forms at mid-ocean ridges and spreads outward, did his central claim win acceptance as part of the theory of plate tectonics."
+ },
+ {
+  "id": "dankook-s4-29",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 29,
+  "question": "According to the passage, why did most geologists reject Wegener's idea?",
+  "choices": [
+   "His fossil evidence had been forged.",
+   "He offered no convincing mechanism for the movement.",
+   "The coastlines he compared did not match.",
+   "He refused to publish his findings."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "When the German meteorologist Alfred Wegener proposed in 1912 that the continents had once been joined and had slowly drifted apart, he had striking evidence. The coastlines of South America and Africa fit together like pieces of a puzzle. Identical fossils of land animals were found on both sides of the Atlantic, and the same rock formations appeared on both shores. Most geologists nevertheless rejected the idea. Wegener was an outsider to their field, and, more seriously, he could not explain what force could move continents through solid ocean floor. The mechanism he suggested was easily shown to be far too weak. Wegener died on an expedition to Greenland in 1930, his theory still in disrepute. Only in the 1960s, when studies of the seafloor revealed that new crust forms at mid-ocean ridges and spreads outward, did his central claim win acceptance as part of the theory of plate tectonics."
+ },
+ {
+  "id": "dankook-s4-30",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 30,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "Similar fossils found on separate continents supported the idea.",
+   "Wegener had been trained as a geologist.",
+   "Wegener did not live to see his idea accepted.",
+   "Seafloor research in the 1960s supported his central claim."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "When the German meteorologist Alfred Wegener proposed in 1912 that the continents had once been joined and had slowly drifted apart, he had striking evidence. The coastlines of South America and Africa fit together like pieces of a puzzle. Identical fossils of land animals were found on both sides of the Atlantic, and the same rock formations appeared on both shores. Most geologists nevertheless rejected the idea. Wegener was an outsider to their field, and, more seriously, he could not explain what force could move continents through solid ocean floor. The mechanism he suggested was easily shown to be far too weak. Wegener died on an expedition to Greenland in 1930, his theory still in disrepute. Only in the 1960s, when studies of the seafloor revealed that new crust forms at mid-ocean ridges and spreads outward, did his central claim win acceptance as part of the theory of plate tectonics."
+ },
+ {
+  "id": "dankook-s4-31",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 31,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "because",
+   "while",
+   "unless",
+   "so"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In 1899 the economist Thorstein Veblen observed that the wealthy often buy things not for their usefulness but for what the purchase announces. He called this conspicuous consumption. A watch that costs as much as a car keeps time no better than a cheap one; its function is to show that the owner can afford it. For such goods, the usual law of demand is reversed: raising the price can make the product more desirable, _______________ lowering it can destroy its appeal. Veblen argued that the habit spreads downward. Each social class imitates the one above it, so that even families of modest means spend on display what they might have saved. More than a century later, the pattern is visible in the logos printed prominently on clothing and in the carefully staged photographs people share online."
+ },
+ {
+  "id": "dankook-s4-32",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 32,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Expensive watches keep much better time than cheap ones.",
+   "Veblen held that the lower classes ignore the habits of the upper classes.",
+   "For some goods, a higher price increases demand.",
+   "Conspicuous consumption has disappeared in the present day."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In 1899 the economist Thorstein Veblen observed that the wealthy often buy things not for their usefulness but for what the purchase announces. He called this conspicuous consumption. A watch that costs as much as a car keeps time no better than a cheap one; its function is to show that the owner can afford it. For such goods, the usual law of demand is reversed: raising the price can make the product more desirable, _______________ lowering it can destroy its appeal. Veblen argued that the habit spreads downward. Each social class imitates the one above it, so that even families of modest means spend on display what they might have saved. More than a century later, the pattern is visible in the logos printed prominently on clothing and in the carefully staged photographs people share online."
+ },
+ {
+  "id": "dankook-s4-33",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 33,
+  "question": "Which is the most appropriate order for (A), (B), and (C)?",
+  "choices": [
+   "(A) - (B) - (C)",
+   "(B) - (A) - (C)",
+   "(B) - (C) - (A)",
+   "(C) - (A) - (B)"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Before a scientific paper is published, it is usually sent to several experts in the same field, who judge whether its methods are sound and its conclusions justified. This process is called peer review.\n\n(A) Reviewers are unpaid and busy, and they seldom have the time or the data to repeat an experiment.\n\n(B) It is often described as a guarantee of quality, but its limits are well known.\n\n(C) Consequently, errors and even fraud sometimes pass undetected, to be discovered only when other laboratories fail to reproduce the results.\n\nFor all its flaws, most scientists regard peer review as better than any alternative yet proposed."
+ },
+ {
+  "id": "dankook-s4-34",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 34,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Reviewers typically repeat the experiments they review.",
+   "Peer review detects every case of fraud.",
+   "Reviewers are well paid for their work.",
+   "Scientists generally consider peer review imperfect but worthwhile."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Before a scientific paper is published, it is usually sent to several experts in the same field, who judge whether its methods are sound and its conclusions justified. This process is called peer review.\n\n(A) Reviewers are unpaid and busy, and they seldom have the time or the data to repeat an experiment.\n\n(B) It is often described as a guarantee of quality, but its limits are well known.\n\n(C) Consequently, errors and even fraud sometimes pass undetected, to be discovered only when other laboratories fail to reproduce the results.\n\nFor all its flaws, most scientists regard peer review as better than any alternative yet proposed."
+ },
+ {
+  "id": "dankook-s4-35",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 35,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "In other words ─ instead of",
+   "However ─ because of",
+   "For example ─ in spite of",
+   "Otherwise ─ as a result of"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Loneliness is not the same as being alone. A person may live alone and feel content, or be surrounded by others and feel isolated. Researchers define loneliness as the distress that arises when the social connections a person has fall short of those the person wants. (A)_______________, it is a subjective experience, and it cannot be measured simply by counting contacts.\n\nIts effects on health, however, are measurable. Large studies that followed people over many years have found that chronic loneliness is associated with higher rates of heart disease, depression, and dementia, and with a higher risk of early death. One explanation is biological: feeling isolated keeps the body's stress response switched on, raising blood pressure and weakening the immune system. Another is behavioral: lonely people sleep worse, exercise less, and are less likely to have someone who urges them to see a doctor.\n\nGovernments have begun to respond. Britain appointed a minister for loneliness in 2018, and doctors in several countries now practice \"social prescribing,\" referring patients to walking groups, choirs, or volunteer work (B)_______________ prescribing medication. Whether such programs work on a large scale is not yet known, but they reflect a growing recognition that social connection is a matter of public health."
+ },
+ {
+  "id": "dankook-s4-36",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 36,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "A person who lives alone is not necessarily lonely.",
+   "Loneliness can be measured accurately by counting social contacts.",
+   "Chronic loneliness is associated with several diseases.",
+   "Some doctors refer patients to group activities."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Loneliness is not the same as being alone. A person may live alone and feel content, or be surrounded by others and feel isolated. Researchers define loneliness as the distress that arises when the social connections a person has fall short of those the person wants. (A)_______________, it is a subjective experience, and it cannot be measured simply by counting contacts.\n\nIts effects on health, however, are measurable. Large studies that followed people over many years have found that chronic loneliness is associated with higher rates of heart disease, depression, and dementia, and with a higher risk of early death. One explanation is biological: feeling isolated keeps the body's stress response switched on, raising blood pressure and weakening the immune system. Another is behavioral: lonely people sleep worse, exercise less, and are less likely to have someone who urges them to see a doctor.\n\nGovernments have begun to respond. Britain appointed a minister for loneliness in 2018, and doctors in several countries now practice \"social prescribing,\" referring patients to walking groups, choirs, or volunteer work (B)_______________ prescribing medication. Whether such programs work on a large scale is not yet known, but they reflect a growing recognition that social connection is a matter of public health."
+ },
+ {
+  "id": "dankook-s4-37",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 37,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "Loneliness as a subjective condition with serious consequences for health",
+   "The benefits of living alone",
+   "The history of Britain's health ministry",
+   "The relationship between exercise and sleep"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Loneliness is not the same as being alone. A person may live alone and feel content, or be surrounded by others and feel isolated. Researchers define loneliness as the distress that arises when the social connections a person has fall short of those the person wants. (A)_______________, it is a subjective experience, and it cannot be measured simply by counting contacts.\n\nIts effects on health, however, are measurable. Large studies that followed people over many years have found that chronic loneliness is associated with higher rates of heart disease, depression, and dementia, and with a higher risk of early death. One explanation is biological: feeling isolated keeps the body's stress response switched on, raising blood pressure and weakening the immune system. Another is behavioral: lonely people sleep worse, exercise less, and are less likely to have someone who urges them to see a doctor.\n\nGovernments have begun to respond. Britain appointed a minister for loneliness in 2018, and doctors in several countries now practice \"social prescribing,\" referring patients to walking groups, choirs, or volunteer work (B)_______________ prescribing medication. Whether such programs work on a large scale is not yet known, but they reflect a growing recognition that social connection is a matter of public health."
+ },
+ {
+  "id": "dankook-s4-38",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 38,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "Neither ─ rather than",
+   "Each ─ as well as",
+   "Both ─ in addition to",
+   "Either ─ owing to"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Complaints that the language is in decline are as old as writing about language. In the eighteenth century, Jonathan Swift proposed an academy to stop English from changing; in the twentieth, critics lamented that young people could no longer speak or write properly. Linguists call this attitude prescriptivism: the belief that there is a correct form of the language, usually that of an earlier generation, and that departures from it are errors.\n\nMost linguists take a different view. Every living language changes continuously, and the changes that one generation condemns are the standard usage of the next. The word \"nice\" once meant \"foolish\"; \"you\" was once used only for more than one person. (A)_______________ of these shifts made English less capable of expressing thought. Change is not decay but the ordinary condition of a language that people actually use. This does not mean that rules are pointless. Standard written forms allow people who speak very differently to understand one another, and command of them still opens doors in education and employment. The descriptive linguist's point is narrower: such standards are social conventions, (B)_______________ laws of logic, and the dialects that differ from them are not failed attempts at the standard but systems with consistent rules of their own."
+ },
+ {
+  "id": "dankook-s4-39",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 39,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Swift welcomed the changes taking place in English.",
+   "Linguists hold that nonstandard dialects lack rules.",
+   "Some words accepted today once had quite different meanings.",
+   "The passage argues that standard forms have no practical value."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Complaints that the language is in decline are as old as writing about language. In the eighteenth century, Jonathan Swift proposed an academy to stop English from changing; in the twentieth, critics lamented that young people could no longer speak or write properly. Linguists call this attitude prescriptivism: the belief that there is a correct form of the language, usually that of an earlier generation, and that departures from it are errors.\n\nMost linguists take a different view. Every living language changes continuously, and the changes that one generation condemns are the standard usage of the next. The word \"nice\" once meant \"foolish\"; \"you\" was once used only for more than one person. (A)_______________ of these shifts made English less capable of expressing thought. Change is not decay but the ordinary condition of a language that people actually use. This does not mean that rules are pointless. Standard written forms allow people who speak very differently to understand one another, and command of them still opens doors in education and employment. The descriptive linguist's point is narrower: such standards are social conventions, (B)_______________ laws of logic, and the dialects that differ from them are not failed attempts at the standard but systems with consistent rules of their own."
+ },
+ {
+  "id": "dankook-s4-40",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 40,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Language change is natural, and standards are conventions rather than proof of decline.",
+   "English has become less expressive over time.",
+   "Academies are needed to protect languages from change.",
+   "Young people speak worse than earlier generations did."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Complaints that the language is in decline are as old as writing about language. In the eighteenth century, Jonathan Swift proposed an academy to stop English from changing; in the twentieth, critics lamented that young people could no longer speak or write properly. Linguists call this attitude prescriptivism: the belief that there is a correct form of the language, usually that of an earlier generation, and that departures from it are errors.\n\nMost linguists take a different view. Every living language changes continuously, and the changes that one generation condemns are the standard usage of the next. The word \"nice\" once meant \"foolish\"; \"you\" was once used only for more than one person. (A)_______________ of these shifts made English less capable of expressing thought. Change is not decay but the ordinary condition of a language that people actually use. This does not mean that rules are pointless. Standard written forms allow people who speak very differently to understand one another, and command of them still opens doors in education and employment. The descriptive linguist's point is narrower: such standards are social conventions, (B)_______________ laws of logic, and the dialects that differ from them are not failed attempts at the standard but systems with consistent rules of their own."
+ },
+ {
+  "id": "dankook-s5-1",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 1,
+  "question": "The court's ruling **exonerated** the three officers.",
+  "choices": [
+   "punished",
+   "promoted",
+   "absolved",
+   "summoned"
+  ],
+  "answer": 2,
+  "explanation": "정답: exonerate 혐의를 벗기다 = absolve"
+ },
+ {
+  "id": "dankook-s5-2",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 2,
+  "question": "Her **gregarious** nature made her popular at every gathering.",
+  "choices": [
+   "sociable",
+   "modest",
+   "generous",
+   "cautious"
+  ],
+  "answer": 0,
+  "explanation": "정답: gregarious 사교적인 = sociable"
+ },
+ {
+  "id": "dankook-s5-3",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 3,
+  "question": "The proposal met with **vehement** opposition from local residents.",
+  "choices": [
+   "unexpected",
+   "fierce",
+   "organized",
+   "mild"
+  ],
+  "answer": 1,
+  "explanation": "정답: vehement 격렬한 = fierce"
+ },
+ {
+  "id": "dankook-s5-4",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 4,
+  "question": "The old station is in a **dilapidated** condition.",
+  "choices": [
+   "stable",
+   "scenic",
+   "crowded",
+   "ramshackle"
+  ],
+  "answer": 3,
+  "explanation": "정답: dilapidated 허물어진 = ramshackle"
+ },
+ {
+  "id": "dankook-s5-5",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 5,
+  "question": "The new government pledged to **curtail** public spending.",
+  "choices": [
+   "reduce",
+   "audit",
+   "justify",
+   "redirect"
+  ],
+  "answer": 0,
+  "explanation": "정답: curtail 줄이다 = reduce"
+ },
+ {
+  "id": "dankook-s5-6",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 6,
+  "question": "The essay was praised for its **cogent** argument.",
+  "choices": [
+   "original",
+   "lengthy",
+   "convincing",
+   "polite"
+  ],
+  "answer": 2,
+  "explanation": "정답: cogent 설득력 있는 = convincing"
+ },
+ {
+  "id": "dankook-s5-7",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 7,
+  "question": "The discovery of the tomb was entirely **fortuitous**.",
+  "choices": [
+   "deliberate",
+   "accidental",
+   "belated",
+   "controversial"
+  ],
+  "answer": 1,
+  "explanation": "정답: fortuitous 우연한 = accidental"
+ },
+ {
+  "id": "dankook-s5-8",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 8,
+  "question": "He remained **stoic** throughout the long ordeal.",
+  "choices": [
+   "cheerful",
+   "bitter",
+   "talkative",
+   "impassive"
+  ],
+  "answer": 3,
+  "explanation": "정답: stoic 내색하지 않는 = impassive"
+ },
+ {
+  "id": "dankook-s5-9",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 9,
+  "question": "The novel offers a **scathing** portrait of political life in the capital.",
+  "choices": [
+   "harsh",
+   "nostalgic",
+   "detailed",
+   "comic"
+  ],
+  "answer": 0,
+  "explanation": "정답: scathing 신랄한 = harsh"
+ },
+ {
+  "id": "dankook-s5-10",
+  "type": "동의어",
+  "set": "세트 5",
+  "no": 10,
+  "question": "The medicine may **exacerbate** the symptoms in some patients.",
+  "choices": [
+   "mask",
+   "relieve",
+   "aggravate",
+   "delay"
+  ],
+  "answer": 2,
+  "explanation": "정답: exacerbate 악화시키다 = aggravate"
+ },
+ {
+  "id": "dankook-s5-11",
+  "type": "어법 빈칸",
+  "set": "세트 5",
+  "no": 11,
+  "question": "The festival, _______________ origins date back to the Middle Ages, attracts thousands of visitors.",
+  "choices": [
+   "which",
+   "whose",
+   "of that",
+   "whom"
+  ],
+  "answer": 1,
+  "explanation": "포인트: whose"
+ },
+ {
+  "id": "dankook-s5-12",
+  "type": "어법 빈칸",
+  "set": "세트 5",
+  "no": 12,
+  "question": "The suspect is believed _______________ the country last week.",
+  "choices": [
+   "to leave",
+   "leaving",
+   "to have left",
+   "having left"
+  ],
+  "answer": 2,
+  "explanation": "포인트: be believed to have p.p."
+ },
+ {
+  "id": "dankook-s5-13",
+  "type": "어법 빈칸",
+  "set": "세트 5",
+  "no": 13,
+  "question": "_______________ he studied harder, he would have passed the examination.",
+  "choices": [
+   "Had",
+   "Did",
+   "Were",
+   "Should"
+  ],
+  "answer": 0,
+  "explanation": "포인트: Had 도치"
+ },
+ {
+  "id": "dankook-s5-14",
+  "type": "어법 빈칸",
+  "set": "세트 5",
+  "no": 14,
+  "question": "The more data the researchers collected, _______________ the pattern became.",
+  "choices": [
+   "clearer",
+   "the clearer",
+   "more clearly",
+   "the most clear"
+  ],
+  "answer": 1,
+  "explanation": "포인트: the 비교급, the 비교급"
+ },
+ {
+  "id": "dankook-s5-15",
+  "type": "어법 빈칸",
+  "set": "세트 5",
+  "no": 15,
+  "question": "All of the furniture in the offices _______________ replaced last year.",
+  "choices": [
+   "were",
+   "have been",
+   "are",
+   "was"
+  ],
+  "answer": 3,
+  "explanation": "포인트: All of + 불가산명사 → 단수"
+ },
+ {
+  "id": "dankook-s5-16",
+  "type": "어법 오류",
+  "set": "세트 5",
+  "no": 16,
+  "question": "The company, ①founded in 1920, ②remains one of the few firms ③that still ④makes their products by hand.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "포인트: ④ makes → make(선행사 firms)"
+ },
+ {
+  "id": "dankook-s5-17",
+  "type": "어법 오류",
+  "set": "세트 5",
+  "no": 17,
+  "question": "The organizers decided ①to go ahead ②with the parade ③despite the weather ④was poor.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ despite → although"
+ },
+ {
+  "id": "dankook-s5-18",
+  "type": "어법 오류",
+  "set": "세트 5",
+  "no": 18,
+  "question": "The teacher suggested ①us to read the chapter ②twice before ③attempting ④to answer the questions.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "포인트: ① us to read → that we read"
+ },
+ {
+  "id": "dankook-s5-19",
+  "type": "어법 오류",
+  "set": "세트 5",
+  "no": 19,
+  "question": "Only by reducing emissions sharply ①can we hope ②limiting the rise in global temperatures ③that scientists ④have predicted.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "포인트: ② limiting → to limit"
+ },
+ {
+  "id": "dankook-s5-20",
+  "type": "어법 오류",
+  "set": "세트 5",
+  "no": 20,
+  "question": "The artifacts ①discovered at the site ②are thought ③to be buried more than three thousand years ④ago.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "포인트: ③ to be buried → to have been buried"
+ },
+ {
+  "id": "dankook-s5-21",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 21,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "entirely predictable",
+   "widely expected",
+   "genuinely uncertain",
+   "already known"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "After an event has occurred, people tend to believe that they knew all along how it would turn out. Psychologists call this hindsight bias. In one study, students were asked before an election to estimate the chances of each candidate; afterward, asked to recall their estimates, they remembered having given the winner much better odds than they actually had. The bias is not mere boasting. Once we know an outcome, the mind automatically reorganizes what it knew before so that the outcome seems to follow naturally. The consequences can be serious. Doctors, investors, and officials are often judged harshly for failing to foresee what, at the time, was _______________."
+ },
+ {
+  "id": "dankook-s5-22",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 22,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "The students recalled their earlier predictions accurately.",
+   "Hindsight bias is simply a form of bragging.",
+   "Knowing an outcome changes how earlier knowledge is remembered.",
+   "The bias leads people to judge decision-makers too leniently."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "After an event has occurred, people tend to believe that they knew all along how it would turn out. Psychologists call this hindsight bias. In one study, students were asked before an election to estimate the chances of each candidate; afterward, asked to recall their estimates, they remembered having given the winner much better odds than they actually had. The bias is not mere boasting. Once we know an outcome, the mind automatically reorganizes what it knew before so that the outcome seems to follow naturally. The consequences can be serious. Doctors, investors, and officials are often judged harshly for failing to foresee what, at the time, was _______________."
+ },
+ {
+  "id": "dankook-s5-23",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 23,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "Jacobs's defense of mixed-use streets against the urban renewal of the 1950s",
+   "Crime rates in Greenwich Village",
+   "The cost of building tall apartment blocks",
+   "The professional training of city planners"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In the 1950s, American planners sought to renew cities by clearing old neighborhoods and replacing them with tall apartment blocks set in open parkland. The writer Jane Jacobs, who lived in New York's Greenwich Village, argued that this approach destroyed exactly what made cities work. Streets lined with shops, homes, and workplaces, she observed, are busy at all hours, and the constant presence of shopkeepers, residents, and passersby keeps them safe. She called this informal surveillance \"eyes on the street.\" The new housing projects, by contrast, separated homes from shops and left large empty spaces that no one watched. Jacobs had no training in planning, and officials dismissed her at first, but her ideas now shape the design of neighborhoods around the world."
+ },
+ {
+  "id": "dankook-s5-24",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 24,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "Planners of the 1950s favored towers set in open space.",
+   "Jacobs believed that busy streets are safer.",
+   "Jacobs was a professionally trained planner.",
+   "Her views later became influential."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In the 1950s, American planners sought to renew cities by clearing old neighborhoods and replacing them with tall apartment blocks set in open parkland. The writer Jane Jacobs, who lived in New York's Greenwich Village, argued that this approach destroyed exactly what made cities work. Streets lined with shops, homes, and workplaces, she observed, are busy at all hours, and the constant presence of shopkeepers, residents, and passersby keeps them safe. She called this informal surveillance \"eyes on the street.\" The new housing projects, by contrast, separated homes from shops and left large empty spaces that no one watched. Jacobs had no training in planning, and officials dismissed her at first, but her ideas now shape the design of neighborhoods around the world."
+ },
+ {
+  "id": "dankook-s5-25",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 25,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Older adults should avoid stretching exercises.",
+   "Regular moderate exercise supports memory and mood.",
+   "Medication is useless in treating depression.",
+   "The hippocampus shrinks at the same rate in everyone."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Physical exercise benefits the brain as well as the body. Aerobic activity increases blood flow to the brain and stimulates the release of a protein that supports the growth of new nerve cells, particularly in the hippocampus, a region essential for memory. In one trial, older adults who walked briskly three times a week for a year showed an increase in the size of the hippocampus, while a control group that did only stretching showed the shrinkage normally expected with age. Exercise also improves mood, and in some studies regular activity has reduced the symptoms of mild depression about as effectively as medication. The effects do not require strenuous training. Most of the benefit appears with moderate activity, and it fades if the activity stops."
+ },
+ {
+  "id": "dankook-s5-26",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 26,
+  "question": "Which is the closest meaning to the word \"strenuous\"?",
+  "choices": [
+   "arduous",
+   "regular",
+   "supervised",
+   "brief"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Physical exercise benefits the brain as well as the body. Aerobic activity increases blood flow to the brain and stimulates the release of a protein that supports the growth of new nerve cells, particularly in the hippocampus, a region essential for memory. In one trial, older adults who walked briskly three times a week for a year showed an increase in the size of the hippocampus, while a control group that did only stretching showed the shrinkage normally expected with age. Exercise also improves mood, and in some studies regular activity has reduced the symptoms of mild depression about as effectively as medication. The effects do not require strenuous training. Most of the benefit appears with moderate activity, and it fades if the activity stops."
+ },
+ {
+  "id": "dankook-s5-27",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 27,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "The stretching group showed growth in the hippocampus.",
+   "The benefits of exercise remain after a person stops exercising.",
+   "Aerobic exercise reduces blood flow to the brain.",
+   "Brisk walking was associated with growth in a brain region tied to memory."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Physical exercise benefits the brain as well as the body. Aerobic activity increases blood flow to the brain and stimulates the release of a protein that supports the growth of new nerve cells, particularly in the hippocampus, a region essential for memory. In one trial, older adults who walked briskly three times a week for a year showed an increase in the size of the hippocampus, while a control group that did only stretching showed the shrinkage normally expected with age. Exercise also improves mood, and in some studies regular activity has reduced the symptoms of mild depression about as effectively as medication. The effects do not require strenuous training. Most of the benefit appears with moderate activity, and it fades if the activity stops."
+ },
+ {
+  "id": "dankook-s5-28",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 28,
+  "question": "Which is the closest meaning to the phrase \"confined to\"?",
+  "choices": [
+   "borrowed from",
+   "limited to",
+   "opposed to",
+   "exported to"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In many societies, gifts are never simply given. The anthropologist Marcel Mauss, studying exchange among peoples of the Pacific and the American Northwest, concluded that every gift carries three obligations: to give, to receive, and to give something back. To refuse a gift is to refuse a relationship; to fail to return one is to accept a lower standing. Among the Kwakiutl of the Northwest Coast, chiefs held feasts called potlatches at which they gave away or even destroyed great quantities of blankets and copper in order to outdo their rivals in generosity. Mauss argued that such customs are not confined to distant cultures. The dinner invitation that must be returned and the birthday present that calls for another of similar value show that modern exchange, too, is governed by more than price."
+ },
+ {
+  "id": "dankook-s5-29",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 29,
+  "question": "According to Mauss, what does failing to return a gift signify?",
+  "choices": [
+   "Unusual generosity",
+   "Personal independence",
+   "Acceptance of an inferior position",
+   "The end of all obligations"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In many societies, gifts are never simply given. The anthropologist Marcel Mauss, studying exchange among peoples of the Pacific and the American Northwest, concluded that every gift carries three obligations: to give, to receive, and to give something back. To refuse a gift is to refuse a relationship; to fail to return one is to accept a lower standing. Among the Kwakiutl of the Northwest Coast, chiefs held feasts called potlatches at which they gave away or even destroyed great quantities of blankets and copper in order to outdo their rivals in generosity. Mauss argued that such customs are not confined to distant cultures. The dinner invitation that must be returned and the birthday present that calls for another of similar value show that modern exchange, too, is governed by more than price."
+ },
+ {
+  "id": "dankook-s5-30",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 30,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "Gifts create obligations between people.",
+   "Hosts of potlatches sought prestige by giving goods away.",
+   "Mauss believed that modern societies are free of such obligations.",
+   "Refusing a gift amounts to rejecting a relationship."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In many societies, gifts are never simply given. The anthropologist Marcel Mauss, studying exchange among peoples of the Pacific and the American Northwest, concluded that every gift carries three obligations: to give, to receive, and to give something back. To refuse a gift is to refuse a relationship; to fail to return one is to accept a lower standing. Among the Kwakiutl of the Northwest Coast, chiefs held feasts called potlatches at which they gave away or even destroyed great quantities of blankets and copper in order to outdo their rivals in generosity. Mauss argued that such customs are not confined to distant cultures. The dinner invitation that must be returned and the birthday present that calls for another of similar value show that modern exchange, too, is governed by more than price."
+ },
+ {
+  "id": "dankook-s5-31",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 31,
+  "question": "Which is the most appropriate for the blank?",
+  "choices": [
+   "however",
+   "for instance",
+   "nevertheless",
+   "in short"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "When employees must sign up for a company pension plan, many never get around to it, even when joining is clearly in their interest. When they are enrolled automatically and must take action to leave, nearly all remain in the plan. Nothing about the plan has changed; only the default has. The economists Richard Thaler and Cass Sunstein use the term \"nudge\" for such arrangements, which steer people toward a choice without forbidding any option. Countries that treat citizens as organ donors unless they object, _______________, have far higher rates of consent than those that require people to register. Critics worry that nudges are a form of manipulation, since they work precisely because people do not think carefully. Defenders reply that some default must always exist, so it may as well be the one that serves most people best."
+ },
+ {
+  "id": "dankook-s5-32",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 32,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Automatic enrollment removes the option of leaving the plan.",
+   "Nudges work by forbidding undesirable choices.",
+   "Changing a default can alter behavior without changing the options available.",
+   "Critics and defenders agree that nudges are manipulative."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "When employees must sign up for a company pension plan, many never get around to it, even when joining is clearly in their interest. When they are enrolled automatically and must take action to leave, nearly all remain in the plan. Nothing about the plan has changed; only the default has. The economists Richard Thaler and Cass Sunstein use the term \"nudge\" for such arrangements, which steer people toward a choice without forbidding any option. Countries that treat citizens as organ donors unless they object, _______________, have far higher rates of consent than those that require people to register. Critics worry that nudges are a form of manipulation, since they work precisely because people do not think carefully. Defenders reply that some default must always exist, so it may as well be the one that serves most people best."
+ },
+ {
+  "id": "dankook-s5-33",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 33,
+  "question": "Which is the most appropriate order for (A), (B), and (C)?",
+  "choices": [
+   "(B) - (A) - (C)",
+   "(A) - (B) - (C)",
+   "(B) - (C) - (A)",
+   "(C) - (A) - (B)"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The historian of science Thomas Kuhn argued that science does not advance by the steady accumulation of facts.\n\n(A) Eventually, however, results appear that the framework cannot explain, and as these anomalies pile up, confidence in it weakens.\n\n(B) Most of the time, scientists work within an accepted framework, or paradigm, solving the puzzles it defines.\n\n(C) A crisis follows, which ends only when a new paradigm that accounts for the anomalies wins over the community.\n\nKuhn called such an upheaval a scientific revolution, and he pointed to the shift from Newton's physics to Einstein's as an example."
+ },
+ {
+  "id": "dankook-s5-34",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 34,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Science progresses through occasional shifts of framework, not only by gradual accumulation.",
+   "Einstein proved that Newton's physics was worthless.",
+   "Scientists usually ignore results that they cannot explain.",
+   "Scientists dislike solving puzzles."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The historian of science Thomas Kuhn argued that science does not advance by the steady accumulation of facts.\n\n(A) Eventually, however, results appear that the framework cannot explain, and as these anomalies pile up, confidence in it weakens.\n\n(B) Most of the time, scientists work within an accepted framework, or paradigm, solving the puzzles it defines.\n\n(C) A crisis follows, which ends only when a new paradigm that accounts for the anomalies wins over the community.\n\nKuhn called such an upheaval a scientific revolution, and he pointed to the shift from Newton's physics to Einstein's as an example."
+ },
+ {
+  "id": "dankook-s5-35",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 35,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "for example ─ Although",
+   "however ─ Because",
+   "in contrast ─ Unless",
+   "therefore ─ If"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In her 1983 study of flight attendants, the sociologist Arlie Hochschild introduced the concept of emotional labor: the work of managing one's own feelings in order to produce a particular state of mind in customers. Flight attendants were trained not merely to serve passengers but to smile sincerely, to treat rude travelers as guests in their own home, and to suppress irritation and fear. The smile, Hochschild observed, had become part of the product the airline sold.\n\nShe distinguished two ways of performing this labor. In \"surface acting,\" workers display an emotion they do not feel. In \"deep acting,\" they try to summon the feeling itself, (A)_______________ by imagining that a difficult passenger is frightened rather than hostile. Both take effort, but research since then suggests that surface acting is the more harmful: workers who must constantly show feelings that contradict their real ones report higher levels of exhaustion and are more likely to quit.\n\nEmotional labor is not confined to airlines. Nurses, teachers, call-center staff, and restaurant servers all perform it, and such jobs are held disproportionately by women. (B)_______________ this labor is rarely mentioned in job descriptions and seldom rewarded in pay, Hochschild's work has encouraged employers and researchers to treat it as real work with real costs."
+ },
+ {
+  "id": "dankook-s5-36",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 36,
+  "question": "According to the passage, which is NOT true?",
+  "choices": [
+   "Flight attendants were expected to manage their own feelings.",
+   "Deep acting involves trying actually to feel the required emotion.",
+   "Studies indicate that deep acting is more damaging than surface acting.",
+   "Many jobs that involve emotional labor are done mostly by women."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In her 1983 study of flight attendants, the sociologist Arlie Hochschild introduced the concept of emotional labor: the work of managing one's own feelings in order to produce a particular state of mind in customers. Flight attendants were trained not merely to serve passengers but to smile sincerely, to treat rude travelers as guests in their own home, and to suppress irritation and fear. The smile, Hochschild observed, had become part of the product the airline sold.\n\nShe distinguished two ways of performing this labor. In \"surface acting,\" workers display an emotion they do not feel. In \"deep acting,\" they try to summon the feeling itself, (A)_______________ by imagining that a difficult passenger is frightened rather than hostile. Both take effort, but research since then suggests that surface acting is the more harmful: workers who must constantly show feelings that contradict their real ones report higher levels of exhaustion and are more likely to quit.\n\nEmotional labor is not confined to airlines. Nurses, teachers, call-center staff, and restaurant servers all perform it, and such jobs are held disproportionately by women. (B)_______________ this labor is rarely mentioned in job descriptions and seldom rewarded in pay, Hochschild's work has encouraged employers and researchers to treat it as real work with real costs."
+ },
+ {
+  "id": "dankook-s5-37",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 37,
+  "question": "Which is the topic of the passage?",
+  "choices": [
+   "The concept of emotional labor and its costs to workers",
+   "The training of airline pilots",
+   "The history of the airline industry",
+   "The handling of customer complaints"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In her 1983 study of flight attendants, the sociologist Arlie Hochschild introduced the concept of emotional labor: the work of managing one's own feelings in order to produce a particular state of mind in customers. Flight attendants were trained not merely to serve passengers but to smile sincerely, to treat rude travelers as guests in their own home, and to suppress irritation and fear. The smile, Hochschild observed, had become part of the product the airline sold.\n\nShe distinguished two ways of performing this labor. In \"surface acting,\" workers display an emotion they do not feel. In \"deep acting,\" they try to summon the feeling itself, (A)_______________ by imagining that a difficult passenger is frightened rather than hostile. Both take effort, but research since then suggests that surface acting is the more harmful: workers who must constantly show feelings that contradict their real ones report higher levels of exhaustion and are more likely to quit.\n\nEmotional labor is not confined to airlines. Nurses, teachers, call-center staff, and restaurant servers all perform it, and such jobs are held disproportionately by women. (B)_______________ this labor is rarely mentioned in job descriptions and seldom rewarded in pay, Hochschild's work has encouraged employers and researchers to treat it as real work with real costs."
+ },
+ {
+  "id": "dankook-s5-38",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 38,
+  "question": "Which is the most appropriate for the blanks (A) and (B)?",
+  "choices": [
+   "therefore ─ Far from",
+   "however ─ Because of",
+   "otherwise ─ In addition to",
+   "similarly ─ As a result of"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Bilingual speakers often switch between their two languages within a single conversation, and sometimes within a single sentence. This practice, known as code-switching, was long regarded by teachers and even by bilinguals themselves as a sign of laziness or of incomplete knowledge of either language. Research has shown the opposite. Switches do not occur at random. They fall at points where the grammars of the two languages are compatible, and speakers almost never produce combinations that violate the rules of either. To switch smoothly, (A)_______________, a speaker must command both grammars well; the most fluent bilinguals are the ones who switch most intricately.\n\nCode-switching also serves social purposes. A speaker may shift languages to quote someone, to emphasize a point, to signal closeness to a listener who shares the same background, or to exclude one who does not. Among immigrant families, the choice of language can mark a topic as belonging to home or to the wider society. (B)_______________ being a failure to keep languages apart, code-switching is a resource that only bilinguals possess. Some educators now argue that classrooms should allow students to draw on all their languages rather than insisting on one alone."
+ },
+ {
+  "id": "dankook-s5-39",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 39,
+  "question": "According to the passage, which is TRUE?",
+  "choices": [
+   "Code-switching occurs at random points in a sentence.",
+   "Highly fluent bilinguals rarely switch languages.",
+   "Switching languages can express closeness to a listener.",
+   "Educators agree that classrooms should use a single language."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Bilingual speakers often switch between their two languages within a single conversation, and sometimes within a single sentence. This practice, known as code-switching, was long regarded by teachers and even by bilinguals themselves as a sign of laziness or of incomplete knowledge of either language. Research has shown the opposite. Switches do not occur at random. They fall at points where the grammars of the two languages are compatible, and speakers almost never produce combinations that violate the rules of either. To switch smoothly, (A)_______________, a speaker must command both grammars well; the most fluent bilinguals are the ones who switch most intricately.\n\nCode-switching also serves social purposes. A speaker may shift languages to quote someone, to emphasize a point, to signal closeness to a listener who shares the same background, or to exclude one who does not. Among immigrant families, the choice of language can mark a topic as belonging to home or to the wider society. (B)_______________ being a failure to keep languages apart, code-switching is a resource that only bilinguals possess. Some educators now argue that classrooms should allow students to draw on all their languages rather than insisting on one alone."
+ },
+ {
+  "id": "dankook-s5-40",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 40,
+  "question": "Which is the main idea of the passage?",
+  "choices": [
+   "Code-switching reflects linguistic skill and serves social functions rather than showing a deficiency.",
+   "Bilingual children learn more slowly than other children.",
+   "Immigrant families should speak only their home language.",
+   "Grammar is unaffected by culture."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Bilingual speakers often switch between their two languages within a single conversation, and sometimes within a single sentence. This practice, known as code-switching, was long regarded by teachers and even by bilinguals themselves as a sign of laziness or of incomplete knowledge of either language. Research has shown the opposite. Switches do not occur at random. They fall at points where the grammars of the two languages are compatible, and speakers almost never produce combinations that violate the rules of either. To switch smoothly, (A)_______________, a speaker must command both grammars well; the most fluent bilinguals are the ones who switch most intricately.\n\nCode-switching also serves social purposes. A speaker may shift languages to quote someone, to emphasize a point, to signal closeness to a listener who shares the same background, or to exclude one who does not. Among immigrant families, the choice of language can mark a topic as belonging to home or to the wider society. (B)_______________ being a failure to keep languages apart, code-switching is a resource that only bilinguals possess. Some educators now argue that classrooms should allow students to draw on all their languages rather than insisting on one alone."
+ }
+]
