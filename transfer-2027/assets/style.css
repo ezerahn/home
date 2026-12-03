@@ -86,3 +86,9 @@ table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
 .qtext{white-space:pre-line;font-weight:600}
 .qtext u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;color:var(--accent)}
 .passage u{text-decoration-thickness:2px;text-underline-offset:3px;font-weight:600}
+
+.filters{background:#f3ebdd;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:14px;display:flex;flex-direction:column;gap:10px}
+.filters .flabel{font-size:12px;color:var(--muted);width:56px;flex:none}
+.filters .chip{font-size:13px;padding:4px 12px;border-radius:8px}
+.filters .chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.filters .chip.set[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
