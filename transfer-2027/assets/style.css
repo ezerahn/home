@@ -1,7 +1,7 @@
 /* 레이아웃: 크림 바탕 카드형 홈 + 학교별 탭 상세. 색은 아래 토큰만 사용 */
 :root{
   --bg:#faf5ee; --card:#fffdfa; --ink:#2b2622; --muted:#8c8378; --line:#e9dfd0;
-  --accent:#e8552d; --accent-soft:#fbe6dd; --ok:#2f8a57; --ok-soft:#e1f3e8; --warn:#b7791f; --warn-soft:#fbefd5;
+  --accent:#e8552d; --accent-soft:#fbe6dd; --ok:#2f8a57; --ok-soft:#e1f3e8; --warn:#b7791f; --warn-soft:#fbefd5; --applied:#e9f6ee;
   --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
 }
 *{box-sizing:border-box}
@@ -64,3 +64,6 @@ code{background:#f1e9db;padding:1px 6px;border-radius:6px;font-size:13px}
 .heat.on{background:var(--accent-soft);font-weight:600}
 @media (max-width:560px){h1{font-size:32px}.kv{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+
+#schTbl tr[data-ap="1"] td{background:var(--applied)}
+#schTbl tr[data-ap="1"] td:first-child{box-shadow:inset 4px 0 0 var(--ok)}

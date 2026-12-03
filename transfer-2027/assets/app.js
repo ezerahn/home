@@ -39,7 +39,7 @@ function md(t){
   if(list)out+='</ul>';return out;
 }
 function dday(iso){
-  if(!iso)return null;const d=Math.ceil((new Date(iso)-new Date())/86400000);return d;
+  if(!iso)return null;const [y,m,dd]=iso.slice(0,10).split('-').map(Number);const n=new Date();return Math.round((new Date(y,m-1,dd)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/86400000);
 }
 function ddayTxt(iso){const d=dday(iso);if(d==null)return '-';return d<0?'종료':(d===0?'D-day':'D-'+d)}
 function ddayPill(iso){const d=dday(iso);if(d==null)return '';const c=d<0?'':(d<=3?'hot':(d<=14?'warn':''));return `<span class="pill ${c}">${ddayTxt(iso)}</span>`}
