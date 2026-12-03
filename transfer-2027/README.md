@@ -19,6 +19,8 @@ CSV는 엑셀로 열어 고쳐도 되고, 저장할 때 **CSV UTF-8**을 고른�
 | `schools/<학교ID>/vocab.csv` | 어휘·동의어·논리 기출 (재출연 단어와 동의어 그룹 자동 집계) |
 | `schools/<학교ID>/grammar.csv` | 문법 기출 (5개년 파트 분포표 자동 생성) |
 | `schools/<학교ID>/reading.csv` | 독해 기출 (유형 비율, 근거 위치, 선지 순서 자동 집계) |
+| `schools/<학교ID>/vocab.md` · `grammar.md` · `reading.md` | 기출 분석 정리 글 (표 포함, 각 탭 맨 위에 표시) |
+| `schools/<학교ID>/glossary.csv` | 단어 뜻풀이 (연습문제 탭의 '단어 뜻' 문제로 자동 출제) |
 | `schools/<학교ID>/predicted.csv` | 2027 예상 단어 |
 | `schools/<학교ID>/tips.md` | 풀이 팁 |
 | `schools/<학교ID>/practice.json` | 학교별 연습문제 |
@@ -39,10 +41,10 @@ CSV는 엑셀로 열어 고쳐도 되고, 저장할 때 **CSV UTF-8**을 고른�
   - 선지순서 예: 순서대로, 섞임 (일치·불일치 문제에만 집계)
 
 ## 연습문제 추가
-`practice.json`에 아래 모양으로 추가한다. `answer`는 정답 선지의 번호이고 0부터 센다.
+`practice.json`에 아래 모양으로 추가한다. `answer`는 정답 선지의 번호이고 0부터 센다. `set`과 `no`는 예상문제 세트로 묶을 때만 적는다.
 
 ```json
-{"id":"gachon-1","type":"문법","question":"빈칸에 알맞은 것: ...","choices":["a","b","c","d"],"answer":2,"explanation":"해설","passage":"(독해일 때만 지문)"}
+{"id":"gachon-1","type":"문법","set":"세트 1","no":1,"question":"빈칸에 알맞은 것: ...","choices":["a","b","c","d"],"answer":2,"explanation":"해설","passage":"(독해일 때만 지문)"}
 ```
 
 ## 내 컴퓨터에서 미리 보기

@@ -1,1 +1,3052 @@
-[]
+[
+ {
+  "id": "kyonggi-s1-1",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 1,
+  "question": "A: Why did the manager cancel the new policy so suddenly?\nB: The board voted to ________ it after too many complaints.",
+  "choices": [
+   "rescind",
+   "exude",
+   "relish",
+   "convene"
+  ],
+  "answer": 0,
+  "explanation": "정답: rescind 철회하다"
+ },
+ {
+  "id": "kyonggi-s1-2",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 2,
+  "question": "A: Can you handle the client meeting while I'm away?\nB: Sure. You can ________ that task to me.",
+  "choices": [
+   "forfeit",
+   "delegate",
+   "inflict",
+   "deplete"
+  ],
+  "answer": 1,
+  "explanation": "정답: delegate 위임하다"
+ },
+ {
+  "id": "kyonggi-s1-3",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 3,
+  "question": "A: Did the firefighters save anything from the house?\nB: They managed to ________ a few family photos.",
+  "choices": [
+   "provoke",
+   "subsume",
+   "salvage",
+   "tarnish"
+  ],
+  "answer": 2,
+  "explanation": "정답: salvage 건져 내다"
+ },
+ {
+  "id": "kyonggi-s1-4",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 4,
+  "question": "A: Your son never does what his teachers tell him, does he?\nB: No. He's been quite ________ lately.",
+  "choices": [
+   "lenient",
+   "nimble",
+   "frugal",
+   "recalcitrant"
+  ],
+  "answer": 3,
+  "explanation": "정답: recalcitrant 말을 안 듣는"
+ },
+ {
+  "id": "kyonggi-s1-5",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 5,
+  "question": "A: Was the judge hard on the first-time offender?\nB: Not at all. She was surprisingly ________.",
+  "choices": [
+   "lenient",
+   "brazen",
+   "tedious",
+   "vigilant"
+  ],
+  "answer": 0,
+  "explanation": "정답: lenient 관대한"
+ },
+ {
+  "id": "kyonggi-s1-6",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 6,
+  "question": "A: He lied to the whole committee without even blinking.\nB: I know. It was a ________ lie.",
+  "choices": [
+   "candid",
+   "futile",
+   "brazen",
+   "pristine"
+  ],
+  "answer": 2,
+  "explanation": "정답: brazen 뻔뻔한"
+ },
+ {
+  "id": "kyonggi-s1-7",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 7,
+  "question": "A: Why are the neighbors upset about your new fence?\nB: They say it ________ on their property.",
+  "choices": [
+   "ruminates",
+   "encroaches",
+   "capitulates",
+   "embarks"
+  ],
+  "answer": 1,
+  "explanation": "정답: encroach 침범하다"
+ },
+ {
+  "id": "kyonggi-s1-8",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 8,
+  "question": "A: Will the small design team stay independent after the merger?\nB: No. It will be ________ into the marketing department.",
+  "choices": [
+   "provoked",
+   "divulged",
+   "rectified",
+   "subsumed"
+  ],
+  "answer": 3,
+  "explanation": "정답: subsume 흡수하다"
+ },
+ {
+  "id": "kyonggi-s1-9",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 9,
+  "question": "A: Why did the comedian apologize?\nB: His joke ________ an angry reaction from the audience.",
+  "choices": [
+   "provoked",
+   "appeased",
+   "recuperated",
+   "verified"
+  ],
+  "answer": 0,
+  "explanation": "정답: provoke 유발하다"
+ },
+ {
+  "id": "kyonggi-s1-10",
+  "type": "대화 어휘",
+  "set": "세트 1",
+  "no": 10,
+  "question": "A: How does your grandmother get through the crowd so quickly at her age?\nB: She's still remarkably ________.",
+  "choices": [
+   "tardy",
+   "nimble",
+   "obscure",
+   "solemn"
+  ],
+  "answer": 1,
+  "explanation": "정답: nimble 민첩한"
+ },
+ {
+  "id": "kyonggi-s1-11",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 11,
+  "question": "The city plans to ________ the old bridge with steel beams so that it can carry heavier traffic.",
+  "choices": [
+   "traverse",
+   "fortify",
+   "eschew",
+   "cede"
+  ],
+  "answer": 1,
+  "explanation": "정답: fortify 보강하다"
+ },
+ {
+  "id": "kyonggi-s1-12",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 12,
+  "question": "Because the instructions were so ________, few customers could figure out how to assemble the shelf.",
+  "choices": [
+   "feasible",
+   "candid",
+   "obscure",
+   "frugal"
+  ],
+  "answer": 2,
+  "explanation": "정답: obscure 모호한"
+ },
+ {
+  "id": "kyonggi-s1-13",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 13,
+  "question": "The explorers needed three weeks to ________ the desert on foot.",
+  "choices": [
+   "traverse",
+   "abdicate",
+   "defame",
+   "pander"
+  ],
+  "answer": 0,
+  "explanation": "정답: traverse 횡단하다"
+ },
+ {
+  "id": "kyonggi-s1-14",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 14,
+  "question": "Rumors about the bank's troubles began to ________ on social media, and within hours thousands of customers had withdrawn their savings.",
+  "choices": [
+   "abstain",
+   "recline",
+   "saunter",
+   "proliferate"
+  ],
+  "answer": 3,
+  "explanation": "정답: proliferate 퍼지다"
+ },
+ {
+  "id": "kyonggi-s1-15",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 15,
+  "question": "Rather than rule in poor health, the king chose to ________ the throne in favor of his daughter.",
+  "choices": [
+   "solicit",
+   "abdicate",
+   "embroil",
+   "append"
+  ],
+  "answer": 1,
+  "explanation": "정답: abdicate 퇴위하다"
+ },
+ {
+  "id": "kyonggi-s1-16",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 16,
+  "question": "The charity sent volunteers door to door to ________ donations for the flood victims.",
+  "choices": [
+   "solicit",
+   "relinquish",
+   "disperse",
+   "erode"
+  ],
+  "answer": 0,
+  "explanation": "정답: solicit 요청하다"
+ },
+ {
+  "id": "kyonggi-s1-17",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 17,
+  "question": "Though the remark seemed ________ at the time, it later caused a serious rift between the two friends.",
+  "choices": [
+   "omnipotent",
+   "mandatory",
+   "innocuous",
+   "prolific"
+  ],
+  "answer": 2,
+  "explanation": "정답: innocuous 악의 없는"
+ },
+ {
+  "id": "kyonggi-s1-18",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 18,
+  "question": "The senator gave such a(n) ________ answer that reporters could not tell whether she supported the bill or opposed it.",
+  "choices": [
+   "intrinsic",
+   "impervious",
+   "arduous",
+   "equivocal"
+  ],
+  "answer": 3,
+  "explanation": "정답: equivocal 애매한"
+ },
+ {
+  "id": "kyonggi-s1-19",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 19,
+  "question": "Suspecting that the salesman had a(n) ________ motive for his generosity, the couple declined the free gift.",
+  "choices": [
+   "ulterior",
+   "amiable",
+   "opulent",
+   "erudite"
+  ],
+  "answer": 0,
+  "explanation": "정답: ulterior 숨은"
+ },
+ {
+  "id": "kyonggi-s1-20",
+  "type": "문장 어휘",
+  "set": "세트 1",
+  "no": 20,
+  "question": "Critics dismissed the film's ending as ________, complaining that it was too bland to offend or move anyone.",
+  "choices": [
+   "incendiary",
+   "anodyne",
+   "poignant",
+   "audacious"
+  ],
+  "answer": 1,
+  "explanation": "정답: anodyne 무난한"
+ },
+ {
+  "id": "kyonggi-s1-21",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 21,
+  "question": "________ by the committee as the best entry, the young architect's design will be built next year.",
+  "choices": [
+   "Chose",
+   "Choosing",
+   "Chosen",
+   "To choose"
+  ],
+  "answer": 2,
+  "explanation": "포인트: 문두 분사구문(수동 p.p.)"
+ },
+ {
+  "id": "kyonggi-s1-22",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 22,
+  "question": "The mayor is considering ________ the downtown parking fees to attract more shoppers.",
+  "choices": [
+   "lower",
+   "lowering",
+   "to lower",
+   "lowered"
+  ],
+  "answer": 1,
+  "explanation": "포인트: consider + -ing"
+ },
+ {
+  "id": "kyonggi-s1-23",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 23,
+  "question": "By the time the rescue team ________ the village, the floodwaters will have receded.",
+  "choices": [
+   "reaches",
+   "reached",
+   "will reach",
+   "will have reached"
+  ],
+  "answer": 0,
+  "explanation": "포인트: By the time + 현재"
+ },
+ {
+  "id": "kyonggi-s1-24",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 24,
+  "question": "The committee recommended that the proposal ________ before the end of the month.",
+  "choices": [
+   "is revised",
+   "was revised",
+   "be revised",
+   "would be revised"
+  ],
+  "answer": 2,
+  "explanation": "포인트: recommend that + 동사원형"
+ },
+ {
+  "id": "kyonggi-s1-25",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 25,
+  "question": "The laboratory ________ the vaccine was first developed has since become a museum.",
+  "choices": [
+   "which",
+   "in which",
+   "that",
+   "what"
+  ],
+  "answer": 1,
+  "explanation": "포인트: 전치사 + 관계대명사"
+ },
+ {
+  "id": "kyonggi-s1-26",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 26,
+  "question": "The number of students applying to medical schools ________ sharply over the past five years.",
+  "choices": [
+   "have risen",
+   "rise",
+   "are rising",
+   "has risen"
+  ],
+  "answer": 3,
+  "explanation": "포인트: The number of + 단수동사"
+ },
+ {
+  "id": "kyonggi-s1-27",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 27,
+  "question": "Hardly ________________ the stage when the audience burst into applause.",
+  "choices": [
+   "the pianist had left",
+   "had the pianist left",
+   "the pianist left",
+   "did the pianist had left"
+  ],
+  "answer": 1,
+  "explanation": "포인트: Hardly 도치"
+ },
+ {
+  "id": "kyonggi-s1-28",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 28,
+  "question": "The volunteers went from house to house ________ search of survivors.",
+  "choices": [
+   "in",
+   "on",
+   "for",
+   "at"
+  ],
+  "answer": 0,
+  "explanation": "포인트: in search of"
+ },
+ {
+  "id": "kyonggi-s1-29",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 29,
+  "question": "After hours of negotiation, the union finally agreed ________ the company's offer.",
+  "choices": [
+   "accept",
+   "accepting",
+   "accepted",
+   "to accept"
+  ],
+  "answer": 3,
+  "explanation": "포인트: agree + to V"
+ },
+ {
+  "id": "kyonggi-s1-30",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 30,
+  "question": "Despite ________________, the team finished the project on schedule.",
+  "choices": [
+   "it had limited a budget",
+   "limited its budget was",
+   "its limited budget",
+   "its budget limited was"
+  ],
+  "answer": 2,
+  "explanation": "포인트: Despite + 명사구"
+ },
+ {
+  "id": "kyonggi-s1-31",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 31,
+  "question": "What is the main topic of the passage?",
+  "choices": [
+   "How tardigrades find water in dry environments",
+   "How tardigrades endure extreme dryness by becoming dormant",
+   "Why tardigrades have a faster metabolism than other animals",
+   "How tardigrades use their eight legs to move"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Tardigrades, tiny eight-legged animals often called water bears, can survive conditions that would kill almost any other creature. When their surroundings dry out, they pull in their legs, lose nearly all the water in their bodies, and enter a dormant state known as a tun. In this state, their metabolism slows to a tiny fraction of its normal rate. Once water returns, the animals revive within hours and resume their normal activities, sometimes after decades."
+ },
+ {
+  "id": "kyonggi-s1-32",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 32,
+  "question": "What is the main idea of the passage?",
+  "choices": [
+   "City gardens produce less fruit than rural farms do.",
+   "Rooftop honey is becoming a highly profitable business.",
+   "Rooftop beehives are being promoted as a way to improve pollination in cities.",
+   "Paris and Toronto are competing to attract professional beekeepers."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "City gardens are often short of pollinating insects, and many fruit trees there produce little as a result. Some city governments believe that rooftop beehives can help solve this problem. Bees kept on rooftops visit flowers within several kilometers, improving harvests in community gardens. The hives also produce honey that can be sold to cover their costs. For these reasons, cities such as Paris and Toronto now encourage residents to keep bees on their roofs."
+ },
+ {
+  "id": "kyonggi-s1-33",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 33,
+  "question": "Which of the following is correct about the Erie Canal?",
+  "choices": [
+   "It was built to replace an existing railroad line.",
+   "It cut both the time and the cost of shipping grain.",
+   "It was praised from the beginning as a wise investment.",
+   "It never recovered the money spent on building it."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Completed in 1825, the Erie Canal connected the Hudson River with Lake Erie across 584 kilometers of New York State. Before the canal opened, moving a ton of grain from Buffalo to New York City took about three weeks by wagon; afterward, it took roughly eight days and cost a small fraction as much. Critics had mocked the project as a waste of public money, but tolls repaid the entire construction cost within a decade. The canal's commercial importance declined only after railroads spread in the late 19th century."
+ },
+ {
+  "id": "kyonggi-s1-34",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 34,
+  "question": "What can be inferred about phantom vibration from the passage?",
+  "choices": [
+   "It is caused by a defect in phone hardware.",
+   "It mostly affects people who rarely use their phones.",
+   "It is regarded as a serious problem by most people who experience it.",
+   "It is related to how strongly a person anticipates messages."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Many smartphone users report feeling their phone vibrate in a pocket when no call or message has arrived. Researchers call this experience phantom vibration. Surveys of university students suggest that most have felt it at least occasionally. The sensation seems to arise because the brain, expecting a notification, misreads ordinary signals such as clothing rubbing against the skin. People who check their phones very often and those who feel anxious about missing messages report it more frequently, but few say that it bothers them much."
+ },
+ {
+  "id": "kyonggi-s1-35",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 35,
+  "question": "What is the main topic of the first paragraph?",
+  "choices": [
+   "Why the writer chose to work in Lisbon",
+   "How the writer's colleagues learned English",
+   "What led the writer to start studying Portuguese",
+   "Why the writer disliked her language school"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "When I moved to Lisbon for work, I spoke almost no Portuguese. For the first few months, I got by with English, since most of my colleagues spoke it well. But I felt left out whenever they chatted at lunch, and I hated having to ask a coworker to come along every time I visited a government office. So I signed up for evening classes at a language school near my apartment.\n\nThe classes were harder than I had expected. I often arrived tired, and I failed my first test. Still, I kept going three nights a week. A year later, I can follow most conversations at lunch and handle paperwork on my own. I still make plenty of mistakes, and my accent makes people smile, but I no longer feel like an outsider."
+ },
+ {
+  "id": "kyonggi-s1-36",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 36,
+  "question": "Which of the following is correct about the writer?",
+  "choices": [
+   "She studied Portuguese before moving to Lisbon.",
+   "Her coworkers refused to speak English with her.",
+   "She passed her first test at the language school.",
+   "She can now deal with official documents by herself."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "When I moved to Lisbon for work, I spoke almost no Portuguese. For the first few months, I got by with English, since most of my colleagues spoke it well. But I felt left out whenever they chatted at lunch, and I hated having to ask a coworker to come along every time I visited a government office. So I signed up for evening classes at a language school near my apartment.\n\nThe classes were harder than I had expected. I often arrived tired, and I failed my first test. Still, I kept going three nights a week. A year later, I can follow most conversations at lunch and handle paperwork on my own. I still make plenty of mistakes, and my accent makes people smile, but I no longer feel like an outsider."
+ },
+ {
+  "id": "kyonggi-s1-37",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 37,
+  "question": "Which of the following is correct about van Meegeren?",
+  "choices": [
+   "He was initially arrested on a charge of forgery.",
+   "He supported his claim by producing a new painting while being watched.",
+   "Chemical tests showed that his paintings used only 17th-century materials.",
+   "He spent a year in prison for his crime."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In 1945, Dutch authorities arrested the painter Han van Meegeren for selling a national treasure—a painting attributed to Johannes Vermeer—to a high-ranking Nazi official. The charge was collaboration with the enemy, a crime punishable by death. Van Meegeren's defense astonished the court: the painting was not a Vermeer at all, he said, because he had painted it himself.\n\nTo test this claim, officials had him paint another \"Vermeer\" under guard. The result impressed the experts, and later chemical analysis confirmed that his paintings contained a modern resin unknown in the 17th century. The treason charge was dropped. Van Meegeren was instead convicted of forgery and sentenced to one year in prison, though he died before serving it. Having fooled a hated enemy, he was regarded by many of the Dutch public as something of a folk hero."
+ },
+ {
+  "id": "kyonggi-s1-38",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 38,
+  "question": "What can be inferred about van Meegeren from the passage?",
+  "choices": [
+   "Experts had long doubted that the painting was a real Vermeer.",
+   "The Nazi official knew that he was buying a fake.",
+   "Admitting to forgery allowed him to escape a far more serious charge.",
+   "The Dutch public resented him for deceiving art experts."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In 1945, Dutch authorities arrested the painter Han van Meegeren for selling a national treasure—a painting attributed to Johannes Vermeer—to a high-ranking Nazi official. The charge was collaboration with the enemy, a crime punishable by death. Van Meegeren's defense astonished the court: the painting was not a Vermeer at all, he said, because he had painted it himself.\n\nTo test this claim, officials had him paint another \"Vermeer\" under guard. The result impressed the experts, and later chemical analysis confirmed that his paintings contained a modern resin unknown in the 17th century. The treason charge was dropped. Van Meegeren was instead convicted of forgery and sentenced to one year in prison, though he died before serving it. Having fooled a hated enemy, he was regarded by many of the Dutch public as something of a folk hero."
+ },
+ {
+  "id": "kyonggi-s1-39",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 39,
+  "question": "What finally led Parliament to fund the new sewer system?",
+  "choices": [
+   "An outbreak of cholera among lawmakers",
+   "A new report submitted by engineers",
+   "Lawmakers' own exposure to the smell",
+   "Public protests outside Parliament"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In the summer of 1858, hot weather turned the River Thames—then an open sewer for London's two million residents—into the source of a smell so foul that it became known as the Great Stink. For years, engineers had warned that the city needed a new sewer system, but Parliament had refused to pay for one. That changed when the smell reached the Houses of Parliament, which stand beside the river. Lawmakers hung curtains soaked in chemicals over the windows and even discussed moving to another city. Within eighteen days, they approved the funds.\n\nThe engineer Joseph Bazalgette then built a vast network of sewers that carried waste far downstream. At the time, most doctors believed that diseases such as cholera were spread by bad air, so the project was meant to remove the smell. In fact, cholera spreads through contaminated water. By keeping sewage out of the drinking supply, the new system ended London's cholera epidemics for a reason its builders had not understood."
+ },
+ {
+  "id": "kyonggi-s1-40",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 40,
+  "question": "What can be inferred from the passage?",
+  "choices": [
+   "Bazalgette designed the sewers specifically to stop waterborne infection.",
+   "The sewers improved public health even though they were based on a mistaken theory.",
+   "Parliament moved to another city during the construction.",
+   "Doctors of the time correctly understood how cholera spread. Page 6 of 31"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In the summer of 1858, hot weather turned the River Thames—then an open sewer for London's two million residents—into the source of a smell so foul that it became known as the Great Stink. For years, engineers had warned that the city needed a new sewer system, but Parliament had refused to pay for one. That changed when the smell reached the Houses of Parliament, which stand beside the river. Lawmakers hung curtains soaked in chemicals over the windows and even discussed moving to another city. Within eighteen days, they approved the funds.\n\nThe engineer Joseph Bazalgette then built a vast network of sewers that carried waste far downstream. At the time, most doctors believed that diseases such as cholera were spread by bad air, so the project was meant to remove the smell. In fact, cholera spreads through contaminated water. By keeping sewage out of the drinking supply, the new system ended London's cholera epidemics for a reason its builders had not understood."
+ },
+ {
+  "id": "kyonggi-s2-1",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 1,
+  "question": "A: Did the witness finally tell the police who paid him?\nB: No. He refused to ________ the name.",
+  "choices": [
+   "fortify",
+   "mutate",
+   "divulge",
+   "clinch"
+  ],
+  "answer": 2,
+  "explanation": "정답: divulge 누설하다"
+ },
+ {
+  "id": "kyonggi-s2-2",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 2,
+  "question": "A: That baby cried all through the flight.\nB: Yes. Nothing the parents did could ________ her.",
+  "choices": [
+   "defame",
+   "pacify",
+   "evince",
+   "loiter"
+  ],
+  "answer": 1,
+  "explanation": "정답: pacify 달래다"
+ },
+ {
+  "id": "kyonggi-s2-3",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 3,
+  "question": "A: Is it true that the two ministers are no longer speaking?\nB: Yes. They've become ________ in a bitter dispute over the budget.",
+  "choices": [
+   "appended",
+   "recuperated",
+   "embroiled",
+   "exuded"
+  ],
+  "answer": 2,
+  "explanation": "정답: embroiled 휘말린"
+ },
+ {
+  "id": "kyonggi-s2-4",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 4,
+  "question": "A: Should I buy the extended warranty for this laptop?\nB: I wouldn't. The standard one already covers everything, so it's ________.",
+  "choices": [
+   "frugal",
+   "superfluous",
+   "impervious",
+   "feasible"
+  ],
+  "answer": 1,
+  "explanation": "정답: superfluous 불필요한"
+ },
+ {
+  "id": "kyonggi-s2-5",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 5,
+  "question": "A: Why won't you have any dessert?\nB: I'm trying to ________ from sugar this month.",
+  "choices": [
+   "abstain",
+   "pander",
+   "trespass",
+   "ensue"
+  ],
+  "answer": 0,
+  "explanation": "정답: abstain 삼가다"
+ },
+ {
+  "id": "kyonggi-s2-6",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 6,
+  "question": "A: How did the villagers recover so quickly after the earthquake?\nB: They're a ________ people. They've rebuilt many times before.",
+  "choices": [
+   "fickle",
+   "gullible",
+   "resilient",
+   "pompous"
+  ],
+  "answer": 2,
+  "explanation": "정답: resilient 회복력 있는"
+ },
+ {
+  "id": "kyonggi-s2-7",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 7,
+  "question": "A: I heard the landowner gave up his claim to the riverbank.\nB: Yes. He agreed to ________ it to the city.",
+  "choices": [
+   "fester",
+   "cede",
+   "rebuke",
+   "dilute"
+  ],
+  "answer": 1,
+  "explanation": "정답: cede 양도하다"
+ },
+ {
+  "id": "kyonggi-s2-8",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 8,
+  "question": "A: The manager never gives a straight yes or no.\nB: I know. He always ________ when a decision is needed.",
+  "choices": [
+   "convenes",
+   "excels",
+   "thrives",
+   "vacillates"
+  ],
+  "answer": 3,
+  "explanation": "정답: vacillate 망설이다"
+ },
+ {
+  "id": "kyonggi-s2-9",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 9,
+  "question": "A: Why did the coach speak so sharply to Tom after the game?\nB: She wanted to ________ him for arguing with the referee.",
+  "choices": [
+   "condone",
+   "entice",
+   "bolster",
+   "rebuke"
+  ],
+  "answer": 3,
+  "explanation": "정답: rebuke 꾸짖다"
+ },
+ {
+  "id": "kyonggi-s2-10",
+  "type": "대화 어휘",
+  "set": "세트 2",
+  "no": 10,
+  "question": "A: You finished the whole report in one night?\nB: Yes, but the work is rather ________. I need to redo parts of it.",
+  "choices": [
+   "meticulous",
+   "slipshod",
+   "lucid",
+   "seamless"
+  ],
+  "answer": 1,
+  "explanation": "정답: slipshod 엉성한"
+ },
+ {
+  "id": "kyonggi-s2-11",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 11,
+  "question": "To ________ rising prices, the central bank raised interest rates for the third time this year.",
+  "choices": [
+   "curb",
+   "flaunt",
+   "hoard",
+   "usher"
+  ],
+  "answer": 0,
+  "explanation": "정답: curb 억제하다"
+ },
+ {
+  "id": "kyonggi-s2-12",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 12,
+  "question": "The scientist's theory was initially ________ by her peers, but later experiments proved her right.",
+  "choices": [
+   "lauded",
+   "emulated",
+   "derided",
+   "replenished"
+  ],
+  "answer": 2,
+  "explanation": "정답: deride 조롱하다"
+ },
+ {
+  "id": "kyonggi-s2-13",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 13,
+  "question": "The treaty requires both nations to ________ their claims to the disputed island.",
+  "choices": [
+   "exacerbate",
+   "fabricate",
+   "perpetuate",
+   "relinquish"
+  ],
+  "answer": 3,
+  "explanation": "정답: relinquish 포기하다"
+ },
+ {
+  "id": "kyonggi-s2-14",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 14,
+  "question": "Since the factory closed, the town's population has ________ to fewer than a thousand residents.",
+  "choices": [
+   "surged",
+   "dwindled",
+   "convened",
+   "mutated"
+  ],
+  "answer": 1,
+  "explanation": "정답: dwindle 줄어들다"
+ },
+ {
+  "id": "kyonggi-s2-15",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 15,
+  "question": "The professor's handwriting was so ________ that students had to ask her to read her comments aloud.",
+  "choices": [
+   "illegible",
+   "eloquent",
+   "authentic",
+   "lavish"
+  ],
+  "answer": 0,
+  "explanation": "정답: illegible 읽기 어려운"
+ },
+ {
+  "id": "kyonggi-s2-16",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 16,
+  "question": "The company tried to ________ the scandal by issuing only a brief statement late on a Friday night.",
+  "choices": [
+   "instigate",
+   "vindicate",
+   "downplay",
+   "commemorate"
+  ],
+  "answer": 2,
+  "explanation": "정답: downplay 축소하다"
+ },
+ {
+  "id": "kyonggi-s2-17",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 17,
+  "question": "Police used water cannons to ________ the crowd that had gathered outside the stadium.",
+  "choices": [
+   "solicit",
+   "disperse",
+   "endorse",
+   "nurture"
+  ],
+  "answer": 1,
+  "explanation": "정답: disperse 해산시키다"
+ },
+ {
+  "id": "kyonggi-s2-18",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 18,
+  "question": "Many voters felt that the candidate was simply ________ to wealthy donors instead of addressing ordinary people's concerns.",
+  "choices": [
+   "abdicating",
+   "loitering",
+   "reclining",
+   "pandering"
+  ],
+  "answer": 3,
+  "explanation": "정답: pander 영합하다"
+ },
+ {
+  "id": "kyonggi-s2-19",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 19,
+  "question": "The witness's testimony did not ________ any hostility toward the accused; on the contrary, she spoke of him warmly.",
+  "choices": [
+   "evince",
+   "rescind",
+   "placate",
+   "forfeit"
+  ],
+  "answer": 0,
+  "explanation": "정답: evince 드러내다"
+ },
+ {
+  "id": "kyonggi-s2-20",
+  "type": "문장 어휘",
+  "set": "세트 2",
+  "no": 20,
+  "question": "The diplomat's ________ refusal to discuss the hostages surprised reporters, who had expected a lengthy explanation.",
+  "choices": [
+   "verbose",
+   "effusive",
+   "curt",
+   "tentative"
+  ],
+  "answer": 2,
+  "explanation": "정답: curt 짧고 퉁명스러운"
+ },
+ {
+  "id": "kyonggi-s2-21",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 21,
+  "question": "Many residents avoid ________ downtown during rush hour.",
+  "choices": [
+   "drive",
+   "to drive",
+   "driving",
+   "driven"
+  ],
+  "answer": 2,
+  "explanation": "포인트: avoid + -ing"
+ },
+ {
+  "id": "kyonggi-s2-22",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 22,
+  "question": "________ in simple language, the manual can be understood even by first-time users.",
+  "choices": [
+   "Written",
+   "Writing",
+   "Having written",
+   "To write"
+  ],
+  "answer": 0,
+  "explanation": "포인트: 문두 분사구문(Written)"
+ },
+ {
+  "id": "kyonggi-s2-23",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 23,
+  "question": "By the time the ambulance arrived, the injured cyclist ________ consciousness.",
+  "choices": [
+   "loses",
+   "has lost",
+   "will lose",
+   "had lost"
+  ],
+  "answer": 3,
+  "explanation": "포인트: By the time + 과거 → had p.p."
+ },
+ {
+  "id": "kyonggi-s2-24",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 24,
+  "question": "The landlord insisted that the tenant ________ the rent by the fifth of each month.",
+  "choices": [
+   "pays",
+   "pay",
+   "paid",
+   "would pay"
+  ],
+  "answer": 1,
+  "explanation": "포인트: insist that + 동사원형"
+ },
+ {
+  "id": "kyonggi-s2-25",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 25,
+  "question": "The museum is exhibiting several letters ________ historians had believed to be lost.",
+  "choices": [
+   "what",
+   "whose",
+   "that",
+   "in which"
+  ],
+  "answer": 2,
+  "explanation": "포인트: 목적격 관계대명사 that"
+ },
+ {
+  "id": "kyonggi-s2-26",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 26,
+  "question": "Neither the director nor the actors ________ aware of the change in the schedule until this morning.",
+  "choices": [
+   "was",
+   "were",
+   "is",
+   "has been"
+  ],
+  "answer": 1,
+  "explanation": "포인트: neither A nor B는 B에 수일치"
+ },
+ {
+  "id": "kyonggi-s2-27",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 27,
+  "question": "________ you need further information, please visit our website.",
+  "choices": [
+   "Should",
+   "Would",
+   "Had",
+   "Were"
+  ],
+  "answer": 0,
+  "explanation": "포인트: Should 도치"
+ },
+ {
+  "id": "kyonggi-s2-28",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 28,
+  "question": "The bridge will remain closed ________ further notice.",
+  "choices": [
+   "by",
+   "since",
+   "for",
+   "until"
+  ],
+  "answer": 3,
+  "explanation": "포인트: until further notice"
+ },
+ {
+  "id": "kyonggi-s2-29",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 29,
+  "question": "The witness was made ________ the statement in front of the jury.",
+  "choices": [
+   "repeat",
+   "repeating",
+   "to repeat",
+   "repeated"
+  ],
+  "answer": 2,
+  "explanation": "포인트: be made + to V"
+ },
+ {
+  "id": "kyonggi-s2-30",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 30,
+  "question": "The new manager is not ________________ as her predecessor.",
+  "choices": [
+   "as strict a supervisor",
+   "a strict as supervisor",
+   "as a strict supervisor",
+   "so a strict supervisor"
+  ],
+  "answer": 0,
+  "explanation": "포인트: as + 형용사 + a + 명사"
+ },
+ {
+  "id": "kyonggi-s2-31",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 31,
+  "question": "What is the main topic of the passage?",
+  "choices": [
+   "How the mimic octopus hunts poisonous fish",
+   "Why the mimic octopus lives only near Indonesia",
+   "How predators learn to recognize the mimic octopus",
+   "How the mimic octopus defends itself by imitating other animals"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The mimic octopus, discovered off the coast of Indonesia in 1998, protects itself in an unusual way. Rather than simply blending into the background, it imitates other sea animals. By changing its color and the position of its arms, it can take on the appearance of a poisonous lionfish, a flatfish, or a sea snake. Scientists have observed that it chooses which animal to copy depending on the predator that is nearby."
+ },
+ {
+  "id": "kyonggi-s2-32",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 32,
+  "question": "What is the writer's main point about English spelling?",
+  "choices": [
+   "It was fixed early by printers, which explains its mismatch with pronunciation.",
+   "It still varies widely from region to region.",
+   "It was deliberately made difficult by early printers.",
+   "It has changed more quickly than pronunciation has."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Before the printing press arrived in England in 1476, English spelling varied widely from one region and one writer to the next. Printers, who needed to sell the same book across the country, gradually settled on fixed spellings. Because many of these spellings were fixed before major changes in pronunciation had finished, they preserved sounds that speakers later dropped. This is why English words such as knight and through are spelled so differently from the way they are pronounced today."
+ },
+ {
+  "id": "kyonggi-s2-33",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 33,
+  "question": "Which of the following is correct about Marie Tharp?",
+  "choices": [
+   "She collected depth measurements aboard research ships.",
+   "Her maps showed the ocean floor to be mostly flat.",
+   "Her interpretation was later supported by earthquake data.",
+   "Heezen accepted her idea as soon as he saw the maps."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In the 1950s, the American geologist Marie Tharp drew the first detailed maps of the Atlantic Ocean floor. Because women were not then allowed on research ships, she worked from depth measurements collected by her colleague Bruce Heezen. Her maps revealed a deep valley running along the middle of an underwater mountain range, which suggested that the seafloor was pulling apart. Heezen at first dismissed the idea, but he changed his mind after earthquake data matched the valley's location. The discovery became key evidence for the theory of continental drift."
+ },
+ {
+  "id": "kyonggi-s2-34",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 34,
+  "question": "According to the passage, what do the bacteria in a starter do?",
+  "choices": [
+   "They produce the gas that makes the dough rise.",
+   "They give the bread its flavor and help it keep longer.",
+   "They feed on the mold that grows on bread.",
+   "They reduce the amount of flour that bakers need."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Sourdough bread rises without commercial yeast. Instead, bakers use a starter, a mixture of flour and water in which wild yeast and bacteria have been allowed to grow. The yeast produces the gas that makes the dough rise, while the bacteria produce acids that give the bread its sour taste. These acids also slow the growth of mold, so sourdough stays fresh longer than most other breads. A starter can be kept alive for years as long as it is regularly fed with fresh flour and water."
+ },
+ {
+  "id": "kyonggi-s2-35",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 35,
+  "question": "Why did the writer agree to look after the garden?",
+  "choices": [
+   "He wanted to learn how to grow vegetables.",
+   "He found it hard to refuse the request.",
+   "He was promised a share of the vegetables.",
+   "He had experience with tomato plants."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Last spring, my neighbor asked me to look after her vegetable garden while she spent two months abroad. I had never grown anything, and I agreed mainly because I didn't know how to say no. She left me a page of instructions, which I promptly lost. For the first two weeks, I watered everything every day, and several tomato plants turned yellow.\n\nEmbarrassed, I borrowed a gardening book from the library and learned that I had been giving the plants far too much water. I cut back, pulled the weeds, and tied the tomato plants to stakes. By the time my neighbor returned, the garden was full of ripe vegetables. She insisted that I keep half of them. This year, I have planted a small garden of my own on my balcony."
+ },
+ {
+  "id": "kyonggi-s2-36",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 36,
+  "question": "What can be inferred about the writer from the passage?",
+  "choices": [
+   "He followed his neighbor's written instructions carefully.",
+   "His tomato plants turned yellow because they got too little water.",
+   "His neighbor was disappointed with the garden when she returned.",
+   "The experience left him with an interest in gardening."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Last spring, my neighbor asked me to look after her vegetable garden while she spent two months abroad. I had never grown anything, and I agreed mainly because I didn't know how to say no. She left me a page of instructions, which I promptly lost. For the first two weeks, I watered everything every day, and several tomato plants turned yellow.\n\nEmbarrassed, I borrowed a gardening book from the library and learned that I had been giving the plants far too much water. I cut back, pulled the weeds, and tied the tomato plants to stakes. By the time my neighbor returned, the garden was full of ripe vegetables. She insisted that I keep half of them. This year, I have planted a small garden of my own on my balcony."
+ },
+ {
+  "id": "kyonggi-s2-37",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 37,
+  "question": "What is the best title for the passage?",
+  "choices": [
+   "How Farmers Invented Daylight Saving Time",
+   "The True Origins and Uncertain Benefits of Daylight Saving Time",
+   "Why Germany Abandoned Daylight Saving Time",
+   "Daylight Saving Time Proven to Cut Energy Use"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Daylight saving time (DST)—the practice of moving clocks forward in spring—is often said to have been created to help farmers. In fact, farmers were among its strongest opponents. Their work followed the sun, not the clock, and the change forced them to deliver milk and crops earlier to meet train schedules.\n\nDST was first adopted nationally by Germany in 1916 as a way to save coal during World War I, and Britain and the United States soon followed. After the war, the US repealed its national law under pressure from farm groups, although some cities kept the practice. The result was decades of confusion, with neighboring towns sometimes keeping different times, until Congress standardized DST in 1966. Whether it actually saves energy remains disputed: some studies suggest that any savings in lighting are offset by greater use of heating and air conditioning."
+ },
+ {
+  "id": "kyonggi-s2-38",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 38,
+  "question": "Which of the following is correct according to the passage?",
+  "choices": [
+   "Farmers generally welcomed the introduction of DST.",
+   "The United States was the first country to adopt DST nationally.",
+   "Some US cities continued to observe DST after the national law was repealed.",
+   "Studies agree that DST greatly reduces energy consumption."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Daylight saving time (DST)—the practice of moving clocks forward in spring—is often said to have been created to help farmers. In fact, farmers were among its strongest opponents. Their work followed the sun, not the clock, and the change forced them to deliver milk and crops earlier to meet train schedules.\n\nDST was first adopted nationally by Germany in 1916 as a way to save coal during World War I, and Britain and the United States soon followed. After the war, the US repealed its national law under pressure from farm groups, although some cities kept the practice. The result was decades of confusion, with neighboring towns sometimes keeping different times, until Congress standardized DST in 1966. Whether it actually saves energy remains disputed: some studies suggest that any savings in lighting are offset by greater use of heating and air conditioning."
+ },
+ {
+  "id": "kyonggi-s2-39",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 39,
+  "question": "What did the 2018 study find?",
+  "choices": [
+   "Self-control cannot be measured in preschool children.",
+   "Children today are able to wait longer than children in the 1960s.",
+   "The results of the original experiment had been falsified.",
+   "Waiting predicted later success far less once family background was considered."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "In the 1960s, the psychologist Walter Mischel offered preschool children a choice: eat one marshmallow now, or wait about fifteen minutes and receive two. Follow-up studies reported that the children who had waited went on to earn higher test scores and cope better with stress as teenagers. The experiment became famous as proof that self- control in early childhood predicts success later in life.\n\nMore recent research has complicated this picture. A 2018 study repeated the test with more than 900 children from a much wider range of family backgrounds; the original participants had mostly been children of university staff. Once the researchers took into account family income and the mother's education, the link between waiting and later achievement nearly disappeared. The authors suggested that children from poorer homes may have good reason not to wait, since in their experience promised rewards do not always arrive."
+ },
+ {
+  "id": "kyonggi-s2-40",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 40,
+  "question": "What can be inferred from the passage?",
+  "choices": [
+   "Choosing not to wait may reflect a child's circumstances rather than weak self-control.",
+   "Mischel's original participants came from highly varied backgrounds.",
+   "Children from wealthy families never choose the immediate reward.",
+   "Family income has no connection with test scores."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In the 1960s, the psychologist Walter Mischel offered preschool children a choice: eat one marshmallow now, or wait about fifteen minutes and receive two. Follow-up studies reported that the children who had waited went on to earn higher test scores and cope better with stress as teenagers. The experiment became famous as proof that self- control in early childhood predicts success later in life.\n\nMore recent research has complicated this picture. A 2018 study repeated the test with more than 900 children from a much wider range of family backgrounds; the original participants had mostly been children of university staff. Once the researchers took into account family income and the mother's education, the link between waiting and later achievement nearly disappeared. The authors suggested that children from poorer homes may have good reason not to wait, since in their experience promised rewards do not always arrive."
+ },
+ {
+  "id": "kyonggi-s3-1",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 1,
+  "question": "A: Do you think the plan to build a tunnel under the bay will work?\nB: Engineers say it's ________, but it will cost a fortune.",
+  "choices": [
+   "viable",
+   "docile",
+   "sullen",
+   "frail"
+  ],
+  "answer": 0,
+  "explanation": "정답: viable 실행 가능한"
+ },
+ {
+  "id": "kyonggi-s3-2",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 2,
+  "question": "A: Why can't the restaurant serve alcohol anymore?\nB: The city decided to ________ its license after repeated violations.",
+  "choices": [
+   "relish",
+   "placate",
+   "embellish",
+   "revoke"
+  ],
+  "answer": 3,
+  "explanation": "정답: revoke 취소하다"
+ },
+ {
+  "id": "kyonggi-s3-3",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 3,
+  "question": "A: Lisa keeps putting off her dentist appointment.\nB: She tends to ________ whenever something unpleasant is involved.",
+  "choices": [
+   "improvise",
+   "reciprocate",
+   "procrastinate",
+   "elaborate"
+  ],
+  "answer": 2,
+  "explanation": "정답: procrastinate 미루다"
+ },
+ {
+  "id": "kyonggi-s3-4",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 4,
+  "question": "A: Was the hotel as nice as it looked on the website?\nB: Far from it. The room was dark and ________.",
+  "choices": [
+   "lavish",
+   "pristine",
+   "ornate",
+   "dingy"
+  ],
+  "answer": 3,
+  "explanation": "정답: dingy 우중충한"
+ },
+ {
+  "id": "kyonggi-s3-5",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 5,
+  "question": "A: How did you know the email was a scam?\nB: The sender's address looked ________.",
+  "choices": [
+   "benign",
+   "dubious",
+   "devout",
+   "placid"
+  ],
+  "answer": 1,
+  "explanation": "정답: dubious 수상한"
+ },
+ {
+  "id": "kyonggi-s3-6",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 6,
+  "question": "A: Did the storm do much damage to the farms?\nB: Yes. It completely ________ the wheat fields.",
+  "choices": [
+   "kindled",
+   "appeased",
+   "devastated",
+   "replenished"
+  ],
+  "answer": 2,
+  "explanation": "정답: devastate 황폐화하다"
+ },
+ {
+  "id": "kyonggi-s3-7",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 7,
+  "question": "A: You don't seem nervous about tomorrow's interview.\nB: I've prepared well, so I feel quite ________.",
+  "choices": [
+   "composed",
+   "queasy",
+   "reckless",
+   "indignant"
+  ],
+  "answer": 0,
+  "explanation": "정답: composed 침착한"
+ },
+ {
+  "id": "kyonggi-s3-8",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 8,
+  "question": "A: Why is the boss so angry with the sales team?\nB: They ________ his direct order not to offer discounts.",
+  "choices": [
+   "heeded",
+   "drafted",
+   "lauded",
+   "flouted"
+  ],
+  "answer": 3,
+  "explanation": "정답: flout 어기다, 무시하다"
+ },
+ {
+  "id": "kyonggi-s3-9",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 9,
+  "question": "A: Is your uncle generous with money?\nB: Not at all. He's ________ even with his own family.",
+  "choices": [
+   "stingy",
+   "gregarious",
+   "affable",
+   "candid"
+  ],
+  "answer": 0,
+  "explanation": "정답: stingy 인색한"
+ },
+ {
+  "id": "kyonggi-s3-10",
+  "type": "대화 어휘",
+  "set": "세트 3",
+  "no": 10,
+  "question": "A: How did the kids react to the news about the trip?\nB: They were ________. They couldn't stop jumping around.",
+  "choices": [
+   "listless",
+   "wary",
+   "elated",
+   "morose"
+  ],
+  "answer": 2,
+  "explanation": "정답: elated 신이 난"
+ },
+ {
+  "id": "kyonggi-s3-11",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 11,
+  "question": "Health officials have pledged to ________ the disease from the region within five years.",
+  "choices": [
+   "emulate",
+   "eradicate",
+   "elongate",
+   "enumerate"
+  ],
+  "answer": 1,
+  "explanation": "정답: eradicate 근절하다"
+ },
+ {
+  "id": "kyonggi-s3-12",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 12,
+  "question": "The old temple is ________ by pilgrims, who travel thousands of kilometers to pray there.",
+  "choices": [
+   "venerated",
+   "ventilated",
+   "vindicated",
+   "vacated"
+  ],
+  "answer": 0,
+  "explanation": "정답: venerate 숭배하다"
+ },
+ {
+  "id": "kyonggi-s3-13",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 13,
+  "question": "Outbreaks of the illness have been ________, occurring only a few times over the past decade.",
+  "choices": [
+   "rampant",
+   "perennial",
+   "incessant",
+   "sporadic"
+  ],
+  "answer": 3,
+  "explanation": "정답: sporadic 산발적인"
+ },
+ {
+  "id": "kyonggi-s3-14",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 14,
+  "question": "A judge must remain ________ and must not favor either side in a dispute.",
+  "choices": [
+   "partisan",
+   "impartial",
+   "imprudent",
+   "impetuous"
+  ],
+  "answer": 1,
+  "explanation": "정답: impartial 공정한"
+ },
+ {
+  "id": "kyonggi-s3-15",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 15,
+  "question": "Heavy rains caused road conditions to ________ rapidly, forcing officials to close the highway.",
+  "choices": [
+   "ameliorate",
+   "culminate",
+   "deteriorate",
+   "alternate"
+  ],
+  "answer": 2,
+  "explanation": "정답: deteriorate 악화되다"
+ },
+ {
+  "id": "kyonggi-s3-16",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 16,
+  "question": "The millionaire was so ________ that he refused to donate even a small sum to the local hospital.",
+  "choices": [
+   "avaricious",
+   "altruistic",
+   "auspicious",
+   "ambivalent"
+  ],
+  "answer": 0,
+  "explanation": "정답: avaricious 탐욕스러운"
+ },
+ {
+  "id": "kyonggi-s3-17",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 17,
+  "question": "Prosecutors argued that the crime had been ________, pointing to the tools that the defendant had bought a week earlier.",
+  "choices": [
+   "improvised",
+   "exonerated",
+   "inadvertent",
+   "premeditated"
+  ],
+  "answer": 3,
+  "explanation": "정답: premeditated 계획적인"
+ },
+ {
+  "id": "kyonggi-s3-18",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 18,
+  "question": "Stereotypes in the media can ________ prejudice by presenting it as normal.",
+  "choices": [
+   "dispel",
+   "curtail",
+   "perpetuate",
+   "refute"
+  ],
+  "answer": 2,
+  "explanation": "정답: perpetuate 영속시키다"
+ },
+ {
+  "id": "kyonggi-s3-19",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 19,
+  "question": "Known for his ________, the president rarely gave interviews and said little even to his closest aides.",
+  "choices": [
+   "reticence",
+   "eloquence",
+   "exuberance",
+   "insolence"
+  ],
+  "answer": 0,
+  "explanation": "정답: reticence 과묵함"
+ },
+ {
+  "id": "kyonggi-s3-20",
+  "type": "문장 어휘",
+  "set": "세트 3",
+  "no": 20,
+  "question": "After a long illness left her ________, the once-energetic dancer could barely get out of bed.",
+  "choices": [
+   "buoyant",
+   "lethargic",
+   "vivacious",
+   "tenacious"
+  ],
+  "answer": 1,
+  "explanation": "정답: lethargic 무기력한"
+ },
+ {
+  "id": "kyonggi-s3-21",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 21,
+  "question": "The suspect denied ________ the store on the night of the robbery.",
+  "choices": [
+   "enter",
+   "to enter",
+   "having entered",
+   "entered"
+  ],
+  "answer": 2,
+  "explanation": "포인트: deny + -ing(having p.p.)"
+ },
+ {
+  "id": "kyonggi-s3-22",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 22,
+  "question": "________ the instructions carefully, the technician began to repair the machine.",
+  "choices": [
+   "Read",
+   "Having read",
+   "Being read",
+   "To have read"
+  ],
+  "answer": 1,
+  "explanation": "포인트: 완료 분사구문"
+ },
+ {
+  "id": "kyonggi-s3-23",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 23,
+  "question": "By next June, the couple ________ in the same house for thirty years.",
+  "choices": [
+   "will have lived",
+   "have lived",
+   "had lived",
+   "are living"
+  ],
+  "answer": 0,
+  "explanation": "포인트: 미래완료"
+ },
+ {
+  "id": "kyonggi-s3-24",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 24,
+  "question": "It is essential that every passenger ________ a seat belt during takeoff.",
+  "choices": [
+   "wears",
+   "wore",
+   "will wear",
+   "wear"
+  ],
+  "answer": 3,
+  "explanation": "포인트: It is essential that + 동사원형"
+ },
+ {
+  "id": "kyonggi-s3-25",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 25,
+  "question": "The author ________ latest novel won the national prize will speak at the festival.",
+  "choices": [
+   "who",
+   "whose",
+   "whom",
+   "which"
+  ],
+  "answer": 1,
+  "explanation": "포인트: 소유격 관계대명사 whose"
+ },
+ {
+  "id": "kyonggi-s3-26",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 26,
+  "question": "Each of the applicants ________ required to submit two letters of recommendation.",
+  "choices": [
+   "are",
+   "were",
+   "is",
+   "have been"
+  ],
+  "answer": 2,
+  "explanation": "포인트: Each of + 단수동사"
+ },
+ {
+  "id": "kyonggi-s3-27",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 27,
+  "question": "Not until the results were published ________________ how serious the problem was.",
+  "choices": [
+   "did the public realize",
+   "the public realized",
+   "the public did realize",
+   "realized the public"
+  ],
+  "answer": 0,
+  "explanation": "포인트: Not until 도치"
+ },
+ {
+  "id": "kyonggi-s3-28",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 28,
+  "question": "The new regulations will come ________ effect at the beginning of next year.",
+  "choices": [
+   "on",
+   "at",
+   "for",
+   "into"
+  ],
+  "answer": 3,
+  "explanation": "포인트: come into effect"
+ },
+ {
+  "id": "kyonggi-s3-29",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 29,
+  "question": "The children were excited ________ the giant pandas at the zoo.",
+  "choices": [
+   "seeing",
+   "to see",
+   "see",
+   "seen"
+  ],
+  "answer": 1,
+  "explanation": "포인트: excited + to V"
+ },
+ {
+  "id": "kyonggi-s3-30",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 30,
+  "question": "The city council rejected the proposal, ________________.",
+  "choices": [
+   "too costly considering it",
+   "it considering too costly",
+   "considering it too costly",
+   "considering too it costly"
+  ],
+  "answer": 2,
+  "explanation": "포인트: 분사구문 어순(consider + 목적어 + 형용사)"
+ },
+ {
+  "id": "kyonggi-s3-31",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 31,
+  "question": "What is the main idea of the passage?",
+  "choices": [
+   "Sea turtles have always relied on moonlight to navigate.",
+   "Lighting rules in coastal towns are helping turtle hatchlings reach the sea.",
+   "Hotels in Florida are opposing new restrictions on lighting.",
+   "Amber lamps are cheaper to operate than ordinary lamps."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Newly hatched sea turtles find the ocean by heading toward the brightest horizon, which on a natural beach is the moonlit sea. Artificial lights from hotels and roads can lead them inland instead, where many die. To address this problem, several coastal towns in Florida now require beachfront buildings to use dim, amber-colored lamps that turtles cannot easily see during nesting season. Since the rules took effect, the share of hatchlings reaching the water on these beaches has risen sharply."
+ },
+ {
+  "id": "kyonggi-s3-32",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 32,
+  "question": "What is the passage mainly about?",
+  "choices": [
+   "A repair technique that displays damage rather than hiding it",
+   "The use of gold in the production of Japanese ceramics",
+   "The reasons that old ceramics break easily",
+   "Collectors' growing reluctance to buy repaired objects"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Kintsugi is the Japanese practice of repairing broken ceramics with lacquer mixed with powdered gold. Instead of hiding the cracks, the method makes them the most noticeable part of the object. The practice reflects the idea that damage and repair are part of an object's history and need not be concealed. Many collectors prize a bowl mended in this way more highly than an unbroken one."
+ },
+ {
+  "id": "kyonggi-s3-33",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 33,
+  "question": "Which of the following is correct about Hedy Lamarr?",
+  "choices": [
+   "She gave up acting in order to become an inventor.",
+   "She developed the guidance system entirely on her own.",
+   "Her design was put to use by the Navy during World War II.",
+   "Her idea later contributed to wireless communication technologies."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Hedy Lamarr was known in the 1940s as a Hollywood film star, but she also worked as an inventor. During World War II, she and the composer George Antheil designed a radio guidance system for torpedoes that switched rapidly among frequencies so that enemies could not jam the signal. The US Navy received their patent in 1942 but did not use the design during the war. Decades later, the same principle became a basis for technologies such as Wi-Fi and Bluetooth. Lamarr received little recognition for the invention until the 1990s."
+ },
+ {
+  "id": "kyonggi-s3-34",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 34,
+  "question": "What can be inferred from the passage?",
+  "choices": [
+   "The bystander effect has now been disproved.",
+   "An inaccurate news report led to research whose findings still held up.",
+   "Witnesses rarely help when they are alone.",
+   "Psychologists were responsible for exaggerating the newspaper account."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In 1964, newspapers reported that 38 people had watched a murder in New York without calling the police. The story inspired psychologists to study what they named the bystander effect: the more people who witness an emergency, the less likely each is to help, because everyone assumes that someone else will act. Later investigations showed that the newspaper account was greatly exaggerated—far fewer people saw the attack, and some did call for help. Laboratory experiments, however, have repeatedly confirmed the effect itself."
+ },
+ {
+  "id": "kyonggi-s3-35",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 35,
+  "question": "What is the main topic of the second paragraph?",
+  "choices": [
+   "Why the writer could not afford to repair her car",
+   "How the writer came to appreciate commuting by bus",
+   "What kinds of novels the writer enjoys reading",
+   "How the writer became friends with a retired teacher"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "I started taking the bus to work two years ago, when my car broke down and I couldn't afford to fix it right away. At first, I resented it. The ride took twice as long as driving, and I had to leave home before seven. I counted the days until I could get the car repaired.\n\nBut something changed after a few weeks. I began using the ride to read—something I had not found time for in years. I finished eleven novels in the first three months. I also got to know a few of the regular passengers, including a retired teacher who now saves me a seat. When I finally had enough money for the repair, I spent it on a new bookshelf instead and sold the car for parts."
+ },
+ {
+  "id": "kyonggi-s3-36",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 36,
+  "question": "Which of the following is correct about the writer?",
+  "choices": [
+   "She chose to take the bus to protect the environment.",
+   "Her bus ride was shorter than her drive had been.",
+   "She eventually had her car repaired.",
+   "She no longer owns the car."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "I started taking the bus to work two years ago, when my car broke down and I couldn't afford to fix it right away. At first, I resented it. The ride took twice as long as driving, and I had to leave home before seven. I counted the days until I could get the car repaired.\n\nBut something changed after a few weeks. I began using the ride to read—something I had not found time for in years. I finished eleven novels in the first three months. I also got to know a few of the regular passengers, including a retired teacher who now saves me a seat. When I finally had enough money for the repair, I spent it on a new bookshelf instead and sold the car for parts."
+ },
+ {
+  "id": "kyonggi-s3-37",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 37,
+  "question": "What is the best title for the passage?",
+  "choices": [
+   "Rethinking the Collapse of Easter Island",
+   "How the Statues of Easter Island Were Moved",
+   "The Origins of the First Settlers of Easter Island",
+   "How Europeans Rescued Easter Island"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "For decades, Easter Island was presented as a warning about environmental self- destruction. According to the popular account, the islanders cut down all their trees to move their giant stone statues, which caused soil erosion, famine, and a collapse of the population before Europeans arrived in 1722.\n\nMore recent research challenges this story. Archaeologists have found that many seeds of the island's palm trees show bite marks from rats, which arrived with the first settlers and had no predators. The rats likely ate so many seeds that the forests could not regrow. Moreover, studies of farming sites suggest that the islanders adapted, using stone- covered gardens to protect crops from wind, and that the population remained stable until contact with outsiders. The sharp decline came later, from diseases and slave raids in the 19th century."
+ },
+ {
+  "id": "kyonggi-s3-38",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 38,
+  "question": "Which of the following is correct according to the recent research?",
+  "choices": [
+   "The islanders cut down the trees mainly to move statues.",
+   "The population collapsed before Europeans arrived.",
+   "Rats played a major role in the loss of the forests.",
+   "The islanders failed to adapt to the loss of trees."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "For decades, Easter Island was presented as a warning about environmental self- destruction. According to the popular account, the islanders cut down all their trees to move their giant stone statues, which caused soil erosion, famine, and a collapse of the population before Europeans arrived in 1722.\n\nMore recent research challenges this story. Archaeologists have found that many seeds of the island's palm trees show bite marks from rats, which arrived with the first settlers and had no predators. The rats likely ate so many seeds that the forests could not regrow. Moreover, studies of farming sites suggest that the islanders adapted, using stone- covered gardens to protect crops from wind, and that the population remained stable until contact with outsiders. The sharp decline came later, from diseases and slave raids in the 19th century."
+ },
+ {
+  "id": "kyonggi-s3-39",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 39,
+  "question": "What first led Semmelweis to suspect that doctors were spreading disease?",
+  "choices": [
+   "A difference in death rates between two wards",
+   "The published research of Louis Pasteur",
+   "Complaints made by the hospital's midwives",
+   "Experiments with chlorine in a laboratory"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In 1847, the Hungarian doctor Ignaz Semmelweis noticed that women giving birth in the ward run by doctors at his Vienna hospital died of fever far more often than those in the ward run by midwives. He observed that the doctors often came directly from examining dead bodies, while the midwives did not. When he required doctors to wash their hands in a chlorine solution, the death rate in their ward fell dramatically. Despite these results, most of his colleagues rejected his conclusion. The idea that doctors themselves were carrying disease offended them, and Semmelweis could not explain why handwashing worked, since germs had not yet been shown to cause illness. He responded by attacking his critics in angry public letters, which only isolated him further. He lost his post and died in 1865, a few years before the work of Louis Pasteur made his findings widely accepted."
+ },
+ {
+  "id": "kyonggi-s3-40",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 40,
+  "question": "What can be inferred about Semmelweis from the passage?",
+  "choices": [
+   "His colleagues rejected his idea because his results were unclear.",
+   "He learned handwashing from the midwives.",
+   "His way of responding to critics made his ideas harder to accept.",
+   "He lived to see his findings widely accepted."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In 1847, the Hungarian doctor Ignaz Semmelweis noticed that women giving birth in the ward run by doctors at his Vienna hospital died of fever far more often than those in the ward run by midwives. He observed that the doctors often came directly from examining dead bodies, while the midwives did not. When he required doctors to wash their hands in a chlorine solution, the death rate in their ward fell dramatically. Despite these results, most of his colleagues rejected his conclusion. The idea that doctors themselves were carrying disease offended them, and Semmelweis could not explain why handwashing worked, since germs had not yet been shown to cause illness. He responded by attacking his critics in angry public letters, which only isolated him further. He lost his post and died in 1865, a few years before the work of Louis Pasteur made his findings widely accepted."
+ },
+ {
+  "id": "kyonggi-s4-1",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 1,
+  "question": "A: Did the senator admit that he was wrong?\nB: No. He remained ________ and refused to change his position.",
+  "choices": [
+   "pliant",
+   "jovial",
+   "frugal",
+   "adamant"
+  ],
+  "answer": 3,
+  "explanation": "정답: adamant 단호한"
+ },
+ {
+  "id": "kyonggi-s4-2",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 2,
+  "question": "A: This contract is full of technical terms.\nB: I know. Let me ask our lawyer to ________ the difficult parts.",
+  "choices": [
+   "obfuscate",
+   "elucidate",
+   "intimidate",
+   "replicate"
+  ],
+  "answer": 1,
+  "explanation": "정답: elucidate 설명하다"
+ },
+ {
+  "id": "kyonggi-s4-3",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 3,
+  "question": "A: Why is the company looking for a new CEO?\nB: The board voted to ________ the old one after the losses.",
+  "choices": [
+   "oust",
+   "heed",
+   "laud",
+   "woo"
+  ],
+  "answer": 0,
+  "explanation": "정답: oust 몰아내다"
+ },
+ {
+  "id": "kyonggi-s4-4",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 4,
+  "question": "A: Your presentation ran twenty minutes over.\nB: I know. I should have been more ________.",
+  "choices": [
+   "verbose",
+   "lavish",
+   "elaborate",
+   "concise"
+  ],
+  "answer": 3,
+  "explanation": "정답: concise 간결한"
+ },
+ {
+  "id": "kyonggi-s4-5",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 5,
+  "question": "A: I can't decide whether to accept the job.\nB: You do seem ________ about it. What's holding you back?",
+  "choices": [
+   "ambivalent",
+   "exuberant",
+   "vigilant",
+   "adept"
+  ],
+  "answer": 0,
+  "explanation": "정답: ambivalent 마음이 엇갈리는"
+ },
+ {
+  "id": "kyonggi-s4-6",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 6,
+  "question": "A: Is the hiking trail difficult?\nB: Yes, the climb is quite ________. Bring plenty of water.",
+  "choices": [
+   "leisurely",
+   "strenuous",
+   "trivial",
+   "serene"
+  ],
+  "answer": 1,
+  "explanation": "정답: strenuous 힘든"
+ },
+ {
+  "id": "kyonggi-s4-7",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 7,
+  "question": "A: Sam agrees with whatever the boss says.\nB: Yes. He's so ________ that it's embarrassing to watch.",
+  "choices": [
+   "defiant",
+   "obsequious",
+   "aloof",
+   "blunt"
+  ],
+  "answer": 1,
+  "explanation": "정답: obsequious 아첨하는"
+ },
+ {
+  "id": "kyonggi-s4-8",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 8,
+  "question": "A: Did the medicine help your headache?\nB: Yes. It ________ the pain within minutes.",
+  "choices": [
+   "aggravated",
+   "provoked",
+   "alleviated",
+   "incurred"
+  ],
+  "answer": 2,
+  "explanation": "정답: alleviate 완화하다"
+ },
+ {
+  "id": "kyonggi-s4-9",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 9,
+  "question": "A: Were you offended by his comment about your age?\nB: A little. I thought it was rather ________.",
+  "choices": [
+   "tactless",
+   "prudent",
+   "cordial",
+   "humble"
+  ],
+  "answer": 0,
+  "explanation": "정답: tactless 눈치 없는"
+ },
+ {
+  "id": "kyonggi-s4-10",
+  "type": "대화 어휘",
+  "set": "세트 4",
+  "no": 10,
+  "question": "A: Why do you think the rumor spread so fast?\nB: People are ________. They believe anything they read online.",
+  "choices": [
+   "skeptical",
+   "gullible",
+   "shrewd",
+   "stoic"
+  ],
+  "answer": 1,
+  "explanation": "정답: gullible 잘 속는"
+ },
+ {
+  "id": "kyonggi-s4-11",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 11,
+  "question": "The witness's account was ________ by security camera footage, which showed exactly what she had described.",
+  "choices": [
+   "refuted",
+   "eclipsed",
+   "corroborated",
+   "forfeited"
+  ],
+  "answer": 2,
+  "explanation": "정답: corroborate 입증하다"
+ },
+ {
+  "id": "kyonggi-s4-12",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 12,
+  "question": "Because the two reports were ________, investigators could not determine which version of events was accurate.",
+  "choices": [
+   "contradictory",
+   "identical",
+   "transparent",
+   "redundant"
+  ],
+  "answer": 0,
+  "explanation": "정답: contradictory 모순되는"
+ },
+ {
+  "id": "kyonggi-s4-13",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 13,
+  "question": "The new tax is expected to ________ small businesses, many of which are already struggling.",
+  "choices": [
+   "bolster",
+   "burden",
+   "placate",
+   "liberate"
+  ],
+  "answer": 1,
+  "explanation": "정답: burden 부담을 주다"
+ },
+ {
+  "id": "kyonggi-s4-14",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 14,
+  "question": "The CEO's resignation was ________ by months of falling profits and public criticism.",
+  "choices": [
+   "averted",
+   "emulated",
+   "condoned",
+   "precipitated"
+  ],
+  "answer": 3,
+  "explanation": "정답: precipitate 촉발하다"
+ },
+ {
+  "id": "kyonggi-s4-15",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 15,
+  "question": "The actor is so ________ that he can play a villain in one film and a comic hero in the next.",
+  "choices": [
+   "versatile",
+   "volatile",
+   "vulnerable",
+   "vindictive"
+  ],
+  "answer": 0,
+  "explanation": "정답: versatile 다재다능한"
+ },
+ {
+  "id": "kyonggi-s4-16",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 16,
+  "question": "Hoping to ________ its rivals, the company kept its new product secret until the day of the launch.",
+  "choices": [
+   "emulate",
+   "indulge",
+   "outmaneuver",
+   "console"
+  ],
+  "answer": 2,
+  "explanation": "정답: outmaneuver 허를 찌르다"
+ },
+ {
+  "id": "kyonggi-s4-17",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 17,
+  "question": "The valley's ________ soil yields three harvests a year.",
+  "choices": [
+   "arid",
+   "fertile",
+   "barren",
+   "rugged"
+  ],
+  "answer": 1,
+  "explanation": "정답: fertile 비옥한"
+ },
+ {
+  "id": "kyonggi-s4-18",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 18,
+  "question": "The dictator ruled with ________ authority, and no court or parliament could overturn his decisions.",
+  "choices": [
+   "nominal",
+   "tenuous",
+   "fleeting",
+   "absolute"
+  ],
+  "answer": 3,
+  "explanation": "정답: absolute 절대적인"
+ },
+ {
+  "id": "kyonggi-s4-19",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 19,
+  "question": "Her ________ for detail made her an excellent editor, as she rarely missed even the smallest error.",
+  "choices": [
+   "penchant",
+   "disdain",
+   "remorse",
+   "pretext"
+  ],
+  "answer": 0,
+  "explanation": "정답: penchant 애호, 성향"
+ },
+ {
+  "id": "kyonggi-s4-20",
+  "type": "문장 어휘",
+  "set": "세트 4",
+  "no": 20,
+  "question": "The scholar's prose is so ________ that even specialists struggle to follow his arguments.",
+  "choices": [
+   "lucid",
+   "succinct",
+   "abstruse",
+   "candid"
+  ],
+  "answer": 2,
+  "explanation": "정답: abstruse 난해한"
+ },
+ {
+  "id": "kyonggi-s4-21",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 21,
+  "question": "The company cannot afford ________ any more employees this year.",
+  "choices": [
+   "hire",
+   "hiring",
+   "to hire",
+   "hired"
+  ],
+  "answer": 2,
+  "explanation": "포인트: afford + to V"
+ },
+ {
+  "id": "kyonggi-s4-22",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 22,
+  "question": "________ for decades, the mansion was in danger of collapsing.",
+  "choices": [
+   "Neglecting",
+   "Neglected",
+   "To neglect",
+   "Having neglected"
+  ],
+  "answer": 1,
+  "explanation": "포인트: 문두 분사구문(Neglected)"
+ },
+ {
+  "id": "kyonggi-s4-23",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 23,
+  "question": "The patient ________ for two hours when the nurse finally called his name.",
+  "choices": [
+   "had been waiting",
+   "has been waiting",
+   "waits",
+   "will have waited"
+  ],
+  "answer": 0,
+  "explanation": "포인트: 과거완료진행"
+ },
+ {
+  "id": "kyonggi-s4-24",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 24,
+  "question": "The board proposed that the merger ________ until next year.",
+  "choices": [
+   "is postponed",
+   "postponed",
+   "was postponed",
+   "be postponed"
+  ],
+  "answer": 3,
+  "explanation": "포인트: propose that + 동사원형"
+ },
+ {
+  "id": "kyonggi-s4-25",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 25,
+  "question": "The speed ________ the virus spread alarmed health officials.",
+  "choices": [
+   "which",
+   "at which",
+   "what",
+   "at that"
+  ],
+  "answer": 1,
+  "explanation": "포인트: at which"
+ },
+ {
+  "id": "kyonggi-s4-26",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 26,
+  "question": "The quality of the company's products ________ improved considerably since the new factory opened.",
+  "choices": [
+   "has",
+   "have",
+   "are",
+   "were"
+  ],
+  "answer": 0,
+  "explanation": "포인트: 긴 주어의 수일치(The quality … has)"
+ },
+ {
+  "id": "kyonggi-s4-27",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 27,
+  "question": "Little ________________ that the painting hanging in his kitchen was worth millions.",
+  "choices": [
+   "the farmer knew",
+   "knew the farmer",
+   "did the farmer know",
+   "the farmer did know"
+  ],
+  "answer": 2,
+  "explanation": "포인트: Little 도치"
+ },
+ {
+  "id": "kyonggi-s4-28",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 28,
+  "question": "The two countries have been ________ odds over fishing rights for decades.",
+  "choices": [
+   "in",
+   "on",
+   "with",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "포인트: at odds"
+ },
+ {
+  "id": "kyonggi-s4-29",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 29,
+  "question": "The teacher had the students ________ their essays before submitting them.",
+  "choices": [
+   "to revise",
+   "revise",
+   "revised",
+   "revising"
+  ],
+  "answer": 1,
+  "explanation": "포인트: have + 목적어 + 동사원형"
+ },
+ {
+  "id": "kyonggi-s4-30",
+  "type": "문법",
+  "set": "세트 4",
+  "no": 30,
+  "question": "The storm was ________________ the festival had to be canceled.",
+  "choices": [
+   "so severe that",
+   "such severe that",
+   "severe so that",
+   "too severe that"
+  ],
+  "answer": 0,
+  "explanation": "포인트: so + 형용사 + that"
+ },
+ {
+  "id": "kyonggi-s4-31",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 31,
+  "question": "What is the main topic of the passage?",
+  "choices": [
+   "Why hummingbirds feed only during the day",
+   "How hummingbirds locate food at dawn",
+   "How hummingbirds conserve energy overnight",
+   "Why hummingbirds have unusually fast heartbeats"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Hummingbirds burn energy faster than almost any other warm-blooded animal, and they cannot feed at night. To avoid starving before morning, many species enter a state called torpor after dark. Their body temperature drops sharply, and their heart rate falls from more than a thousand beats per minute to as few as fifty. In this way, the birds greatly reduce their energy use until they can feed again at dawn."
+ },
+ {
+  "id": "kyonggi-s4-32",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 32,
+  "question": "What is the writer's main point about tulip mania?",
+  "choices": [
+   "Its damage has been exaggerated by later accounts.",
+   "It ruined people of all social classes.",
+   "It was caused by pamphlets that encouraged speculation.",
+   "It ended without any fall in bulb prices."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The Dutch \"tulip mania\" of the 1630s is often described as an economic disaster in which people of every social class lost their fortunes speculating on flower bulbs. Historians who have examined records from the period tell a different story. Trading in the most expensive bulbs was limited to a small group of wealthy merchants, and few of them went bankrupt when prices fell. Much of the dramatic legend comes from moralizing pamphlets published afterward to warn against greed."
+ },
+ {
+  "id": "kyonggi-s4-33",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 33,
+  "question": "Which of the following is correct about the device?",
+  "choices": [
+   "It was discovered inside an ancient tomb.",
+   "Its purpose was understood as soon as it was found.",
+   "It was used to keep track of trade goods on ships.",
+   "It was far more complex than other known devices of its era."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "In 1901, divers exploring an ancient shipwreck near the Greek island of Antikythera recovered a lump of corroded bronze. For decades it attracted little attention, but X-ray studies later revealed more than thirty interlocking gears inside. Researchers now believe that the device, built around the second century BC, was used to predict the positions of the sun and moon and the dates of eclipses. Nothing of comparable mechanical complexity is known to have been made for more than a thousand years afterward."
+ },
+ {
+  "id": "kyonggi-s4-34",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 34,
+  "question": "What can be inferred about a decoy from the passage?",
+  "choices": [
+   "It is the option that most customers end up buying.",
+   "It is meant to increase sales of a more expensive option.",
+   "It usually lowers a seller's total profits.",
+   "It works because customers judge each price independently."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "When a movie theater sells a small popcorn for $3 and a large for $7, most customers choose the small. But if the theater adds a medium for $6.50, many more choose the large, which now looks like a bargain by comparison. Marketers call the medium a decoy: an option that few people are expected to buy but that changes how the other options are judged. The same technique is used in pricing magazine subscriptions, phone plans, and coffee sizes."
+ },
+ {
+  "id": "kyonggi-s4-35",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 35,
+  "question": "Why had the writer avoided swimming?",
+  "choices": [
+   "She had had a frightening experience as a child.",
+   "She had been too busy with her family.",
+   "Her family disliked going to the beach.",
+   "There was no pool near her home."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "At forty-five, I decided to learn to swim. I had avoided water ever since I nearly drowned in a river as a child, and I was tired of sitting on the beach while my family played in the waves. I signed up for a beginners' class at the community pool, half hoping that it would be full.\n\nOn the first day, I was the oldest student by twenty years. I could not even put my face in the water without panicking. My instructor, a patient college student, had me spend three whole lessons just floating while holding the wall. Progress was slow, but by the end of the summer I swam one full length of the pool. I cried when I touched the wall. Next month, I'm joining my daughters on a snorkeling trip."
+ },
+ {
+  "id": "kyonggi-s4-36",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 36,
+  "question": "What can be inferred about the writer from the passage?",
+  "choices": [
+   "She learned to swim more quickly than her classmates.",
+   "Her instructor grew impatient with her.",
+   "She still felt reluctant even as she signed up for the class.",
+   "She has decided not to swim in the sea."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "At forty-five, I decided to learn to swim. I had avoided water ever since I nearly drowned in a river as a child, and I was tired of sitting on the beach while my family played in the waves. I signed up for a beginners' class at the community pool, half hoping that it would be full.\n\nOn the first day, I was the oldest student by twenty years. I could not even put my face in the water without panicking. My instructor, a patient college student, had me spend three whole lessons just floating while holding the wall. Progress was slow, but by the end of the summer I swam one full length of the pool. I cried when I touched the wall. Next month, I'm joining my daughters on a snorkeling trip."
+ },
+ {
+  "id": "kyonggi-s4-37",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 37,
+  "question": "What is the main topic of the passage?",
+  "choices": [
+   "How Norman Borlaug won the Nobel Peace Prize",
+   "The achievements and drawbacks of the Green Revolution",
+   "Why traditional wheat varieties are superior to modern ones",
+   "The causes of famine in Mexico, India, and Pakistan"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In the 1960s, the plant scientist Norman Borlaug developed short, sturdy varieties of wheat that produced far more grain than traditional types when given fertilizer and irrigation. Introduced in Mexico, India, and Pakistan, these varieties helped double wheat harvests within a few years. Borlaug received the Nobel Peace Prize in 1970 and is often credited with saving vast numbers of people from starvation.\n\nThe Green Revolution, as this transformation was called, also had costs. The new varieties required large amounts of water and chemical fertilizer, which drained underground water supplies and polluted rivers. Farmers who could not afford these inputs fell behind wealthier neighbors, and many sold their land. Because a few high-yield varieties replaced thousands of local ones, crops also became more vulnerable to disease. Borlaug himself acknowledged these problems but argued that they were preferable to famine."
+ },
+ {
+  "id": "kyonggi-s4-38",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 38,
+  "question": "Which of the following is NOT mentioned as a cost of the Green Revolution?",
+  "choices": [
+   "Depletion of underground water",
+   "Growing inequality among farmers",
+   "Reduced variety among crops",
+   "A decline in the nutritional value of wheat"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "In the 1960s, the plant scientist Norman Borlaug developed short, sturdy varieties of wheat that produced far more grain than traditional types when given fertilizer and irrigation. Introduced in Mexico, India, and Pakistan, these varieties helped double wheat harvests within a few years. Borlaug received the Nobel Peace Prize in 1970 and is often credited with saving vast numbers of people from starvation.\n\nThe Green Revolution, as this transformation was called, also had costs. The new varieties required large amounts of water and chemical fertilizer, which drained underground water supplies and polluted rivers. Farmers who could not afford these inputs fell behind wealthier neighbors, and many sold their land. Because a few high-yield varieties replaced thousands of local ones, crops also became more vulnerable to disease. Borlaug himself acknowledged these problems but argued that they were preferable to famine."
+ },
+ {
+  "id": "kyonggi-s4-39",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 39,
+  "question": "What was the purpose of the 1976 voyage?",
+  "choices": [
+   "To search for islands that had not yet been settled",
+   "To compare traditional canoes with modern ships",
+   "To show that deliberate long-distance voyages by traditional methods were possible",
+   "To set a speed record for crossing the Pacific"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Long before Europeans crossed the Atlantic, Polynesian sailors had settled islands scattered across the vast Pacific. They did so without compasses or maps. Navigators memorized the rising and setting points of hundreds of stars, read the direction of ocean swells from the motion of the canoe, and watched for birds that fly out to sea in the morning and return to land at night.\n\nFor much of the 20th century, many Western scholars doubted that such voyages could have been intentional and proposed that the islands had been settled by canoes blown off course. In 1976, a group in Hawaii set out to test the question. They built a traditional double-hulled canoe and sailed it from Hawaii to Tahiti, guided only by a master navigator from Micronesia using traditional methods. The canoe arrived safely about a month later. The voyage also inspired a revival of traditional navigation across the Pacific."
+ },
+ {
+  "id": "kyonggi-s4-40",
+  "type": "독해",
+  "set": "세트 4",
+  "no": 40,
+  "question": "Which of the following is correct according to the passage?",
+  "choices": [
+   "Polynesian navigators relied on observations of stars, waves, and birds.",
+   "Western scholars had always accepted that the voyages were intentional.",
+   "The navigator of the 1976 voyage was a native of Hawaii.",
+   "The crew of the 1976 voyage carried a compass as a backup."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Long before Europeans crossed the Atlantic, Polynesian sailors had settled islands scattered across the vast Pacific. They did so without compasses or maps. Navigators memorized the rising and setting points of hundreds of stars, read the direction of ocean swells from the motion of the canoe, and watched for birds that fly out to sea in the morning and return to land at night.\n\nFor much of the 20th century, many Western scholars doubted that such voyages could have been intentional and proposed that the islands had been settled by canoes blown off course. In 1976, a group in Hawaii set out to test the question. They built a traditional double-hulled canoe and sailed it from Hawaii to Tahiti, guided only by a master navigator from Micronesia using traditional methods. The canoe arrived safely about a month later. The voyage also inspired a revival of traditional navigation across the Pacific."
+ },
+ {
+  "id": "kyonggi-s5-1",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 1,
+  "question": "A: Did the new evidence clear the suspect?\nB: Yes. It completely ________ him.",
+  "choices": [
+   "implicated",
+   "exonerated",
+   "apprehended",
+   "intimidated"
+  ],
+  "answer": 1,
+  "explanation": "정답: exonerate 혐의를 벗기다"
+ },
+ {
+  "id": "kyonggi-s5-2",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 2,
+  "question": "A: Why is everyone praising Jane's speech?\nB: It was so ________ that even her opponents were moved.",
+  "choices": [
+   "eloquent",
+   "tedious",
+   "incoherent",
+   "hostile"
+  ],
+  "answer": 0,
+  "explanation": "정답: eloquent 설득력 있는"
+ },
+ {
+  "id": "kyonggi-s5-3",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 3,
+  "question": "A: Can we rely on this old guidebook?\nB: I doubt it. Much of the information is ________.",
+  "choices": [
+   "intact",
+   "lucrative",
+   "impeccable",
+   "obsolete"
+  ],
+  "answer": 3,
+  "explanation": "정답: obsolete 낡은"
+ },
+ {
+  "id": "kyonggi-s5-4",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 4,
+  "question": "A: Our neighbor plays loud music every night.\nB: You've been very ________. I would have complained long ago.",
+  "choices": [
+   "hasty",
+   "petty",
+   "tolerant",
+   "fragile"
+  ],
+  "answer": 2,
+  "explanation": "정답: tolerant 참을성 있는"
+ },
+ {
+  "id": "kyonggi-s5-5",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 5,
+  "question": "A: Why did the store take that toy off its shelves?\nB: Tests showed that it could ________ a danger to small children.",
+  "choices": [
+   "heed",
+   "pose",
+   "shed",
+   "wage"
+  ],
+  "answer": 1,
+  "explanation": "정답: pose (위험을) 제기하다"
+ },
+ {
+  "id": "kyonggi-s5-6",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 6,
+  "question": "A: Do you think the two sides will ever reach an agreement?\nB: Maybe, if someone neutral agrees to ________.",
+  "choices": [
+   "mediate",
+   "retaliate",
+   "deviate",
+   "fluctuate"
+  ],
+  "answer": 0,
+  "explanation": "정답: mediate 중재하다"
+ },
+ {
+  "id": "kyonggi-s5-7",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 7,
+  "question": "A: I thought that lecture would never end.\nB: Me neither. The speaker kept ________ from the topic.",
+  "choices": [
+   "abstaining",
+   "refraining",
+   "recovering",
+   "digressing"
+  ],
+  "answer": 3,
+  "explanation": "정답: digress 주제에서 벗어나다"
+ },
+ {
+  "id": "kyonggi-s5-8",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 8,
+  "question": "A: How did Tom get the job with no experience?\nB: He's very ________. He can talk anyone into anything.",
+  "choices": [
+   "timid",
+   "clumsy",
+   "persuasive",
+   "gloomy"
+  ],
+  "answer": 2,
+  "explanation": "정답: persuasive 설득을 잘하는"
+ },
+ {
+  "id": "kyonggi-s5-9",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 9,
+  "question": "A: Was the café one of those big modern chains?\nB: No. It was a ________ little place with old wooden furniture.",
+  "choices": [
+   "rowdy",
+   "quaint",
+   "vast",
+   "bleak"
+  ],
+  "answer": 1,
+  "explanation": "정답: quaint 예스럽고 아담한"
+ },
+ {
+  "id": "kyonggi-s5-10",
+  "type": "대화 어휘",
+  "set": "세트 5",
+  "no": 10,
+  "question": "A: Why did you return the jacket?\nB: I found a ________ in the stitching.",
+  "choices": [
+   "flaw",
+   "feat",
+   "plea",
+   "whim"
+  ],
+  "answer": 0,
+  "explanation": "정답: flaw 결함"
+ },
+ {
+  "id": "kyonggi-s5-11",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 11,
+  "question": "The drought has ________ the region's water shortage, leaving reservoirs at record lows.",
+  "choices": [
+   "alleviated",
+   "averted",
+   "concealed",
+   "exacerbated"
+  ],
+  "answer": 3,
+  "explanation": "정답: exacerbate 악화시키다"
+ },
+ {
+  "id": "kyonggi-s5-12",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 12,
+  "question": "Despite the ________ evidence against him, the defendant continued to insist on his innocence.",
+  "choices": [
+   "scant",
+   "overwhelming",
+   "ambiguous",
+   "trivial"
+  ],
+  "answer": 1,
+  "explanation": "정답: overwhelming 압도적인"
+ },
+ {
+  "id": "kyonggi-s5-13",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 13,
+  "question": "The two rival companies agreed to ________ their resources in order to develop the vaccine more quickly.",
+  "choices": [
+   "pool",
+   "drain",
+   "seize",
+   "waive"
+  ],
+  "answer": 0,
+  "explanation": "정답: pool 모으다"
+ },
+ {
+  "id": "kyonggi-s5-14",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 14,
+  "question": "The architect's design was praised for ________ modern materials with traditional forms.",
+  "choices": [
+   "severing",
+   "depleting",
+   "integrating",
+   "supplanting"
+  ],
+  "answer": 2,
+  "explanation": "정답: integrate 통합하다"
+ },
+ {
+  "id": "kyonggi-s5-15",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 15,
+  "question": "The new law is intended to ________ companies from dumping waste into rivers.",
+  "choices": [
+   "entitle",
+   "deter",
+   "exempt",
+   "induce"
+  ],
+  "answer": 1,
+  "explanation": "정답: deter 막다"
+ },
+ {
+  "id": "kyonggi-s5-16",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 16,
+  "question": "After the scandal broke, the minister tried to ________ himself from the officials who had been arrested.",
+  "choices": [
+   "align",
+   "acquaint",
+   "entrust",
+   "distance"
+  ],
+  "answer": 3,
+  "explanation": "정답: distance 거리를 두다"
+ },
+ {
+  "id": "kyonggi-s5-17",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 17,
+  "question": "The explorer's account of the journey was so ________ that readers felt as if they had been there themselves.",
+  "choices": [
+   "vivid",
+   "vague",
+   "terse",
+   "biased"
+  ],
+  "answer": 0,
+  "explanation": "정답: vivid 생생한"
+ },
+ {
+  "id": "kyonggi-s5-18",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 18,
+  "question": "The foundation provides scholarships to students from ________ backgrounds who could not otherwise afford university.",
+  "choices": [
+   "affluent",
+   "eminent",
+   "underprivileged",
+   "cosmopolitan"
+  ],
+  "answer": 2,
+  "explanation": "정답: underprivileged 혜택받지 못한"
+ },
+ {
+  "id": "kyonggi-s5-19",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 19,
+  "question": "The judge found the argument ________, noting that although it sounded convincing, it rested on an obvious error of logic.",
+  "choices": [
+   "cogent",
+   "specious",
+   "candid",
+   "salient"
+  ],
+  "answer": 1,
+  "explanation": "정답: specious 그럴듯하지만 틀린"
+ },
+ {
+  "id": "kyonggi-s5-20",
+  "type": "문장 어휘",
+  "set": "세트 5",
+  "no": 20,
+  "question": "Although the general's troops were heavily outnumbered, his ________ tactics allowed them to win.",
+  "choices": [
+   "hackneyed",
+   "feeble",
+   "dilatory",
+   "astute"
+  ],
+  "answer": 3,
+  "explanation": "정답: astute 기민한"
+ },
+ {
+  "id": "kyonggi-s5-21",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 21,
+  "question": "The children are looking forward to ________ their grandparents next week.",
+  "choices": [
+   "visit",
+   "visiting",
+   "be visiting",
+   "visited"
+  ],
+  "answer": 1,
+  "explanation": "포인트: look forward to + -ing"
+ },
+ {
+  "id": "kyonggi-s5-22",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 22,
+  "question": "________ no reply to her complaint, the customer decided to contact the manager directly.",
+  "choices": [
+   "Received",
+   "To receive",
+   "Being received",
+   "Having received"
+  ],
+  "answer": 3,
+  "explanation": "포인트: 완료 분사구문(Having received)"
+ },
+ {
+  "id": "kyonggi-s5-23",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 23,
+  "question": "By the time the guests arrive, we ________ preparing dinner.",
+  "choices": [
+   "will have finished",
+   "finished",
+   "had finished",
+   "have been finished"
+  ],
+  "answer": 0,
+  "explanation": "포인트: By the time + 현재 → will have p.p."
+ },
+ {
+  "id": "kyonggi-s5-24",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 24,
+  "question": "The doctor suggested that she ________ on a low-salt diet.",
+  "choices": [
+   "goes",
+   "went",
+   "go",
+   "would go"
+  ],
+  "answer": 2,
+  "explanation": "포인트: suggest that + 동사원형"
+ },
+ {
+  "id": "kyonggi-s5-25",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 25,
+  "question": "This is the town ________ the composer spent his childhood.",
+  "choices": [
+   "which",
+   "that",
+   "what",
+   "where"
+  ],
+  "answer": 3,
+  "explanation": "포인트: 관계부사 where"
+ },
+ {
+  "id": "kyonggi-s5-26",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 26,
+  "question": "Most of the information in the report ________ outdated.",
+  "choices": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "answer": 0,
+  "explanation": "포인트: Most of + 불가산명사 → 단수동사"
+ },
+ {
+  "id": "kyonggi-s5-27",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 27,
+  "question": "Had the driver noticed the warning sign, the accident ________________.",
+  "choices": [
+   "would be avoided",
+   "would have been avoided",
+   "had been avoided",
+   "will have been avoided"
+  ],
+  "answer": 1,
+  "explanation": "포인트: 가정법 과거완료 도치"
+ },
+ {
+  "id": "kyonggi-s5-28",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 28,
+  "question": "According to recent sales figures, the singer's popularity is ________ the decline.",
+  "choices": [
+   "in",
+   "at",
+   "on",
+   "under"
+  ],
+  "answer": 2,
+  "explanation": "포인트: on the decline"
+ },
+ {
+  "id": "kyonggi-s5-29",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 29,
+  "question": "The new evidence is believed ________ the course of the trial.",
+  "choices": [
+   "changing",
+   "to have changed",
+   "changed",
+   "having changed"
+  ],
+  "answer": 1,
+  "explanation": "포인트: be believed + to have p.p."
+ },
+ {
+  "id": "kyonggi-s5-30",
+  "type": "문법",
+  "set": "세트 5",
+  "no": 30,
+  "question": "The manager wanted to know ________________.",
+  "choices": [
+   "why was the shipment delayed",
+   "the shipment why was delayed",
+   "why delayed was the shipment",
+   "why the shipment was delayed"
+  ],
+  "answer": 3,
+  "explanation": "포인트: 간접의문문 어순"
+ },
+ {
+  "id": "kyonggi-s5-31",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 31,
+  "question": "What is the main topic of the passage?",
+  "choices": [
+   "How leafcutter ants cultivate fungus for food",
+   "Why leafcutter ants prefer certain kinds of leaves",
+   "How bacteria damage the nests of leafcutter ants",
+   "How humans learned agriculture by observing ants"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Leafcutter ants do not eat the leaves they carry. Instead, they bring the leaf pieces to underground chambers, chew them into a paste, and use it to grow a fungus. The fungus is the colony's main food. The ants weed out harmful molds, and they even carry bacteria on their bodies that produce chemicals to protect the crop. In effect, these insects were practicing agriculture millions of years before humans did."
+ },
+ {
+  "id": "kyonggi-s5-32",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 32,
+  "question": "What is the main idea of the passage?",
+  "choices": [
+   "British workers are demanding shorter working hours.",
+   "A four-day week inevitably leads to lower pay.",
+   "Trials of new work schedules need to last longer than six months.",
+   "A trial suggests that a four-day week can maintain output while benefiting workers."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Many employers assume that shorter working hours mean lower output. A trial conducted in Britain in 2022 suggests otherwise. About sixty companies moved their staff to a four- day week with no cut in pay. After six months, most firms reported that productivity had stayed the same or improved, and employees reported less stress and fewer sick days. Nearly all of the participating companies chose to continue the schedule after the trial ended."
+ },
+ {
+  "id": "kyonggi-s5-33",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 33,
+  "question": "Which of the following is correct according to the passage?",
+  "choices": [
+   "Stradivari made his violins in the 19th century.",
+   "Researchers agree on a single explanation for the violins' sound.",
+   "In blind tests, most players failed to distinguish old violins from new ones.",
+   "Players in blind tests most often preferred a Stradivari."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Violins made by Antonio Stradivari in the early 18th century sell for millions of dollars, and many musicians insist that their sound cannot be matched. Researchers have attributed this supposed superiority to the dense wood of the period or to chemicals in the varnish. In a series of blind tests, however, professional violinists wearing dark goggles played both old Italian violins and high-quality modern ones. Most could not tell them apart, and the instrument they preferred most often was a modern one."
+ },
+ {
+  "id": "kyonggi-s5-34",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 34,
+  "question": "What can be inferred from the passage?",
+  "choices": [
+   "Roman builders mixed their concrete carelessly.",
+   "A feature once seen as a defect may explain the durability of Roman concrete.",
+   "Modern concrete is already made with the Roman recipe.",
+   "Water steadily weakens Roman concrete."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Many Roman harbors and buildings have stood for two thousand years, while modern concrete often cracks within decades. Scientists studying samples of Roman concrete have found small white lumps of lime that were long dismissed as signs of careless mixing. Recent experiments suggest that these lumps were deliberate: when a crack forms and water seeps in, the lime dissolves and then hardens again, sealing the gap. Engineers are now testing whether the same approach can make modern concrete last longer."
+ },
+ {
+  "id": "kyonggi-s5-35",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 35,
+  "question": "Why did the writer choose the literacy program?",
+  "choices": [
+   "Its location was convenient.",
+   "He had always wanted to teach.",
+   "A coworker recommended it.",
+   "Ray asked him for help."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "For years, I told myself that I was too busy to volunteer. Then my company began giving employees one paid day a month for community service, and I ran out of excuses. I chose an adult literacy program at the public library, mostly because it was close to my office.\n\nMy first student was a sixty-year-old truck driver named Ray who had hidden his inability to read for most of his life. We met every other Thursday. Some days we got through only a single page. But eight months later, Ray read a birthday card from his granddaughter aloud to me, and I realized that I looked forward to those Thursdays more than to anything at work. When the company ended the paid-day program last year, I kept going on my own time."
+ },
+ {
+  "id": "kyonggi-s5-36",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 36,
+  "question": "Which of the following is correct about the writer?",
+  "choices": [
+   "He had volunteered for years before his company's program began.",
+   "He taught Ray to read within a few weeks.",
+   "He stopped tutoring when the company's program ended.",
+   "He continued tutoring after the company stopped paying for the time."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "For years, I told myself that I was too busy to volunteer. Then my company began giving employees one paid day a month for community service, and I ran out of excuses. I chose an adult literacy program at the public library, mostly because it was close to my office.\n\nMy first student was a sixty-year-old truck driver named Ray who had hidden his inability to read for most of his life. We met every other Thursday. Some days we got through only a single page. But eight months later, Ray read a birthday card from his granddaughter aloud to me, and I realized that I looked forward to those Thursdays more than to anything at work. When the company ended the paid-day program last year, I kept going on my own time."
+ },
+ {
+  "id": "kyonggi-s5-37",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 37,
+  "question": "What is the writer's main point about the Dust Bowl?",
+  "choices": [
+   "It was caused by drought alone.",
+   "Farming practices had left the land unable to withstand drought.",
+   "Government policies were responsible for the dust storms.",
+   "Tractors were unsuitable for farming on the Great Plains."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "During the 1930s, enormous dust storms swept across the southern Great Plains of the United States, burying farms and forcing hundreds of thousands of people to leave the region. The disaster, known as the Dust Bowl, is often blamed on a severe drought. Drought was indeed the trigger, but the deeper cause lay in how the land had been farmed.\n\nIn the preceding decades, high wheat prices and new tractors had encouraged farmers to plow up vast areas of native grassland. The deep roots of these grasses had held the soil in place through earlier dry periods. Once they were gone, nothing anchored the soil when the rains failed, and the wind simply carried it away. In response, the federal government paid farmers to plant grass and trees and to adopt methods such as plowing along the contours of the land. When drought returned in the 1950s, the damage was far less severe."
+ },
+ {
+  "id": "kyonggi-s5-38",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 38,
+  "question": "What can be inferred from the passage?",
+  "choices": [
+   "The conservation measures adopted after the 1930s were effective.",
+   "Wheat prices were low in the decades before the Dust Bowl.",
+   "Native grasses had shallow roots.",
+   "Most of the farmers who left later returned to the region."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "During the 1930s, enormous dust storms swept across the southern Great Plains of the United States, burying farms and forcing hundreds of thousands of people to leave the region. The disaster, known as the Dust Bowl, is often blamed on a severe drought. Drought was indeed the trigger, but the deeper cause lay in how the land had been farmed.\n\nIn the preceding decades, high wheat prices and new tractors had encouraged farmers to plow up vast areas of native grassland. The deep roots of these grasses had held the soil in place through earlier dry periods. Once they were gone, nothing anchored the soil when the rains failed, and the wind simply carried it away. In response, the federal government paid farmers to plant grass and trees and to adopt methods such as plowing along the contours of the land. When drought returned in the 1950s, the damage was far less severe."
+ },
+ {
+  "id": "kyonggi-s5-39",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 39,
+  "question": "What assumption did the studies challenge?",
+  "choices": [
+   "That placebos are harmless",
+   "That patients prefer real medicine to placebos",
+   "That placebos work only when patients do not know what they are taking",
+   "That chronic pain cannot be treated"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill. Doctors have long known that patients who believe they are receiving real medicine often feel better, and it was assumed that this effect depended on deception. If patients knew the pill was fake, the reasoning went, it would stop working.\n\nA series of studies beginning in 2010 has challenged that assumption. In one, patients with chronic stomach pain were given pills from a bottle clearly labeled \"placebo\" and were told that the pills contained no medicine. After three weeks, they reported significantly greater relief than patients who received no treatment. Researchers suspect that the routine of taking a pill and the attention of a caring clinician trigger the body's own responses, regardless of what the patient believes. The findings are limited to symptoms such as pain and fatigue; no one claims that placebos can shrink tumors or cure infections."
+ },
+ {
+  "id": "kyonggi-s5-40",
+  "type": "독해",
+  "set": "세트 5",
+  "no": 40,
+  "question": "Which of the following is correct according to the passage?",
+  "choices": [
+   "Patients in the study were told that the pills were real medicine.",
+   "The placebo group did no better than the untreated group.",
+   "Researchers believe that placebos can cure infections.",
+   "The benefits of openly given placebos appear limited to certain kinds of symptoms."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill. Doctors have long known that patients who believe they are receiving real medicine often feel better, and it was assumed that this effect depended on deception. If patients knew the pill was fake, the reasoning went, it would stop working.\n\nA series of studies beginning in 2010 has challenged that assumption. In one, patients with chronic stomach pain were given pills from a bottle clearly labeled \"placebo\" and were told that the pills contained no medicine. After three weeks, they reported significantly greater relief than patients who received no treatment. Researchers suspect that the routine of taking a pill and the attention of a caring clinician trigger the body's own responses, regardless of what the patient believes. The findings are limited to symptoms such as pain and fatigue; no one claims that placebos can shrink tumors or cure infections."
+ }
+]

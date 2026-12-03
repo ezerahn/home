@@ -74,3 +74,7 @@ td .sub{display:block;color:var(--muted);font-size:12px;margin-top:2px}
 table.nw{font-size:13.5px}
 table.nw th,table.nw td{padding:9px 10px}
 table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
+.md.wide{max-width:none}
+.md .tbl.mdt{margin:10px 0 16px}
+.md .mdt td:first-child{white-space:nowrap;font-weight:600}
+.md .mdt table{font-size:13.5px}

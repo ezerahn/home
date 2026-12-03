@@ -28,15 +28,18 @@ function parseCSV(t){
 function md(t){
   if(!t)return '<p class="muted">내용이 없습니다.</p>';
   const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`(.+?)`/g,'<code>$1</code>');
-  let out='',list=false;
+  let out='',list=false,tb=null;
+  const flush=()=>{if(tb){out+='<div class="tbl mdt"><table><thead><tr>'+tb[0].map(c=>'<th>'+inl(c)+'</th>').join('')+'</tr></thead><tbody>'+tb.slice(1).map(r=>'<tr>'+r.map(c=>'<td>'+inl(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';tb=null}};
   for(const raw of t.split('\n')){const l=raw.trimEnd();
+    if(l.trim().startsWith('|')){if(list){out+='</ul>';list=false}const cells=l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());if(cells.every(c=>/^:?-+:?$/.test(c)))continue;(tb=tb||[]).push(cells);continue}
+    flush();
     const li=l.match(/^\s*[-*]\s+(.*)/);
     if(li){if(!list){out+='<ul>';list=true}out+='<li>'+inl(li[1])+'</li>';continue}
     if(list){out+='</ul>';list=false}
     const h=l.match(/^(#{1,3})\s+(.*)/);
     if(h)out+=`<h${h[1].length}>${inl(h[2])}</h${h[1].length}>`;
     else if(l.trim())out+='<p>'+inl(l)+'</p>'}
-  if(list)out+='</ul>';return out;
+  if(list)out+='</ul>';flush();return out;
 }
 function dday(iso){
   if(!iso)return null;const [y,m,dd]=iso.slice(0,10).split('-').map(Number);const n=new Date();return Math.round((new Date(y,m-1,dd)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/86400000);
@@ -148,9 +151,9 @@ const viewMd=(title,key)=>`<a class="back" href="#home">← 홈</a><h2>${title}<
 async function loadSchool(id){
   if(S.cache[id])return S.cache[id];
   const b=`schools/${id}/`;
-  const [v,g,r,p,o,t,q]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json'].map(f=>tryTxt(b+f)));
+  const [v,g,r,p,o,t,q,vm,gm,rm,gl]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json','vocab.md','grammar.md','reading.md','glossary.csv'].map(f=>tryTxt(b+f)));
   let prac=[];try{prac=JSON.parse(q||'[]')}catch(e){console.warn('practice.json 오류',e)}
-  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac};
+  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac,vocabMd:vm,grammarMd:gm,readingMd:rm,gloss:parseCSV(gl)};
 }
 function tabVocab(id,d){
   const words=new Map(),groups=new Map();
@@ -161,16 +164,20 @@ function tabVocab(id,d){
   const rep=[...words].filter(([,e])=>e.years.size>=2).sort((a,b)=>b[1].years.size-a[1].years.size||b[1].n-a[1].n);
   const order={'상':0,'중':1,'하':2};
   const pred=d.pred.slice().sort((a,b)=>(order[a['우선순위']]??9)-(order[b['우선순위']]??9));
-  let h=`<h3>다른 연도에 다시 나온 단어</h3>`;
+  let h=d.vocabMd?`<div class="md wide">${md(d.vocabMd)}</div>`:'';
+  if(d.vocab.length||!d.vocabMd){h+=`<h3>다른 연도에 다시 나온 단어 (직접 입력한 기출 집계)</h3>`;
   h+=!d.vocab.length?`<div class="empty">기출 어휘 기록이 없습니다. <code>schools/${id}/vocab.csv</code>에 문제별로 한 줄씩 추가하면 재출연 단어와 동의어 그룹이 자동으로 집계됩니다.</div>`
    :(rep.length?`<div class="tbl"><table><thead><tr><th>단어</th><th>출제 연도</th><th class="n">횟수</th><th>역할</th></tr></thead><tbody>${rep.map(([w,e])=>`<tr><td><b>${esc(w)}</b></td><td>${esc([...e.years].sort().join(', '))}</td><td class="n">${e.n}</td><td>${esc([...e.roles].join('·'))}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">2개 연도 이상에 나온 단어가 아직 없습니다.</div>');
   h+=`<h3>동의어 그룹별 출제</h3>`;
   h+=groups.size?`<div class="tbl"><table><thead><tr><th>그룹</th><th>단어</th><th>출제 연도</th><th class="n">횟수</th></tr></thead><tbody>${[...groups].sort((a,b)=>b[1].years.size-a[1].years.size).map(([g,e])=>`<tr><td><b>${esc(g)}</b> ${e.years.size>=2?'<span class="pill hot">재출연</span>':''}</td><td>${esc([...e.w].join(', '))}</td><td>${esc([...e.years].sort().join(', '))}</td><td class="n">${e.n}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">동의어그룹 칸을 채우면 여기 집계됩니다 (예: 같은 뜻의 단어에 같은 그룹명 입력).</div>';
+  }
   h+=`<h3>2027 예상 단어</h3>`;
-  h+=pred.length?`<div class="tbl"><table><thead><tr><th>단어</th><th>동의어</th><th>예상 근거</th><th>우선순위</th></tr></thead><tbody>${pred.map(r=>`<tr><td><b>${esc(r['단어'])}</b></td><td>${esc(r['동의어'])}</td><td>${esc(r['예상근거'])}</td><td>${esc(r['우선순위'])}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty"><code>schools/${id}/predicted.csv</code>에 예상 단어를 추가하세요 (재출연 단어, 동의어 그룹을 근거로).</div>`;
+  h+=pred.length?`<div class="tbl"><table><thead><tr><th>단어</th><th>뜻·동의어</th><th>예상 근거</th><th>우선순위</th></tr></thead><tbody>${pred.map(r=>`<tr><td><b>${esc(r['단어'])}</b></td><td>${esc(r['뜻']||r['동의어'])}</td><td>${esc(r['예상근거'])}</td><td>${esc(r['우선순위'])}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty"><code>schools/${id}/predicted.csv</code>에 예상 단어를 추가하세요 (재출연 단어, 동의어 그룹을 근거로).</div>`;
+  if(d.gloss.length)h+=`<h3>단어 뜻풀이 (${d.gloss.length}개)</h3><div class="tbl"><table class="nw"><thead><tr><th>단어</th><th>뜻</th></tr></thead><tbody>${d.gloss.map(r=>`<tr><td><b>${esc(r['단어'])}</b></td><td>${esc(r['뜻'])}</td></tr>`).join('')}</tbody></table></div><p class="muted">이 단어들은 '연습문제' 탭에서 뜻 고르기 문제로 풀 수 있습니다.</p>`;
   return h;
 }
 function tabGrammar(id,d){
+  if(d.grammarMd&&!d.grammar.length)return `<div class="md wide">${md(d.grammarMd)}</div>`;
   if(!d.grammar.length)return `<div class="empty">문법 기출 기록이 없습니다. <code>schools/${id}/grammar.csv</code>에 문항별로 학년도·파트·문항수를 추가하면 5개년 분포표가 만들어집니다.</div>`;
   const ys=[...new Set(d.grammar.map(r=>r['학년도']))].sort();
   const parts=[...new Set([...GRAMMAR_PARTS,...d.grammar.map(r=>r['파트'])])];
@@ -178,7 +185,7 @@ function tabGrammar(id,d){
     const yrs=cnt.filter(c=>c>0).length;const tot=cnt.reduce((a,b)=>a+b,0);
     const memo=[...new Set(rs.map(r=>r['필수암기']).filter(Boolean))].join(' / ');
     return {p,cnt,yrs,tot,memo}}).filter(x=>x.tot>0).sort((a,b)=>b.yrs-a.yrs||b.tot-a.tot);
-  return `<div class="tbl"><table><thead><tr><th>파트</th>${ys.map(y=>`<th class="n">${esc(y)}</th>`).join('')}<th class="n">합계</th><th class="n">출제 연도 수</th><th>필수 암기</th></tr></thead><tbody>
+  return (d.grammarMd?`<div class="md wide">${md(d.grammarMd)}</div><h3>직접 입력한 기출 집계</h3>`:'')+`<div class="tbl"><table><thead><tr><th>파트</th>${ys.map(y=>`<th class="n">${esc(y)}</th>`).join('')}<th class="n">합계</th><th class="n">출제 연도 수</th><th>필수 암기</th></tr></thead><tbody>
   ${body.map(x=>`<tr><td><b>${esc(x.p)}</b> ${x.yrs>=3?'<span class="pill hot">반복</span>':''}</td>${x.cnt.map(c=>`<td class="heat${c?' on':''}">${c||''}</td>`).join('')}<td class="n">${x.tot}</td><td class="n">${x.yrs}/${ys.length}</td><td>${esc(x.memo)}</td></tr>`).join('')}</tbody></table></div><p class="muted">3개 연도 이상 출제된 파트에 '반복' 표시가 붙습니다.</p>`;
 }
 function tally(rows,key,filter){
@@ -191,9 +198,10 @@ function tallyTbl(title,t){
   return `<h3>${title}</h3><div class="tbl"><table><tbody>${t.map(([k,n])=>`<tr><td style="width:34%">${esc(k)}</td><td style="width:14%" class="n">${n}건 (${Math.round(n/tot*100)}%)</td><td><div class="bar"><i style="width:${n/tot*100}%"></i></div></td></tr>`).join('')}</tbody></table></div>`;
 }
 function tabReading(id,d){
+  if(d.readingMd&&!d.reading.length)return `<div class="md wide">${md(d.readingMd)}</div>`;
   if(!d.reading.length)return `<div class="empty">독해 기출 기록이 없습니다. <code>schools/${id}/reading.csv</code>에 문제별로 한 줄씩 추가하면 유형 비율, 근거 위치, 선지 순서가 집계됩니다.</div>`;
   const isMain=r=>/제목|요지|주제|목적/.test(r['문제유형']||'');const isTF=r=>/일치|불일치|True|NOT/i.test(r['문제유형']||'');
-  return tallyTbl('문제 유형 비율',tally(d.reading,'문제유형'))+tallyTbl('지문 장르',tally(d.reading,'장르'))
+  return (d.readingMd?`<div class="md wide">${md(d.readingMd)}</div><h3>직접 입력한 기출 집계</h3>`:'')+tallyTbl('문제 유형 비율',tally(d.reading,'문제유형'))+tallyTbl('지문 장르',tally(d.reading,'장르'))
    +tallyTbl('제목·요지·목적 근거 위치',tally(d.reading,'근거위치',isMain))
    +tallyTbl('일치·불일치 선지 순서 (선지 1→4가 지문 순서와 같은지)',tally(d.reading,'선지순서',isTF));
 }
@@ -202,9 +210,9 @@ function tabOverview(s,d){
   const a=appOf(s.id);
   return `<dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}<dt>내 지원</dt><dd>${applied(s.id)?'지원 · '+esc(a['지원학과']||'')+' · 결제 '+esc(a['결제']):'미지원'}</dd></dl>
   <h3>경쟁률</h3>${compTable(S.comp.filter(r=>r['학교ID']===s.id),false)}
-  <h3>시험 개요 메모</h3><div class="md">${md(d.overview)}</div>`;
+  <h3>시험 개요</h3><div class="md wide">${md(d.overview)}</div>`;
 }
-function tabTips(d){return `<div class="md">${md(d.tips)}</div>`}
+function tabTips(d){return `<div class="md wide">${md(d.tips)}</div>`}
 const TABS=[['overview','개요'],['vocab','어휘·동의어'],['grammar','문법'],['reading','독해'],['tips','풀이 팁'],['quiz','연습문제']];
 async function viewSchool(id){
   const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
@@ -216,22 +224,22 @@ function bindSchool(id){
   const s=sch(id),d=S.cache[id];const body=$('#tabBody');if(!body)return;
   const show=k=>{document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.t===k));
     body.innerHTML={overview:()=>tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),quiz:()=>'<div id="quizBox"></div>'}[k]();
-    if(k==='quiz')runQuiz($('#quizBox'),[...(S.common.practice||[]),...d.practice]);};
+    if(k==='quiz')runQuiz($('#quizBox'),[...d.practice,...glossQuiz(id,d.gloss),...(S.common.practice||[])]);};
   document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.t));show('overview');
 }
 
 /* ---------- 연습문제 ---------- */
 function runQuiz(box,all){
   if(!all.length){box.innerHTML='<div class="empty">문제가 없습니다. <code>practice.json</code>에 문제를 추가하세요.</div>';return}
-  const types=['전체',...new Set(all.map(q=>q.type))];let type='전체',i=0,score=0,done=new Set(),items=all;
+  const types=['전체',...new Set(all.map(q=>q.type))];const sets=[...new Set(all.map(q=>q.set).filter(Boolean))];let type='전체',set='전체',i=0,score=0,done=new Set(),items=all;
   const draw=()=>{
-    items=type==='전체'?all:all.filter(q=>q.type===type);if(i>=items.length)i=0;const q=items[i];
-    box.innerHTML=`<div class="row" style="margin-bottom:12px">${types.map(t=>`<button class="chip" aria-pressed="${t===type}" data-ty="${esc(t)}">${esc(t)}</button>`).join('')}</div>
-    <div class="q"><div class="row"><span class="pill">${esc(q.type)}</span><span class="muted">${i+1} / ${items.length} · 맞힌 문제 ${score}개</span></div>
-    ${q.passage?`<div class="passage">${esc(q.passage)}</div>`:''}<p><b>${esc(q.question)}</b></p>
+    items=all.filter(q=>(type==='전체'||q.type===type)&&(set==='전체'||q.set===set));if(!items.length){set='전체';items=all.filter(q=>type==='전체'||q.type===type)}if(i>=items.length)i=0;const q=items[i];
+    box.innerHTML=`<div class="row" style="margin-bottom:12px">${types.map(t=>`<button class="chip" aria-pressed="${t===type}" data-ty="${esc(t)}">${esc(t)}</button>`).join('')}</div>${sets.length?`<div class="row" style="margin-bottom:12px"><span class="muted">예상문제</span>${['전체',...sets].map(t=>`<button class="chip" aria-pressed="${t===set}" data-st="${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}
+    <div class="q"><div class="row"><span class="pill">${esc(q.type)}</span>${q.set?`<span class="pill warn">${esc(q.set)} · ${q.no}번</span>`:''}<span class="muted">${i+1} / ${items.length} · 맞힌 문제 ${score}개</span></div>
+    ${q.passage?`<div class="passage">${esc(q.passage)}</div>`:''}<p style="white-space:pre-line"><b>${esc(q.question)}</b></p>
     ${q.choices.map((c,k)=>`<button class="opt" data-k="${k}">${'①②③④⑤'[k]} ${esc(c)}</button>`).join('')}
     <div id="fb"></div><div class="row" style="margin-top:10px"><button class="btn" id="prev">이전</button><button class="btn primary" id="next">다음</button></div></div>`;
-    box.querySelectorAll('[data-ty]').forEach(b=>b.onclick=()=>{type=b.dataset.ty;i=0;draw()});
+    box.querySelectorAll('[data-ty]').forEach(b=>b.onclick=()=>{type=b.dataset.ty;i=0;draw()});box.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{set=b.dataset.st;i=0;draw()});
     box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
       if(box.querySelector('.opt.right,.opt.wrong'))return;const k=+b.dataset.k,ok=k===q.answer;
       b.classList.add(ok?'right':'wrong');if(!ok)box.querySelectorAll('.opt')[q.answer].classList.add('right');
@@ -239,6 +247,12 @@ function runQuiz(box,all){
       $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`});
     $('#next').onclick=()=>{i=(i+1)%items.length;draw()};$('#prev').onclick=()=>{i=(i-1+items.length)%items.length;draw()};
   };draw();
+}
+function glossQuiz(id,gl){
+  const sh=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+  if(gl.length<4)return[];
+  return sh(gl).map((r,i)=>{const wrong=sh(gl.filter(x=>x['뜻']!==r['뜻'])).slice(0,3).map(x=>x['뜻']);const ch=sh([r['뜻'],...wrong]);
+    return {id:id+'-g'+i,type:'단어 뜻',question:r['단어']+' 의 뜻은?',choices:ch,answer:ch.indexOf(r['뜻']),explanation:r['단어']+' = '+r['뜻']}});
 }
 function viewQuiz(){return `<a class="back" href="#home">← 홈</a><h2>연습문제</h2><p class="muted">공통 문제입니다. 학교별 문제는 각 학교 페이지의 '연습문제' 탭에서 풀 수 있고, <code>schools/학교ID/practice.json</code>에 추가합니다.</p><div id="quizBox"></div>`}
 
