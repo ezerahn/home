@@ -167,9 +167,9 @@ const viewMd=(title,key)=>`<a class="back" href="#home">← 홈</a><h2>${title}<
 async function loadSchool(id){
   if(S.cache[id])return S.cache[id];
   const b=`schools/${id}/`;
-  const [v,g,r,p,o,t,q,vm,gm,rm,gl]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json','vocab.md','grammar.md','reading.md','glossary.csv'].map(f=>tryTxt(b+f)));
+  const [v,g,r,p,o,t,q,vm,gm,rm,gl,qa]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json','vocab.md','grammar.md','reading.md','glossary.csv','qna.md'].map(f=>tryTxt(b+f)));
   let prac=[];try{prac=JSON.parse(q||'[]')}catch(e){console.warn('practice.json 오류',e)}
-  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac,vocabMd:vm,grammarMd:gm,readingMd:rm,gloss:parseCSV(gl)};
+  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac,vocabMd:vm,grammarMd:gm,readingMd:rm,gloss:parseCSV(gl),qna:qa};
 }
 function tabVocab(id,d){
   const words=new Map(),groups=new Map();
@@ -229,7 +229,7 @@ function tabOverview(s,d){
   <h3>시험 개요</h3><div class="md wide">${md(d.overview)}</div>`;
 }
 function tabTips(d){return `<div class="md wide">${md(d.tips)}</div>`}
-const TABS=[['overview','개요'],['vocab','어휘·동의어'],['grammar','문법'],['reading','독해'],['tips','풀이 팁'],['quiz','연습문제']];
+const TABS=[['overview','개요'],['vocab','어휘·동의어'],['grammar','문법'],['reading','독해'],['tips','풀이 팁'],['qna','Q&A'],['quiz','연습문제']];
 async function viewSchool(id){
   const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
   const d=await loadSchool(id);
@@ -239,7 +239,7 @@ async function viewSchool(id){
 function bindSchool(id){
   const s=sch(id),d=S.cache[id];const body=$('#tabBody');if(!body)return;
   const show=k=>{document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.t===k));
-    body.innerHTML={overview:()=>tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),quiz:()=>'<div id="quizBox"></div>'}[k]();
+    body.innerHTML={overview:()=>tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>'<div id="quizBox"></div>'}[k]();
     if(k==='quiz')runQuiz($('#quizBox'),[...d.practice,...glossQuiz(id,d.gloss),...(S.common.practice||[])]);};
   document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.t));show('overview');
 }

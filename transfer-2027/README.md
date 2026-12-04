@@ -23,6 +23,7 @@ CSV는 엑셀로 열어 고쳐도 되고, 저장할 때 **CSV UTF-8**을 고른�
 | `schools/<학교ID>/glossary.csv` | 단어 뜻풀이 (연습문제 탭의 '단어 뜻' 문제로 자동 출제) |
 | `schools/<학교ID>/predicted.csv` | 2027 예상 단어 |
 | `schools/<학교ID>/tips.md` | 풀이 팁 |
+| `schools/<학교ID>/qna.md` | Q&A (질문은 `## Q. 질문` 제목으로, 답은 그 아래에) |
 | `schools/<학교ID>/practice.json` | 학교별 연습문제 |
 | `common/` | 공통 어휘, 문법 체크리스트, 독해 장르 가이드, 공통 연습문제 |
 
