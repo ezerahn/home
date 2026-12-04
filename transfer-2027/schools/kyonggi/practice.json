@@ -4198,5 +4198,189 @@
    "함정": "(1) ⑤와 반대. (2) ⑥과 반대. (3) ⑧ 뒷부분과 반대. 선지 순서가 지문 순서와 같습니다."
   },
   "passage_ko": "[1문단] ① 플라세보는 설탕 알약처럼 유효 성분이 없는 치료다. ② 의사들은 진짜 약을 받고 있다고 믿는 환자가 흔히 호전된다는 것을 오래전부터 알았고, 이 효과는 속임수에 달려 있다고 여겨졌다. ③ 환자가 그 약이 가짜라는 것을 알면 효과가 사라질 것이라는 논리였다.\n\n[2문단] ④ 2010년에 시작된 일련의 연구는 그 가정에 이의를 제기했다. ⑤ 한 연구에서 만성 복통 환자들은 '플라세보'라고 분명히 적힌 병에 든 알약을 받았고, 그 약에 약 성분이 없다는 말을 들었다. ⑥ 3주 뒤 그들은 아무 치료도 받지 않은 환자들보다 통증이 훨씬 크게 줄었다고 보고했다. ⑦ 연구자들은 약을 먹는 일상적 절차와 배려하는 의료진의 관심이, 환자가 무엇을 믿든 상관없이 몸 자체의 반응을 일으킨다고 추측한다. ⑧ 이 결과는 통증이나 피로 같은 증상에 한정된다. 플라세보가 종양을 줄이거나 감염을 치료할 수 있다고 주장하는 사람은 없다."
+ },
+ {
+  "id": "kyonggi-news-1",
+  "type": "독해",
+  "set": "기사문",
+  "no": 1,
+  "question": "What is the main idea of the passage?",
+  "choices": [
+   "Office workers generally do not get enough daily exercise.",
+   "Morning walks are the most effective way to control blood sugar.",
+   "Long workouts are more harmful to health than short ones.",
+   "When people exercise may matter as much as how much they exercise."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "A new study suggests that taking short walks after meals may do more for blood sugar control than a single long workout. Researchers at Northfield University tracked 120 office workers for three months. Half of the participants walked for ten minutes after each meal, while the other half took one thirty-minute walk each morning. Although both groups walked for the same total time, those who walked after meals showed markedly steadier blood sugar levels throughout the day. The lead researcher said that the timing of exercise, not just its amount, deserves more attention.",
+  "detail": {
+   "해석": "이 글의 요지는 무엇인가?",
+   "선지": "① 사무직 근로자는 대체로 하루 운동량이 부족하다. ② 아침 걷기가 혈당 조절에 가장 효과적이다. ③ 긴 운동은 짧은 운동보다 건강에 더 해롭다. ④ 언제 운동하느냐가 얼마나 운동하느냐만큼 중요할 수 있다.",
+   "근거": "❶(첫 문장)과 ❺(마지막 문장). \"the timing of exercise, not just its amount\"가 \"When people exercise … how much they exercise\"로 바뀜.",
+   "함정": "②는 지문의 morning walk를 그대로 썼지만 내용은 반대. ③ harmful은 지문에 없는 말. ①은 참가 자가 office workers였다는 사실만 가져온 선지."
+  },
+  "passage_ko": "❶ 새 연구에 따르면 식후에 짧게 걷는 것이 한 번 길게 운동하는 것보다 혈당 조절에 더 도움이 될 수 있다. ❷ 노스필드 대학교 연구진은 사무직 근로자 120명을 석 달간 추적했다. ❸ 참가자의 절반은 매 식사 후 10분씩 걸었고, 나머지 절반은 매일 아침 30분을 한 번 걸었다. ❹ 두 집단이 걸은 총 시간은 같았지만, 식후에 걸은 사람들은 하루 종일 혈당이 눈에 띄게 더 안정적이었다. ❺ 책임 연구원은 운동의 양뿐 아니라 시점도 더 주목받아야 한다고 말했다."
+ },
+ {
+  "id": "kyonggi-news-2",
+  "type": "독해",
+  "set": "기사문",
+  "no": 2,
+  "question": "Which of the following is correct about the plan?",
+  "choices": [
+   "It bans cars from downtown streets every weekend.",
+   "It was proposed by local store owners.",
+   "It has not yet been adopted on a permanent basis.",
+   "It will be reviewed by the city council next month."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The city of Harlow announced on Monday that it will close three downtown streets to cars every Sunday beginning next month. Under the plan, the streets will be open only to pedestrians and cyclists from 9 a.m. to 6 p.m. City officials said that the measure is aimed at reducing air pollution and attracting more visitors to local shops. Some store owners, however, have voiced concern that customers who drive will stay away. The city council said that it will review the program after a six-month trial and decide whether to make it permanent.",
+  "detail": {
+   "해석": "이 계획에 대해 옳은 것은?",
+   "선지": "① 주말마다 도심 거리의 차량 통행을 금지한다. ② 지역 상점 주인들이 제안했다. ③ 아직 상시 제도로 채택되지 않았다. ④ 다음 달에 시의회가 검토한다.",
+   "근거": "❺ \"review the program after a six-month trial and decide whether to make it permanent\". 상시화 여부는 아직 결정 전.",
+   "함정": "① every Sunday를 every weekend로 바꿈. ④ next month는 시행 시작 시점이고 검토는 6개월뒤. 날짜 두 개를 섞은 선지. ② 상점 주인은 제안자가 아니라 우려한 쪽."
+  },
+  "passage_ko": "❶ 할로 시는 다음 달부터 매주 일요일 도심 거리 세 곳에 차량 통행을 막겠다고 월요일에 발표했다. ❷ 계 획에 따르면 이 거리는 오전 9시부터 오후 6시까지 보행자와 자전거 이용자에게만 개방된다. ❸ 시 관계자들은 이 조 치가 대기 오염을 줄이고 지역 상점에 더 많은 방문객을 끌어들이기 위한 것이라고 말했다. ❹ 그러나 일부 상점 주인 들은 차를 몰고 오는 손님들이 오지 않을 것이라고 우려했다. ❺ 시의회는 6개월 시범 운영 뒤에 이 제도를 검토해 상 시화할지 결정하겠다고 밝혔다."
+ },
+ {
+  "id": "kyonggi-news-3",
+  "type": "독해",
+  "set": "기사문",
+  "no": 3,
+  "question": "Which of the following is correct about Teron-4b?",
+  "choices": [
+   "Signs of water have been found in the air surrounding it.",
+   "It is about half the size of Earth.",
+   "It lies too far from its star for water to remain liquid.",
+   "It has been confirmed to support living things."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Astronomers announced this week that they have detected water vapor in the atmosphere of Teron-4b, a planet 120 light-years from Earth. Although the planet is roughly twice the size of Earth, it orbits within the zone around its star where temperatures could allow liquid water to exist. The team cautioned, however, that the finding does not mean that the planet is home to life. Its thick atmosphere may create pressures too extreme for living things. Further observations are planned for next year.",
+  "detail": {
+   "해석": "테론-4b에 대해 옳은 것은?",
+   "선지": "① 행성을 둘러싼 공기에서 물의 흔적이 발견되었다. ② 크기가 지구의 절반 정도이다. ③ 항성에서 너무 멀어 물이 액체로 있을 수 없다. ④ 생명체가 살 수 있음이 확인되었다.",
+   "근거": "❶ \"detected water vapor in the atmosphere\" → \"Signs of water … in the air surrounding it\" (atmosphere → air surrounding it).",
+   "함정": "② twice를 half로 바꿈. ③ ❷와 반대. ④ ❸의 however 뒤에서 부정한 내용을 확정된 사실처럼 씀."
+  },
+  "passage_ko": "❶ 천문학자들은 지구에서 120광년 떨어진 행성 테론-4b의 대기에서 수증기를 검출했다고 이번 주에 발표 했다. ❷ 이 행성은 크기가 지구의 약 두 배이지만, 액체 상태의 물이 존재할 수 있는 온도 구역 안에서 항성 주위를 돈다. ❸ 그러나 연구진은 이 발견이 그 행성에 생명체가 산다는 뜻은 아니라고 주의를 주었다. ❹ 두꺼운 대기 때문에 생명체가 견디기에는 너무 극단적인 압력이 생길 수 있다. ❺ 내년에 추가 관측이 예정되어 있다."
+ },
+ {
+  "id": "kyonggi-news-4",
+  "type": "독해",
+  "set": "기사문",
+  "no": 4,
+  "question": "What is the best title for the passage?",
+  "choices": [
+   "Lighthouse Keepers Return to Record Coastal Weather",
+   "Old Lighthouse Logs Given New Life as Climate Data",
+   "Volunteers Sought to Save Historic Lighthouses",
+   "Scientists Question Accuracy of Handwritten Weather Records"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "For decades, lighthouse keepers along the northern coast recorded the weather by hand every three hours. Now those handwritten logs, some dating back to the 1880s, are being put to new use. Volunteers recruited by the National Weather Archive have begun typing the records into a public database. Climate scientists say that the old entries will fill major gaps in the historical record, as few other measurements were taken at sea in that era. More than 2,000 people have signed up so far, and the archive expects the work to take about two years.",
+  "detail": {
+   "해석": "이 글의 제목으로 가장 알맞은 것은?",
+   "선지": "① 등대지기들, 해안 날씨 기록하러 복귀 ② 옛 등대 일지, 기후 자료로 새 생명 얻어 ③ 역사적 등대 지킬 자원봉사자 모집 ④ 과학자들, 손글씨 기상 기록의 정확성에 의문",
+   "근거": "❷ \"are being put to new use\"와 ❹ \"fill major gaps in the historical record\". \"put to new use\" → \"Given New Life\". 참고: 헤드라인은 be동사와 관사를 생략합니다. \"Logs (are) Given New Life\"처럼 과거분사만 있으면 수동의 뜻입니다.",
+   "함정": "③ volunteers는 지문에 나오지만 하는 일은 기록 입력이지 등대 보존이 아님. ④ 과학자들은 기록을 반기는 쪽. ① 등대지기는 과거의 기록자."
+  },
+  "passage_ko": "❶ 수십 년 동안 북부 해안의 등대지기들은 세 시간마다 날씨를 손으로 기록했다. ❷ 이제 일부는 1880년대 까지 거슬러 올라가는 그 손글씨 일지가 새로운 쓰임을 얻고 있다. ❸ 국립기상기록원이 모집한 자원봉사자들이 그 기 록을 공개 데이터베이스에 입력하기 시작했다. ❹ 기후 과학자들은 당시 바다에서 이루어진 다른 측정이 거의 없었으 므로 이 옛 기록이 역사 자료의 큰 공백을 메울 것이라고 말한다. ❺ 지금까지 2,000명 넘게 신청했으며, 기록원은 작 업에 약 2년이 걸릴 것으로 예상한다."
+ },
+ {
+  "id": "kyonggi-news-5",
+  "type": "독해",
+  "set": "기사문",
+  "no": 5,
+  "question": "Which of the following is correct about the fire?",
+  "choices": [
+   "It was first reported by a library employee.",
+   "It destroyed the library's rare book collection.",
+   "It was caused by faulty wiring in a storage room.",
+   "It took firefighters until after midnight to control it."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "A fire broke out at the Westbrook Public Library late Tuesday night, damaging the building's east wing. Firefighters arrived within minutes of an alarm being triggered at 11:40 p.m. and brought the blaze under control in about two hours. No one was injured, as the library had closed at 9 p.m.\n\nAccording to fire officials, the fire appears to have started in a storage room where renovation work had been carried out earlier that day, though the exact cause remains under investigation. The library's rare book collection, housed in the west wing, was unharmed. However, roughly 4,000 books in the children's section were damaged by smoke and water. The library director said that the building will stay closed for at least three weeks and asked residents to hold on to borrowed books until it reopens.",
+  "detail": {
+   "해석": "화재에 대해 옳은 것은?",
+   "선지": "① 도서관 직원이 처음 신고했다. ② 도서관의 희귀 도서 소장품을 태웠다. ③ 창고의 배선 결함으로 일 어났다. ④ 소방관들이 자정을 넘겨서야 불을 잡았다.",
+   "근거": "❷ 11시 40분 경보 + 약 두 시간 = 다음 날 새벽 1시 40분경. 지문에 midnight이라는 말은 없고 계산 해야 나옴.",
+   "함정": "③ storage room은 지문 단어 그대로지만, 지문은 \"appears to\"와 \"remains under investigation\"으로 원인을 확정하지 않음. ② ❺와 반대. ① 경보가 울렸을 뿐이고 도서관은 이미 닫혀 있었음."
+  },
+  "passage_ko": "❶ 화요일 밤늦게 웨스트브룩 공공도서관에서 불이 나 건물 동관이 피해를 입었다. ❷ 소방관들은 밤 11시 40분에 경보가 울린 지 몇 분 안에 도착해 약 두 시간 만에 불길을 잡았다. ❸ 도서관이 밤 9시에 문을 닫았기 때문에 다친 사람은 없었다. ❹ 소방 당국에 따르면 불은 그날 낮에 보수 공사가 있었던 창고에서 시작된 것으로 보이나, 정확 한 원인은 아직 조사 중이다. ❺ 서관에 보관된 희귀 도서 소장품은 피해를 입지 않았다. ❻ 그러나 어린이 자료실의 책 약 4,000권이 연기와 물로 손상되었다. ❼ 도서관장은 건물이 최소 3주간 문을 닫을 것이라고 말하고, 주민들에게 다시 열 때까지 빌린 책을 가지고 있어 달라고 부탁했다."
+ },
+ {
+  "id": "kyonggi-news-6",
+  "type": "독해",
+  "set": "기사문",
+  "no": 6,
+  "question": "What can be inferred from the passage?",
+  "choices": [
+   "The children's section is located in the west wing.",
+   "The renovation workers have been held responsible for the fire.",
+   "Borrowed books cannot be returned for the time being.",
+   "The library plans to move to a new building."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "A fire broke out at the Westbrook Public Library late Tuesday night, damaging the building's east wing. Firefighters arrived within minutes of an alarm being triggered at 11:40 p.m. and brought the blaze under control in about two hours. No one was injured, as the library had closed at 9 p.m.\n\nAccording to fire officials, the fire appears to have started in a storage room where renovation work had been carried out earlier that day, though the exact cause remains under investigation. The library's rare book collection, housed in the west wing, was unharmed. However, roughly 4,000 books in the children's section were damaged by smoke and water. The library director said that the building will stay closed for at least three weeks and asked residents to hold on to borrowed books until it reopens.",
+  "detail": {
+   "해석": "이 글에서 추론할 수 있는 것은?",
+   "선지": "① 어린이 자료실은 서관에 있다. ② 보수 공사 인부들에게 화재 책임이 지워졌다. ③ 빌린 책은 당분간 반납할 수 없다. ④ 도서관은 새 건물로 옮길 계획이다.",
+   "근거": "❼(마지막 문장) \"asked residents to hold on to borrowed books until it reopens\". 가지고 있 으라는 말은 지금은 반납을 받을 수 없다는 뜻.",
+   "함정": "① 서관은 피해가 없었는데 어린이 자료실은 피해를 입었으므로 오히려 서관이 아닐 가능성이 큼. ② 공 사가 있었다는 사실만 있고 책임 이야기는 없음."
+  },
+  "passage_ko": "❶ 화요일 밤늦게 웨스트브룩 공공도서관에서 불이 나 건물 동관이 피해를 입었다. ❷ 소방관들은 밤 11시 40분에 경보가 울린 지 몇 분 안에 도착해 약 두 시간 만에 불길을 잡았다. ❸ 도서관이 밤 9시에 문을 닫았기 때문에 다친 사람은 없었다. ❹ 소방 당국에 따르면 불은 그날 낮에 보수 공사가 있었던 창고에서 시작된 것으로 보이나, 정확 한 원인은 아직 조사 중이다. ❺ 서관에 보관된 희귀 도서 소장품은 피해를 입지 않았다. ❻ 그러나 어린이 자료실의 책 약 4,000권이 연기와 물로 손상되었다. ❼ 도서관장은 건물이 최소 3주간 문을 닫을 것이라고 말하고, 주민들에게 다시 열 때까지 빌린 책을 가지고 있어 달라고 부탁했다."
+ },
+ {
+  "id": "kyonggi-news-7",
+  "type": "독해",
+  "set": "기사문",
+  "no": 7,
+  "question": "According to the survey, what was the most common reason given for not owning a car?",
+  "choices": [
+   "The expense of owning one",
+   "Concern for the environment",
+   "Access to public transportation",
+   "A preference for car-sharing"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Fewer young adults are buying cars than a decade ago, according to a survey released Thursday by the National Transport Institute. The survey of 5,000 people aged 20 to 34 found that only 38 percent owned a car, down from 54 percent in 2016.\n\nCost was the reason most often cited. Sixty-one percent of non-owners said that they could not afford the purchase price, insurance, and parking. Another 22 percent said that they simply had no need for a car because public transportation or car-sharing services met their needs. Only 9 percent pointed to environmental concerns.\n\nThe decline was not uniform across the country. In large cities, ownership fell by more than 20 percentage points, while in rural areas, where buses and trains are scarce, it barely changed. Analysts at the institute noted that carmakers have already begun responding by expanding monthly subscription plans, which let customers use a vehicle without buying one.",
+  "detail": {
+   "해석": "설문에 따르면 차를 갖지 않는 가장 흔한 이유는?",
+   "선지": "① 차를 보유하는 데 드는 비용 ② 환경에 대한 우려 ③ 대중교통 이용 가능 ④ 차량 공유 선호",
+   "근거": "❸ \"Cost was the reason most often cited\" → \"The expense of owning one\" (cost → expense, most often cited → most common).",
+   "함정": "③④는 22%에 함께 묶인 이유, ②는 9%. 수치가 여러 개 나오면 질문이 묻는 기준(가장 많은 것)을 먼 저 확인."
+  },
+  "passage_ko": "❶ 국립교통연구원이 목요일에 발표한 설문 조사에 따르면, 10년 전보다 차를 사는 청년이 줄었다. ❷ 20~34세 5,000명을 조사한 결과 차를 가진 사람은 38%에 그쳐 2016년의 54%에서 낮아졌다. ❸ 가장 많이 꼽힌 이 유는 비용이었다. ❹ 차가 없는 사람의 61%는 구입비, 보험료, 주차비를 감당할 수 없다고 답했다. ❺ 또 22%는 대중 교통이나 차량 공유 서비스로 충분해 차가 필요 없다고 답했다. ❻ 환경에 대한 우려를 든 사람은 9%뿐이었다. ❼ 감소 폭은 전국에서 똑같지 않았다. ❽ 대도시에서는 보유율이 20%포인트 넘게 떨어졌지만, 버스와 기차가 드문 농촌 지역에서는 거의 변하지 않았다. ❾ 연구원의 분석가들은 자동차 회사들이 차를 사지 않고도 쓸 수 있는 월 구독 상품을 늘리며 이미 대응에 나섰다고 지적했다."
+ },
+ {
+  "id": "kyonggi-news-8",
+  "type": "독해",
+  "set": "기사문",
+  "no": 8,
+  "question": "What can be inferred from the passage?",
+  "choices": [
+   "Most young adults in rural areas do not own cars.",
+   "Limited transit options help keep car ownership steady in rural areas.",
+   "Car ownership among young adults fell fastest in rural areas.",
+   "Carmakers expect young adults to return to buying cars soon."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Fewer young adults are buying cars than a decade ago, according to a survey released Thursday by the National Transport Institute. The survey of 5,000 people aged 20 to 34 found that only 38 percent owned a car, down from 54 percent in 2016.\n\nCost was the reason most often cited. Sixty-one percent of non-owners said that they could not afford the purchase price, insurance, and parking. Another 22 percent said that they simply had no need for a car because public transportation or car-sharing services met their needs. Only 9 percent pointed to environmental concerns.\n\nThe decline was not uniform across the country. In large cities, ownership fell by more than 20 percentage points, while in rural areas, where buses and trains are scarce, it barely changed. Analysts at the institute noted that carmakers have already begun responding by expanding monthly subscription plans, which let customers use a vehicle without buying one.",
+  "detail": {
+   "해석": "이 글에서 추론할 수 있는 것은?",
+   "선지": "① 농촌 지역 청년 대부분은 차가 없다. ② 대중교통이 부족한 것이 농촌 지역의 차량 보유율을 유지하게 한다. ③ 청년의 차량 보유율은 농촌 지역에서 가장 빠르게 떨어졌다. ④ 자동차 회사들은 청년들이 곧 다시 차를 살 것으로 기대한다.",
+   "근거": "❽ \"in rural areas, where buses and trains are scarce, it barely changed\". 삽입된 where절이 이유. scarce → limited, barely changed → steady.",
+   "함정": "③ ❽와 반대(가장 많이 떨어진 곳은 대도시). ④ 구독 상품을 늘린다는 것은 구매 감소에 맞춘 대응. ① 농촌의 보유율 수치는 지문에 없음."
+  },
+  "passage_ko": "❶ 국립교통연구원이 목요일에 발표한 설문 조사에 따르면, 10년 전보다 차를 사는 청년이 줄었다. ❷ 20~34세 5,000명을 조사한 결과 차를 가진 사람은 38%에 그쳐 2016년의 54%에서 낮아졌다. ❸ 가장 많이 꼽힌 이 유는 비용이었다. ❹ 차가 없는 사람의 61%는 구입비, 보험료, 주차비를 감당할 수 없다고 답했다. ❺ 또 22%는 대중 교통이나 차량 공유 서비스로 충분해 차가 필요 없다고 답했다. ❻ 환경에 대한 우려를 든 사람은 9%뿐이었다. ❼ 감소 폭은 전국에서 똑같지 않았다. ❽ 대도시에서는 보유율이 20%포인트 넘게 떨어졌지만, 버스와 기차가 드문 농촌 지역에서는 거의 변하지 않았다. ❾ 연구원의 분석가들은 자동차 회사들이 차를 사지 않고도 쓸 수 있는 월 구독 상품을 늘리며 이미 대응에 나섰다고 지적했다."
  }
 ]
