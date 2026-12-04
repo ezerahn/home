@@ -229,12 +229,12 @@ function tabOverview(s,d){
   <h3>시험 개요</h3><div class="md wide">${md(d.overview)}</div>`;
 }
 function tabTips(d){return `<div class="md wide">${md(d.tips)}</div>`}
-const TABS=[['overview','개요'],['vocab','어휘·동의어'],['grammar','문법'],['reading','독해'],['tips','풀이 팁'],['qna','Q&A'],['quiz','연습문제']];
+const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['grammar','② 문법'],['reading','③ 독해'],['tips','풀이 팁 (전체)'],['qna','Q&A'],['quiz','연습문제']];
 async function viewSchool(id){
   const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
   const d=await loadSchool(id);
   return `<a class="back" href="#home">← 홈</a><div class="row"><h2 style="margin:0">${esc(s.name)}</h2>${applied(id)?'<span class="pill ok">지원</span>':skipped(id)?'<span class="pill">지원 안 함</span>':''}${ddayPill(s.exam_date)}</div>
-  <div class="tabs" role="tablist">${TABS.map(([k,l],i)=>`<button class="tab" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
+  <div class="tabs" role="tablist">${TABS.map(([k,l],i)=>`<button class="tab${['vocab','grammar','reading'].includes(k)?' sec':''}" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
 }
 function bindSchool(id){
   const s=sch(id),d=S.cache[id];const body=$('#tabBody');if(!body)return;

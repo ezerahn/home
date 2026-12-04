@@ -117,3 +117,5 @@ table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
 #schdTbl{font-size:13px}
 #schdTbl th,#schdTbl td{padding:9px 8px}
 #schdTbl td .sub{max-width:190px}
+.tab.sec{border-color:#f0c9bb;background:#fdf1ec}
+.tab.sec[aria-selected=true]{background:var(--accent);border-color:var(--accent)}
