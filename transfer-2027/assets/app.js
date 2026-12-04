@@ -121,9 +121,9 @@ function bindSchools(){
 }
 function viewSchedule(){
   const list=S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date));
-  return `<a class="back" href="#home">← 홈</a><h2>시험·발표 일정</h2><p class="muted">필기고사 날짜순. 학교 사정에 따라 바뀔 수 있으니 입학처 공지를 확인하세요.</p>
-  <div class="tbl"><table class="nw"><thead><tr><th>필기고사</th><th>학교</th><th>D-day</th><th>고사장 확인</th><th>서류제출</th><th>1단계 발표</th><th>합격자 발표</th></tr></thead><tbody>
-  ${list.map(s=>`<tr><td>${cell(s.exam)}</td><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a></td><td>${ddayPill(s.exam_date)}</td><td>${cell(s.venue)}</td><td>${cell(s.docs)}</td><td>${cell(s.stage1)}</td><td>${cell(s.final)}</td></tr>`).join('')}
+  return `<a class="back" href="#home">← 홈</a><h2>시험·발표 일정</h2><p class="muted">필기고사 날짜순. 학교 사정에 따라 바뀔 수 있으니 입학처 공지를 확인하세요. 초록 배경은 원서를 접수한 학교, 회색은 지원하지 않는 학교입니다.</p>
+  <div class="tbl"><table class="nw" id="schdTbl"><thead><tr><th>필기고사</th><th>학교</th><th>D-day</th><th>원서 접수마감</th><th>고사장 확인</th><th>서류제출</th><th>1단계 발표</th><th>합격자 발표</th></tr></thead><tbody>
+  ${list.map(s=>`<tr data-ap="${applied(s.id)?1:skipped(s.id)?'x':0}"><td>${cell(s.exam)}</td><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a>${applied(s.id)?' <span class="pill ok">접수</span>':''}</td><td>${ddayPill(s.exam_date)}</td><td>${(()=>{const [x,...r]=(s.open||'').split('~').pop().trim().split('\n');const d=dday(s.deadline);return (x?esc(x):'(안내문에 없음)')+(s.deadline?' '+(d<0?'<span class="pill">마감</span>':ddayPill(s.deadline)):'')+(r.length?`<span class="sub">${esc(r.join(' '))}</span>`:'')})()}</td><td>${cell(s.venue)}</td><td>${cell(s.docs)}</td><td>${cell(s.stage1)}</td><td>${cell(s.final)}</td></tr>`).join('')}
   </tbody></table></div>`;
 }
 function viewHeadcount(){
