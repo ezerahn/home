@@ -51,6 +51,9 @@ const sch=id=>S.schools.find(s=>s.id===id);
 const appOf=id=>S.app[id]||{};
 const applied=id=>appOf(id)['지원여부']==='Y';
 const skipped=id=>appOf(id)['지원여부']==='X';
+/* 필기고사 날짜가 같은 학교 (지원 안 함 학교는 제외) */
+const clash=id=>{const me=sch(id);if(!me||skipped(id))return[];return S.schools.filter(x=>x.id!==id&&x.exam_date===me.exam_date&&!skipped(x.id)).map(x=>x.name)};
+const clashPill=id=>{const c=clash(id);return c.length?` <span class="pill clash">⚠ ${esc(c.join('·'))}와 같은 날</span>`:''};
 const paid=id=>appOf(id)['결제']==='완료';
 
 /* ---------- 홈 ---------- */
@@ -74,7 +77,7 @@ function viewHome(){
    ${card('competition','📈','경쟁률 3개년 비교','2025 · 2026 · 2027학년도')}
   </div>
   <div class="sec">학교별 분석<small>어휘·동의어 · 문법 · 독해 · 팁 · 연습문제</small></div>
-  <div class="grid">${S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date)).map(s=>card('school-'+s.id,applied(s.id)?'✅':skipped(s.id)?'➖':'🏫',s.name,`필기 ${esc(s.exam_date.slice(5).replace('-','.'))} · ${ddayTxt(s.exam_date)}${applied(s.id)?' · 지원':skipped(s.id)?' · 지원 안 함':''}`,applied(s.id)?true:skipped(s.id)?'off':false,'열기',s.id)).join('')}</div>
+  <div class="grid">${S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date)).map(s=>card('school-'+s.id,applied(s.id)?'✅':skipped(s.id)?'➖':'🏫',s.name,`필기 ${esc(s.exam_date.slice(5).replace('-','.'))} · ${ddayTxt(s.exam_date)}${applied(s.id)?' · 지원':skipped(s.id)?' · 지원 안 함':''}${clash(s.id).length?`<br><span class="clashtxt">⚠ ${esc(clash(s.id).join('·'))}와 시험일 겹침</span>`:''}`,applied(s.id)?true:skipped(s.id)?'off':false,'열기',s.id)).join('')}</div>
   <p class="muted legend"><span class="bdg b1">기출 분석</span> 어휘·문법·독해 분석이 들어 있음 <span class="bdg b2">예상문제</span> 풀 수 있는 세트 문항 수 <span class="bdg b3">해설</span> 문항별 해석·근거·함정 포함 · 표시가 없는 학교는 일정·인원 정보만 있습니다.</p>
   <div class="sec">공통 학습</div>
   <div class="grid">
@@ -111,7 +114,7 @@ function viewSchools(){
   <div class="tiles"><div class="tile"><b>${ap.length}</b><span>지원한 학교</span></div><div class="tile"><b>${won(paidSum)}</b><span>결제 완료</span></div><div class="tile"><b>${won(remain)}</b><span>미결제 (금액 확인된 학교)</span></div><div class="tile"><b>${won(allSum)}</b><span>전체 전형료</span></div></div>
   <div class="row" style="margin-bottom:10px"><button class="chip" id="onlyApplied" aria-pressed="false">지원한 학교만 보기</button><span class="muted">지원 여부(Y 지원 · N 미정 · X 지원 안 함)·지원학과·결제는 <code>data/application.csv</code>에서 수정</span></div>
   <div class="tbl"><table id="schTbl" class="nw"><thead><tr><th>학교</th><th>지원</th><th>지원학과</th><th>결제</th><th class="n">전형료</th><th>원서 마감</th><th>필기고사</th><th>합격자 발표</th></tr></thead><tbody>
-  ${list.map(s=>{const a=appOf(s.id);return `<tr data-ap="${applied(s.id)?1:skipped(s.id)?'x':0}"><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a></td><td>${applied(s.id)?'<span class="pill ok">지원</span>':skipped(s.id)?'<span class="pill">지원 안 함</span>':'<span class="pill">미지원</span>'}</td><td>${esc(a['지원학과']||'')}</td><td>${paid(s.id)?'<span class="pill ok">완료</span>':skipped(s.id)?'':'<span class="pill warn">미결제</span>'}</td><td class="n">${won(num(a['전형료']))}</td><td>${(()=>{const [a,...r]=(s.open||'').split('~').pop().trim().split('\n');return esc(a)+' '+ddayPill(s.deadline)+(r.length?`<span class="sub">${esc(r.join(' '))}</span>`:'')})()}</td><td>${esc((s.exam||'').split('\n')[0])} ${ddayPill(s.exam_date)}</td><td>${esc((s.final||'').split('\n')[0])}</td></tr>`}).join('')}
+  ${list.map(s=>{const a=appOf(s.id);return `<tr data-ap="${applied(s.id)?1:skipped(s.id)?'x':0}"><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a></td><td>${applied(s.id)?'<span class="pill ok">지원</span>':skipped(s.id)?'<span class="pill">지원 안 함</span>':'<span class="pill">미지원</span>'}</td><td>${esc(a['지원학과']||'')}</td><td>${paid(s.id)?'<span class="pill ok">완료</span>':skipped(s.id)?'':'<span class="pill warn">미결제</span>'}</td><td class="n">${won(num(a['전형료']))}</td><td>${(()=>{const [a,...r]=(s.open||'').split('~').pop().trim().split('\n');return esc(a)+' '+ddayPill(s.deadline)+(r.length?`<span class="sub">${esc(r.join(' '))}</span>`:'')})()}</td><td>${esc((s.exam||'').split('\n')[0])} ${ddayPill(s.exam_date)}${clashPill(s.id)}</td><td>${esc((s.final||'').split('\n')[0])}</td></tr>`}).join('')}
   </tbody></table></div>`;
 }
 function bindSchools(){
@@ -121,9 +124,9 @@ function bindSchools(){
 }
 function viewSchedule(){
   const list=S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date));
-  return `<a class="back" href="#home">← 홈</a><h2>시험·발표 일정</h2><p class="muted">필기고사 날짜순. 학교 사정에 따라 바뀔 수 있으니 입학처 공지를 확인하세요. 초록 배경은 원서를 접수한 학교, 회색은 지원하지 않는 학교입니다.</p>
+  return `<a class="back" href="#home">← 홈</a><h2>시험·발표 일정</h2><p class="muted">필기고사 날짜순. 학교 사정에 따라 바뀔 수 있으니 입학처 공지를 확인하세요. 초록 배경은 원서를 접수한 학교, 회색은 지원하지 않는 학교입니다. <span class="pill clash">⚠ 같은 날</span> 표시는 필기고사 날짜가 겹치는 학교입니다.</p>
   <div class="tbl"><table class="nw" id="schdTbl"><thead><tr><th>필기고사</th><th>학교</th><th>D-day</th><th>원서 접수마감</th><th>고사장 확인</th><th>서류제출</th><th>1단계 발표</th><th>합격자 발표</th></tr></thead><tbody>
-  ${list.map(s=>`<tr data-ap="${applied(s.id)?1:skipped(s.id)?'x':0}"><td>${cell(s.exam)}</td><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a>${applied(s.id)?' <span class="pill ok">접수</span>':''}</td><td>${ddayPill(s.exam_date)}</td><td>${(()=>{const [x,...r]=(s.open||'').split('~').pop().trim().split('\n');const d=dday(s.deadline);return (x?esc(x):'(안내문에 없음)')+(s.deadline?' '+(d<0?'<span class="pill">마감</span>':ddayPill(s.deadline)):'')+(r.length?`<span class="sub">${esc(r.join(' '))}</span>`:'')})()}</td><td>${cell(s.venue)}</td><td>${cell(s.docs)}</td><td>${cell(s.stage1)}</td><td>${cell(s.final)}</td></tr>`).join('')}
+  ${list.map(s=>`<tr data-ap="${applied(s.id)?1:skipped(s.id)?'x':0}"><td>${cell(s.exam)}${clash(s.id).length?`<span class="sub">${clashPill(s.id)}</span>`:''}</td><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a>${applied(s.id)?' <span class="pill ok">접수</span>':''}</td><td>${ddayPill(s.exam_date)}</td><td>${(()=>{const [x,...r]=(s.open||'').split('~').pop().trim().split('\n');const d=dday(s.deadline);return (x?esc(x):'(안내문에 없음)')+(s.deadline?' '+(d<0?'<span class="pill">마감</span>':ddayPill(s.deadline)):'')+(r.length?`<span class="sub">${esc(r.join(' '))}</span>`:'')})()}</td><td>${cell(s.venue)}</td><td>${cell(s.docs)}</td><td>${cell(s.stage1)}</td><td>${cell(s.final)}</td></tr>`).join('')}
   </tbody></table></div>`;
 }
 function viewHeadcount(){
@@ -233,7 +236,7 @@ const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['grammar','
 async function viewSchool(id){
   const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
   const d=await loadSchool(id);
-  return `<a class="back" href="#home">← 홈</a><div class="row"><h2 style="margin:0">${esc(s.name)}</h2>${applied(id)?'<span class="pill ok">지원</span>':skipped(id)?'<span class="pill">지원 안 함</span>':''}${ddayPill(s.exam_date)}</div>
+  return `<a class="back" href="#home">← 홈</a><div class="row"><h2 style="margin:0">${esc(s.name)}</h2>${applied(id)?'<span class="pill ok">지원</span>':skipped(id)?'<span class="pill">지원 안 함</span>':''}${ddayPill(s.exam_date)}${clashPill(id)}</div>
   <div class="tabs" role="tablist">${TABS.map(([k,l],i)=>`<button class="tab${['vocab','grammar','reading'].includes(k)?' part':''}" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
 }
 function bindSchool(id){

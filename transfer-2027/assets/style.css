@@ -119,3 +119,6 @@ table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
 #schdTbl td .sub{max-width:190px}
 .tab.part{border-color:#f0c9bb;background:#fdf1ec}
 .tab.part[aria-selected=true]{background:var(--accent);border-color:var(--accent)}
+.pill.clash{background:#fde2e2;color:#b42318;font-weight:600}
+.clashtxt{color:#b42318;font-weight:600}
+td .sub .pill.clash{font-size:11px}
