@@ -112,14 +112,14 @@ function viewSchools(){
   const remain=list.filter(s=>!paid(s.id)&&!skipped(s.id)).reduce((t,s)=>t+(num(appOf(s.id)['전형료'])||0),0);
   return `<a class="back" href="#home">← 홈</a><h2>학교 리스트 · 신청현황</h2>
   <div class="tiles"><div class="tile"><b>${ap.length}</b><span>지원한 학교</span></div><div class="tile"><b>${won(paidSum)}</b><span>결제 완료</span></div><div class="tile"><b>${won(remain)}</b><span>미결제 (금액 확인된 학교)</span></div><div class="tile"><b>${won(allSum)}</b><span>전체 전형료</span></div></div>
-  <div class="row" style="margin-bottom:10px"><button class="chip" id="onlyApplied" aria-pressed="false">지원한 학교만 보기</button><span class="muted">지원 여부(Y 지원 · N 미정 · X 지원 안 함)·지원학과·결제는 <code>data/application.csv</code>에서 수정</span></div>
+  <div class="row" style="margin-bottom:10px"><button class="chip bigchip" id="onlyApplied" aria-pressed="false">✅ 지원한 학교만 보기 <b>${ap.length}</b></button><span class="muted">지원 여부(Y 지원 · N 미정 · X 지원 안 함)·지원학과·결제는 <code>data/application.csv</code>에서 수정</span></div>
   <div class="tbl"><table id="schTbl" class="nw"><thead><tr><th>학교</th><th>지원</th><th>지원학과</th><th>결제</th><th class="n">전형료</th><th>원서 마감</th><th>필기고사</th><th>합격자 발표</th></tr></thead><tbody>
   ${list.map(s=>{const a=appOf(s.id);return `<tr data-ap="${applied(s.id)?1:skipped(s.id)?'x':0}"><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a></td><td>${applied(s.id)?'<span class="pill ok">지원</span>':skipped(s.id)?'<span class="pill">지원 안 함</span>':'<span class="pill">미지원</span>'}</td><td>${esc(a['지원학과']||'')}</td><td>${paid(s.id)?'<span class="pill ok">완료</span>':skipped(s.id)?'':'<span class="pill warn">미결제</span>'}</td><td class="n">${won(num(a['전형료']))}</td><td>${(()=>{const [a,...r]=(s.open||'').split('~').pop().trim().split('\n');return esc(a)+' '+ddayPill(s.deadline)+(r.length?`<span class="sub">${esc(r.join(' '))}</span>`:'')})()}</td><td>${esc((s.exam||'').split('\n')[0])} ${ddayPill(s.exam_date)}${clashPill(s.id)}</td><td>${esc((s.final||'').split('\n')[0])}</td></tr>`}).join('')}
   </tbody></table></div>`;
 }
 function bindSchools(){
   const b=$('#onlyApplied');if(!b)return;
-  b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+  b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.firstChild.textContent=on?'↩ 전체 학교 보기 ':'✅ 지원한 학교만 보기 ';
     document.querySelectorAll('#schTbl tbody tr').forEach(r=>r.style.display=on&&r.dataset.ap!=='1'?'none':'')};
 }
 function viewSchedule(){

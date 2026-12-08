@@ -122,3 +122,9 @@ table.nw td .sub{white-space:normal;max-width:220px;line-height:1.4}
 .pill.clash{background:#fde2e2;color:#b42318;font-weight:600}
 .clashtxt{color:#b42318;font-weight:600}
 td .sub .pill.clash{font-size:11px}
+
+.chip.bigchip{font-size:15px;font-weight:700;padding:9px 18px;border:2px solid var(--ok);color:var(--ok);background:var(--ok-soft);box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.chip.bigchip b{display:inline-block;min-width:22px;text-align:center;background:var(--ok);color:#fff;border-radius:99px;padding:0 7px;margin-left:4px;font-size:13px}
+.chip.bigchip:hover{filter:brightness(.97)}
+.chip.bigchip[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.chip.bigchip[aria-pressed=true] b{background:#fff;color:var(--ok)}
