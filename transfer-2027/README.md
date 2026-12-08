@@ -27,7 +27,7 @@ CSV는 엑셀로 열어 고쳐도 되고, 저장할 때 **CSV UTF-8**을 고른�
 | `schools/<학교ID>/practice.json` | 학교별 연습문제 |
 | `common/` | 공통 어휘, 문법 체크리스트, 독해 장르 가이드, 공통 연습문제 |
 
-학교ID: konkuk 건국, kookmin 국민, kau 항공대, kyonggi 경기, gachon 가천, hongik 홍익, dankook 단국, catholic 가톨릭, uos 시립대, khu 경희, inha 인하, soongsil 숭실, sejong 세종, kwangwoon 광운, sogang 서강, mju 명지, cau 중앙, hufs 한국외대
+학교ID: konkuk 건국, kookmin 국민, kau 항공대, kyonggi 경기, gachon 가천, hongik 홍익, dankook 단국, catholic 가톨릭, uos 시립대, khu 경희, inha 인하, soongsil 숭실, sejong 세종, kwangwoon 광운, sogang 서강, mju 명지, cau 중앙, hufs 한국외대, ajou 아주
 
 ## 기출을 기록하는 방식
 기출 한 문제를 한 줄로 적는다.
