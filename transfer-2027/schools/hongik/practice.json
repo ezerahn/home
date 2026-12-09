@@ -1,1 +1,928 @@
-[]
+[
+ {
+  "id": "hongik-s1-1",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 1,
+  "question": "The senator's **mendacious** account of the meeting was contradicted by three witnesses.",
+  "choices": [
+   "laconic",
+   "untruthful",
+   "meticulous",
+   "timorous"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 상원의원이 회의에 대해 한 거짓된 설명은 세 증인의 말과 어긋났다.",
+   "선지": "① laconic 말수가 적은 ② untruthful 거짓된 ③ meticulous 꼼꼼한 ④ timorous 겁 많은",
+   "왜 정답인가": "mendacious는 \"거짓말을 하는, 거짓된\"입니다. 증인 세 명이 반박했다는 내용도 거짓이었음을 뒷받침합니다.",
+   "함정": "③ meticulous는 account(설명)와 자주 어울리는 말이라 끌리지만 뒤의 was contradicted와 맞지 않습니다.",
+   "기억할 것": "거짓 묶음: mendacious, disingenuous(2022 기출), deceitful, duplicitous, perfidious. mendacity(명사)도 함께 외웁니다."
+  }
+ },
+ {
+  "id": "hongik-s1-2",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 2,
+  "question": "Critics dismissed the sequel as a **vapid** imitation of the original.",
+  "choices": [
+   "lurid",
+   "astute",
+   "strident",
+   "insipid"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "비평가들은 그 속편을 원작의 맥 빠진 모방이라고 깎아내렸다.",
+   "선지": "① lurid 선정적인, 끔찍한 ② astute 약삭빠른, 기민한 ③ strident 귀에 거슬리는 ④ insipid 맛없는, 재미없는",
+   "왜 정답인가": "vapid는 \"김빠진, 생기 없는\"입니다. insipid도 본래 \"맛이 없는\"에서 \"재미없는\"으로 넓어진 말입니다.",
+   "함정": "① lurid와 ③ strident도 작품을 나쁘게 평하는 말이지만 \"지나치게 자극적\"이라는 쪽이라 vapid(밋밋함)와 방향이 반대입니다.",
+   "기억할 것": "밋밋함·유치함 묶음: vapid, insipid, jejune(2024 기출), puerile, bland, banal."
+  }
+ },
+ {
+  "id": "hongik-s1-3",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 3,
+  "question": "He bore the insult with remarkable **equanimity**, neither raising his voice nor leaving the room.",
+  "choices": [
+   "composure",
+   "rancor",
+   "alacrity",
+   "penury"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그는 목소리를 높이지도 방을 나가지도 않고 놀랄 만큼 침착하게 그 모욕을 견뎠다.",
+   "선지": "① composure 침착 ② rancor 원한 ③ alacrity 민첩함, 선뜻 함 ④ penury 극심한 가난",
+   "왜 정답인가": "equanimity는 \"마음의 평정\"입니다. 뒤의 neither ~ nor가 그 뜻을 풀어 줍니다.",
+   "함정": "② rancor는 insult(모욕)에서 떠올리기 쉬운 감정이지만 정반대입니다.",
+   "기억할 것": "2024학년도 정답(equanimously), 2025학년도 밑줄(equanimity)로 나온 단어입니다. 침착 묶음: equanimity, aplomb, composure, poise, sangfroid."
+  }
+ },
+ {
+  "id": "hongik-s1-4",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 4,
+  "question": "The committee was irritated by his **obsequious** manner toward the chairman.",
+  "choices": [
+   "imperious",
+   "taciturn",
+   "fawning",
+   "irascible"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "위원회는 그가 위원장에게 아첨하는 태도를 보이자 짜증이 났다.",
+   "선지": "① imperious 고압적인 ② taciturn 말수 없는 ③ fawning 아첨하는 ④ irascible 화를 잘 내는",
+   "왜 정답인가": "obsequious는 \"비굴하게 아첨하는\"입니다. toward the chairman(윗사람에게)이 단서입니다.",
+   "함정": "① imperious(고압적인)도 남을 짜증 나게 하는 태도지만 윗사람에게 하는 태도가 아닙니다.",
+   "기억할 것": "아첨 묶음: obsequious, fawning, servile, sycophantic, unctuous(2026 기출 정답), smarmy(2026 기출 밑줄)."
+  }
+ },
+ {
+  "id": "hongik-s1-5",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 5,
+  "question": "Years of **assiduous** research finally yielded a vaccine.",
+  "choices": [
+   "desultory",
+   "clandestine",
+   "diligent",
+   "tentative"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "여러 해에 걸친 끈기 있는 연구 끝에 마침내 백신이 나왔다.",
+   "선지": "① desultory 두서없는, 건성의 ② clandestine 은밀한 ③ diligent 근면한 ④ tentative 잠정적인",
+   "왜 정답인가": "assiduous는 \"끈기 있게 공들이는\"입니다.",
+   "함정": "① desultory는 2025학년도 정답으로 나왔던 단어라 눈에 익지만 뜻이 정반대(건성의)입니다.",
+   "기억할 것": "근면·꼼꼼 묶음: assiduous, sedulous(2024 기출), diligent, industrious, punctilious. 2026학년도 세종대 유추에도 assiduous가 나왔습니다."
+  }
+ },
+ {
+  "id": "hongik-s1-6",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 6,
+  "question": "The mayor's **truculent** reply to the reporters only deepened the controversy.",
+  "choices": [
+   "belligerent",
+   "conciliatory",
+   "evasive",
+   "jocular"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "시장이 기자들에게 한 호전적인 대답은 논란을 키웠을 뿐이다.",
+   "선지": "① belligerent 호전적인 ② conciliatory 달래는, 회유적인 ③ evasive 얼버무리는 ④ jocular 익살스러운",
+   "왜 정답인가": "truculent는 \"싸우려 드는, 사나운\"입니다.",
+   "함정": "③ evasive도 논란을 키우는 대답일 수 있어 문맥으로는 가려지지 않습니다. 단어를 알아야 풀립니다.",
+   "기억할 것": "2023학년도 정답(pugnacious → truculent)입니다. 호전 묶음: truculent, pugnacious, bellicose, belligerent, combative."
+  }
+ },
+ {
+  "id": "hongik-s1-7",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 7,
+  "question": "The novel's heroine is weighed down by a **torpor** that no good news can lift.",
+  "choices": [
+   "fervor",
+   "candor",
+   "rancor",
+   "lethargy"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 소설의 여주인공은 어떤 좋은 소식으로도 걷히지 않는 무기력에 짓눌려 있다.",
+   "선지": "① fervor 열정 ② candor 솔직함 ③ rancor 원한 ④ lethargy 무기력",
+   "왜 정답인가": "torpor는 \"무기력, 활동이 멎은 상태\"입니다. weighed down(짓눌린)과 어울립니다.",
+   "함정": "①, ②, ③이 모두 -or로 끝나 torpor와 모양이 비슷합니다. 모양이 아니라 뜻으로 골라야 합니다.",
+   "기억할 것": "2021학년도 정답(lassitude → lethargy)과 같은 묶음입니다. torpor, lassitude, lethargy, languor, listlessness."
+  }
+ },
+ {
+  "id": "hongik-s1-8",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 8,
+  "question": "The treaty was denounced as an act of **duplicity** by the smaller states.",
+  "choices": [
+   "clemency",
+   "deceit",
+   "temerity",
+   "largesse"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 조약은 약소국들에게서 기만 행위라는 비난을 받았다.",
+   "선지": "① clemency 관용 ② deceit 속임 ③ temerity 무모함 ④ largesse 후한 베풂",
+   "왜 정답인가": "duplicity는 \"겉과 속이 다름, 기만\"입니다(du- = 둘).",
+   "함정": "③ temerity(무모함, 뻔뻔함)도 비난받을 일이지만 속임과는 다릅니다. ①과 ④는 좋은 뜻이라 denounced와 맞지 않습니다.",
+   "기억할 것": "배신·기만 묶음: duplicity, perfidy(2024 기출), treachery, deceit, guile(2025 기출 선지)."
+  }
+ },
+ {
+  "id": "hongik-s1-9",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 9,
+  "question": "The old professor was famously **garrulous**, and his office hours rarely ended on time.",
+  "choices": [
+   "loquacious",
+   "parsimonious",
+   "fastidious",
+   "querulous"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그 노교수는 수다스럽기로 유명했고, 면담 시간이 제때 끝나는 일이 드물었다.",
+   "선지": "① loquacious 말이 많은 ② parsimonious 인색한 ③ fastidious 까다로운 ④ querulous 불평이 많은",
+   "왜 정답인가": "garrulous는 \"쓸데없이 말이 많은\"입니다. 면담이 제때 끝나지 않았다는 내용이 뒷받침합니다.",
+   "함정": "④ querulous는 모양이 비슷하고(-ulous) 노인의 성격으로 떠올리기 쉽지만 \"불평하는\"입니다.",
+   "기억할 것": "수다 묶음: garrulous, loquacious, voluble, verbose, prattle(2024 기출 밑줄), blather. 반대는 taciturn, laconic, reticent."
+  }
+ },
+ {
+  "id": "hongik-s1-10",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 10,
+  "question": "Her **recalcitrant** pupils refused to open their books.",
+  "choices": [
+   "docile",
+   "precocious",
+   "listless",
+   "refractory"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀의 말 안 듣는 학생들은 책을 펴려 하지 않았다.",
+   "선지": "① docile 유순한 ② precocious 조숙한 ③ listless 기운 없는 ④ refractory 다루기 힘든, 말을 안 듣는",
+   "왜 정답인가": "recalcitrant는 \"고집스럽게 반항하는\"입니다. refused가 뒷받침합니다.",
+   "함정": "③ listless(기운 없는)도 책을 펴지 않는 이유가 될 수 있지만 refused(거부했다)는 의지가 있는 행동입니다. ① docile은 반의어입니다.",
+   "기억할 것": "반항 묶음: recalcitrant, refractory, intractable, obstinate, contumacy(2026 기출 밑줄), wayward. 경기대 예상 단어에도 recalcitrant가 있습니다."
+  }
+ },
+ {
+  "id": "hongik-s1-11",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 11,
+  "question": "The historian **① explained** **② that** the archive had been closed and **③ mentioned us** that several documents **④ had gone** missing.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 역사가는 문서고가 폐쇄되었다고 설명하고 문서 몇 점이 없어졌다고 우리에게 말했다.",
+   "왜 틀렸나": "mention은 사람을 바로 목적어로 취하지 않습니다. mentioned to us that ~이어야 합니다.",
+   "나머지": "① explained는 that절을 목적어로 취해 맞음. ② that은 접속사로 맞음. ④ go missing(없어지다)의 과거완료로 맞음.",
+   "함정": "told us that이 가능해서 mentioned us that도 가능해 보입니다.",
+   "기억할 것": "2023학년도 기출 announced them that → announced to them that과 같은 포인트입니다. to가 필요한 동사: mention, announce, explain, suggest, say, confess."
+  }
+ },
+ {
+  "id": "hongik-s1-12",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 12,
+  "question": "**① The half of** the respondents **② said** they had never **③ heard of** the policy **④ under discussion**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "응답자의 절반은 논의 중인 그 정책을 들어 본 적이 없다고 말했다.",
+   "왜 틀렸나": "half of 앞에는 관사 the를 붙이지 않습니다. Half of the respondents여야 합니다.",
+   "나머지": "② said는 과거 시제로 맞음. ③ hear of(~에 대해 듣다)로 맞음. ④ under discussion(논의 중인)은 명사를 뒤에서 꾸미는 표현으로 맞음.",
+   "함정": "the majority of, the rest of에는 the가 붙기 때문에 the half of도 자연스러워 보입니다.",
+   "기억할 것": "2024학년도 기출 half Americans → half of Americans와 같은 수량 표현 문제입니다. half of the + 명사 / half the + 명사."
+  }
+ },
+ {
+  "id": "hongik-s1-13",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 13,
+  "question": "The committee **① has yet** to decide **② whether** the proposal, **③ which** was submitted last spring, deserves **④ to fund**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "위원회는 지난봄 제출된 그 제안이 자금 지원을 받을 만한지 아직 결정하지 못했다.",
+   "왜 틀렸나": "제안은 자금 지원을 \"받는\" 쪽이므로 수동의 to be funded(또는 funding)여야 합니다.",
+   "나머지": "① have yet to V(아직 ~하지 못했다)로 맞음. ② decide whether ~로 맞음. ③ which는 쉼표 뒤에서 the proposal을 받아 맞음.",
+   "함정": "①의 has yet to를 틀린 표현으로 보기 쉽습니다. \"아직 ~하지 않았다\"는 뜻의 굳은 표현입니다.",
+   "기억할 것": "deserve + to be p.p. / deserve + -ing(수동의 뜻). 2026학년도 기출 requires to be employed와 같이 준동사의 능동·수동을 묻는 문항입니다."
+  }
+ },
+ {
+  "id": "hongik-s1-14",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 14,
+  "question": "Scholars have long **① discussed** **② about** the question of **③ whether** language shapes **④ thought**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "학자들은 언어가 사고를 형성하는지의 문제를 오랫동안 논의해 왔다.",
+   "왜 틀렸나": "discuss는 타동사라 전치사 없이 목적어를 취합니다. about을 빼야 합니다.",
+   "나머지": "① have long discussed는 현재완료로 맞음. ③ of whether ~는 전치사 뒤의 명사절로 맞음. ④ thought는 shapes의 목적어인 명사로 맞음.",
+   "함정": "talk about, a discussion about이 익숙해서 discuss about도 자연스럽게 읽힙니다.",
+   "기억할 것": "2023학년도 기출 appreciate for them → appreciate them과 같은 포인트입니다. 전치사 없이 쓰는 동사: discuss, mention, reach, enter, resemble, approach, appreciate."
+  }
+ },
+ {
+  "id": "hongik-s1-15",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 15,
+  "question": "The findings, **① published** last month, **② suggests** that early exposure **③ to** music **④ may improve** memory.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "지난달 발표된 그 연구 결과는 음악을 일찍 접하면 기억력이 좋아질 수 있음을 시사한다.",
+   "왜 틀렸나": "주어 The findings는 복수이므로 suggest여야 합니다.",
+   "나머지": "① 결과가 발표\"된\" 것이라 과거분사가 맞음. ③ exposure to의 to로 맞음. ④ may + 동사원형으로 맞음.",
+   "함정": "쉼표 사이의 삽입구 때문에 주어와 동사가 떨어져 있습니다. 바로 앞의 last month에 끌려 단수로 읽기 쉽습니다.",
+   "기억할 것": "삽입구를 지우고 주어와 동사를 붙여 읽습니다. 2026학년도 기출 The kind of songs that reside ~ are도 수일치 문항이었습니다."
+  }
+ },
+ {
+  "id": "hongik-s1-16",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 16,
+  "question": "Few critics **① would deny** that the novel, **② despite** its flaws, **③ remains** one of the most **④ influence** works of the century.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 소설이 결점이 있음에도 여전히 금세기에 가장 영향력 있는 작품 가운데 하나라는 것을 부인할 비평가는 거의 없을 것이다.",
+   "왜 틀렸나": "명사 works를 꾸미는 자리이므로 형용사 influential이어야 합니다.",
+   "나머지": "① would deny는 맞는 표현. ② despite + 명사구로 맞음. ③ that절의 주어 the novel(단수)에 맞는 동사로 맞음.",
+   "함정": "문장이 길어 끝부분을 대충 읽기 쉽습니다. the most 뒤에는 형용사가 와야 합니다.",
+   "기억할 것": "2023학년도 기출 as efficient as → as efficiently as와 같은 품사 문항입니다. 긴 문장은 끝의 밑줄부터 거꾸로 봅니다."
+  }
+ },
+ {
+  "id": "hongik-s1-17",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 17,
+  "question": "**① Tempting** by the promise of quick profits, many investors **② ignored** the warnings **③ that** analysts **④ had issued**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "빠른 수익을 얻을 수 있다는 약속에 이끌려 많은 투자자가 분석가들이 낸 경고를 무시했다.",
+   "왜 틀렸나": "투자자들이 유혹을 \"받은\" 것이므로 과거분사 Tempted여야 합니다. 뒤의 by도 수동의 단서입니다.",
+   "나머지": "② ignored는 과거 시제로 맞음. ③ that은 the warnings를 받는 목적격 관계대명사로 맞음. ④ 무시한 것보다 먼저 낸 경고라 과거완료로 맞음.",
+   "함정": "tempting offer처럼 tempting이 형용사로 익숙해서 그대로 넘어가기 쉽습니다.",
+   "기억할 것": "2026학년도 기출 be tempting to assume → be tempted to assume과 같은 단어, 같은 포인트입니다."
+  }
+ },
+ {
+  "id": "hongik-s1-18",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 18,
+  "question": "The museum's new wing, **① whose** design **② was criticized** at first, now **③ attract** more visitors **④ than** the main building.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "처음에는 설계가 비판받았던 그 박물관의 신관은 이제 본관보다 더 많은 방문객을 끌어들인다.",
+   "왜 틀렸나": "주어 The museum's new wing은 단수이므로 attracts여야 합니다.",
+   "나머지": "① whose + 명사(design)로 맞음. ② 설계가 비판\"받은\" 것이라 수동태가 맞음. ④ more ~ than으로 맞음.",
+   "함정": "관계절이 길게 끼어 있어 주어를 놓치기 쉽습니다.",
+   "기억할 것": "15번과 같은 수일치 문항입니다. 홍익대는 문장이 길어 주어와 동사 사이가 멉니다. 쉼표 사이를 먼저 지웁니다."
+  }
+ },
+ {
+  "id": "hongik-s1-19",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 19,
+  "question": "Because the author never states her thesis directly, readers must infer it from ______ hints scattered through the text.",
+  "choices": [
+   "blatant",
+   "redundant",
+   "garish",
+   "oblique"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "저자가 논지를 직접 말하지 않기 때문에 독자는 글 곳곳에 흩어진 간접적인 암시에서 그것을 추론해야 한다.",
+   "선지": "① blatant 노골적인 ② redundant 불필요하게 반복된 ③ garish 야한, 요란한 ④ oblique 간접적인, 에두른",
+   "근거": "앞의 \"never states her thesis directly\"와 \"must infer\".",
+   "왜 정답인가": "직접 말하지 않아 추론해야 하므로 암시는 간접적입니다.",
+   "함정": "① blatant는 정반대입니다. 노골적인 암시라면 추론할 필요가 없습니다.",
+   "기억할 것": "directly ↔ oblique / indirect. Because절의 never, not이 빈칸의 방향을 정합니다."
+  }
+ },
+ {
+  "id": "hongik-s1-20",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 20,
+  "question": "The dictator's speeches were pure ______: they stirred up the crowd's fears without offering a single fact.",
+  "choices": [
+   "erudition",
+   "demagoguery",
+   "reticence",
+   "pedantry"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 독재자의 연설은 순전한 선동이었다. 사실은 하나도 내놓지 않고 군중의 두려움만 부추겼다.",
+   "선지": "① erudition 박식 ② demagoguery 선동 ③ reticence 말을 삼감 ④ pedantry 현학",
+   "근거": "콜론 뒤의 \"stirred up the crowd's fears without offering a single fact\".",
+   "왜 정답인가": "사실 없이 감정(두려움)을 부추기는 것이 선동입니다.",
+   "함정": "①과 ④는 지식을 내세우는 것이라 without a single fact와 맞지 않습니다.",
+   "기억할 것": "2026학년도 기출 27번 선지에 demagogue가 나왔습니다. demagogue(선동가) → demagoguery(선동)."
+  }
+ },
+ {
+  "id": "hongik-s1-21",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 21,
+  "question": "Having grown up in poverty, he remained ______ all his life, counting every coin even after he became rich.",
+  "choices": [
+   "parsimonious",
+   "profligate",
+   "magnanimous",
+   "gregarious"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "가난하게 자란 그는 평생 인색해서, 부자가 된 뒤에도 동전 한 닢까지 세었다.",
+   "선지": "① parsimonious 인색한 ② profligate 낭비하는 ③ magnanimous 너그러운 ④ gregarious 사교적인",
+   "근거": "뒤의 분사구문 \"counting every coin even after he became rich\".",
+   "왜 정답인가": "부자가 된 뒤에도 동전을 세는 사람은 인색한 사람입니다.",
+   "함정": "② profligate는 반의어입니다. ③ magnanimous는 2024학년도 기출 밑줄(magnanimously)에 나온 단어라 눈에 익습니다.",
+   "기억할 것": "인색 묶음: parsimonious, miserly, stingy, niggardly, penurious(2021 기출 정답은 \"가난한\" 뜻)."
+  }
+ },
+ {
+  "id": "hongik-s1-22",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 22,
+  "question": "The values of the community were not taught in any formal way; children absorbed them by a kind of ______.",
+  "choices": [
+   "fiat",
+   "litigation",
+   "osmosis",
+   "rhetoric"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 공동체의 가치는 정식으로 가르친 것이 아니었다. 아이들은 일종의 삼투 작용으로 그것을 흡수했다.",
+   "선지": "① fiat 명령, 포고 ② litigation 소송 ③ osmosis 삼투, 서서히 스며듦 ④ rhetoric 수사, 웅변",
+   "근거": "앞의 \"not taught in any formal way\"와 \"absorbed\".",
+   "왜 정답인가": "가르치지 않았는데 저절로 흡수되는 것을 비유로 osmosis라고 합니다.",
+   "함정": "① fiat(명령)는 정식으로 내리는 것이라 not formal과 맞지 않습니다.",
+   "기억할 것": "2026학년도 기출 20번 정답(a process of cultural osmosis)입니다. absorb, soak up과 함께 나옵니다."
+  }
+ },
+ {
+  "id": "hongik-s1-23",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 23,
+  "question": "The reviewer was so ______ that he found fault even with the book's punctuation.",
+  "choices": [
+   "captious",
+   "lenient",
+   "credulous",
+   "effusive"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그 서평가는 트집 잡기를 좋아해서 책의 구두점에서까지 흠을 찾아냈다.",
+   "선지": "① captious 트집 잡는 ② lenient 관대한 ③ credulous 잘 믿는 ④ effusive 감정을 쏟아 내는",
+   "근거": "that절 \"found fault even with the book's punctuation\".",
+   "왜 정답인가": "구두점까지 흠잡는 사람은 트집쟁이입니다.",
+   "함정": "② lenient는 반의어입니다. ④ effusive는 칭찬을 쏟아 내는 쪽이라 맞지 않습니다.",
+   "기억할 것": "2026학년도 기출 26번 선지(captious)입니다. captious = carping = caviling = fault-finding."
+  }
+ },
+ {
+  "id": "hongik-s1-24",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 24,
+  "question": "Far from being ______ by the criticism, she seemed to draw energy from it.",
+  "choices": [
+   "emboldened",
+   "vindicated",
+   "enlightened",
+   "daunted"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 비판에 기가 꺾이기는커녕 오히려 거기서 힘을 얻는 듯했다.",
+   "선지": "① emboldened 대담해진 ② vindicated 정당함이 입증된 ③ enlightened 깨우친 ④ daunted 기가 꺾인",
+   "근거": "Far from(~하기는커녕)과 뒤의 \"draw energy from it\".",
+   "왜 정답인가": "Far from A, B에서 A는 B의 반대입니다. 힘을 얻었다의 반대는 기가 꺾였다입니다.",
+   "함정": "① emboldened는 뒤 절(힘을 얻음)과 같은 방향이라 Far from과 맞지 않습니다. Far from을 놓치면 고르게 됩니다.",
+   "기억할 것": "Far from A, B / Instead of A, B / Rather than A, B는 A와 B가 반대입니다. daunt = intimidate = cow(2022 기출 밑줄)."
+  }
+ },
+ {
+  "id": "hongik-s1-25",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 25,
+  "question": "The minister's answer was a masterpiece of ______; after ten minutes no one could say whether he had said yes or no.",
+  "choices": [
+   "candor",
+   "prevarication",
+   "brevity",
+   "contrition"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "장관의 답변은 얼버무리기의 걸작이었다. 10분이 지나도록 그가 예라고 했는지 아니라고 했는지 아무도 말할 수 없었다.",
+   "선지": "① candor 솔직함 ② prevarication 얼버무림 ③ brevity 간결함 ④ contrition 뉘우침",
+   "근거": "세미콜론 뒤의 \"no one could say whether he had said yes or no\".",
+   "왜 정답인가": "예인지 아니오인지 알 수 없게 말하는 것이 얼버무림입니다.",
+   "함정": "③ brevity는 after ten minutes와 맞지 않습니다. ① candor는 정반대입니다.",
+   "기억할 것": "2026학년도 기출 25번 정답(By way of prevarication)입니다. prevaricate = equivocate = hedge."
+  }
+ },
+ {
+  "id": "hongik-s1-26",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 26,
+  "question": "The older residents look back on the 1950s as ______ days, when doors were left unlocked and everyone knew everyone.",
+  "choices": [
+   "turbulent",
+   "squalid",
+   "halcyon",
+   "ominous"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "나이 든 주민들은 1950년대를 문을 잠그지 않고 모두가 서로 알던 평온한 시절로 돌아본다.",
+   "선지": "① turbulent 격동의 ② squalid 지저분한 ③ halcyon 평온하고 행복한 ④ ominous 불길한",
+   "근거": "관계절 \"when doors were left unlocked and everyone knew everyone\".",
+   "왜 정답인가": "문을 잠그지 않아도 되던 때는 평화로운 시절입니다. halcyon days는 굳은 표현입니다.",
+   "함정": "나머지 세 선지는 모두 부정적인 시절을 말합니다.",
+   "기억할 것": "2026학년도 기출 23번에 halcyon days가 나왔습니다. look back on, nostalgia와 함께 쓰입니다."
+  }
+ },
+ {
+  "id": "hongik-s1-27",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 27,
+  "question": "The scandal ______ the reputation of a family that had been respected for generations.",
+  "choices": [
+   "burnished",
+   "besmirched",
+   "bequeathed",
+   "bolstered"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 추문은 여러 세대에 걸쳐 존경받던 가문의 명성을 더럽혔다.",
+   "선지": "① burnish 윤을 내다, 빛내다 ② besmirch 더럽히다 ③ bequeath 물려주다 ④ bolster 강화하다",
+   "근거": "주어 The scandal과 \"had been respected\"(과거완료).",
+   "왜 정답인가": "존경받아 \"왔던\" 가문의 명성에 추문이 한 일은 더럽히는 것입니다.",
+   "함정": "네 선지가 모두 b로 시작합니다. ①과 ④는 명성을 높이는 쪽이라 scandal과 맞지 않습니다.",
+   "기억할 것": "2026학년도 기출 24번 정답(besmirched)입니다. besmirch = tarnish = sully = stain."
+  }
+ },
+ {
+  "id": "hongik-s1-28",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 28,
+  "question": "The new recruits were ______ with the idea that the company's interests came before their own.",
+  "choices": [
+   "inculcated",
+   "reimbursed",
+   "bestowed",
+   "exonerated"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "신입 사원들은 회사의 이익이 자신의 이익보다 앞선다는 생각을 주입받았다.",
+   "선지": "① inculcate 주입하다 ② reimburse 비용을 갚아 주다 ③ bestow 수여하다 ④ exonerate 무죄임을 밝혀 주다",
+   "근거": "빈칸 뒤의 \"with the idea that ~\".",
+   "왜 정답인가": "사람에게 어떤 생각을 반복해서 심어 주는 것이 inculcate입니다. inculcate 사람 with 생각 / inculcate 생각 in 사람.",
+   "함정": "③ bestow는 bestow A on B 형태로 쓰고 사람을 주어로 한 수동(were bestowed with)으로는 잘 쓰지 않습니다.",
+   "기억할 것": "2026학년도 기출 21번 정답(inculcated)입니다. inculcate = instill = indoctrinate = imbue."
+  }
+ },
+ {
+  "id": "hongik-s1-29",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 29,
+  "question": "Which of the following is the most appropriate place for the word \"never\" to be inserted in?",
+  "choices": [
+   "[A]",
+   "[B]",
+   "[C]",
+   "[D]"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In a note to The Open Society and Its Enemies, Karl Popper described what he called the paradox of tolerance. A society that extends unlimited tolerance to everyone, he argued, will eventually be destroyed by those who tolerate nothing. If the tolerant are [A] prepared to defend themselves against the intolerant, the tolerant will disappear, and tolerance with them.\n\nThe remark is often quoted as if it licensed the silencing of any opinion one finds hateful. Popper said something more careful. As long as intolerant ideas can be answered by rational argument and kept in check by public opinion, he wrote, suppressing them would be most unwise. The right to suppress arises only when the intolerant [B] refuse to meet argument with argument — when they forbid their followers to listen to reason and teach them to answer with fists or pistols instead.\n\nThe distinction matters because the paradox is easily turned into a weapon. Every faction is tempted to describe its opponents as the intolerant ones and so to place them outside the protection it claims for itself. Popper's test is not whether a doctrine [C] offends us but whether its adherents have abandoned persuasion for force. Applied honestly, it [D] protects a great deal of speech that most of us would rather not hear.",
+  "passage_ko": "❶ 칼 포퍼는 『열린사회와 그 적들』의 한 주석에서 자신이 관용의 역설이라 부른 것을 설명했다. ❷ 모든 이에게 무제한의 관용을 베푸는 사회는 결국 아무것도 관용하지 않는 자들에게 파괴될 것이라고 그는 주장했다. ❸ 관용하는 이들이 불관용하는 이들에 맞서 자신을 지킬 준비가 [A] 전혀 되어 있지 않다면, 관용하는 이들은 사라지고 관용도 함께 사라질 것이다. ❹ 이 말은 흔히 혐오스러운 의견이라면 무엇이든 침묵시켜도 된다는 허가인 것처럼 인용된다. ❺ 포퍼는 더 조심스럽게 말했다. ❻ 불관용한 사상을 이성적 논증으로 반박할 수 있고 여론으로 억제할 수 있는 한, 그것을 억압하는 것은 매우 어리석은 일이라고 그는 썼다. ❼ 억압할 권리는 불관용하는 이들이 논증에 논증으로 맞서기를 거부할 때, 곧 추종자들에게 이성에 귀 기울이지 못하게 하고 주먹이나 권총으로 답하라고 가르칠 때에만 생긴다. ❽ 이 구분이 중요한 까닭은 그 역설이 쉽게 무기로 바뀌기 때문이다. ❾ 어느 진영이든 상대를 불관용한 쪽으로 규정하고, 그리하여 자기가 누리겠다는 보호 밖으로 상대를 밀어내고 싶은 유혹을 받는다. ❿ 포퍼의 기준은 어떤 주장이 우리를 불쾌하게 하느냐가 아니라 그 신봉자들이 설득을 버리고 폭력을 택했느냐다. ⓫ 정직하게 적용하면 이 기준은 우리 대부분이 듣고 싶지 않은 많은 발언을 보호한다.",
+  "detail": {
+   "해석": "\"never\"가 들어가기에 가장 알맞은 곳은?",
+   "선지": "① [A] are never prepared to defend(지킬 준비가 전혀 안 되어 있다면) ② [B] never refuse(결코 거부하지 않을 때) ③ [C] never offends(결코 불쾌하게 하지 않느냐) ④ [D] never protects(결코 보호하지 않는다)",
+   "근거": "❷(무제한의 관용은 불관용한 자들에게 파괴된다)와 ❸의 결과절 \"the tolerant will disappear\".",
+   "왜 정답인가": "관용하는 이들이 사라지는 것은 자신을 지킬 준비가 \"전혀 안\" 되어 있을 때입니다. [A]에 never가 들어가야 ❷와 이어집니다.",
+   "함정": "네 자리 모두 문법상으로는 never가 들어갈 수 있습니다. [B]에 넣으면 \"논증을 거부하지 않을 때 억압할 권리가 생긴다\"가 되어 ❻과 정반대가 됩니다. [D]에 넣으면 포퍼의 기준이 발언을 보호하지 않는다는 뜻이 되어 글의 결론과 어긋납니다.",
+   "기억할 것": "2021·2026학년도 기출에 나온 단어 삽입 유형입니다. 부정어를 넣었을 때 앞 문장과 이어지는지, 뒤 문장과 모순되지 않는지를 자리마다 확인합니다."
+  }
+ },
+ {
+  "id": "hongik-s1-30",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 30,
+  "question": "Which of the following is most likely to be inferred from the passage?",
+  "choices": [
+   "Popper believed that all hateful opinions should be banned.",
+   "Popper thought tolerance had no limits whatsoever.",
+   "Popper would oppose suppressing an offensive view whose supporters still rely on argument.",
+   "Popper held that public opinion can never restrain intolerant ideas."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In a note to The Open Society and Its Enemies, Karl Popper described what he called the paradox of tolerance. A society that extends unlimited tolerance to everyone, he argued, will eventually be destroyed by those who tolerate nothing. If the tolerant are [A] prepared to defend themselves against the intolerant, the tolerant will disappear, and tolerance with them.\n\nThe remark is often quoted as if it licensed the silencing of any opinion one finds hateful. Popper said something more careful. As long as intolerant ideas can be answered by rational argument and kept in check by public opinion, he wrote, suppressing them would be most unwise. The right to suppress arises only when the intolerant [B] refuse to meet argument with argument — when they forbid their followers to listen to reason and teach them to answer with fists or pistols instead.\n\nThe distinction matters because the paradox is easily turned into a weapon. Every faction is tempted to describe its opponents as the intolerant ones and so to place them outside the protection it claims for itself. Popper's test is not whether a doctrine [C] offends us but whether its adherents have abandoned persuasion for force. Applied honestly, it [D] protects a great deal of speech that most of us would rather not hear.",
+  "passage_ko": "❶ 칼 포퍼는 『열린사회와 그 적들』의 한 주석에서 자신이 관용의 역설이라 부른 것을 설명했다. ❷ 모든 이에게 무제한의 관용을 베푸는 사회는 결국 아무것도 관용하지 않는 자들에게 파괴될 것이라고 그는 주장했다. ❸ 관용하는 이들이 불관용하는 이들에 맞서 자신을 지킬 준비가 [A] 전혀 되어 있지 않다면, 관용하는 이들은 사라지고 관용도 함께 사라질 것이다. ❹ 이 말은 흔히 혐오스러운 의견이라면 무엇이든 침묵시켜도 된다는 허가인 것처럼 인용된다. ❺ 포퍼는 더 조심스럽게 말했다. ❻ 불관용한 사상을 이성적 논증으로 반박할 수 있고 여론으로 억제할 수 있는 한, 그것을 억압하는 것은 매우 어리석은 일이라고 그는 썼다. ❼ 억압할 권리는 불관용하는 이들이 논증에 논증으로 맞서기를 거부할 때, 곧 추종자들에게 이성에 귀 기울이지 못하게 하고 주먹이나 권총으로 답하라고 가르칠 때에만 생긴다. ❽ 이 구분이 중요한 까닭은 그 역설이 쉽게 무기로 바뀌기 때문이다. ❾ 어느 진영이든 상대를 불관용한 쪽으로 규정하고, 그리하여 자기가 누리겠다는 보호 밖으로 상대를 밀어내고 싶은 유혹을 받는다. ❿ 포퍼의 기준은 어떤 주장이 우리를 불쾌하게 하느냐가 아니라 그 신봉자들이 설득을 버리고 폭력을 택했느냐다. ⓫ 정직하게 적용하면 이 기준은 우리 대부분이 듣고 싶지 않은 많은 발언을 보호한다.",
+  "detail": {
+   "해석": "이 글에서 추론할 수 있는 것은?",
+   "선지": "① 포퍼는 혐오스러운 의견은 모두 금지해야 한다고 믿었다. ② 포퍼는 관용에 아무 한계도 없다고 생각했다. ③ 포퍼는 지지자들이 여전히 논증에 의지하는 불쾌한 견해를 억압하는 데 반대할 것이다. ④ 포퍼는 여론이 불관용한 사상을 결코 억제할 수 없다고 보았다.",
+   "근거": "❻ \"As long as intolerant ideas can be answered by rational argument … suppressing them would be most unwise.\"와 ❿.",
+   "왜 정답인가": "논증으로 맞설 수 있는 한 억압은 어리석다고 했고, 기준은 불쾌함이 아니라 폭력으로 넘어갔느냐였습니다. 그러므로 논증에 머무는 견해는 불쾌해도 억압에 반대할 것입니다.",
+   "함정": "①은 ❹에서 필자가 \"흔한 오해\"라고 한 내용입니다. ②는 ❷~❸(무제한 관용은 파괴된다)과 반대입니다. ④는 ❻의 kept in check by public opinion과 어긋납니다.",
+   "기억할 것": "\"often quoted as if ~\" 뒤에 오는 것은 잘못된 통념이고, 그 다음 문장이 필자가 바로잡는 내용입니다. 통념을 그대로 쓴 선지는 오답입니다."
+  }
+ },
+ {
+  "id": "hongik-s1-31",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 31,
+  "question": "What would be the best title for the passage?",
+  "choices": [
+   "Why Tolerant Societies Always Collapse",
+   "What the Paradox of Tolerance Actually Permits",
+   "Popper's Defense of Political Violence",
+   "The History of Free Speech Laws"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In a note to The Open Society and Its Enemies, Karl Popper described what he called the paradox of tolerance. A society that extends unlimited tolerance to everyone, he argued, will eventually be destroyed by those who tolerate nothing. If the tolerant are [A] prepared to defend themselves against the intolerant, the tolerant will disappear, and tolerance with them.\n\nThe remark is often quoted as if it licensed the silencing of any opinion one finds hateful. Popper said something more careful. As long as intolerant ideas can be answered by rational argument and kept in check by public opinion, he wrote, suppressing them would be most unwise. The right to suppress arises only when the intolerant [B] refuse to meet argument with argument — when they forbid their followers to listen to reason and teach them to answer with fists or pistols instead.\n\nThe distinction matters because the paradox is easily turned into a weapon. Every faction is tempted to describe its opponents as the intolerant ones and so to place them outside the protection it claims for itself. Popper's test is not whether a doctrine [C] offends us but whether its adherents have abandoned persuasion for force. Applied honestly, it [D] protects a great deal of speech that most of us would rather not hear.",
+  "passage_ko": "❶ 칼 포퍼는 『열린사회와 그 적들』의 한 주석에서 자신이 관용의 역설이라 부른 것을 설명했다. ❷ 모든 이에게 무제한의 관용을 베푸는 사회는 결국 아무것도 관용하지 않는 자들에게 파괴될 것이라고 그는 주장했다. ❸ 관용하는 이들이 불관용하는 이들에 맞서 자신을 지킬 준비가 [A] 전혀 되어 있지 않다면, 관용하는 이들은 사라지고 관용도 함께 사라질 것이다. ❹ 이 말은 흔히 혐오스러운 의견이라면 무엇이든 침묵시켜도 된다는 허가인 것처럼 인용된다. ❺ 포퍼는 더 조심스럽게 말했다. ❻ 불관용한 사상을 이성적 논증으로 반박할 수 있고 여론으로 억제할 수 있는 한, 그것을 억압하는 것은 매우 어리석은 일이라고 그는 썼다. ❼ 억압할 권리는 불관용하는 이들이 논증에 논증으로 맞서기를 거부할 때, 곧 추종자들에게 이성에 귀 기울이지 못하게 하고 주먹이나 권총으로 답하라고 가르칠 때에만 생긴다. ❽ 이 구분이 중요한 까닭은 그 역설이 쉽게 무기로 바뀌기 때문이다. ❾ 어느 진영이든 상대를 불관용한 쪽으로 규정하고, 그리하여 자기가 누리겠다는 보호 밖으로 상대를 밀어내고 싶은 유혹을 받는다. ❿ 포퍼의 기준은 어떤 주장이 우리를 불쾌하게 하느냐가 아니라 그 신봉자들이 설득을 버리고 폭력을 택했느냐다. ⓫ 정직하게 적용하면 이 기준은 우리 대부분이 듣고 싶지 않은 많은 발언을 보호한다.",
+  "detail": {
+   "해석": "이 글의 제목으로 가장 알맞은 것은?",
+   "선지": "① 관용적인 사회는 왜 언제나 무너지는가 ② 관용의 역설이 실제로 허용하는 것 ③ 포퍼의 정치 폭력 옹호 ④ 표현의 자유 법의 역사",
+   "근거": "❹~❺ \"often quoted as if it licensed … Popper said something more careful.\"",
+   "왜 정답인가": "글은 역설을 소개한 뒤(첫 문단), 그것이 실제로 허용하는 범위가 좁다는 점(둘째·셋째 문단)을 설명합니다.",
+   "함정": "①은 첫 문단만 담았고 always가 지나칩니다. ③은 포퍼가 폭력에 맞선 억압을 말한 것을 거꾸로 읽은 것입니다.",
+   "기억할 것": "제목은 글 전체를 덮어야 합니다. 통념 → 바로잡기 구조의 글은 \"실제로는 무엇인가\"가 제목이 됩니다."
+  }
+ },
+ {
+  "id": "hongik-s1-32",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 32,
+  "question": "According to the passage, which of the following is true?",
+  "choices": [
+   "Bourdieu believed that school success depends mainly on family income.",
+   "Bourdieu claimed that teachers deliberately discriminate against poor pupils.",
+   "Bourdieu's critics argue that his theory explains too little.",
+   "Bourdieu held that teachers often take inherited cultural ease for intelligence."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Why do the children of educated parents so often succeed at school? The usual answers point to money or to inherited ability. The French sociologist Pierre Bourdieu proposed a third: such children arrive already holding what he called cultural capital.\n\nBy this he meant the knowledge, tastes, and manners that a family passes on without ever teaching them. A child who has grown up among books, who has been taken to museums and corrected at the dinner table, speaks and writes in the way that schools reward. Teachers tend to read this ease as intelligence. The child from a home without such habits may be just as able, but must learn at school what the other absorbed before arriving, and is marked down in the meantime for a \"lack of polish.\"\n\nBourdieu's point was not that schools consciously favor the privileged. It was that they treat an inheritance as if it were a gift of nature. An examination appears to measure merit alone, and so the advantage of birth is converted into a certificate that seems to have been earned. In this way, he argued, education does not simply fail to reduce inequality; it lends inequality a legitimacy it could not otherwise claim.\n\nCritics have replied that the theory explains too much. If schools merely reproduce the social order, it is hard to account for the many pupils from modest homes who do rise.",
+  "passage_ko": "❶ 교육받은 부모의 자녀는 왜 그토록 자주 학교에서 성공하는가? ❷ 흔한 답은 돈이나 타고난 능력을 든다. ❸ 프랑스 사회학자 피에르 부르디외는 세 번째 답을 내놓았다. 그런 아이들은 그가 문화 자본이라 부른 것을 이미 지닌 채 학교에 온다는 것이다. ❹ 이 말로 그가 뜻한 것은 한 가족이 따로 가르치지 않으면서도 물려주는 지식, 취향, 예절이다. ❺ 책 속에서 자라고, 박물관에 따라가고, 식탁에서 말버릇을 고침받은 아이는 학교가 높이 평가하는 방식으로 말하고 쓴다. ❻ 교사는 이런 능숙함을 지능으로 읽는 경향이 있다. ❼ 그런 습관이 없는 가정의 아이도 똑같이 유능할 수 있지만, 다른 아이가 오기 전에 흡수한 것을 학교에서 배워야 하고, 그동안 \"세련되지 못하다\"는 이유로 낮은 평가를 받는다. ❽ 부르디외의 요점은 학교가 특권층을 의식적으로 편든다는 것이 아니었다. ❾ 학교가 물려받은 것을 타고난 재능인 것처럼 다룬다는 것이었다. ❿ 시험은 오직 실력만 재는 것처럼 보이고, 그래서 출생의 이점은 스스로 얻은 듯 보이는 자격증으로 바뀐다. ⓫ 이렇게 해서 교육은 불평등을 줄이지 못하는 데 그치지 않고, 불평등에 그것이 달리 얻을 수 없었을 정당성을 부여한다고 그는 주장했다. ⓬ 비판자들은 이 이론이 너무 많은 것을 설명한다고 응수했다. ⓭ 학교가 사회 질서를 재생산할 뿐이라면, 넉넉지 않은 가정에서 나와 실제로 올라서는 많은 학생을 설명하기 어렵다.",
+  "detail": {
+   "해석": "글에 따르면 다음 중 옳은 것은?",
+   "선지": "① 부르디외는 학업 성공이 주로 가계 소득에 달려 있다고 믿었다. ② 부르디외는 교사가 가난한 학생을 일부러 차별한다고 주장했다. ③ 부르디외의 비판자들은 그의 이론이 너무 적게 설명한다고 주장한다. ④ 부르디외는 교사가 물려받은 문화적 능숙함을 흔히 지능으로 여긴다고 보았다.",
+   "근거": "❻ \"Teachers tend to read this ease as intelligence.\"",
+   "왜 정답인가": "read A as B(A를 B로 읽다)를 take A for B로 바꿨습니다.",
+   "함정": "②는 ❽(의식적으로 편든다는 것이 아니다)과 반대입니다. ①은 ❷의 \"흔한 답\"이고 부르디외는 세 번째 답을 냈습니다. ③은 too much를 too little로 바꿨습니다.",
+   "기억할 것": "\"The usual answers ~. A proposed a third\" 구조에서 usual answers는 그 사람의 주장이 아닙니다."
+  }
+ },
+ {
+  "id": "hongik-s1-33",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 33,
+  "question": "Why does the author mention \"the dinner table\" in the passage?",
+  "choices": [
+   "To give an example of how cultural capital is passed on informally at home",
+   "To show that wealthy families eat better food",
+   "To argue that schools should teach table manners",
+   "To explain why some children dislike museums"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Why do the children of educated parents so often succeed at school? The usual answers point to money or to inherited ability. The French sociologist Pierre Bourdieu proposed a third: such children arrive already holding what he called cultural capital.\n\nBy this he meant the knowledge, tastes, and manners that a family passes on without ever teaching them. A child who has grown up among books, who has been taken to museums and corrected at the dinner table, speaks and writes in the way that schools reward. Teachers tend to read this ease as intelligence. The child from a home without such habits may be just as able, but must learn at school what the other absorbed before arriving, and is marked down in the meantime for a \"lack of polish.\"\n\nBourdieu's point was not that schools consciously favor the privileged. It was that they treat an inheritance as if it were a gift of nature. An examination appears to measure merit alone, and so the advantage of birth is converted into a certificate that seems to have been earned. In this way, he argued, education does not simply fail to reduce inequality; it lends inequality a legitimacy it could not otherwise claim.\n\nCritics have replied that the theory explains too much. If schools merely reproduce the social order, it is hard to account for the many pupils from modest homes who do rise.",
+  "passage_ko": "❶ 교육받은 부모의 자녀는 왜 그토록 자주 학교에서 성공하는가? ❷ 흔한 답은 돈이나 타고난 능력을 든다. ❸ 프랑스 사회학자 피에르 부르디외는 세 번째 답을 내놓았다. 그런 아이들은 그가 문화 자본이라 부른 것을 이미 지닌 채 학교에 온다는 것이다. ❹ 이 말로 그가 뜻한 것은 한 가족이 따로 가르치지 않으면서도 물려주는 지식, 취향, 예절이다. ❺ 책 속에서 자라고, 박물관에 따라가고, 식탁에서 말버릇을 고침받은 아이는 학교가 높이 평가하는 방식으로 말하고 쓴다. ❻ 교사는 이런 능숙함을 지능으로 읽는 경향이 있다. ❼ 그런 습관이 없는 가정의 아이도 똑같이 유능할 수 있지만, 다른 아이가 오기 전에 흡수한 것을 학교에서 배워야 하고, 그동안 \"세련되지 못하다\"는 이유로 낮은 평가를 받는다. ❽ 부르디외의 요점은 학교가 특권층을 의식적으로 편든다는 것이 아니었다. ❾ 학교가 물려받은 것을 타고난 재능인 것처럼 다룬다는 것이었다. ❿ 시험은 오직 실력만 재는 것처럼 보이고, 그래서 출생의 이점은 스스로 얻은 듯 보이는 자격증으로 바뀐다. ⓫ 이렇게 해서 교육은 불평등을 줄이지 못하는 데 그치지 않고, 불평등에 그것이 달리 얻을 수 없었을 정당성을 부여한다고 그는 주장했다. ⓬ 비판자들은 이 이론이 너무 많은 것을 설명한다고 응수했다. ⓭ 학교가 사회 질서를 재생산할 뿐이라면, 넉넉지 않은 가정에서 나와 실제로 올라서는 많은 학생을 설명하기 어렵다.",
+  "detail": {
+   "해석": "필자는 왜 \"식탁\"을 언급하는가?",
+   "선지": "① 문화 자본이 가정에서 비공식적으로 전해지는 방식의 예를 들려고 ② 부유한 가정이 더 좋은 음식을 먹는다는 것을 보이려고 ③ 학교가 식사 예절을 가르쳐야 한다고 주장하려고 ④ 일부 아이들이 박물관을 싫어하는 이유를 설명하려고",
+   "근거": "❹ \"passes on without ever teaching them\"과 ❺ \"corrected at the dinner table\".",
+   "왜 정답인가": "식탁에서 말버릇을 고침받는 것은 ❹에서 말한 \"가르치지 않으면서 물려주는\" 일의 구체적인 예입니다.",
+   "함정": "②와 ③은 dinner table을 글자 그대로 음식·예절 교육 이야기로 받아들인 선지입니다.",
+   "기억할 것": "2022·2023학년도 기출의 \"Why does the author mention ~\" 유형입니다. 예시의 역할은 바로 앞의 일반 진술에서 찾습니다."
+  }
+ },
+ {
+  "id": "hongik-s1-34",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 34,
+  "question": "Which of the following is most likely to follow the passage?",
+  "choices": [
+   "A description of Bourdieu's childhood in rural France",
+   "An account of how the theory might deal with pupils who succeed despite modest backgrounds",
+   "A list of museums that offer free admission to children",
+   "A comparison of examination systems in different centuries"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Why do the children of educated parents so often succeed at school? The usual answers point to money or to inherited ability. The French sociologist Pierre Bourdieu proposed a third: such children arrive already holding what he called cultural capital.\n\nBy this he meant the knowledge, tastes, and manners that a family passes on without ever teaching them. A child who has grown up among books, who has been taken to museums and corrected at the dinner table, speaks and writes in the way that schools reward. Teachers tend to read this ease as intelligence. The child from a home without such habits may be just as able, but must learn at school what the other absorbed before arriving, and is marked down in the meantime for a \"lack of polish.\"\n\nBourdieu's point was not that schools consciously favor the privileged. It was that they treat an inheritance as if it were a gift of nature. An examination appears to measure merit alone, and so the advantage of birth is converted into a certificate that seems to have been earned. In this way, he argued, education does not simply fail to reduce inequality; it lends inequality a legitimacy it could not otherwise claim.\n\nCritics have replied that the theory explains too much. If schools merely reproduce the social order, it is hard to account for the many pupils from modest homes who do rise.",
+  "passage_ko": "❶ 교육받은 부모의 자녀는 왜 그토록 자주 학교에서 성공하는가? ❷ 흔한 답은 돈이나 타고난 능력을 든다. ❸ 프랑스 사회학자 피에르 부르디외는 세 번째 답을 내놓았다. 그런 아이들은 그가 문화 자본이라 부른 것을 이미 지닌 채 학교에 온다는 것이다. ❹ 이 말로 그가 뜻한 것은 한 가족이 따로 가르치지 않으면서도 물려주는 지식, 취향, 예절이다. ❺ 책 속에서 자라고, 박물관에 따라가고, 식탁에서 말버릇을 고침받은 아이는 학교가 높이 평가하는 방식으로 말하고 쓴다. ❻ 교사는 이런 능숙함을 지능으로 읽는 경향이 있다. ❼ 그런 습관이 없는 가정의 아이도 똑같이 유능할 수 있지만, 다른 아이가 오기 전에 흡수한 것을 학교에서 배워야 하고, 그동안 \"세련되지 못하다\"는 이유로 낮은 평가를 받는다. ❽ 부르디외의 요점은 학교가 특권층을 의식적으로 편든다는 것이 아니었다. ❾ 학교가 물려받은 것을 타고난 재능인 것처럼 다룬다는 것이었다. ❿ 시험은 오직 실력만 재는 것처럼 보이고, 그래서 출생의 이점은 스스로 얻은 듯 보이는 자격증으로 바뀐다. ⓫ 이렇게 해서 교육은 불평등을 줄이지 못하는 데 그치지 않고, 불평등에 그것이 달리 얻을 수 없었을 정당성을 부여한다고 그는 주장했다. ⓬ 비판자들은 이 이론이 너무 많은 것을 설명한다고 응수했다. ⓭ 학교가 사회 질서를 재생산할 뿐이라면, 넉넉지 않은 가정에서 나와 실제로 올라서는 많은 학생을 설명하기 어렵다.",
+  "detail": {
+   "해석": "이 글 뒤에 이어질 내용으로 가장 알맞은 것은?",
+   "선지": "① 프랑스 시골에서 보낸 부르디외의 어린 시절에 대한 설명 ② 넉넉지 않은 환경에서도 성공하는 학생을 이 이론이 어떻게 다룰 수 있는지에 대한 설명 ③ 어린이에게 무료입장을 제공하는 박물관 목록 ④ 여러 세기의 시험 제도 비교",
+   "근거": "⓭(마지막 문장) \"it is hard to account for the many pupils from modest homes who do rise\".",
+   "왜 정답인가": "마지막 문단이 비판(가난한 집 출신으로 성공한 학생을 설명하기 어렵다)을 던졌으므로, 그 문제에 대한 답이나 논의가 이어집니다.",
+   "함정": "①, ③, ④는 글에 나온 단어(Bourdieu, museums, examination)와 관련 있지만 마지막 문장이 던진 화제를 받지 않습니다.",
+   "기억할 것": "\"most likely to follow\" 유형은 마지막 문장만 봅니다. 글 전체의 주제가 아니라 마지막에 새로 나온 화제를 잇는 선지가 답입니다."
+  }
+ },
+ {
+  "id": "hongik-s1-35",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 35,
+  "question": "Which of the following is the most appropriate place for the following sentence to be inserted in? Color offers the best-known example.",
+  "choices": [
+   "[A]",
+   "[B]",
+   "[C]",
+   "[D]"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Does the language we speak shape the way we see the world? In its strongest form, associated with Benjamin Lee Whorf, the claim is that speakers of different languages inhabit different realities: a people whose grammar lacks tenses, for instance, could not conceive of time as we do. [A] Few linguists now accept this. Translation would be impossible if thought were imprisoned in language, and Whorf's own evidence has not held up well.\n\nA weaker version, however, has proved surprisingly durable. [B] Russian has no single word for blue; it obliges its speakers to choose between goluboy, a lighter blue, and siniy, a darker one. In laboratory tests, Russian speakers are slightly but reliably faster than English speakers at telling apart two shades that fall on opposite sides of that border. [C] When the same speakers are made to repeat a string of numbers silently during the task — a trick that keeps the language system busy — the advantage disappears.\n\nThe result suggests that language does not build the walls of thought but does wear paths through it. English speakers can of course see the difference between the two blues. [D] What a language requires its speakers to mention, they become practiced at noticing. The effect is measured in fractions of a second, and it is real.",
+  "passage_ko": "❶ 우리가 쓰는 언어가 세상을 보는 방식을 형성하는가? ❷ 벤저민 리 워프와 결부되는 가장 강한 형태의 주장은, 서로 다른 언어의 화자는 서로 다른 현실에 산다는 것이다. 예컨대 문법에 시제가 없는 민족은 우리처럼 시간을 생각할 수 없다는 것이다. [A] ❸ 지금 이를 받아들이는 언어학자는 거의 없다. ❹ 사고가 언어에 갇혀 있다면 번역은 불가능할 것이고, 워프 자신의 증거도 잘 버티지 못했다. ❺ 그러나 더 약한 형태의 주장은 놀랄 만큼 오래 살아남았다. [B] ❻ 러시아어에는 파랑을 가리키는 단어가 하나가 아니다. 화자는 밝은 파랑인 goluboy와 어두운 파랑인 siniy 가운데 하나를 골라야 한다. ❼ 실험실 검사에서 러시아어 화자는 그 경계의 양쪽에 놓인 두 색조를 구별하는 데 영어 화자보다 조금이지만 일관되게 빠르다. [C] ❽ 같은 화자에게 과제 도중 숫자 열을 속으로 되뇌게 하면(언어 체계를 바쁘게 만드는 수법이다) 그 이점은 사라진다. ❾ 이 결과는 언어가 사고의 벽을 세우지는 않지만 사고 속에 길을 낸다는 것을 시사한다. ❿ 영어 화자도 물론 두 파랑의 차이를 볼 수 있다. [D] ⓫ 언어가 화자에게 말하도록 요구하는 것을 화자는 능숙하게 알아차리게 된다. ⓬ 그 효과는 몇 분의 1초 단위로 측정되며, 실재한다.",
+  "detail": {
+   "해석": "다음 문장이 들어가기에 가장 알맞은 곳은? \"색이 가장 잘 알려진 예를 제공한다.\"",
+   "선지": "① [A] 뒤는 \"이를 받아들이는 언어학자는 거의 없다\" ② [B] 뒤는 \"러시아어에는 파랑을 가리키는 단어가 하나가 아니다\" ③ [C] 뒤는 \"숫자를 되뇌게 하면 이점이 사라진다\" ④ [D] 뒤는 \"언어가 말하도록 요구하는 것을 능숙하게 알아차린다\"",
+   "근거": "❺ \"A weaker version, however, has proved surprisingly durable.\"와 ❻(러시아어의 파랑).",
+   "왜 정답인가": "주어진 문장은 \"예\"를 소개합니다. 약한 형태의 주장이 살아남았다(❺)는 일반 진술과 러시아어의 파랑(❻)이라는 구체적 예 사이에 들어가야 합니다.",
+   "함정": "[C]와 [D] 주변에도 색 이야기가 있지만 이미 예가 진행 중입니다. \"예를 제공한다\"는 문장은 예가 시작되기 직전에 옵니다.",
+   "기억할 것": "삽입 문장에 example, for instance가 있으면 일반 진술과 첫 구체 사례 사이를 찾습니다."
+  }
+ },
+ {
+  "id": "hongik-s1-36",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 36,
+  "question": "Which of the following cannot be inferred from the passage?",
+  "choices": [
+   "Most linguists today reject the strongest version of the claim.",
+   "The Russian speakers' advantage depends on their language being available during the task.",
+   "English speakers are unable to perceive the difference between lighter and darker blue.",
+   "The influence of language on perception is small but measurable."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Does the language we speak shape the way we see the world? In its strongest form, associated with Benjamin Lee Whorf, the claim is that speakers of different languages inhabit different realities: a people whose grammar lacks tenses, for instance, could not conceive of time as we do. [A] Few linguists now accept this. Translation would be impossible if thought were imprisoned in language, and Whorf's own evidence has not held up well.\n\nA weaker version, however, has proved surprisingly durable. [B] Russian has no single word for blue; it obliges its speakers to choose between goluboy, a lighter blue, and siniy, a darker one. In laboratory tests, Russian speakers are slightly but reliably faster than English speakers at telling apart two shades that fall on opposite sides of that border. [C] When the same speakers are made to repeat a string of numbers silently during the task — a trick that keeps the language system busy — the advantage disappears.\n\nThe result suggests that language does not build the walls of thought but does wear paths through it. English speakers can of course see the difference between the two blues. [D] What a language requires its speakers to mention, they become practiced at noticing. The effect is measured in fractions of a second, and it is real.",
+  "passage_ko": "❶ 우리가 쓰는 언어가 세상을 보는 방식을 형성하는가? ❷ 벤저민 리 워프와 결부되는 가장 강한 형태의 주장은, 서로 다른 언어의 화자는 서로 다른 현실에 산다는 것이다. 예컨대 문법에 시제가 없는 민족은 우리처럼 시간을 생각할 수 없다는 것이다. [A] ❸ 지금 이를 받아들이는 언어학자는 거의 없다. ❹ 사고가 언어에 갇혀 있다면 번역은 불가능할 것이고, 워프 자신의 증거도 잘 버티지 못했다. ❺ 그러나 더 약한 형태의 주장은 놀랄 만큼 오래 살아남았다. [B] ❻ 러시아어에는 파랑을 가리키는 단어가 하나가 아니다. 화자는 밝은 파랑인 goluboy와 어두운 파랑인 siniy 가운데 하나를 골라야 한다. ❼ 실험실 검사에서 러시아어 화자는 그 경계의 양쪽에 놓인 두 색조를 구별하는 데 영어 화자보다 조금이지만 일관되게 빠르다. [C] ❽ 같은 화자에게 과제 도중 숫자 열을 속으로 되뇌게 하면(언어 체계를 바쁘게 만드는 수법이다) 그 이점은 사라진다. ❾ 이 결과는 언어가 사고의 벽을 세우지는 않지만 사고 속에 길을 낸다는 것을 시사한다. ❿ 영어 화자도 물론 두 파랑의 차이를 볼 수 있다. [D] ⓫ 언어가 화자에게 말하도록 요구하는 것을 화자는 능숙하게 알아차리게 된다. ⓬ 그 효과는 몇 분의 1초 단위로 측정되며, 실재한다.",
+  "detail": {
+   "해석": "이 글에서 추론할 수 없는 것은?",
+   "선지": "① 오늘날 대부분의 언어학자는 가장 강한 형태의 주장을 받아들이지 않는다. ② 러시아어 화자의 이점은 과제 중에 언어를 쓸 수 있느냐에 달려 있다. ③ 영어 화자는 밝은 파랑과 어두운 파랑의 차이를 지각하지 못한다. ④ 언어가 지각에 미치는 영향은 작지만 측정할 수 있다.",
+   "근거": "❿ \"English speakers can of course see the difference between the two blues.\"",
+   "왜 정답인가": "영어 화자도 물론 차이를 본다고 했으므로 ③은 지문과 어긋납니다.",
+   "함정": "❼(러시아어 화자가 더 빠르다)만 읽으면 영어 화자는 구별하지 못한다고 넘겨짚기 쉽습니다. 빠르기의 차이일 뿐입니다. ①은 ❸, ②는 ❽, ④는 ⓬에서 추론됩니다.",
+   "기억할 것": "2023·2024학년도 기출의 \"cannot be inferred\" 유형입니다. 정도의 차이(faster)를 있음·없음(unable)으로 바꾼 선지를 찾습니다."
+  }
+ },
+ {
+  "id": "hongik-s1-37",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 37,
+  "question": "Which of the following would make the best title for the passage?",
+  "choices": [
+   "How Russian Children Learn the Names of Colors",
+   "Why Translation Between Languages Is Impossible",
+   "The Triumph of Whorf's Theory",
+   "What Survives of the Idea That Language Shapes Thought"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Does the language we speak shape the way we see the world? In its strongest form, associated with Benjamin Lee Whorf, the claim is that speakers of different languages inhabit different realities: a people whose grammar lacks tenses, for instance, could not conceive of time as we do. [A] Few linguists now accept this. Translation would be impossible if thought were imprisoned in language, and Whorf's own evidence has not held up well.\n\nA weaker version, however, has proved surprisingly durable. [B] Russian has no single word for blue; it obliges its speakers to choose between goluboy, a lighter blue, and siniy, a darker one. In laboratory tests, Russian speakers are slightly but reliably faster than English speakers at telling apart two shades that fall on opposite sides of that border. [C] When the same speakers are made to repeat a string of numbers silently during the task — a trick that keeps the language system busy — the advantage disappears.\n\nThe result suggests that language does not build the walls of thought but does wear paths through it. English speakers can of course see the difference between the two blues. [D] What a language requires its speakers to mention, they become practiced at noticing. The effect is measured in fractions of a second, and it is real.",
+  "passage_ko": "❶ 우리가 쓰는 언어가 세상을 보는 방식을 형성하는가? ❷ 벤저민 리 워프와 결부되는 가장 강한 형태의 주장은, 서로 다른 언어의 화자는 서로 다른 현실에 산다는 것이다. 예컨대 문법에 시제가 없는 민족은 우리처럼 시간을 생각할 수 없다는 것이다. [A] ❸ 지금 이를 받아들이는 언어학자는 거의 없다. ❹ 사고가 언어에 갇혀 있다면 번역은 불가능할 것이고, 워프 자신의 증거도 잘 버티지 못했다. ❺ 그러나 더 약한 형태의 주장은 놀랄 만큼 오래 살아남았다. [B] ❻ 러시아어에는 파랑을 가리키는 단어가 하나가 아니다. 화자는 밝은 파랑인 goluboy와 어두운 파랑인 siniy 가운데 하나를 골라야 한다. ❼ 실험실 검사에서 러시아어 화자는 그 경계의 양쪽에 놓인 두 색조를 구별하는 데 영어 화자보다 조금이지만 일관되게 빠르다. [C] ❽ 같은 화자에게 과제 도중 숫자 열을 속으로 되뇌게 하면(언어 체계를 바쁘게 만드는 수법이다) 그 이점은 사라진다. ❾ 이 결과는 언어가 사고의 벽을 세우지는 않지만 사고 속에 길을 낸다는 것을 시사한다. ❿ 영어 화자도 물론 두 파랑의 차이를 볼 수 있다. [D] ⓫ 언어가 화자에게 말하도록 요구하는 것을 화자는 능숙하게 알아차리게 된다. ⓬ 그 효과는 몇 분의 1초 단위로 측정되며, 실재한다.",
+  "detail": {
+   "해석": "이 글의 제목으로 가장 알맞은 것은?",
+   "선지": "① 러시아 아이들은 색 이름을 어떻게 배우는가 ② 언어 사이의 번역은 왜 불가능한가 ③ 워프 이론의 승리 ④ 언어가 사고를 형성한다는 생각에서 살아남은 것",
+   "근거": "❸(강한 형태는 거부됨) → ❺(약한 형태는 살아남음) → ❾(벽이 아니라 길).",
+   "왜 정답인가": "강한 주장은 버려졌지만 약한 주장은 증거가 있다는 것이 글의 흐름입니다.",
+   "함정": "③은 ❸~❹와 반대입니다. ②는 ❹의 가정문(would be impossible if ~)을 사실로 바꾼 것입니다. ①은 예시 하나만 담았고 아이들 이야기는 없습니다.",
+   "기억할 것": "가정법 문장(would ~ if ~)의 내용은 사실이 아닙니다. 가정을 사실처럼 쓴 선지는 오답입니다."
+  }
+ },
+ {
+  "id": "hongik-s1-38",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 38,
+  "question": "Which of the following is most appropriate for the blank [A]?",
+  "choices": [
+   "preserve",
+   "abolish",
+   "exaggerate",
+   "conceal"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In an essay of 1936, Walter Benjamin asked what happens to a work of art once it can be copied without limit. A painting, he observed, exists in one place. It carries the marks of its history — the cracks, the changes of ownership, the chapel or palace for which it was made — and this unique presence in time and space he called its aura. To stand before the original is to stand before something that has come down to us from elsewhere, and that keeps its distance however close we approach.\n\nPhotography and film, Benjamin argued, [A] ______ this distance. A photograph of the painting can be held in the hand, pinned to a wall, seen by a million people at once. What is lost is the authority of the original; what is gained is access. Art that once belonged to ritual, and was seen by few, is set free to meet its viewers wherever they happen to be.\n\nBenjamin did not simply mourn the change. The aura, he thought, had always served those with the power to decide who might approach. Its decay opened the possibility of an art addressed to the many, and of an audience that examines rather than worships. He was writing, however, as fascist governments were learning to use the same technologies to stage their own spectacles, and he knew that the new art could serve either end.",
+  "passage_ko": "❶ 1936년의 한 에세이에서 발터 벤야민은 예술 작품이 무한히 복제될 수 있게 되면 어떤 일이 일어나는지를 물었다. ❷ 그가 보기에 그림은 한 곳에 존재한다. ❸ 그림은 자기 역사의 흔적(갈라진 틈, 소유주의 변천, 그것이 만들어진 예배당이나 궁전)을 지니며, 시간과 공간 속의 이 유일한 현존을 그는 아우라라고 불렀다. ❹ 원작 앞에 선다는 것은 다른 곳에서 우리에게 전해져 온 것, 아무리 가까이 다가가도 거리를 유지하는 것 앞에 서는 일이다. ❺ 벤야민은 사진과 영화가 이 거리를 [A] 없앤다고 주장했다. ❻ 그림의 사진은 손에 쥘 수 있고, 벽에 꽂을 수 있고, 백만 명이 동시에 볼 수 있다. ❼ 잃는 것은 원작의 권위이고 얻는 것은 접근이다. ❽ 한때 의례에 속해 소수만 보던 예술이 풀려나, 보는 이가 어디에 있든 그들을 만난다. ❾ 벤야민은 이 변화를 그저 애도하지 않았다. ❿ 그가 생각하기에 아우라는 누가 다가갈 수 있는지를 정할 힘을 가진 자들에게 늘 봉사해 왔다. ⓫ 아우라의 쇠퇴는 다수를 향한 예술, 그리고 숭배하기보다 따져 보는 관객의 가능성을 열었다. ⓬ 그러나 그는 파시스트 정부들이 바로 그 기술로 자신들의 스펙터클을 연출하는 법을 배워 가던 때에 글을 쓰고 있었고, 새 예술이 어느 쪽 목적에도 쓰일 수 있음을 알았다.",
+  "detail": {
+   "해석": "빈칸 [A]에 가장 알맞은 것은?",
+   "선지": "① preserve 보존한다 ② abolish 없앤다 ③ exaggerate 과장한다 ④ conceal 감춘다",
+   "근거": "❹ \"keeps its distance however close we approach\"와 ❻ \"can be held in the hand\", ❼ \"what is gained is access\".",
+   "왜 정답인가": "원작은 거리를 유지하지만 사진은 손에 쥘 수 있고 누구나 볼 수 있습니다. 복제 기술은 그 거리를 없앱니다.",
+   "함정": "① preserve는 사진이 작품을 \"보존\"한다는 상식 때문에 끌리지만, 목적어는 작품이 아니라 this distance입니다.",
+   "기억할 것": "빈칸의 목적어(this distance)가 앞 문장의 무엇을 가리키는지 먼저 확인하고, 뒤 문장의 구체적 설명으로 방향을 정합니다."
+  }
+ },
+ {
+  "id": "hongik-s1-39",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 39,
+  "question": "Which of the following can be inferred from the passage?",
+  "choices": [
+   "Benjamin regarded mechanical reproduction as politically double-edged.",
+   "Benjamin believed photography would destroy painting altogether.",
+   "Benjamin thought the aura should be restored by law.",
+   "Benjamin admired the spectacles staged by fascist governments."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In an essay of 1936, Walter Benjamin asked what happens to a work of art once it can be copied without limit. A painting, he observed, exists in one place. It carries the marks of its history — the cracks, the changes of ownership, the chapel or palace for which it was made — and this unique presence in time and space he called its aura. To stand before the original is to stand before something that has come down to us from elsewhere, and that keeps its distance however close we approach.\n\nPhotography and film, Benjamin argued, [A] ______ this distance. A photograph of the painting can be held in the hand, pinned to a wall, seen by a million people at once. What is lost is the authority of the original; what is gained is access. Art that once belonged to ritual, and was seen by few, is set free to meet its viewers wherever they happen to be.\n\nBenjamin did not simply mourn the change. The aura, he thought, had always served those with the power to decide who might approach. Its decay opened the possibility of an art addressed to the many, and of an audience that examines rather than worships. He was writing, however, as fascist governments were learning to use the same technologies to stage their own spectacles, and he knew that the new art could serve either end.",
+  "passage_ko": "❶ 1936년의 한 에세이에서 발터 벤야민은 예술 작품이 무한히 복제될 수 있게 되면 어떤 일이 일어나는지를 물었다. ❷ 그가 보기에 그림은 한 곳에 존재한다. ❸ 그림은 자기 역사의 흔적(갈라진 틈, 소유주의 변천, 그것이 만들어진 예배당이나 궁전)을 지니며, 시간과 공간 속의 이 유일한 현존을 그는 아우라라고 불렀다. ❹ 원작 앞에 선다는 것은 다른 곳에서 우리에게 전해져 온 것, 아무리 가까이 다가가도 거리를 유지하는 것 앞에 서는 일이다. ❺ 벤야민은 사진과 영화가 이 거리를 [A] 없앤다고 주장했다. ❻ 그림의 사진은 손에 쥘 수 있고, 벽에 꽂을 수 있고, 백만 명이 동시에 볼 수 있다. ❼ 잃는 것은 원작의 권위이고 얻는 것은 접근이다. ❽ 한때 의례에 속해 소수만 보던 예술이 풀려나, 보는 이가 어디에 있든 그들을 만난다. ❾ 벤야민은 이 변화를 그저 애도하지 않았다. ❿ 그가 생각하기에 아우라는 누가 다가갈 수 있는지를 정할 힘을 가진 자들에게 늘 봉사해 왔다. ⓫ 아우라의 쇠퇴는 다수를 향한 예술, 그리고 숭배하기보다 따져 보는 관객의 가능성을 열었다. ⓬ 그러나 그는 파시스트 정부들이 바로 그 기술로 자신들의 스펙터클을 연출하는 법을 배워 가던 때에 글을 쓰고 있었고, 새 예술이 어느 쪽 목적에도 쓰일 수 있음을 알았다.",
+  "detail": {
+   "해석": "이 글에서 추론할 수 있는 것은?",
+   "선지": "① 벤야민은 기계 복제를 정치적으로 양날의 칼로 보았다. ② 벤야민은 사진이 회화를 완전히 없앨 것이라고 믿었다. ③ 벤야민은 아우라를 법으로 되살려야 한다고 생각했다. ④ 벤야민은 파시스트 정부가 연출한 스펙터클에 감탄했다.",
+   "근거": "⓫(다수를 향한 예술의 가능성)과 ⓬ \"he knew that the new art could serve either end\".",
+   "왜 정답인가": "복제 기술은 다수를 위한 예술을 열 수도 있고 파시즘의 선전에 쓰일 수도 있다고 했으므로 양면적입니다. either end를 double-edged로 바꿨습니다.",
+   "함정": "④는 ⓬의 fascist, spectacles를 가져왔지만 벤야민은 그것을 경계했습니다. ②는 altogether가 지나칩니다.",
+   "기억할 것": "however 뒤에 반대 방향의 내용이 붙으면 필자(또는 인물)의 태도는 양면적입니다. 한쪽만 담은 선지는 오답입니다."
+  }
+ },
+ {
+  "id": "hongik-s1-40",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 40,
+  "question": "According to the passage, which of the following is NOT true?",
+  "choices": [
+   "Benjamin's essay appeared in 1936.",
+   "The aura is a work's unique presence in time and space.",
+   "Benjamin believed that copies carry greater authority than originals.",
+   "Art was once bound up with ritual and seen by few."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In an essay of 1936, Walter Benjamin asked what happens to a work of art once it can be copied without limit. A painting, he observed, exists in one place. It carries the marks of its history — the cracks, the changes of ownership, the chapel or palace for which it was made — and this unique presence in time and space he called its aura. To stand before the original is to stand before something that has come down to us from elsewhere, and that keeps its distance however close we approach.\n\nPhotography and film, Benjamin argued, [A] ______ this distance. A photograph of the painting can be held in the hand, pinned to a wall, seen by a million people at once. What is lost is the authority of the original; what is gained is access. Art that once belonged to ritual, and was seen by few, is set free to meet its viewers wherever they happen to be.\n\nBenjamin did not simply mourn the change. The aura, he thought, had always served those with the power to decide who might approach. Its decay opened the possibility of an art addressed to the many, and of an audience that examines rather than worships. He was writing, however, as fascist governments were learning to use the same technologies to stage their own spectacles, and he knew that the new art could serve either end.",
+  "passage_ko": "❶ 1936년의 한 에세이에서 발터 벤야민은 예술 작품이 무한히 복제될 수 있게 되면 어떤 일이 일어나는지를 물었다. ❷ 그가 보기에 그림은 한 곳에 존재한다. ❸ 그림은 자기 역사의 흔적(갈라진 틈, 소유주의 변천, 그것이 만들어진 예배당이나 궁전)을 지니며, 시간과 공간 속의 이 유일한 현존을 그는 아우라라고 불렀다. ❹ 원작 앞에 선다는 것은 다른 곳에서 우리에게 전해져 온 것, 아무리 가까이 다가가도 거리를 유지하는 것 앞에 서는 일이다. ❺ 벤야민은 사진과 영화가 이 거리를 [A] 없앤다고 주장했다. ❻ 그림의 사진은 손에 쥘 수 있고, 벽에 꽂을 수 있고, 백만 명이 동시에 볼 수 있다. ❼ 잃는 것은 원작의 권위이고 얻는 것은 접근이다. ❽ 한때 의례에 속해 소수만 보던 예술이 풀려나, 보는 이가 어디에 있든 그들을 만난다. ❾ 벤야민은 이 변화를 그저 애도하지 않았다. ❿ 그가 생각하기에 아우라는 누가 다가갈 수 있는지를 정할 힘을 가진 자들에게 늘 봉사해 왔다. ⓫ 아우라의 쇠퇴는 다수를 향한 예술, 그리고 숭배하기보다 따져 보는 관객의 가능성을 열었다. ⓬ 그러나 그는 파시스트 정부들이 바로 그 기술로 자신들의 스펙터클을 연출하는 법을 배워 가던 때에 글을 쓰고 있었고, 새 예술이 어느 쪽 목적에도 쓰일 수 있음을 알았다.",
+  "detail": {
+   "해석": "글에 따르면 다음 중 옳지 않은 것은?",
+   "선지": "① 벤야민의 에세이는 1936년에 나왔다. ② 아우라는 작품이 시간과 공간 속에서 갖는 유일한 현존이다. ③ 벤야민은 복제품이 원작보다 더 큰 권위를 지닌다고 믿었다. ④ 예술은 한때 의례와 묶여 있었고 소수만 보았다.",
+   "근거": "❼ \"What is lost is the authority of the original; what is gained is access.\"",
+   "왜 정답인가": "복제로 잃는 것은 원작의 권위이고 얻는 것은 접근입니다. 복제품이 더 큰 권위를 갖는다는 말은 없습니다.",
+   "함정": "authority라는 단어가 ❼에 있어 ③이 맞아 보입니다. 잃는 것(권위)과 얻는 것(접근)을 바꿔 읽으면 틀립니다. ①은 ❶, ②는 ❸, ④는 ❽과 일치합니다.",
+   "기억할 것": "What is lost is A; what is gained is B 구조는 A와 B를 바꾼 오답이 나옵니다."
+  }
+ }
+]
