@@ -50,7 +50,7 @@ D = [
   "A: You look like you're on cloud nine. / B: I just got accepted to my first-choice school."], 3,
  "① face the music 잘못의 결과를 받아들이다 ② spill the beans 비밀을 털어놓다 ③ see eye to eye 의견이 같다 ④ on cloud nine 몹시 행복한",
  "never see eye to eye는 \"의견이 맞는 법이 없다\"는 뜻인데, B는 \"맞아\"라고 하고서 \"거의 모든 일에 의견이 같다\"고 반대로 말했습니다.",
- "네 표현 모두 2026학년도 기출 8번에 나온 것입니다. B가 동의하는 말(I know, Right, Yes) 뒤에 반대 내용을 말하면 그것이 답입니다."),
+ "네 표현 모두 2026학년도 기출 9번에 나온 것입니다. B가 동의하는 말(I know, Right, Yes) 뒤에 반대 내용을 말하면 그것이 답입니다."),
 (["A: We opened the café on a shoestring. / B: So you didn't need much money to start?",
   "A: The news came out of the blue. / B: Yes, everyone had been expecting it for months.",
   "A: I've been racking my brain all day over this puzzle. / B: Take a break. The answer may come to you later.",
