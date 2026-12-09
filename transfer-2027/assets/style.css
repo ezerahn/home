@@ -128,3 +128,21 @@ td .sub .pill.clash{font-size:11px}
 .chip.bigchip:hover{filter:brightness(.97)}
 .chip.bigchip[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
 .chip.bigchip[aria-pressed=true] b{background:#fff;color:var(--ok)}
+
+/* 단어 시험지 */
+.wt-sheet{background:#fff;border:1px solid var(--line,#e6dccb);border-radius:14px;padding:28px 32px;margin:18px 0;max-width:900px}
+.wt-head h3{margin:0 0 4px;font-size:20px}.wt-meta{color:var(--muted);font-size:13px}.wt-name{margin-top:12px;font-size:14px}
+.wt-list{columns:2;column-gap:40px;margin:18px 0 0;padding:0;list-style:none;font-size:15px}
+.wt-list li{break-inside:avoid;display:flex;gap:10px;align-items:baseline;padding:7px 0}
+.wt-list li::marker{color:var(--muted);font-size:12px}
+.wt-list .n{flex:0 0 30px;color:var(--muted);font-size:12px;text-align:right}.wt-list .wq{flex:0 0 42%;font-weight:600}.wt-list .wa{flex:1;border-bottom:1px solid #b9ad99;min-height:1.3em;color:#1d6b46}
+.wt-ans{display:none}.wt-ans.show{display:block}
+@media(max-width:640px){.wt-list{columns:1}}
+@media print{
+  .topnav,.noprint{display:none!important}
+  body{background:#fff!important}#app{padding:0!important;margin:0!important;max-width:none!important}
+  .wt-sheet{border:0;padding:0;margin:0;max-width:none}
+  .wt-ans{display:block!important;break-before:page}
+  .wt-list{font-size:12.5pt}.wt-list li{padding:5.5pt 0}
+  @page{margin:16mm 14mm}
+}
