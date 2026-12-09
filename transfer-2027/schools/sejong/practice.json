@@ -1368,5 +1368,1375 @@
    "기억할 것": "\"결론의 주된 관심사\"를 묻는 문제는 마지막 문장이 답입니다. 2026학년도 기출 60번이 같은 질문이었고, 마지막 문장 \"no one is quite sure who should answer for them\"이 정답 \"Responsibility … remains unclear\"로 바뀌었습니다."
   },
   "passage_ko": "❶ 오랫동안, 수확 한창때 트랙터가 고장 난 농부에게는 선택지가 하나뿐인 경우가 많았다. 제조사의 기술자를 기다리는 것이다. ❷ 현대의 트랙터는 소프트웨어로 작동하며, 고장을 진단 하는 데 필요한 도구는 공인 대리점만 쓸 수 있었다. ❸ 비슷한 제한이 스마트폰, 휠체어, 심지어 병원 인공호흡기에도 적용되었다. ❹ 이제 점점 더 많은 정부가 규칙을 다시 쓰고 있다. ❺ 최근 몇 년 사이 미국의 여러 주가 \"수리할 권리\" 법을 통과시켰는데, 이 법은 제조사가 부품, 도구, 수리 설명서를 소 유자와 독립 수리점에 제공하도록 요구한다. ❻ 유럽연합은 가전제품과 전화기에 대해 비슷한 규칙을 채택했다. ❼ 지지자들은 고칠 수 있는 기기는 버려질 가능성이 낮으므로 이 법이 소비자의 돈을 아껴 주고 전자 폐기물을 줄인다고 말한다. ❽ 한 시민 단체는 평균적인 가구가 전자제품을 교체하는 대신 수리하면 연간 수백 달러를 아낄 수 있다고 추산한다. ❾ 제조사들은 저항해 왔다. ❿ 그들은 제 품을 개방하면 영업 비밀이 드러날 수 있고, 훈련받지 않은 수리공이 안전 기능을 망가뜨리거나 보안 구멍을 만들 수 있다고 주장한다. ⓫ 한 업계 대표는 \"전화기는 토스터가 아니다\"라고 말했다. ⓬ \"잘 못 설치된 배터리는 불이 날 수 있다.\" ⓭ 업계를 비판하는 사람들은 그런 경고가 과장되었으며 진짜 걱정은 수입이라고 반박한다. 수리와 교체 판매가 주요 수익원이라는 것이다. ⓮ 통과된 법들은 발 의자들이 의도한 것보다 약한 경우가 많다. ⓯ 한 주에서는 집중적인 로비 끝에 최종 법안에서 의료 기기와 농기계가 빠졌고, 법 시행 이후에 만들어진 제품에만 적용되었다. ⓰ 한편 일부 회사는 서류 상으로는 법을 지키면서 수리를 비현실적으로 만들었다. 예를 들어 교체용 화면 가격을 새 기기만큼 높게 매기는 식이다. ⓱ 그렇더라도 변화의 방향은 분명해 보인다. ⓲ 몇몇 제조사는 수리 키트를 고 객에게 직접 팔기 시작했고, 디자이너들은 제품을 더 쉽게 열 수 있게 만들라는 압력이 커지고 있다고 전한다. ⓳ 이런 조치가 진정한 태도 변화인지, 아니면 더 엄격한 규제를 피하려는 시도일 뿐인지는 입법자들이 여전히 묻고 있는 질문이다."
+ },
+ {
+  "id": "sejong-s2-1",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 1,
+  "question": "The landlord threatened to ______ the tenants who had not paid their rent for three months.",
+  "choices": [
+   "evict",
+   "endorse",
+   "emulate",
+   "exempt"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "집주인은 석 달째 집세를 내지 않은 세입자들을 내쫓겠다고 위협했다.",
+   "선지": "① evict 퇴거시키다 ② endorse 지지하다 ③ emulate 본받다 ④ exempt 면제하다",
+   "근거": "빈칸 뒤의 목적어 the tenants와 관계절 \"who had not paid their rent\". 주어(landlord)와 목적어(tenants)의 짝이 단서입니다.",
+   "왜 정답인가": "집세를 안 낸 세입자에게 집주인이 \"위협\"할 수 있는 행동은 내쫓는 것입니다.",
+   "함정": "네 선지가 모두 e로 시작해 모양이 비슷합니다. ④ exempt(면제하다)는 집세와 어울려 보이지만 threatened(위협했다)와 맞지 않습니다.",
+   "기억할 것": "주어와 목적어가 landlord–tenant, employer–employee처럼 짝을 이루면 그 관계에서 일어나는 전형적인 행동을 고릅니다."
+  }
+ },
+ {
+  "id": "sejong-s2-2",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 2,
+  "question": "Smartphones have become ______; it is hard to find a place where no one is holding one.",
+  "choices": [
+   "obsolete",
+   "scarce",
+   "ubiquitous",
+   "fragile"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "스마트폰은 어디에나 있게 되었다. 아무도 스마트폰을 들고 있지 않은 곳을 찾기가 어렵다.",
+   "선지": "① obsolete 구식의, 쓰이지 않는 ② scarce 드문 ③ ubiquitous 어디에나 있는 ④ fragile 깨지기 쉬운",
+   "근거": "세미콜론(;) 뒤 문장 전체. 세미콜론 뒤는 앞 문장을 풀어 쓴 설명입니다.",
+   "왜 정답인가": "\"아무도 들고 있지 않은 곳을 찾기 어렵다\"는 말은 어디에나 있다는 뜻입니다.",
+   "함정": "① obsolete와 ② scarce는 뒤 문장과 정반대입니다. ④ fragile은 스마트폰의 흔한 특징이지만 뒤 문장과 관계가 없습니다.",
+   "기억할 것": "세미콜론이나 콜론 뒤에는 빈칸의 뜻풀이가 옵니다. 세종대 어휘에 자주 나오는 형태입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-3",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 3,
+  "question": "He ______ his inheritance on gambling and luxury cars, and within two years nothing was left.",
+  "choices": [
+   "amassed",
+   "squandered",
+   "bequeathed",
+   "audited"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그는 물려받은 재산을 도박과 고급 차에 탕진했고, 2년도 안 되어 아무것도 남지 않았다.",
+   "선지": "① amass 모으다 ② squander 낭비하다, 탕진하다 ③ bequeath 유산으로 물려주다 ④ audit 회계 감사하다",
+   "근거": "빈칸 뒤의 \"on gambling and luxury cars\"와 결과 \"nothing was left\".",
+   "왜 정답인가": "도박과 고급 차에 써서 아무것도 남지 않았으므로 낭비했다는 뜻이어야 합니다. squander A on B 형태로 씁니다.",
+   "함정": "③ bequeath는 inheritance(유산)와 같은 주제의 단어라 끌리지만, 물려주는 쪽의 행동이고 on과 쓰지 않습니다. ① amass는 반대 뜻입니다.",
+   "기억할 것": "빈칸 뒤 전치사를 봅니다. spend/waste/squander + 돈 + on, bequeath + 재산 + to + 사람."
+  }
+ },
+ {
+  "id": "sejong-s2-4",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 4,
+  "question": "The tumor turned out to be ______, meaning it was not cancerous and would not spread.",
+  "choices": [
+   "malignant",
+   "contagious",
+   "chronic",
+   "benign"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 종양은 양성으로 밝혀졌는데, 이는 암이 아니며 퍼지지 않는다는 뜻이다.",
+   "선지": "① malignant 악성의 ② contagious 전염되는 ③ chronic 만성의 ④ benign 양성의, 해롭지 않은",
+   "근거": "빈칸 뒤의 \"meaning it was not cancerous and would not spread\". meaning 뒤가 뜻풀이입니다.",
+   "왜 정답인가": "암이 아니고 퍼지지 않는 종양은 양성 종양입니다.",
+   "함정": "① malignant는 tumor와 가장 자주 함께 쓰이는 단어지만 정반대 뜻입니다. 뜻풀이의 not을 놓치면 고르게 됩니다.",
+   "기억할 것": "benign ↔ malignant는 짝으로 외웁니다. 2019·2024학년도 기출(innate)처럼 meaning 뒤에 뜻을 풀어 주는 문제입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-5",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 5,
+  "question": "Although nothing was written down, there was a ______ agreement between the two firms not to compete on price.",
+  "choices": [
+   "tacit",
+   "vocal",
+   "futile",
+   "hostile"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "아무것도 문서로 적지는 않았지만, 두 회사 사이에는 가격으로 경쟁하지 않는다는 암묵적 합의가 있었다.",
+   "선지": "① tacit 암묵적인, 말하지 않아도 통하는 ② vocal 목소리를 높이는 ③ futile 소용없는 ④ hostile 적대적인",
+   "근거": "앞의 양보절 \"Although nothing was written down\".",
+   "왜 정답인가": "적어 두지 않았는데도 있었던 합의이므로 말이나 글로 드러내지 않은 합의입니다.",
+   "함정": "② vocal은 written의 반대(말로 하는)처럼 보여 끌리지만 \"소리 높여 주장하는\"이라는 뜻이라 agreement와 맞지 않습니다.",
+   "기억할 것": "tacit agreement, tacit approval, tacit consent로 묶어 외웁니다. 비슷한 말은 implicit, unspoken입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-6",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 6,
+  "question": "After resisting for weeks, he finally ______ to temptation and ate the whole cake.",
+  "choices": [
+   "adhered",
+   "objected",
+   "succumbed",
+   "alluded"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "몇 주 동안 버틴 끝에 그는 결국 유혹에 굴복해 케이크를 통째로 먹었다.",
+   "선지": "① adhere to 지키다, 고수하다 ② object to 반대하다 ③ succumb to 굴복하다 ④ allude to 넌지시 언급하다",
+   "근거": "앞의 \"After resisting for weeks\"와 finally, 뒤의 결과 \"ate the whole cake\".",
+   "왜 정답인가": "버티다가 \"결국\" 케이크를 먹었으므로 유혹에 졌다는 뜻입니다.",
+   "함정": "네 선지 모두 전치사 to와 함께 쓰여 전치사로는 가릴 수 없습니다. ① adhered to(고수했다)는 resisting과 같은 방향이라 finally와 맞지 않습니다.",
+   "기억할 것": "After A, finally B 구조에서 B는 A와 반대 방향입니다. succumb to, yield to, give in to는 같은 뜻입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-7",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 7,
+  "question": "The talks ended in a ______, as neither side was willing to make any concession.",
+  "choices": [
+   "compromise",
+   "stalemate",
+   "breakthrough",
+   "triumph"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "양쪽 모두 조금도 양보하려 하지 않아 회담은 교착 상태로 끝났다.",
+   "선지": "① compromise 타협 ② stalemate 교착 상태 ③ breakthrough 돌파구 ④ triumph 승리",
+   "근거": "뒤의 이유절 \"as neither side was willing to make any concession\".",
+   "왜 정답인가": "아무도 양보하지 않으면 회담은 진전 없이 멈춥니다.",
+   "함정": "① compromise는 talks와 가장 흔히 어울리는 단어지만, 양보가 없으면 타협도 없습니다. ③과 ④도 모두 긍정적인 결과입니다.",
+   "기억할 것": "stalemate, deadlock, impasse는 같은 뜻입니다. 이유절(as, because, since)이 부정적이면 빈칸도 부정적입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-8",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 8,
+  "question": "Though wealthy, she remained ______, mending her old clothes rather than buying new ones.",
+  "choices": [
+   "lavish",
+   "reckless",
+   "arrogant",
+   "thrifty"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 부유했지만 여전히 검소해서, 새 옷을 사기보다 낡은 옷을 고쳐 입었다.",
+   "선지": "① lavish 호화로운, 씀씀이가 큰 ② reckless 무모한 ③ arrogant 오만한 ④ thrifty 검소한",
+   "근거": "앞의 \"Though wealthy\"와 뒤의 분사구문 \"mending her old clothes rather than buying new ones\".",
+   "왜 정답인가": "낡은 옷을 고쳐 입는 것은 검소한 행동입니다. Though가 있으므로 wealthy에서 예상되는 것과 반대여야 합니다.",
+   "함정": "① lavish와 ③ arrogant는 wealthy에서 떠올리기 쉬운 단어입니다. Though를 놓치면 고르게 됩니다.",
+   "기억할 것": "빈칸 뒤 분사구문(-ing)은 빈칸의 구체적인 예입니다. thrifty = frugal = economical."
+  }
+ },
+ {
+  "id": "sejong-s2-9",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 9,
+  "question": "In ______, the warning signs were obvious, but at the time nobody noticed them.",
+  "choices": [
+   "hindsight",
+   "advance",
+   "vain",
+   "earnest"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "지나고 보니 경고 신호는 분명했지만, 당시에는 아무도 알아차리지 못했다.",
+   "선지": "① in hindsight 지나고 나서 보니 ② in advance 미리 ③ in vain 헛되이 ④ in earnest 진지하게, 본격적으로",
+   "근거": "뒤의 \"but at the time nobody noticed them\". at the time(당시에는)과 대비되는 시점이 필요합니다.",
+   "왜 정답인가": "\"당시에는 몰랐다\"와 but으로 이어지므로 \"지금 돌아보면 분명했다\"가 되어야 합니다.",
+   "함정": "네 선지 모두 in과 함께 쓰는 관용 표현입니다. ② in advance는 warning과 어울려 보이지만 \"미리 분명했다\"면 nobody noticed와 모순됩니다.",
+   "기억할 것": "in hindsight = in retrospect. 2027 예상 단어에 넣은 hindsight입니다. but 앞뒤의 시점 대비(then ↔ now)를 봅니다."
+  }
+ },
+ {
+  "id": "sejong-s2-10",
+  "type": "어휘",
+  "set": "세트 2",
+  "no": 10,
+  "question": "Office workers who lead a ______ lifestyle, sitting for most of the day, are advised to exercise regularly.",
+  "choices": [
+   "nomadic",
+   "hectic",
+   "sedentary",
+   "solitary"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "하루 대부분을 앉아서 보내는, 주로 앉아서 생활하는 사무직 근로자는 규칙적으로 운동하라는 권고를 받는다.",
+   "선지": "① nomadic 떠돌아다니는 ② hectic 몹시 바쁜 ③ sedentary 주로 앉아서 지내는 ④ solitary 혼자 지내는",
+   "근거": "빈칸 뒤의 삽입구 \"sitting for most of the day\".",
+   "왜 정답인가": "하루 대부분을 앉아 있는 생활이 곧 sedentary lifestyle입니다.",
+   "함정": "② hectic은 office workers와 어울려 보이지만 삽입구(앉아 있다)와 관계가 없고, 바쁜 것은 운동 권고의 이유가 되지 않습니다.",
+   "기억할 것": "쉼표 사이의 삽입구는 빈칸의 뜻풀이입니다. sedentary는 sit과 뿌리가 같습니다(sed = 앉다)."
+  }
+ },
+ {
+  "id": "sejong-s2-11",
+  "type": "유추",
+  "set": "세트 2",
+  "no": 11,
+  "question": "author : novel 와 같은 관계는?",
+  "choices": [
+   "composer : symphony",
+   "brush : painter",
+   "library : book",
+   "actor : stage"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "관계": "author(작가)는 novel(소설)을 만들어 내는 사람이다. (만드는 사람 : 작품)",
+   "선지 대입": "① composer(작곡가)는 symphony(교향곡)를 만든다. 맞음. ② brush는 painter를 만든다? 붓은 화가의 도구이고 순서도 반대라 틀림. ③ library는 book을 만든다? 도서관은 책을 보관하는 곳이라 틀림. ④ actor는 stage를 만든다? 무대는 배우가 일하는 장소라 틀림.",
+   "함정": "②는 예술가와 관련된 단어 쌍이라 끌리지만 사람이 뒤에 있고 관계도 도구 : 사람입니다. ④는 사람 : 장소입니다.",
+   "기억할 것": "사람이 앞인지 뒤인지부터 확인합니다. 2025학년도 기출 marble : sculptor → canvas : painter는 재료 : 사람이었습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-12",
+  "type": "유추",
+  "set": "세트 2",
+  "no": 12,
+  "question": "whisper : shout 와 같은 관계는?",
+  "choices": [
+   "tired : sleep",
+   "breeze : gale",
+   "sprint : jog",
+   "ocean : wave"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "관계": "whisper(속삭이다)를 훨씬 세게 하면 shout(소리치다)가 된다. (약한 것 : 강한 것, 정도 차이)",
+   "선지 대입": "① tired를 세게 하면 sleep? 피곤함과 잠은 원인과 결과라 틀림. ② breeze(산들바람)가 훨씬 세지면 gale(강풍)이 된다. 맞음. ③ sprint(전력 질주)를 세게 하면 jog(천천히 달리기)? 강한 것이 앞이라 순서가 반대. ④ ocean과 wave는 전체와 부분이라 틀림.",
+   "함정": "③은 정도 차이 관계는 맞지만 순서가 뒤집혀 있습니다. 약한 것이 앞, 강한 것이 뒤여야 합니다.",
+   "기억할 것": "정도 차이 문제는 방향(약 → 강)까지 맞춰야 합니다. 2021학년도 기출 moisten : soak → cool : freeze와 같은 관계입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-13",
+  "type": "유추",
+  "set": "세트 2",
+  "no": 13,
+  "question": "anonymous : name 와 같은 관계는?",
+  "choices": [
+   "wealthy : money",
+   "brave : courage",
+   "amorphous : shape",
+   "fragrant : smell"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "관계": "anonymous(익명의)는 name(이름)이 없는 상태다. (A에는 B가 없다, 결핍)",
+   "선지 대입": "① wealthy는 money가 없다? 돈이 많은 것이라 반대. ② brave는 courage가 없다? 용기가 있는 것이라 반대. ③ amorphous(형태가 없는)는 shape가 없다. 맞음. ④ fragrant는 smell이 없다? 좋은 냄새가 나는 것이라 반대.",
+   "함정": "①, ②, ④는 모두 \"A에는 B가 있다\"는 관계입니다. 형용사 : 명사라는 품사와 주제는 맞지만 관계가 정반대입니다.",
+   "기억할 것": "a-, an-은 \"없음\"을 뜻하는 접두사입니다(anonymous, amorphous, apathetic, anarchy). 2022학년도 기출 apathetic : enthusiasm → juvenile : maturity가 같은 결핍 관계였습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-14",
+  "type": "유추",
+  "set": "세트 2",
+  "no": 14,
+  "question": "surgeon : scalpel 와 같은 관계는?",
+  "choices": [
+   "judge : court",
+   "patient : medicine",
+   "flour : baker",
+   "carpenter : chisel"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "관계": "surgeon(외과 의사)은 scalpel(수술용 메스)을 도구로 쓴다. (사람 : 그 사람이 쓰는 도구)",
+   "선지 대입": "① judge는 court를 도구로 쓴다? 법정은 일하는 장소라 틀림. ② patient는 medicine을 도구로 쓴다? 환자는 약을 먹는 사람이지 약으로 일하는 사람이 아니라 틀림. ③ flour는 baker를 도구로 쓴다? 밀가루는 재료이고 순서도 반대라 틀림. ④ carpenter(목수)는 chisel(끌)을 도구로 쓴다. 맞음.",
+   "함정": "②는 surgeon과 같은 병원 주제라 끌립니다. 주제가 아니라 관계를 봐야 합니다. ③은 재료 : 사람이고 사람이 뒤에 있습니다.",
+   "기억할 것": "도구, 재료, 장소를 구분합니다. scalpel·chisel·saw는 도구, marble·flour·clay는 재료, court·studio는 장소입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-15",
+  "type": "유추",
+  "set": "세트 2",
+  "no": 15,
+  "question": "archipelago : island 와 같은 관계는?",
+  "choices": [
+   "constellation : star",
+   "tree : forest",
+   "river : lake",
+   "mountain : valley"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "관계": "archipelago(군도)는 island(섬)가 여럿 모여 이룬 것이다. (모임 : 구성원)",
+   "선지 대입": "① constellation(별자리)은 star가 여럿 모여 이룬 것이다. 맞음. ② tree는 forest가 모인 것이다? 숲이 나무의 모임이므로 순서가 반대. ③ river와 lake는 둘 다 물이 있는 지형일 뿐 모임 관계가 아님. ④ mountain과 valley는 반대되는 지형이라 틀림.",
+   "함정": "②는 관계는 맞지만 순서가 뒤집혀 있습니다. ③과 ④는 archipelago처럼 지리 용어라 주제만 같습니다.",
+   "기억할 것": "모임 : 구성원 짝을 정리합니다. flock : bird, herd : cattle, fleet : ship, constellation : star, archipelago : island."
+  }
+ },
+ {
+  "id": "sejong-s2-16",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 16,
+  "question": "The company has hired ______ to handle the increase in orders.",
+  "choices": [
+   "highly three experienced software engineers",
+   "three experienced highly engineers software",
+   "three highly experienced software engineers",
+   "engineers three highly experienced software"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 회사는 늘어난 주문을 처리하기 위해 경험이 매우 많은 소프트웨어 엔지니어 세 명을 채용했다.",
+   "완성 문장": "The company has hired three highly experienced software engineers to handle the increase in orders.",
+   "규칙": "명사구의 어순은 수사 + 부사 + 형용사 + (명사) + 명사입니다. 부사 highly는 자기가 꾸미는 형용사 experienced 바로 앞에 옵니다.",
+   "함정": "①은 부사가 수사 앞으로 나갔고, ②는 부사가 형용사 뒤로 갔으며, ④는 명사가 맨 앞에 나왔습니다. 네 선지 모두 같은 단어의 순서만 다릅니다.",
+   "기억할 것": "어순 문제는 맨 앞 단어부터 봅니다. 수사·관사가 맨 앞, 꾸밈을 받는 명사가 맨 뒤입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-17",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 17,
+  "question": "______ had the meeting begun than the fire alarm went off.",
+  "choices": [
+   "Hardly",
+   "No sooner",
+   "Scarcely",
+   "As soon"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "회의가 시작하자마자 화재 경보가 울렸다.",
+   "완성 문장": "No sooner had the meeting begun than the fire alarm went off.",
+   "규칙": "No sooner + had + 주어 + p.p. + than ~ : ~하자마자 …했다. 뒤의 than과 짝이 되는 것은 No sooner뿐입니다.",
+   "함정": "① Hardly와 ③ Scarcely도 같은 뜻의 도치 구문을 만들지만 짝이 when 또는 before입니다. 뜻이 같아서 가장 헷갈립니다.",
+   "기억할 것": "No sooner ~ than / Hardly(Scarcely) ~ when(before). 빈칸 문제에서는 뒤에 than이 있는지 when이 있는지만 보면 됩니다."
+  }
+ },
+ {
+  "id": "sejong-s2-18",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 18,
+  "question": "I wish I ______ more time with my grandfather while he was alive.",
+  "choices": [
+   "spend",
+   "spent",
+   "had spent",
+   "would spend"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "할아버지가 살아 계실 때 함께 시간을 더 보냈더라면 좋았을 텐데.",
+   "완성 문장": "I wish I had spent more time with my grandfather while he was alive.",
+   "규칙": "I wish + 가정법 과거완료(had p.p.) : 과거에 하지 못한 일에 대한 아쉬움. \"while he was alive\"가 과거의 일임을 알려 줍니다.",
+   "함정": "② spent(가정법 과거)는 현재에 대한 소망일 때 씁니다. while he was alive를 보지 않으면 고르게 됩니다.",
+   "기억할 것": "I wish 뒤의 시제는 시간 표현으로 정합니다. 현재(now) → 과거형, 과거(then, last year, while he was alive) → had p.p."
+  }
+ },
+ {
+  "id": "sejong-s2-19",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 19,
+  "question": "This is the village ______ the poet spent his childhood.",
+  "choices": [
+   "which",
+   "where",
+   "that",
+   "what"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "이곳은 그 시인이 어린 시절을 보낸 마을이다.",
+   "완성 문장": "This is the village where the poet spent his childhood.",
+   "규칙": "빈칸 뒤가 주어(the poet) + 동사(spent) + 목적어(his childhood)로 빠진 것이 없는 완전한 문장이므로 관계부사 where가 필요합니다.",
+   "함정": "① which와 ③ that은 뒤 문장에 주어나 목적어가 빠져 있을 때 씁니다. in which였다면 맞습니다. 선행사가 장소라고 무조건 where는 아니지만, 여기서는 뒤가 완전합니다.",
+   "기억할 것": "관계사 문제는 뒤 문장이 완전한지부터 확인합니다. 완전하면 관계부사(where, when, why), 불완전하면 관계대명사(which, that, who)."
+  }
+ },
+ {
+  "id": "sejong-s2-20",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 20,
+  "question": "The new software makes ______ to share large files.",
+  "choices": [
+   "it possible",
+   "possible",
+   "it possibly",
+   "possible it"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "새 소프트웨어는 큰 파일을 공유할 수 있게 해 준다.",
+   "완성 문장": "The new software makes it possible to share large files.",
+   "규칙": "make + 가목적어 it + 형용사 + to부정사(진목적어). to부정사를 목적어 자리에 바로 쓸 수 없어 it을 대신 놓습니다.",
+   "함정": "② possible만 쓰면 목적어가 없습니다. ③은 목적격 보어 자리에 부사를 썼고, ④는 순서가 바뀌었습니다.",
+   "기억할 것": "make / find / think / consider + it + 형용사 + to V. 최근 3년 기출 Part III에도 가주어 구문이 나왔습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-21",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 21,
+  "question": "______ the instructions carefully, she began to assemble the bookshelf.",
+  "choices": [
+   "Read",
+   "Being read",
+   "Having been read",
+   "Having read"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "설명서를 꼼꼼히 읽은 뒤, 그녀는 책장을 조립하기 시작했다.",
+   "완성 문장": "Having read the instructions carefully, she began to assemble the bookshelf.",
+   "규칙": "분사구문의 주어는 주절의 주어(she)입니다. 그녀가 설명서를 \"읽은\" 것이므로 능동이고, 조립보다 먼저 일어난 일이므로 완료형 Having p.p.를 씁니다.",
+   "함정": "②와 ③은 수동이라 \"그녀가 읽혔다\"는 뜻이 되고, 뒤에 목적어(the instructions)가 있어 수동이 될 수 없습니다. ①은 접속사 없이 동사가 두 개가 됩니다.",
+   "기억할 것": "분사구문 뒤에 목적어가 있으면 능동(-ing / Having p.p.), 없으면 수동(p.p.)을 먼저 의심합니다."
+  }
+ },
+ {
+  "id": "sejong-s2-22",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 22,
+  "question": "The new model is ______ the old one.",
+  "choices": [
+   "twice as expensive as",
+   "as twice expensive as",
+   "twice expensive as",
+   "as expensive twice as"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "신형 모델은 구형보다 두 배 비싸다.",
+   "완성 문장": "The new model is twice as expensive as the old one.",
+   "규칙": "배수 표현의 어순은 배수사(twice, three times) + as + 형용사 + as입니다.",
+   "함정": "②는 배수사가 as 뒤로 들어갔고, ③은 앞의 as가 빠졌으며, ④는 배수사가 형용사 뒤로 갔습니다.",
+   "기억할 것": "배수사는 항상 as ~ as의 바로 앞입니다. three times as many as, half as much as도 같은 어순입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-23",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 23,
+  "question": "He talks as if he ______ everything about the subject, but in fact he knows very little.",
+  "choices": [
+   "knows",
+   "knew",
+   "has known",
+   "will know"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그는 마치 그 주제에 대해 모든 것을 아는 것처럼 말하지만, 사실은 아는 것이 거의 없다.",
+   "완성 문장": "He talks as if he knew everything about the subject, but in fact he knows very little.",
+   "규칙": "as if + 가정법 과거 : 현재 사실과 반대되는 일을 \"마치 ~인 것처럼\". 뒤의 \"in fact he knows very little\"이 사실과 반대임을 알려 줍니다.",
+   "함정": "① knows는 실제로 그럴 가능성이 있을 때 쓰는 형태라 뒤의 in fact와 맞지 않습니다. 주절이 현재(talks)라서 현재형에 끌립니다.",
+   "기억할 것": "as if 뒤에 사실과 반대라는 단서(but in fact, actually)가 있으면 가정법입니다. 현재의 반대 → 과거형, 과거의 반대 → had p.p."
+  }
+ },
+ {
+  "id": "sejong-s2-24",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 24,
+  "question": "The teacher had the students ______ their essays before submitting them.",
+  "choices": [
+   "to revise",
+   "revised",
+   "revise",
+   "revising"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "선생님은 학생들이 에세이를 제출하기 전에 고쳐 쓰게 했다.",
+   "완성 문장": "The teacher had the students revise their essays before submitting them.",
+   "규칙": "사역동사 have + 목적어 + 동사원형 : 목적어가 그 행동을 직접 할 때(능동). 학생들이 에세이를 고치는 것이므로 동사원형입니다.",
+   "함정": "① to revise는 get이나 ask 뒤에 쓰는 형태입니다(got the students to revise). ② revised는 목적어가 행동을 당할 때 씁니다(had the essays revised).",
+   "기억할 것": "make / have / let + O + 동사원형, get + O + to V. 목적어가 사물이고 당하는 쪽이면 p.p.입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-25",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 25,
+  "question": "She is used to ______ early, so the 6 a.m. flight did not bother her.",
+  "choices": [
+   "get up",
+   "be getting up",
+   "have got up",
+   "getting up"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 일찍 일어나는 데 익숙해서 오전 6시 비행기도 힘들지 않았다.",
+   "완성 문장": "She is used to getting up early, so the 6 a.m. flight did not bother her.",
+   "규칙": "be used to + -ing : ~하는 데 익숙하다. 이때 to는 전치사라 뒤에 동명사가 옵니다.",
+   "함정": "① get up을 고르면 used to + 동사원형(예전에 ~하곤 했다)과 혼동한 것입니다. 앞에 be동사(is)가 있는지가 구분점입니다.",
+   "기억할 것": "be used to -ing(익숙하다) / used to V(~하곤 했다) / be used to V(~하는 데 쓰이다). 전치사 to 뒤 -ing: look forward to, object to, be accustomed to."
+  }
+ },
+ {
+  "id": "sejong-s2-26",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 26,
+  "question": "______ is known about the origins of the festival.",
+  "choices": [
+   "Few",
+   "A few",
+   "Little",
+   "Many"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 축제의 기원에 대해서는 알려진 것이 거의 없다.",
+   "완성 문장": "Little is known about the origins of the festival.",
+   "규칙": "동사가 단수(is)이므로 셀 수 없는 것을 가리키는 Little이 주어가 됩니다. Little is known about ~은 \"~에 대해 알려진 바가 거의 없다\"는 굳은 표현입니다.",
+   "함정": "① Few, ② A few, ④ Many는 모두 복수 취급이라 are가 와야 합니다. 뜻만 보면 Few도 \"거의 없다\"라서 헷갈립니다.",
+   "기억할 것": "few·many + 복수 동사, little·much + 단수 동사. 2026학년도 독해 56번 지문에 \"little is known\"이 그대로 나왔습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-27",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 27,
+  "question": "The report, along with several supporting documents, ______ to the committee yesterday.",
+  "choices": [
+   "were submitted",
+   "was submitted",
+   "have been submitted",
+   "submitted"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 보고서는 몇 가지 증빙 서류와 함께 어제 위원회에 제출되었다.",
+   "완성 문장": "The report, along with several supporting documents, was submitted to the committee yesterday.",
+   "규칙": "주어는 The report(단수)입니다. along with ~는 삽입된 수식어라 수에 영향을 주지 않습니다. 보고서는 제출\"되는\" 것이므로 수동이고, yesterday가 있어 과거입니다.",
+   "함정": "① were는 바로 앞의 documents(복수)에 끌린 것입니다. ③은 yesterday와 현재완료를 함께 쓸 수 없고 수도 틀립니다. ④는 능동이라 목적어가 필요합니다.",
+   "기억할 것": "along with, together with, as well as, in addition to로 이어진 말은 주어에 넣지 않습니다. 쉼표 사이를 지우고 주어와 동사만 맞춥니다."
+  }
+ },
+ {
+  "id": "sejong-s2-28",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 28,
+  "question": "I would rather you ______ anyone about this until the decision is official.",
+  "choices": [
+   "didn't tell",
+   "don't tell",
+   "not tell",
+   "won't tell"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "결정이 공식화될 때까지 이 일을 아무에게도 말하지 않았으면 좋겠습니다.",
+   "완성 문장": "I would rather you didn't tell anyone about this until the decision is official.",
+   "규칙": "would rather + 주어 + 과거형 : 다른 사람이 ~했으면 좋겠다(현재·미래의 바람). 주어가 따로 있으면 가정법 과거를 씁니다.",
+   "함정": "③ not tell은 주어가 같을 때의 형태입니다(I would rather not tell anyone). 빈칸 앞에 you가 있는지가 구분점입니다.",
+   "기억할 것": "would rather + 동사원형(내가 ~하겠다) / would rather + 주어 + 과거형(남이 ~해 주면 좋겠다). It's time + 주어 + 과거형도 같은 원리입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-29",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 29,
+  "question": "The guide showed us ______.",
+  "choices": [
+   "how to reach the summit safely",
+   "how could we reach the summit safely",
+   "how reaching the summit safely",
+   "to how reach the summit safely"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "안내인은 우리에게 정상에 안전하게 오르는 방법을 알려 주었다.",
+   "완성 문장": "The guide showed us how to reach the summit safely.",
+   "규칙": "의문사 + to부정사는 명사구로 동사의 목적어가 됩니다. how to V = ~하는 방법.",
+   "함정": "②는 간접의문문인데 의문문 어순(could we)을 그대로 썼습니다. how we could reach였다면 맞습니다. ③은 how 뒤에 -ing를 썼고, ④는 to가 how 앞으로 나갔습니다.",
+   "기억할 것": "문장 안에 들어간 의문사절은 의문사 + 주어 + 동사 순서입니다. 기출 what work-life balance should be와 같은 규칙입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-30",
+  "type": "문법 빈칸",
+  "set": "세트 2",
+  "no": 30,
+  "question": "______ it not been for her advice, I would have made a serious mistake.",
+  "choices": [
+   "Were",
+   "Should",
+   "If",
+   "Had"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀의 조언이 없었더라면 나는 심각한 실수를 저질렀을 것이다.",
+   "완성 문장": "Had it not been for her advice, I would have made a serious mistake.",
+   "규칙": "가정법 과거완료 If it had not been for ~에서 if를 생략하면 had가 앞으로 나와 Had it not been for ~가 됩니다. 주절의 would have p.p.가 과거완료 가정임을 알려 줍니다.",
+   "함정": "③ If를 넣으면 If it not been이 되어 had가 없는 틀린 문장이 됩니다. ① Were는 Were it not for ~(가정법 과거)에 쓰는데, 빈칸 뒤에 been이 있어 맞지 않습니다.",
+   "기억할 것": "빈칸 뒤 it not been → Had, it not for → Were. 기출 Part IV의 had she not been과 같은 if 생략 도치입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-31",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 31,
+  "question": "The news about the two accidents **① were** **② reported** **③ on** every channel **④ last night**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "두 건의 사고에 대한 소식이 어젯밤 모든 채널에서 보도되었다.",
+   "왜 틀렸나": "news는 -s로 끝나지만 셀 수 없는 단수 명사이므로 was여야 합니다.",
+   "나머지": "② reported는 소식이 보도\"된\" 것이라 수동의 p.p.로 맞음. ③ on은 채널·방송 앞에 쓰는 전치사로 맞음. ④ last night은 과거 시제와 맞음.",
+   "함정": "바로 앞의 accidents(복수)와 news의 -s 때문에 were가 자연스럽게 읽힙니다. 주어는 The news입니다.",
+   "기억할 것": "-s로 끝나는 단수 명사: news, mathematics, economics, physics, politics, measles. 주어와 동사 사이의 전치사구는 지우고 봅니다."
+  }
+ },
+ {
+  "id": "sejong-s2-32",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 32,
+  "question": "The manager **① asked** me **② whether** I **③ had finished** the report and when **④ would I** send it.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "부장은 내가 보고서를 끝냈는지, 그리고 언제 보낼 것인지 물었다.",
+   "왜 틀렸나": "asked의 목적어로 쓰인 간접의문문이므로 의문사 + 주어 + 동사 순서인 when I would여야 합니다.",
+   "나머지": "① asked는 과거 시제로 맞음. ② whether는 \"~인지\"를 뜻하는 접속사로 맞음. ③ had finished는 물어본 시점보다 먼저 일어난 일이라 과거완료로 맞음.",
+   "함정": "and 뒤에서 새 문장이 시작하는 것처럼 보여 의문문 어순이 자연스럽게 읽힙니다. whether절과 when절이 and로 나란히 asked에 걸려 있습니다.",
+   "기억할 것": "간접의문문은 평서문 어순입니다. Part III(what work-life balance should be)와 Part IV 양쪽에 나오는 규칙입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-33",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 33,
+  "question": "The region's growth **① has slowed** **② considerably** **③ since** 2020 because of its weak **④ economy** conditions.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 지역의 성장은 취약한 경제 여건 때문에 2020년 이후 상당히 둔화되었다.",
+   "왜 틀렸나": "명사 conditions를 꾸미는 자리이므로 형용사 economic이어야 합니다.",
+   "나머지": "① has slowed는 since와 함께 쓰는 현재완료이고 slow는 자동사로 쓸 수 있어 맞음. ② considerably는 동사를 꾸미는 부사로 맞음. ③ since + 과거 시점은 현재완료와 맞음.",
+   "함정": "economy conditions도 명사 + 명사처럼 보여 지나치기 쉽습니다. weak(형용사)과 나란히 명사를 꾸미는 자리입니다.",
+   "기억할 것": "품사 문제는 최근 3년 Part IV에서 8문항 나왔습니다(joint healthy → health, sell volume → sales). economic(경제의) / economical(절약하는)도 구분합니다."
+  }
+ },
+ {
+  "id": "sejong-s2-34",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 34,
+  "question": "**① Most of** the furniture in the house **② were** bought **③ at** an auction **④ several** years ago.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 집의 가구 대부분은 몇 해 전 경매에서 산 것이다.",
+   "왜 틀렸나": "most of 뒤의 명사에 수를 맞춥니다. furniture는 셀 수 없는 명사이므로 was여야 합니다.",
+   "나머지": "① Most of + the + 명사는 맞는 형태. ③ at an auction은 장소·행사 앞의 at으로 맞음. ④ several + 복수 명사(years)는 맞음.",
+   "함정": "most가 \"대부분\"이라 복수처럼 느껴집니다. most of, some of, all of, half of는 뒤의 명사가 단수인지 복수인지에 따라 동사가 달라집니다.",
+   "기억할 것": "셀 수 없는 명사: furniture, equipment, information, advice, luggage, evidence. most of the furniture was / most of the chairs were."
+  }
+ },
+ {
+  "id": "sejong-s2-35",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 35,
+  "question": "**① Before** she **② moved** to London in 2019, she **③ has lived** in Paris **④ for** five years.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "2019년에 런던으로 이사하기 전에 그녀는 파리에서 5년 동안 살았다.",
+   "왜 틀렸나": "런던으로 이사한 과거 시점(2019)보다 더 앞선 일이므로 과거완료 had lived여야 합니다. 현재완료는 과거의 특정 시점과 함께 쓸 수 없습니다.",
+   "나머지": "① Before는 접속사로 맞음. ② moved는 in 2019와 맞는 과거 시제. ④ for + 기간(five years)은 맞음.",
+   "함정": "for five years가 있으면 현재완료가 자동으로 떠오릅니다. 기준 시점이 현재인지 과거인지를 Before절에서 확인해야 합니다.",
+   "기억할 것": "기준이 현재 → have p.p., 기준이 과거 → had p.p. 기출(Two thousand years ago, the Romans have been living → lived)과 같은 시제 문제입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-36",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 36,
+  "question": "The more **① you practice**, the **② more easy** it **③ becomes** **④ to speak** in public.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "연습을 많이 할수록 사람들 앞에서 말하기가 더 쉬워진다.",
+   "왜 틀렸나": "easy의 비교급은 easier입니다. the + 비교급, the + 비교급 구문이므로 the easier여야 합니다.",
+   "나머지": "① you practice는 The more 뒤의 주어 + 동사로 맞음. ③ becomes의 주어는 가주어 it(단수)이라 맞음. ④ to speak은 진주어로 맞음.",
+   "함정": "앞에 The more가 있어서 뒤에도 the more ~가 오는 것이 자연스럽게 보입니다. 형용사마다 비교급 형태를 따로 봐야 합니다.",
+   "기억할 것": "-y로 끝나는 2음절 형용사는 -ier(easier, happier, busier). 3음절 이상만 more를 씁니다."
+  }
+ },
+ {
+  "id": "sejong-s2-37",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 37,
+  "question": "The researchers, **① who** had expected a different outcome, **② decided** **③ to repeat** the experiment, **④ surprising** at the result.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "다른 결과를 예상했던 연구자들은 결과에 놀라 실험을 다시 하기로 했다.",
+   "왜 틀렸나": "연구자들이 결과 때문에 놀라움을 \"느낀\" 것이므로 과거분사 surprised여야 합니다.",
+   "나머지": "① who는 사람 선행사의 주격 관계대명사로 맞음. ② decided는 문장의 동사로 맞음. ③ decide + to V는 맞음.",
+   "함정": "문장 끝의 분사구문은 주어와 멀리 떨어져 있어 누가 놀랐는지를 놓치기 쉽습니다. 분사구문의 주어는 주절의 주어(The researchers)입니다.",
+   "기억할 것": "감정 동사는 사람이 느끼면 -ed, 감정을 일으키는 대상이면 -ing. surprised at, interested in, satisfied with, disappointed with."
+  }
+ },
+ {
+  "id": "sejong-s2-38",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 38,
+  "question": "**① Though** he is two years **② younger**, my brother is **③ very** taller **④ than** I am.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "남동생은 나보다 두 살 어리지만 키는 훨씬 더 크다.",
+   "왜 틀렸나": "비교급(taller)은 very로 강조할 수 없습니다. much, far, even, still, a lot 중 하나여야 합니다.",
+   "나머지": "① Though는 양보의 접속사로 맞음. ② two years younger는 차이 + 비교급으로 맞음. ④ than은 비교급과 짝으로 맞음.",
+   "함정": "very tall이 워낙 익숙해서 very taller도 자연스럽게 읽힙니다.",
+   "기억할 것": "very는 원급, much·far·even·still·a lot은 비교급을 강조합니다. 최상급은 by far, the very를 씁니다."
+  }
+ },
+ {
+  "id": "sejong-s2-39",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 39,
+  "question": "The committee **① is consisted** **② of** ten members, **③ each of whom** **④ serves** a two-year term.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그 위원회는 열 명의 위원으로 구성되며, 각 위원의 임기는 2년이다.",
+   "왜 틀렸나": "consist는 자동사라 수동태로 쓸 수 없습니다. consists여야 합니다.",
+   "나머지": "② consist of의 of는 맞음. ③ each of whom은 사람 선행사(members)를 받는 관계대명사로 맞음. ④ each는 단수 취급이라 serves가 맞음.",
+   "함정": "is composed of, is made up of가 수동 형태라서 is consisted of도 맞는 것처럼 보입니다.",
+   "기억할 것": "consist of = be composed of = be made up of. 자동사의 수동태는 2024학년도(has been fallen), 2026학년도(has been emerged)에 2년 연속 나왔습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-40",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 40,
+  "question": "The novel is **① so** popular that it **② has translated** **③ into** more than thirty **④ languages**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 소설은 인기가 매우 많아서 30개가 넘는 언어로 번역되었다.",
+   "왜 틀렸나": "소설은 번역\"되는\" 것이므로 수동태 has been translated여야 합니다. translate 뒤에 목적어가 없다는 점도 단서입니다.",
+   "나머지": "① so ~ that 구문으로 맞음. ③ translate A into B의 into로 맞음. ④ thirty 뒤의 복수 명사로 맞음.",
+   "함정": "has p.p.가 흔한 형태라 눈에 거슬리지 않습니다. 주어가 사물이고 타동사 뒤에 목적어가 없으면 수동을 의심합니다.",
+   "기억할 것": "타동사 뒤에 목적어가 없다 → 수동태. 기출 Part III has been extended to protection도 같은 포인트입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-41",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 41,
+  "question": "This is **① the more** interesting book **② that** I **③ have ever** read **④ in** my life.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "이것은 내가 평생 읽은 책 가운데 가장 재미있는 책이다.",
+   "왜 틀렸나": "that I have ever read(내가 지금까지 읽은 것 중에서)는 최상급과 짝을 이루는 표현입니다. the most여야 합니다.",
+   "나머지": "② that은 최상급이 꾸미는 선행사 뒤에 쓰는 관계대명사로 맞음. ③ have ever read는 경험을 나타내는 현재완료로 맞음. ④ in my life는 맞는 전치사.",
+   "함정": "the more도 \"the + 비교급\" 구문에 쓰이는 형태라 틀려 보이지 않습니다. 비교 대상(than, of the two)이 없고 뒤에 ever가 있는지 봅니다.",
+   "기억할 것": "최상급 + that + 주어 + have ever p.p. the + 비교급은 of the two가 있을 때만 씁니다(the taller of the two)."
+  }
+ },
+ {
+  "id": "sejong-s2-42",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 42,
+  "question": "**① Because of** the bad weather, the flight **② was delayed** **③ during** three hours, **④ leaving** passengers frustrated.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "악천후 때문에 항공편이 세 시간 지연되어 승객들이 불만스러워했다.",
+   "왜 틀렸나": "숫자가 들어간 기간(three hours) 앞에는 for를 씁니다. during은 특정한 때를 가리키는 명사 앞에 씁니다(during the storm).",
+   "나머지": "① Because of + 명사구는 맞음. ② 항공편이 지연\"된\" 것이라 수동태가 맞음. ④ leaving은 결과를 나타내는 분사구문이고 뒤에 목적어(passengers)가 있어 능동이 맞음.",
+   "함정": "during과 for 모두 \"~ 동안\"으로 해석되어 뜻으로는 가려지지 않습니다.",
+   "기억할 것": "for + 숫자 기간(for three hours, for two weeks) / during + 특정 기간(during the flight, during the summer)."
+  }
+ },
+ {
+  "id": "sejong-s2-43",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 43,
+  "question": "**① Not only** **② she speaks** French fluently, **③ but** she also **④ writes** it well.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 프랑스어를 유창하게 말할 뿐 아니라 쓰기도 잘한다.",
+   "왜 틀렸나": "부정어 Not only가 문장 맨 앞에 오면 주어와 동사가 도치됩니다. does she speak여야 합니다.",
+   "나머지": "① Not only는 but also와 짝으로 맞음. ③ but은 Not only와 짝으로 맞음. ④ writes는 주어 she에 맞는 단수 동사로, but 뒤는 도치하지 않으므로 맞음.",
+   "함정": "뒤 절(she also writes)이 평서문 어순이라 앞 절도 평서문 어순이 맞아 보입니다. 도치는 Not only가 있는 앞 절에서만 일어납니다.",
+   "기억할 것": "기출 Not only people say → Not only do people say와 같은 문제입니다. 일반동사는 do/does/did를 빌려 도치합니다."
+  }
+ },
+ {
+  "id": "sejong-s2-44",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 44,
+  "question": "She **① suggested** that we **② postpone** the trip and explained **③ us** the reason **④ in detail**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 여행을 미루자고 제안하고 그 이유를 우리에게 자세히 설명했다.",
+   "왜 틀렸나": "explain은 사람을 바로 목적어로 취하지 못합니다. explained the reason to us 또는 explained to us the reason이어야 합니다.",
+   "나머지": "① suggested that절은 맞음. ② suggest that + 주어 + (should) 동사원형이므로 postpone이 맞음. ④ in detail(자세히)은 맞는 표현.",
+   "함정": "tell us the reason, give us the reason이 가능해서 explain us the reason도 가능해 보입니다. ② postpone을 시제 오류(postponed)로 잘못 보기도 쉽습니다.",
+   "기억할 것": "사람 목적어 앞에 to가 필요한 동사: explain, suggest, say, announce, describe, mention. 당위의 should 생략은 기출(suggested that she sit down)에 나왔습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-45",
+  "type": "틀린 것",
+  "set": "세트 2",
+  "no": 45,
+  "question": "The city is **① famous** **② for** its museums, many of **③ them** attract **④ millions of** visitors each year.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 도시는 박물관으로 유명한데, 그중 많은 곳이 해마다 수백만 명의 방문객을 끌어들인다.",
+   "왜 틀렸나": "쉼표 뒤에 접속사 없이 절이 이어지므로 두 절을 연결할 관계대명사가 필요합니다. many of which여야 합니다.",
+   "나머지": "① famous는 be동사의 보어로 맞음. ② be famous for의 for로 맞음. ④ millions of + 복수 명사(visitors)는 맞음.",
+   "함정": "many of them은 그 자체로는 맞는 표현입니다. 문장 전체에 동사가 두 개(is, attract)인데 접속사가 없다는 점을 봐야 합니다.",
+   "기억할 것": "동사 개수 - 1 = 접속사(관계사) 개수. 수량 표현 + of + which / whom: many of which, some of whom, each of whom(39번)."
+  }
+ },
+ {
+  "id": "sejong-s2-46",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 46,
+  "question": "Which of the following is most suitable for the blank (A)?",
+  "choices": [
+   "continued",
+   "reversed",
+   "disappeared",
+   "repeated"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "It seems obvious that more choice is better. A store that sells thirty kinds of jam should please more customers than a store that sells six. Yet a famous experiment in a California supermarket suggested the opposite. Researchers set up a tasting table that displayed either twenty-four jams or six. The larger display attracted more shoppers: about sixty percent of passers-by stopped, compared with forty percent for the smaller one. But when it came to buying, the pattern (A) ______. Nearly a third of those who had seen six jams bought a jar, while only three percent of those who had faced twenty-four did so.\n\nWhy would abundance discourage us? One explanation is that every option we reject becomes a possible regret. With six jams, it is easy to feel that we picked well. With twenty-four, we suspect that a better one was left on the table, and that suspicion spoils the pleasure of the one we took home. Having many doors open feels like freedom, but a person standing before too many doors may never walk through any of them.",
+  "passage_ko": "❶ 선택지가 많을수록 좋다는 것은 당연해 보인다. ❷ 잼을 서른 가지 파는 가게가 여섯 가지 파는 가게보다 더 많은 손님을 만족시킬 것 같다. ❸ 그러나 캘리포니아의 한 슈퍼마켓에서 한 유명한 실험은 그 반대를 시사했다. ❹ 연구자들은 잼 스물네 가지 또는 여섯 가지를 진열한 시식대를 차렸다. ❺ 큰 진열대가 더 많은 손님을 끌었다. 지나가던 사람의 약 60퍼센트가 멈춰 섰고, 작은 진열대는 40퍼센트였다. ❻ 그러나 구매에 이르자 양상은 (A) 뒤집혔다. ❼ 여섯 가지를 본 사람은 거의 3분의 1이 한 병을 샀지만, 스물네 가지를 마주한 사람은 3퍼센트만 샀다. ❽ 풍요로움이 왜 우리를 망설이게 할까? ❾ 한 가지 설명은 우리가 버린 선택지 하나하나가 후회의 씨앗이 된다는 것이다. ❿ 여섯 가지라면 잘 골랐다고 느끼기 쉽다. ⓫ 스물네 가지라면 더 나은 것을 두고 왔다는 의심이 들고, 그 의심이 집에 가져온 잼의 즐거움을 망친다. ⓬ 문이 많이 열려 있으면 자유처럼 느껴지지만, 너무 많은 문 앞에 선 사람은 어느 문으로도 들어가지 못할 수 있다.",
+  "detail": {
+   "해석": "빈칸 (A)에 가장 알맞은 것은?",
+   "선지": "① continued 계속되었다 ② reversed 뒤집혔다 ③ disappeared 사라졌다 ④ repeated 되풀이되었다",
+   "근거": "빈칸 문장의 But, 앞 문장 ❺(큰 진열대에 더 많이 멈춤), 뒤 문장 ❼(작은 진열대 쪽이 훨씬 많이 삼).",
+   "왜 정답인가": "멈춘 사람은 큰 진열대가 많았는데(60 대 40) 산 사람은 작은 진열대가 많았습니다(약 33 대 3). 앞뒤 결과가 반대이므로 \"뒤집혔다\"입니다.",
+   "함정": "① continued와 ④ repeated는 But과 맞지 않습니다. ③ disappeared는 차이가 없어졌다는 뜻인데, ❼을 보면 차이가 오히려 반대 방향으로 더 커졌습니다.",
+   "기억할 것": "빈칸 문장에 But이 있으면 앞 문장과 반대 내용이고, 바로 뒤 문장이 그 구체적인 수치입니다. 앞뒤 수치를 직접 비교합니다."
+  }
+ },
+ {
+  "id": "sejong-s2-47",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 47,
+  "question": "What does the last sentence of the passage suggest?",
+  "choices": [
+   "Too many options can keep people from choosing at all.",
+   "People enjoy visiting large stores more than small ones.",
+   "Freedom is more valuable than satisfaction.",
+   "Customers should ask for advice before buying."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "It seems obvious that more choice is better. A store that sells thirty kinds of jam should please more customers than a store that sells six. Yet a famous experiment in a California supermarket suggested the opposite. Researchers set up a tasting table that displayed either twenty-four jams or six. The larger display attracted more shoppers: about sixty percent of passers-by stopped, compared with forty percent for the smaller one. But when it came to buying, the pattern (A) ______. Nearly a third of those who had seen six jams bought a jar, while only three percent of those who had faced twenty-four did so.\n\nWhy would abundance discourage us? One explanation is that every option we reject becomes a possible regret. With six jams, it is easy to feel that we picked well. With twenty-four, we suspect that a better one was left on the table, and that suspicion spoils the pleasure of the one we took home. Having many doors open feels like freedom, but a person standing before too many doors may never walk through any of them.",
+  "passage_ko": "❶ 선택지가 많을수록 좋다는 것은 당연해 보인다. ❷ 잼을 서른 가지 파는 가게가 여섯 가지 파는 가게보다 더 많은 손님을 만족시킬 것 같다. ❸ 그러나 캘리포니아의 한 슈퍼마켓에서 한 유명한 실험은 그 반대를 시사했다. ❹ 연구자들은 잼 스물네 가지 또는 여섯 가지를 진열한 시식대를 차렸다. ❺ 큰 진열대가 더 많은 손님을 끌었다. 지나가던 사람의 약 60퍼센트가 멈춰 섰고, 작은 진열대는 40퍼센트였다. ❻ 그러나 구매에 이르자 양상은 (A) 뒤집혔다. ❼ 여섯 가지를 본 사람은 거의 3분의 1이 한 병을 샀지만, 스물네 가지를 마주한 사람은 3퍼센트만 샀다. ❽ 풍요로움이 왜 우리를 망설이게 할까? ❾ 한 가지 설명은 우리가 버린 선택지 하나하나가 후회의 씨앗이 된다는 것이다. ❿ 여섯 가지라면 잘 골랐다고 느끼기 쉽다. ⓫ 스물네 가지라면 더 나은 것을 두고 왔다는 의심이 들고, 그 의심이 집에 가져온 잼의 즐거움을 망친다. ⓬ 문이 많이 열려 있으면 자유처럼 느껴지지만, 너무 많은 문 앞에 선 사람은 어느 문으로도 들어가지 못할 수 있다.",
+  "detail": {
+   "해석": "이 글의 마지막 문장이 시사하는 것은?",
+   "선지": "① 선택지가 너무 많으면 아예 고르지 못하게 될 수 있다. ② 사람들은 작은 가게보다 큰 가게에 가는 것을 더 즐긴다. ③ 자유는 만족보다 더 가치 있다. ④ 손님은 사기 전에 조언을 구해야 한다.",
+   "근거": "⓬(마지막 문장)과 실험 결과 ❼.",
+   "왜 정답인가": "\"문\"은 선택지의 비유입니다. 너무 많은 문 앞에 선 사람이 어느 문으로도 들어가지 못한다는 것은 선택지가 많으면 결정을 못 한다는 뜻이고, ❼에서 스물네 가지를 본 사람의 3퍼센트만 샀다는 결과와 같은 내용입니다.",
+   "함정": "③은 마지막 문장의 freedom을 그대로 가져왔지만, 글은 자유처럼 \"느껴질\" 뿐이라고 말합니다. ②는 ❺(큰 진열대에 더 많이 멈춤)를 가게 이야기로 바꾼 것입니다.",
+   "기억할 것": "비유로 끝나는 글은 비유의 대상(문 = 선택지)을 본문 단어로 바꿔 읽습니다. 2026학년도 기출 47번처럼 마지막 문장의 뜻을 묻는 유형입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-48",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 48,
+  "question": "According to the passage, which of the following is true?",
+  "choices": [
+   "More shoppers stopped at the table with six jams.",
+   "About thirty percent of those who saw twenty-four jams bought one.",
+   "Shoppers who saw fewer jams were more likely to buy.",
+   "The experiment was carried out in a jam factory."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "It seems obvious that more choice is better. A store that sells thirty kinds of jam should please more customers than a store that sells six. Yet a famous experiment in a California supermarket suggested the opposite. Researchers set up a tasting table that displayed either twenty-four jams or six. The larger display attracted more shoppers: about sixty percent of passers-by stopped, compared with forty percent for the smaller one. But when it came to buying, the pattern (A) ______. Nearly a third of those who had seen six jams bought a jar, while only three percent of those who had faced twenty-four did so.\n\nWhy would abundance discourage us? One explanation is that every option we reject becomes a possible regret. With six jams, it is easy to feel that we picked well. With twenty-four, we suspect that a better one was left on the table, and that suspicion spoils the pleasure of the one we took home. Having many doors open feels like freedom, but a person standing before too many doors may never walk through any of them.",
+  "passage_ko": "❶ 선택지가 많을수록 좋다는 것은 당연해 보인다. ❷ 잼을 서른 가지 파는 가게가 여섯 가지 파는 가게보다 더 많은 손님을 만족시킬 것 같다. ❸ 그러나 캘리포니아의 한 슈퍼마켓에서 한 유명한 실험은 그 반대를 시사했다. ❹ 연구자들은 잼 스물네 가지 또는 여섯 가지를 진열한 시식대를 차렸다. ❺ 큰 진열대가 더 많은 손님을 끌었다. 지나가던 사람의 약 60퍼센트가 멈춰 섰고, 작은 진열대는 40퍼센트였다. ❻ 그러나 구매에 이르자 양상은 (A) 뒤집혔다. ❼ 여섯 가지를 본 사람은 거의 3분의 1이 한 병을 샀지만, 스물네 가지를 마주한 사람은 3퍼센트만 샀다. ❽ 풍요로움이 왜 우리를 망설이게 할까? ❾ 한 가지 설명은 우리가 버린 선택지 하나하나가 후회의 씨앗이 된다는 것이다. ❿ 여섯 가지라면 잘 골랐다고 느끼기 쉽다. ⓫ 스물네 가지라면 더 나은 것을 두고 왔다는 의심이 들고, 그 의심이 집에 가져온 잼의 즐거움을 망친다. ⓬ 문이 많이 열려 있으면 자유처럼 느껴지지만, 너무 많은 문 앞에 선 사람은 어느 문으로도 들어가지 못할 수 있다.",
+  "detail": {
+   "해석": "글에 따르면 다음 중 옳은 것은?",
+   "선지": "① 잼 여섯 가지가 놓인 시식대에 더 많은 손님이 멈췄다. ② 스물네 가지를 본 사람의 약 30퍼센트가 잼을 샀다. ③ 더 적은 잼을 본 손님이 살 가능성이 더 높았다. ④ 실험은 잼 공장에서 이루어졌다.",
+   "근거": "❼ \"Nearly a third of those who had seen six jams bought a jar, while only three percent of those who had faced twenty-four did so.\"",
+   "왜 정답인가": "여섯 가지를 본 사람은 거의 3분의 1, 스물네 가지를 본 사람은 3퍼센트가 샀으므로 적게 본 쪽이 더 많이 샀습니다.",
+   "함정": "②는 숫자 두 개(a third, three percent)를 서로 바꿔 붙였습니다. ①은 ❺의 60퍼센트와 40퍼센트를 바꿨습니다. ④는 ❸의 supermarket을 factory로 바꿨습니다.",
+   "기억할 것": "수치가 둘 이상 나오는 지문은 어느 숫자가 어느 집단의 것인지 옆에 적어 둡니다. 오답은 숫자를 서로 바꿔서 만듭니다."
+  }
+ },
+ {
+  "id": "sejong-s2-49",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 49,
+  "question": "Why had earlier scholars failed to read hieroglyphs?",
+  "choices": [
+   "They had no examples of hieroglyphic writing to study.",
+   "They were not allowed to enter the temples.",
+   "They assumed that each sign represented an idea, not a sound.",
+   "They could not read ancient Greek."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "For more than a thousand years, no one could read the writing on Egypt's temples and tombs. Knowledge of hieroglyphs had died out by the fifth century, and later scholars could only guess. Many believed that each sign stood for an idea rather than a sound, a mistake that blocked progress for centuries.\n\nThe key appeared by accident. In 1799, French soldiers rebuilding a fort near the town of Rosetta found a broken slab of dark stone covered with writing. It carried the same decree, issued in 196 B.C. in honor of the young king Ptolemy V, in three scripts: hieroglyphs at the top, an everyday Egyptian script called Demotic in the middle, and Greek at the bottom. Because scholars could read Greek, the stone offered a way in. When the French were defeated in Egypt, the stone passed to the British, and it has been displayed in the British Museum since 1802.\n\nPossession of the stone, however, did not mean understanding it. The English scientist Thomas Young showed that the oval rings in the hieroglyphic text enclosed royal names and that some signs inside them represented sounds. But he assumed this was true only for foreign names. It was the Frenchman Jean-François Champollion who took the decisive step. Champollion knew Coptic, a late form of the Egyptian language still used in church services, and it allowed him to connect the signs with real Egyptian words. In 1822 he announced that hieroglyphs were a mixed system, using signs for both sounds and ideas. Within a decade, texts that had been silent for fourteen centuries could be read again.",
+  "passage_ko": "❶ 천 년이 넘도록 이집트의 신전과 무덤에 적힌 글을 아무도 읽지 못했다. ❷ 상형문자에 대한 지식은 5세기 무렵 끊겼고, 후대 학자들은 추측만 할 수 있었다. ❸ 많은 이들은 기호 하나하나가 소리가 아니라 관념을 나타낸다고 믿었는데, 이 착각이 수백 년 동안 진전을 가로막았다. ❹ 열쇠는 우연히 나타났다. ❺ 1799년, 로제타 마을 근처에서 요새를 다시 짓던 프랑스 병사들이 글자로 뒤덮인 깨진 검은 돌판을 발견했다. ❻ 거기에는 기원전 196년 어린 왕 프톨레마이오스 5세를 기려 내린 같은 포고문이 세 가지 문자로 적혀 있었다. 맨 위는 상형문자, 가운데는 데모틱이라는 일상용 이집트 문자, 맨 아래는 그리스어였다. ❼ 학자들이 그리스어를 읽을 수 있었으므로 그 돌은 들어갈 길을 열어 주었다. ❽ 프랑스가 이집트에서 패하자 돌은 영국으로 넘어갔고, 1802년부터 대영박물관에 전시되어 있다. ❾ 그러나 돌을 갖고 있다고 해서 이해한 것은 아니었다. ❿ 영국 과학자 토머스 영은 상형문자 본문의 타원형 테두리 안에 왕의 이름이 들어 있고 그 안의 일부 기호가 소리를 나타낸다는 것을 보였다. ⓫ 그러나 그는 이것이 외국 이름에만 해당한다고 생각했다. ⓬ 결정적인 한 걸음을 내디딘 사람은 프랑스인 장 프랑수아 샹폴리옹이었다. ⓭ 샹폴리옹은 교회 예배에서 여전히 쓰이던 후기 이집트어인 콥트어를 알았고, 덕분에 기호를 실제 이집트어 단어와 연결할 수 있었다. ⓮ 1822년 그는 상형문자가 소리 기호와 관념 기호를 함께 쓰는 혼합 체계라고 발표했다. ⓯ 10년도 지나지 않아, 1,400년 동안 침묵하던 글을 다시 읽을 수 있게 되었다.",
+  "detail": {
+   "해석": "이전의 학자들은 왜 상형문자를 읽지 못했는가?",
+   "선지": "① 연구할 상형문자 자료가 없었다. ② 신전에 들어가는 것이 허락되지 않았다. ③ 기호 하나하나가 소리가 아니라 관념을 나타낸다고 여겼다. ④ 고대 그리스어를 읽지 못했다.",
+   "근거": "❸ \"Many believed that each sign stood for an idea rather than a sound, a mistake that blocked progress for centuries.\"",
+   "왜 정답인가": "지문의 stood for → represented, rather than → not으로 바꿨을 뿐 거의 같은 문장입니다.",
+   "함정": "④는 ❼(학자들은 그리스어를 읽을 수 있었다)과 반대입니다. ①은 ❶에 신전과 무덤에 글이 있었다고 했으므로 틀립니다.",
+   "기억할 것": "Why 질문은 지문에서 원인을 나타내는 말(mistake, because, blocked)을 찾습니다. 세종대는 정답 선지가 지문과 한두 단어만 다릅니다."
+  }
+ },
+ {
+  "id": "sejong-s2-50",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 50,
+  "question": "What made the Rosetta Stone useful for decipherment?",
+  "choices": [
+   "It repeated one text in a language scholars already knew.",
+   "It was the oldest stone ever found in Egypt.",
+   "It contained a dictionary of hieroglyphic signs.",
+   "It had been written by Champollion's teacher."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "For more than a thousand years, no one could read the writing on Egypt's temples and tombs. Knowledge of hieroglyphs had died out by the fifth century, and later scholars could only guess. Many believed that each sign stood for an idea rather than a sound, a mistake that blocked progress for centuries.\n\nThe key appeared by accident. In 1799, French soldiers rebuilding a fort near the town of Rosetta found a broken slab of dark stone covered with writing. It carried the same decree, issued in 196 B.C. in honor of the young king Ptolemy V, in three scripts: hieroglyphs at the top, an everyday Egyptian script called Demotic in the middle, and Greek at the bottom. Because scholars could read Greek, the stone offered a way in. When the French were defeated in Egypt, the stone passed to the British, and it has been displayed in the British Museum since 1802.\n\nPossession of the stone, however, did not mean understanding it. The English scientist Thomas Young showed that the oval rings in the hieroglyphic text enclosed royal names and that some signs inside them represented sounds. But he assumed this was true only for foreign names. It was the Frenchman Jean-François Champollion who took the decisive step. Champollion knew Coptic, a late form of the Egyptian language still used in church services, and it allowed him to connect the signs with real Egyptian words. In 1822 he announced that hieroglyphs were a mixed system, using signs for both sounds and ideas. Within a decade, texts that had been silent for fourteen centuries could be read again.",
+  "passage_ko": "❶ 천 년이 넘도록 이집트의 신전과 무덤에 적힌 글을 아무도 읽지 못했다. ❷ 상형문자에 대한 지식은 5세기 무렵 끊겼고, 후대 학자들은 추측만 할 수 있었다. ❸ 많은 이들은 기호 하나하나가 소리가 아니라 관념을 나타낸다고 믿었는데, 이 착각이 수백 년 동안 진전을 가로막았다. ❹ 열쇠는 우연히 나타났다. ❺ 1799년, 로제타 마을 근처에서 요새를 다시 짓던 프랑스 병사들이 글자로 뒤덮인 깨진 검은 돌판을 발견했다. ❻ 거기에는 기원전 196년 어린 왕 프톨레마이오스 5세를 기려 내린 같은 포고문이 세 가지 문자로 적혀 있었다. 맨 위는 상형문자, 가운데는 데모틱이라는 일상용 이집트 문자, 맨 아래는 그리스어였다. ❼ 학자들이 그리스어를 읽을 수 있었으므로 그 돌은 들어갈 길을 열어 주었다. ❽ 프랑스가 이집트에서 패하자 돌은 영국으로 넘어갔고, 1802년부터 대영박물관에 전시되어 있다. ❾ 그러나 돌을 갖고 있다고 해서 이해한 것은 아니었다. ❿ 영국 과학자 토머스 영은 상형문자 본문의 타원형 테두리 안에 왕의 이름이 들어 있고 그 안의 일부 기호가 소리를 나타낸다는 것을 보였다. ⓫ 그러나 그는 이것이 외국 이름에만 해당한다고 생각했다. ⓬ 결정적인 한 걸음을 내디딘 사람은 프랑스인 장 프랑수아 샹폴리옹이었다. ⓭ 샹폴리옹은 교회 예배에서 여전히 쓰이던 후기 이집트어인 콥트어를 알았고, 덕분에 기호를 실제 이집트어 단어와 연결할 수 있었다. ⓮ 1822년 그는 상형문자가 소리 기호와 관념 기호를 함께 쓰는 혼합 체계라고 발표했다. ⓯ 10년도 지나지 않아, 1,400년 동안 침묵하던 글을 다시 읽을 수 있게 되었다.",
+  "detail": {
+   "해석": "로제타석이 해독에 쓸모 있었던 이유는?",
+   "선지": "① 학자들이 이미 아는 언어로 같은 글을 되풀이해 놓았다. ② 이집트에서 발견된 가장 오래된 돌이었다. ③ 상형문자 기호 사전이 들어 있었다. ④ 샹폴리옹의 스승이 쓴 것이었다.",
+   "근거": "❻ \"the same decree … in three scripts\"와 ❼ \"Because scholars could read Greek, the stone offered a way in.\"",
+   "왜 정답인가": "같은 포고문이 세 문자로 적혀 있었고 그중 그리스어는 읽을 수 있었으므로, 그리스어 부분을 실마리로 삼을 수 있었습니다.",
+   "함정": "③ 사전이 들어 있었다는 내용은 없습니다. 같은 글이 여러 문자로 있는 것과 사전은 다릅니다. ②와 ④는 지문에 없는 내용입니다.",
+   "기억할 것": "문제가 지문 순서대로 나옵니다. 49번 근거가 첫 문단이었으므로 50번 근거는 그 뒤(둘째 문단)에서 찾습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-51",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 51,
+  "question": "According to the passage, which of the following is NOT true?",
+  "choices": [
+   "French soldiers found the stone in 1799.",
+   "The stone has been kept in France since 1802.",
+   "Young recognized that the oval rings contained royal names.",
+   "Coptic was still used in church services."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "For more than a thousand years, no one could read the writing on Egypt's temples and tombs. Knowledge of hieroglyphs had died out by the fifth century, and later scholars could only guess. Many believed that each sign stood for an idea rather than a sound, a mistake that blocked progress for centuries.\n\nThe key appeared by accident. In 1799, French soldiers rebuilding a fort near the town of Rosetta found a broken slab of dark stone covered with writing. It carried the same decree, issued in 196 B.C. in honor of the young king Ptolemy V, in three scripts: hieroglyphs at the top, an everyday Egyptian script called Demotic in the middle, and Greek at the bottom. Because scholars could read Greek, the stone offered a way in. When the French were defeated in Egypt, the stone passed to the British, and it has been displayed in the British Museum since 1802.\n\nPossession of the stone, however, did not mean understanding it. The English scientist Thomas Young showed that the oval rings in the hieroglyphic text enclosed royal names and that some signs inside them represented sounds. But he assumed this was true only for foreign names. It was the Frenchman Jean-François Champollion who took the decisive step. Champollion knew Coptic, a late form of the Egyptian language still used in church services, and it allowed him to connect the signs with real Egyptian words. In 1822 he announced that hieroglyphs were a mixed system, using signs for both sounds and ideas. Within a decade, texts that had been silent for fourteen centuries could be read again.",
+  "passage_ko": "❶ 천 년이 넘도록 이집트의 신전과 무덤에 적힌 글을 아무도 읽지 못했다. ❷ 상형문자에 대한 지식은 5세기 무렵 끊겼고, 후대 학자들은 추측만 할 수 있었다. ❸ 많은 이들은 기호 하나하나가 소리가 아니라 관념을 나타낸다고 믿었는데, 이 착각이 수백 년 동안 진전을 가로막았다. ❹ 열쇠는 우연히 나타났다. ❺ 1799년, 로제타 마을 근처에서 요새를 다시 짓던 프랑스 병사들이 글자로 뒤덮인 깨진 검은 돌판을 발견했다. ❻ 거기에는 기원전 196년 어린 왕 프톨레마이오스 5세를 기려 내린 같은 포고문이 세 가지 문자로 적혀 있었다. 맨 위는 상형문자, 가운데는 데모틱이라는 일상용 이집트 문자, 맨 아래는 그리스어였다. ❼ 학자들이 그리스어를 읽을 수 있었으므로 그 돌은 들어갈 길을 열어 주었다. ❽ 프랑스가 이집트에서 패하자 돌은 영국으로 넘어갔고, 1802년부터 대영박물관에 전시되어 있다. ❾ 그러나 돌을 갖고 있다고 해서 이해한 것은 아니었다. ❿ 영국 과학자 토머스 영은 상형문자 본문의 타원형 테두리 안에 왕의 이름이 들어 있고 그 안의 일부 기호가 소리를 나타낸다는 것을 보였다. ⓫ 그러나 그는 이것이 외국 이름에만 해당한다고 생각했다. ⓬ 결정적인 한 걸음을 내디딘 사람은 프랑스인 장 프랑수아 샹폴리옹이었다. ⓭ 샹폴리옹은 교회 예배에서 여전히 쓰이던 후기 이집트어인 콥트어를 알았고, 덕분에 기호를 실제 이집트어 단어와 연결할 수 있었다. ⓮ 1822년 그는 상형문자가 소리 기호와 관념 기호를 함께 쓰는 혼합 체계라고 발표했다. ⓯ 10년도 지나지 않아, 1,400년 동안 침묵하던 글을 다시 읽을 수 있게 되었다.",
+  "detail": {
+   "해석": "글에 따르면 다음 중 옳지 않은 것은?",
+   "선지": "① 프랑스 병사들이 1799년에 그 돌을 발견했다. ② 그 돌은 1802년부터 프랑스에 보관되어 있다. ③ 영은 타원형 테두리 안에 왕의 이름이 들어 있음을 알아냈다. ④ 콥트어는 교회 예배에서 여전히 쓰였다.",
+   "근거": "❽ \"the stone passed to the British, and it has been displayed in the British Museum since 1802.\"",
+   "왜 정답인가": "돌은 영국으로 넘어가 대영박물관에 전시되어 있습니다. 선지 ②는 British Museum을 France로 한 단어만 바꿨습니다.",
+   "함정": "발견한 쪽이 프랑스 병사(①)이고 해독한 사람도 프랑스인이라 ②가 맞아 보입니다. ①은 ❺, ③은 ❿, ④는 ⓭에 그대로 있습니다.",
+   "기억할 것": "NOT 문제의 오답 선지는 지문과 거의 같고 한 단어만 다릅니다. 2026학년도 기출 51번(boarding → day)과 같은 방식입니다. 선지의 고유명사와 연도를 하나씩 대조합니다."
+  }
+ },
+ {
+  "id": "sejong-s2-52",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 52,
+  "question": "What did Champollion conclude in 1822?",
+  "choices": [
+   "Hieroglyphs were pictures without any link to language.",
+   "Only foreign names were spelled with sound signs.",
+   "Demotic was older than hieroglyphic writing.",
+   "Hieroglyphs combined signs for sounds with signs for ideas."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "For more than a thousand years, no one could read the writing on Egypt's temples and tombs. Knowledge of hieroglyphs had died out by the fifth century, and later scholars could only guess. Many believed that each sign stood for an idea rather than a sound, a mistake that blocked progress for centuries.\n\nThe key appeared by accident. In 1799, French soldiers rebuilding a fort near the town of Rosetta found a broken slab of dark stone covered with writing. It carried the same decree, issued in 196 B.C. in honor of the young king Ptolemy V, in three scripts: hieroglyphs at the top, an everyday Egyptian script called Demotic in the middle, and Greek at the bottom. Because scholars could read Greek, the stone offered a way in. When the French were defeated in Egypt, the stone passed to the British, and it has been displayed in the British Museum since 1802.\n\nPossession of the stone, however, did not mean understanding it. The English scientist Thomas Young showed that the oval rings in the hieroglyphic text enclosed royal names and that some signs inside them represented sounds. But he assumed this was true only for foreign names. It was the Frenchman Jean-François Champollion who took the decisive step. Champollion knew Coptic, a late form of the Egyptian language still used in church services, and it allowed him to connect the signs with real Egyptian words. In 1822 he announced that hieroglyphs were a mixed system, using signs for both sounds and ideas. Within a decade, texts that had been silent for fourteen centuries could be read again.",
+  "passage_ko": "❶ 천 년이 넘도록 이집트의 신전과 무덤에 적힌 글을 아무도 읽지 못했다. ❷ 상형문자에 대한 지식은 5세기 무렵 끊겼고, 후대 학자들은 추측만 할 수 있었다. ❸ 많은 이들은 기호 하나하나가 소리가 아니라 관념을 나타낸다고 믿었는데, 이 착각이 수백 년 동안 진전을 가로막았다. ❹ 열쇠는 우연히 나타났다. ❺ 1799년, 로제타 마을 근처에서 요새를 다시 짓던 프랑스 병사들이 글자로 뒤덮인 깨진 검은 돌판을 발견했다. ❻ 거기에는 기원전 196년 어린 왕 프톨레마이오스 5세를 기려 내린 같은 포고문이 세 가지 문자로 적혀 있었다. 맨 위는 상형문자, 가운데는 데모틱이라는 일상용 이집트 문자, 맨 아래는 그리스어였다. ❼ 학자들이 그리스어를 읽을 수 있었으므로 그 돌은 들어갈 길을 열어 주었다. ❽ 프랑스가 이집트에서 패하자 돌은 영국으로 넘어갔고, 1802년부터 대영박물관에 전시되어 있다. ❾ 그러나 돌을 갖고 있다고 해서 이해한 것은 아니었다. ❿ 영국 과학자 토머스 영은 상형문자 본문의 타원형 테두리 안에 왕의 이름이 들어 있고 그 안의 일부 기호가 소리를 나타낸다는 것을 보였다. ⓫ 그러나 그는 이것이 외국 이름에만 해당한다고 생각했다. ⓬ 결정적인 한 걸음을 내디딘 사람은 프랑스인 장 프랑수아 샹폴리옹이었다. ⓭ 샹폴리옹은 교회 예배에서 여전히 쓰이던 후기 이집트어인 콥트어를 알았고, 덕분에 기호를 실제 이집트어 단어와 연결할 수 있었다. ⓮ 1822년 그는 상형문자가 소리 기호와 관념 기호를 함께 쓰는 혼합 체계라고 발표했다. ⓯ 10년도 지나지 않아, 1,400년 동안 침묵하던 글을 다시 읽을 수 있게 되었다.",
+  "detail": {
+   "해석": "샹폴리옹은 1822년에 어떤 결론을 내렸는가?",
+   "선지": "① 상형문자는 언어와 관계없는 그림이었다. ② 외국 이름만 소리 기호로 적었다. ③ 데모틱이 상형문자보다 오래되었다. ④ 상형문자는 소리 기호와 관념 기호를 함께 썼다.",
+   "근거": "⓮ \"In 1822 he announced that hieroglyphs were a mixed system, using signs for both sounds and ideas.\"",
+   "왜 정답인가": "a mixed system을 combined로, both sounds and ideas를 signs for sounds with signs for ideas로 바꿨습니다.",
+   "함정": "②는 샹폴리옹이 아니라 영의 생각입니다(⓫). 누구의 주장인지를 바꾼 선지입니다. ①은 ❸의 옛 학자들의 착각에 가깝습니다.",
+   "기억할 것": "인물이 둘 이상 나오는 글은 누가 무엇을 했는지 표시해 둡니다. 영(이름 테두리, 외국 이름에만 소리) / 샹폴리옹(콥트어, 혼합 체계)."
+  }
+ },
+ {
+  "id": "sejong-s2-53",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 53,
+  "question": "Which of the following best states the main point of the passage?",
+  "choices": [
+   "A city has decided to close all of its schools to traffic permanently.",
+   "A trial that bans cars near schools has brought benefits but also objections.",
+   "Parents in one city are protesting against air pollution.",
+   "Shop owners have lost customers because of new parking rules."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "NORVALE — Every weekday at 8:15 a.m., a metal barrier swings across Linden Road, and for forty-five minutes the street outside Linden Primary School belongs to children. The same thing happens at 3 p.m. Norvale is one of a growing number of cities testing \"school streets,\" where cars are banned at drop-off and pick-up times.\n\nThe city council began the trial eighteen months ago at four schools and has since extended it to eleven. According to a report released by the council on Monday, the share of pupils walking or cycling to those schools rose from 46 percent to 61 percent, and levels of nitrogen dioxide at the school gates fell by nearly a quarter during the morning closure. \"We expected complaints from parents,\" said Councillor Dana Whitlock, who leads the program. \"What we got were requests from other schools to join.\"\n\nNot everyone is pleased. Residents of neighboring streets say the traffic has simply moved to their doors. \"The cars haven't vanished,\" said shop owner Paul Reyes. \"They've been (A) displaced.\" The council's own figures offer him some support: traffic on two nearby roads rose by about 8 percent, although it fell slightly across the wider area. Delivery drivers and carers who visit elderly residents have also asked for clearer rules on exemptions, which are currently granted only to residents of the closed streets and to vehicles carrying people with disabilities.\n\nThe council will vote next month on whether to make the scheme permanent. Whitlock says the decision should not rest on traffic counts alone. \"Ask the children,\" she said. \"They are the only ones who use the street on foot twice a day.\"",
+  "passage_ko": "❶ 노베일 — 평일 오전 8시 15분이면 린든 로드에 철제 차단기가 내려오고, 45분 동안 린든 초등학교 앞길은 아이들 차지가 된다. ❷ 오후 3시에도 같은 일이 벌어진다. ❸ 노베일은 등하교 시간에 차량 통행을 막는 \"스쿨 스트리트\"를 시험하는 도시 가운데 하나이며, 이런 도시는 늘고 있다. ❹ 시의회는 18개월 전 학교 네 곳에서 시범 사업을 시작했고 그 뒤 열한 곳으로 넓혔다. ❺ 시의회가 월요일에 낸 보고서에 따르면, 이 학교들에 걷거나 자전거로 통학하는 학생 비율은 46퍼센트에서 61퍼센트로 올랐고, 아침 통제 시간 동안 교문 앞 이산화질소 농도는 거의 4분의 1 줄었다. ❻ 사업을 이끄는 데이나 휘틀록 시의원은 \"학부모의 항의를 예상했다\"고 말했다. ❼ \"그런데 우리가 받은 것은 다른 학교들의 참여 요청이었다.\" ❽ 모두가 반기는 것은 아니다. ❾ 이웃 거리 주민들은 차량이 자기 집 앞으로 옮겨 왔을 뿐이라고 말한다. ❿ 가게 주인 폴 레예스는 \"차가 사라진 게 아니다\"라고 말했다. ⓫ \"(A) 다른 데로 밀려났을 뿐이다.\" ⓬ 시의회의 자체 수치도 그의 말을 어느 정도 뒷받침한다. 인근 도로 두 곳의 교통량은 약 8퍼센트 늘었다. 다만 더 넓은 지역 전체로는 조금 줄었다. ⓭ 배달 기사와 노인 가정을 방문하는 돌봄 종사자들도 예외 규정을 더 분명히 해 달라고 요청했는데, 현재 예외는 통제 구간 주민과 장애인을 태운 차량에만 인정된다. ⓮ 시의회는 다음 달 이 제도를 상시화할지 표결한다. ⓯ 휘틀록은 교통량 수치만으로 결정해서는 안 된다고 말한다. ⓰ 그녀는 \"아이들에게 물어보라\"고 말했다. ⓱ \"하루에 두 번 그 길을 걸어서 다니는 사람은 아이들뿐이다.\"",
+  "detail": {
+   "해석": "이 글의 요지로 가장 알맞은 것은?",
+   "선지": "① 한 도시가 모든 학교 주변의 차량 통행을 영구히 막기로 결정했다. ② 학교 근처 차량 통행을 막는 시범 사업이 이점을 가져왔지만 반대도 불러왔다. ③ 한 도시의 학부모들이 대기 오염에 항의하고 있다. ④ 가게 주인들이 새 주차 규정 때문에 손님을 잃었다.",
+   "근거": "둘째 문단(❺ 통학 방식 변화와 오염 감소)과 셋째 문단(❽ \"Not everyone is pleased.\" 이하).",
+   "왜 정답인가": "둘째 문단이 성과, 셋째 문단이 불만, 넷째 문단이 앞으로의 표결입니다. 성과와 반대를 함께 담은 선지가 요지입니다.",
+   "함정": "①은 ⓮과 다릅니다. 표결은 다음 달이고 아직 결정되지 않았습니다. ③은 ❻(학부모 항의를 예상했지만 없었다)과 반대입니다. ④의 가게 주인은 교통량을 말했을 뿐 손님 이야기는 하지 않았습니다.",
+   "기억할 것": "기사문의 요지는 한 문단만 담은 선지를 피합니다. \"Not everyone is pleased\" 같은 전환 문장이 있으면 양쪽을 모두 담은 선지가 답입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-54",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 54,
+  "question": "According to the council's report, what happened at the school gates during the morning closure?",
+  "choices": [
+   "The number of pupils fell by a quarter.",
+   "Traffic rose by about 8 percent.",
+   "Parents made more complaints.",
+   "Nitrogen dioxide levels dropped by nearly 25 percent."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "NORVALE — Every weekday at 8:15 a.m., a metal barrier swings across Linden Road, and for forty-five minutes the street outside Linden Primary School belongs to children. The same thing happens at 3 p.m. Norvale is one of a growing number of cities testing \"school streets,\" where cars are banned at drop-off and pick-up times.\n\nThe city council began the trial eighteen months ago at four schools and has since extended it to eleven. According to a report released by the council on Monday, the share of pupils walking or cycling to those schools rose from 46 percent to 61 percent, and levels of nitrogen dioxide at the school gates fell by nearly a quarter during the morning closure. \"We expected complaints from parents,\" said Councillor Dana Whitlock, who leads the program. \"What we got were requests from other schools to join.\"\n\nNot everyone is pleased. Residents of neighboring streets say the traffic has simply moved to their doors. \"The cars haven't vanished,\" said shop owner Paul Reyes. \"They've been (A) displaced.\" The council's own figures offer him some support: traffic on two nearby roads rose by about 8 percent, although it fell slightly across the wider area. Delivery drivers and carers who visit elderly residents have also asked for clearer rules on exemptions, which are currently granted only to residents of the closed streets and to vehicles carrying people with disabilities.\n\nThe council will vote next month on whether to make the scheme permanent. Whitlock says the decision should not rest on traffic counts alone. \"Ask the children,\" she said. \"They are the only ones who use the street on foot twice a day.\"",
+  "passage_ko": "❶ 노베일 — 평일 오전 8시 15분이면 린든 로드에 철제 차단기가 내려오고, 45분 동안 린든 초등학교 앞길은 아이들 차지가 된다. ❷ 오후 3시에도 같은 일이 벌어진다. ❸ 노베일은 등하교 시간에 차량 통행을 막는 \"스쿨 스트리트\"를 시험하는 도시 가운데 하나이며, 이런 도시는 늘고 있다. ❹ 시의회는 18개월 전 학교 네 곳에서 시범 사업을 시작했고 그 뒤 열한 곳으로 넓혔다. ❺ 시의회가 월요일에 낸 보고서에 따르면, 이 학교들에 걷거나 자전거로 통학하는 학생 비율은 46퍼센트에서 61퍼센트로 올랐고, 아침 통제 시간 동안 교문 앞 이산화질소 농도는 거의 4분의 1 줄었다. ❻ 사업을 이끄는 데이나 휘틀록 시의원은 \"학부모의 항의를 예상했다\"고 말했다. ❼ \"그런데 우리가 받은 것은 다른 학교들의 참여 요청이었다.\" ❽ 모두가 반기는 것은 아니다. ❾ 이웃 거리 주민들은 차량이 자기 집 앞으로 옮겨 왔을 뿐이라고 말한다. ❿ 가게 주인 폴 레예스는 \"차가 사라진 게 아니다\"라고 말했다. ⓫ \"(A) 다른 데로 밀려났을 뿐이다.\" ⓬ 시의회의 자체 수치도 그의 말을 어느 정도 뒷받침한다. 인근 도로 두 곳의 교통량은 약 8퍼센트 늘었다. 다만 더 넓은 지역 전체로는 조금 줄었다. ⓭ 배달 기사와 노인 가정을 방문하는 돌봄 종사자들도 예외 규정을 더 분명히 해 달라고 요청했는데, 현재 예외는 통제 구간 주민과 장애인을 태운 차량에만 인정된다. ⓮ 시의회는 다음 달 이 제도를 상시화할지 표결한다. ⓯ 휘틀록은 교통량 수치만으로 결정해서는 안 된다고 말한다. ⓰ 그녀는 \"아이들에게 물어보라\"고 말했다. ⓱ \"하루에 두 번 그 길을 걸어서 다니는 사람은 아이들뿐이다.\"",
+  "detail": {
+   "해석": "시의회 보고서에 따르면 아침 통제 시간 동안 교문 앞에서 어떤 일이 있었는가?",
+   "선지": "① 학생 수가 4분의 1 줄었다. ② 교통량이 약 8퍼센트 늘었다. ③ 학부모의 항의가 늘었다. ④ 이산화질소 농도가 거의 25퍼센트 떨어졌다.",
+   "근거": "❺ \"levels of nitrogen dioxide at the school gates fell by nearly a quarter during the morning closure\"",
+   "왜 정답인가": "nearly a quarter를 nearly 25 percent로, fell을 dropped로 바꿨습니다.",
+   "함정": "①은 a quarter를 가져와 주어를 학생 수로 바꿨습니다. ②의 8퍼센트는 교문 앞이 아니라 인근 도로 두 곳의 수치입니다(⓬).",
+   "기억할 것": "질문에 장소(at the school gates)와 시간(during the morning closure)이 있으면 지문에서 같은 표현을 찾아 그 문장만 봅니다. a quarter = 25 percent, a third = 약 33 percent."
+  }
+ },
+ {
+  "id": "sejong-s2-55",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 55,
+  "question": "What is the closest meaning of the underlined (A)?",
+  "choices": [
+   "moved elsewhere",
+   "reduced in number",
+   "banned completely",
+   "counted again"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "NORVALE — Every weekday at 8:15 a.m., a metal barrier swings across Linden Road, and for forty-five minutes the street outside Linden Primary School belongs to children. The same thing happens at 3 p.m. Norvale is one of a growing number of cities testing \"school streets,\" where cars are banned at drop-off and pick-up times.\n\nThe city council began the trial eighteen months ago at four schools and has since extended it to eleven. According to a report released by the council on Monday, the share of pupils walking or cycling to those schools rose from 46 percent to 61 percent, and levels of nitrogen dioxide at the school gates fell by nearly a quarter during the morning closure. \"We expected complaints from parents,\" said Councillor Dana Whitlock, who leads the program. \"What we got were requests from other schools to join.\"\n\nNot everyone is pleased. Residents of neighboring streets say the traffic has simply moved to their doors. \"The cars haven't vanished,\" said shop owner Paul Reyes. \"They've been (A) displaced.\" The council's own figures offer him some support: traffic on two nearby roads rose by about 8 percent, although it fell slightly across the wider area. Delivery drivers and carers who visit elderly residents have also asked for clearer rules on exemptions, which are currently granted only to residents of the closed streets and to vehicles carrying people with disabilities.\n\nThe council will vote next month on whether to make the scheme permanent. Whitlock says the decision should not rest on traffic counts alone. \"Ask the children,\" she said. \"They are the only ones who use the street on foot twice a day.\"",
+  "passage_ko": "❶ 노베일 — 평일 오전 8시 15분이면 린든 로드에 철제 차단기가 내려오고, 45분 동안 린든 초등학교 앞길은 아이들 차지가 된다. ❷ 오후 3시에도 같은 일이 벌어진다. ❸ 노베일은 등하교 시간에 차량 통행을 막는 \"스쿨 스트리트\"를 시험하는 도시 가운데 하나이며, 이런 도시는 늘고 있다. ❹ 시의회는 18개월 전 학교 네 곳에서 시범 사업을 시작했고 그 뒤 열한 곳으로 넓혔다. ❺ 시의회가 월요일에 낸 보고서에 따르면, 이 학교들에 걷거나 자전거로 통학하는 학생 비율은 46퍼센트에서 61퍼센트로 올랐고, 아침 통제 시간 동안 교문 앞 이산화질소 농도는 거의 4분의 1 줄었다. ❻ 사업을 이끄는 데이나 휘틀록 시의원은 \"학부모의 항의를 예상했다\"고 말했다. ❼ \"그런데 우리가 받은 것은 다른 학교들의 참여 요청이었다.\" ❽ 모두가 반기는 것은 아니다. ❾ 이웃 거리 주민들은 차량이 자기 집 앞으로 옮겨 왔을 뿐이라고 말한다. ❿ 가게 주인 폴 레예스는 \"차가 사라진 게 아니다\"라고 말했다. ⓫ \"(A) 다른 데로 밀려났을 뿐이다.\" ⓬ 시의회의 자체 수치도 그의 말을 어느 정도 뒷받침한다. 인근 도로 두 곳의 교통량은 약 8퍼센트 늘었다. 다만 더 넓은 지역 전체로는 조금 줄었다. ⓭ 배달 기사와 노인 가정을 방문하는 돌봄 종사자들도 예외 규정을 더 분명히 해 달라고 요청했는데, 현재 예외는 통제 구간 주민과 장애인을 태운 차량에만 인정된다. ⓮ 시의회는 다음 달 이 제도를 상시화할지 표결한다. ⓯ 휘틀록은 교통량 수치만으로 결정해서는 안 된다고 말한다. ⓰ 그녀는 \"아이들에게 물어보라\"고 말했다. ⓱ \"하루에 두 번 그 길을 걸어서 다니는 사람은 아이들뿐이다.\"",
+  "detail": {
+   "해석": "밑줄 친 (A)와 뜻이 가장 가까운 것은?",
+   "선지": "① 다른 곳으로 옮겨진 ② 수가 줄어든 ③ 완전히 금지된 ④ 다시 세어진",
+   "근거": "밑줄 앞 ❾ \"the traffic has simply moved to their doors\"와 ❿ \"The cars haven't vanished\".",
+   "왜 정답인가": "차가 사라진 것이 아니라 이웃 거리로 옮겨 왔다는 말을 한 단어로 줄인 것이 displaced입니다.",
+   "함정": "② reduced는 ❿(사라지지 않았다)과 맞지 않습니다. ③ banned는 글의 주제(차량 금지)와 어울려 보이지만, 말하는 사람은 금지의 결과를 이야기하고 있습니다.",
+   "기억할 것": "밑줄 단어의 뜻은 바로 앞 문장에 풀어져 있습니다. 2026학년도 기출 55번(quantifying → measuring)과 같은 유형입니다."
+  }
+ },
+ {
+  "id": "sejong-s2-56",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 56,
+  "question": "According to the passage, which of the following is NOT true?",
+  "choices": [
+   "The trial started at four schools.",
+   "Traffic increased on two nearby roads.",
+   "Delivery drivers are currently exempt from the ban.",
+   "The council has not yet decided whether to keep the scheme."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "NORVALE — Every weekday at 8:15 a.m., a metal barrier swings across Linden Road, and for forty-five minutes the street outside Linden Primary School belongs to children. The same thing happens at 3 p.m. Norvale is one of a growing number of cities testing \"school streets,\" where cars are banned at drop-off and pick-up times.\n\nThe city council began the trial eighteen months ago at four schools and has since extended it to eleven. According to a report released by the council on Monday, the share of pupils walking or cycling to those schools rose from 46 percent to 61 percent, and levels of nitrogen dioxide at the school gates fell by nearly a quarter during the morning closure. \"We expected complaints from parents,\" said Councillor Dana Whitlock, who leads the program. \"What we got were requests from other schools to join.\"\n\nNot everyone is pleased. Residents of neighboring streets say the traffic has simply moved to their doors. \"The cars haven't vanished,\" said shop owner Paul Reyes. \"They've been (A) displaced.\" The council's own figures offer him some support: traffic on two nearby roads rose by about 8 percent, although it fell slightly across the wider area. Delivery drivers and carers who visit elderly residents have also asked for clearer rules on exemptions, which are currently granted only to residents of the closed streets and to vehicles carrying people with disabilities.\n\nThe council will vote next month on whether to make the scheme permanent. Whitlock says the decision should not rest on traffic counts alone. \"Ask the children,\" she said. \"They are the only ones who use the street on foot twice a day.\"",
+  "passage_ko": "❶ 노베일 — 평일 오전 8시 15분이면 린든 로드에 철제 차단기가 내려오고, 45분 동안 린든 초등학교 앞길은 아이들 차지가 된다. ❷ 오후 3시에도 같은 일이 벌어진다. ❸ 노베일은 등하교 시간에 차량 통행을 막는 \"스쿨 스트리트\"를 시험하는 도시 가운데 하나이며, 이런 도시는 늘고 있다. ❹ 시의회는 18개월 전 학교 네 곳에서 시범 사업을 시작했고 그 뒤 열한 곳으로 넓혔다. ❺ 시의회가 월요일에 낸 보고서에 따르면, 이 학교들에 걷거나 자전거로 통학하는 학생 비율은 46퍼센트에서 61퍼센트로 올랐고, 아침 통제 시간 동안 교문 앞 이산화질소 농도는 거의 4분의 1 줄었다. ❻ 사업을 이끄는 데이나 휘틀록 시의원은 \"학부모의 항의를 예상했다\"고 말했다. ❼ \"그런데 우리가 받은 것은 다른 학교들의 참여 요청이었다.\" ❽ 모두가 반기는 것은 아니다. ❾ 이웃 거리 주민들은 차량이 자기 집 앞으로 옮겨 왔을 뿐이라고 말한다. ❿ 가게 주인 폴 레예스는 \"차가 사라진 게 아니다\"라고 말했다. ⓫ \"(A) 다른 데로 밀려났을 뿐이다.\" ⓬ 시의회의 자체 수치도 그의 말을 어느 정도 뒷받침한다. 인근 도로 두 곳의 교통량은 약 8퍼센트 늘었다. 다만 더 넓은 지역 전체로는 조금 줄었다. ⓭ 배달 기사와 노인 가정을 방문하는 돌봄 종사자들도 예외 규정을 더 분명히 해 달라고 요청했는데, 현재 예외는 통제 구간 주민과 장애인을 태운 차량에만 인정된다. ⓮ 시의회는 다음 달 이 제도를 상시화할지 표결한다. ⓯ 휘틀록은 교통량 수치만으로 결정해서는 안 된다고 말한다. ⓰ 그녀는 \"아이들에게 물어보라\"고 말했다. ⓱ \"하루에 두 번 그 길을 걸어서 다니는 사람은 아이들뿐이다.\"",
+  "detail": {
+   "해석": "글에 따르면 다음 중 옳지 않은 것은?",
+   "선지": "① 시범 사업은 학교 네 곳에서 시작했다. ② 인근 도로 두 곳의 교통량이 늘었다. ③ 배달 기사는 현재 통행 금지에서 예외다. ④ 시의회는 이 제도를 유지할지 아직 결정하지 않았다.",
+   "근거": "⓭ \"exemptions, which are currently granted only to residents of the closed streets and to vehicles carrying people with disabilities\"",
+   "왜 정답인가": "예외는 통제 구간 주민과 장애인을 태운 차량에만 인정됩니다. 배달 기사는 예외 규정을 분명히 해 달라고 \"요청한\" 쪽이므로 현재 예외가 아닙니다.",
+   "함정": "③은 ⓭에 delivery drivers와 exemptions가 한 문장에 있어서 맞아 보입니다. 요청했다(asked for)와 인정받았다(granted)를 구분해야 합니다. ①은 ❹, ②는 ⓬, ④는 ⓮과 일치합니다.",
+   "기억할 것": "한 문장에 같이 나온 단어끼리 묶은 선지를 조심합니다. only가 있으면 그 범위 밖은 모두 해당하지 않습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-57",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 57,
+  "question": "According to the passage, why are honeybees not the bees that need saving?",
+  "choices": [
+   "They can survive without flowers.",
+   "They live only in the countryside.",
+   "They are managed by people and their numbers have grown.",
+   "They do not carry any diseases."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Keeping honeybees on city rooftops has become a popular way for companies and residents to show that they care about nature. Hotels advertise their own honey, and offices install hives beside their solar panels. But a growing body of research suggests that the trend may be harming the very insects it is supposed to help.\n\nThe problem is that \"saving the bees\" is usually understood to mean saving honeybees, a single species that is managed by humans much as cattle are. Honeybees are not in danger of extinction; the number of managed hives worldwide has risen over the past half century. The bees that are in trouble are the wild ones — hundreds of species of bumblebees and solitary bees that nest in soil, dead wood, and hollow stems.\n\nIn a study of one European capital, researchers counted hives and surveyed flowers across the city. Over six years the number of hives had more than doubled, but the area of flowering plants had hardly changed. In districts with the most hives, the researchers recorded fewer wild bee species. A single hive can hold 50,000 bees, and the team estimated that in parts of the city there was simply not enough nectar and pollen to go around. \"It is like opening ten new restaurants on a street without adding a single customer,\" said ecologist Marta Lindqvist, who led the study. Managed bees can also pass diseases to wild ones when they visit the same flowers.\n\nBeekeepers' associations dispute the conclusions. They point out that the study shows a correlation, not proof that hives caused the decline, and that city beekeepers are often the people who campaign hardest for more green space.\n\nLindqvist does not call for a ban. Her advice to a company that wants to help is to plant before it buys bees: replace a lawn with wildflowers, leave some dead wood, stop using pesticides. \"A hive is a pet,\" she said. \"A meadow is conservation.\" Several cities are now considering limits on the number of hives per district, though none has yet decided how such limits would be enforced.",
+  "passage_ko": "❶ 도시 옥상에서 꿀벌을 기르는 일은 기업과 주민이 자연을 아낀다는 것을 보여 주는 인기 있는 방법이 되었다. ❷ 호텔은 자체 생산한 꿀을 광고하고, 사무실은 태양광 패널 옆에 벌통을 놓는다. ❸ 그러나 점점 늘어나는 연구들은 이 유행이 도우려던 바로 그 곤충에게 해를 끼칠 수 있다고 말한다. ❹ 문제는 \"벌을 구하자\"는 말이 보통 꿀벌을 구하자는 뜻으로 받아들여진다는 점인데, 꿀벌은 소와 마찬가지로 사람이 관리하는 단 하나의 종이다. ❺ 꿀벌은 멸종 위기에 있지 않다. 전 세계의 관리되는 벌통 수는 지난 반세기 동안 늘었다. ❻ 위기에 놓인 벌은 야생벌, 곧 흙, 죽은 나무, 속이 빈 줄기에 둥지를 트는 수백 종의 뒤영벌과 단독 생활 벌이다. ❼ 유럽의 한 수도를 대상으로 한 연구에서 연구자들은 도시 전역의 벌통을 세고 꽃을 조사했다. ❽ 6년 사이 벌통 수는 두 배 넘게 늘었지만 꽃 피는 식물의 면적은 거의 변하지 않았다. ❾ 벌통이 가장 많은 구역에서 연구자들은 더 적은 수의 야생벌 종을 기록했다. ❿ 벌통 하나에는 벌 5만 마리가 살 수 있고, 연구진은 도시 일부 지역에서는 모두에게 돌아갈 꿀과 꽃가루가 부족하다고 추정했다. ⓫ 연구를 이끈 생태학자 마르타 린드크비스트는 \"손님은 한 명도 늘지 않았는데 한 거리에 식당 열 곳을 새로 여는 것과 같다\"고 말했다. ⓬ 관리되는 벌은 같은 꽃을 찾을 때 야생벌에게 병을 옮길 수도 있다. ⓭ 양봉가 단체들은 이 결론에 이의를 제기한다. ⓮ 이들은 그 연구가 상관관계를 보여 줄 뿐 벌통이 감소를 일으켰다는 증거는 아니며, 도시 양봉가야말로 녹지를 늘리자고 가장 열심히 운동하는 사람들인 경우가 많다고 지적한다. ⓯ 린드크비스트는 금지를 요구하지 않는다. ⓰ 돕고 싶은 기업에 주는 그녀의 조언은 벌을 사기 전에 먼저 심으라는 것이다. 잔디밭을 야생화로 바꾸고, 죽은 나무를 조금 남겨 두고, 살충제 사용을 멈추라는 것이다. ⓱ 그녀는 \"벌통은 반려동물\"이라고 말했다. ⓲ \"꽃밭이 보전이다.\" ⓳ 현재 여러 도시가 구역별 벌통 수 제한을 검토하고 있지만, 그 제한을 어떻게 집행할지 정한 곳은 아직 없다.",
+  "detail": {
+   "해석": "글에 따르면 꿀벌이 구해야 할 벌이 아닌 이유는?",
+   "선지": "① 꽃 없이도 살 수 있다. ② 시골에서만 산다. ③ 사람이 관리하며 그 수가 늘었다. ④ 병을 전혀 옮기지 않는다.",
+   "근거": "❹ \"a single species that is managed by humans\"와 ❺ \"Honeybees are not in danger of extinction; the number of managed hives worldwide has risen\".",
+   "왜 정답인가": "꿀벌은 사람이 관리하는 종이고 벌통 수가 반세기 동안 늘어 멸종 위기가 아닙니다.",
+   "함정": "④는 ⓬(관리되는 벌이 야생벌에게 병을 옮길 수 있다)과 반대입니다. ②는 글의 배경이 도시 옥상이라 틀립니다.",
+   "기억할 것": "세미콜론 뒤는 앞 문장의 근거입니다. \"not in danger\" 뒤의 세미콜론 문장이 그대로 답의 근거가 됩니다."
+  }
+ },
+ {
+  "id": "sejong-s2-58",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 58,
+  "question": "What did the researchers find in districts with the most hives?",
+  "choices": [
+   "Fewer species of wild bees",
+   "A larger area of flowering plants",
+   "More honey produced per hive",
+   "Fewer complaints from residents"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Keeping honeybees on city rooftops has become a popular way for companies and residents to show that they care about nature. Hotels advertise their own honey, and offices install hives beside their solar panels. But a growing body of research suggests that the trend may be harming the very insects it is supposed to help.\n\nThe problem is that \"saving the bees\" is usually understood to mean saving honeybees, a single species that is managed by humans much as cattle are. Honeybees are not in danger of extinction; the number of managed hives worldwide has risen over the past half century. The bees that are in trouble are the wild ones — hundreds of species of bumblebees and solitary bees that nest in soil, dead wood, and hollow stems.\n\nIn a study of one European capital, researchers counted hives and surveyed flowers across the city. Over six years the number of hives had more than doubled, but the area of flowering plants had hardly changed. In districts with the most hives, the researchers recorded fewer wild bee species. A single hive can hold 50,000 bees, and the team estimated that in parts of the city there was simply not enough nectar and pollen to go around. \"It is like opening ten new restaurants on a street without adding a single customer,\" said ecologist Marta Lindqvist, who led the study. Managed bees can also pass diseases to wild ones when they visit the same flowers.\n\nBeekeepers' associations dispute the conclusions. They point out that the study shows a correlation, not proof that hives caused the decline, and that city beekeepers are often the people who campaign hardest for more green space.\n\nLindqvist does not call for a ban. Her advice to a company that wants to help is to plant before it buys bees: replace a lawn with wildflowers, leave some dead wood, stop using pesticides. \"A hive is a pet,\" she said. \"A meadow is conservation.\" Several cities are now considering limits on the number of hives per district, though none has yet decided how such limits would be enforced.",
+  "passage_ko": "❶ 도시 옥상에서 꿀벌을 기르는 일은 기업과 주민이 자연을 아낀다는 것을 보여 주는 인기 있는 방법이 되었다. ❷ 호텔은 자체 생산한 꿀을 광고하고, 사무실은 태양광 패널 옆에 벌통을 놓는다. ❸ 그러나 점점 늘어나는 연구들은 이 유행이 도우려던 바로 그 곤충에게 해를 끼칠 수 있다고 말한다. ❹ 문제는 \"벌을 구하자\"는 말이 보통 꿀벌을 구하자는 뜻으로 받아들여진다는 점인데, 꿀벌은 소와 마찬가지로 사람이 관리하는 단 하나의 종이다. ❺ 꿀벌은 멸종 위기에 있지 않다. 전 세계의 관리되는 벌통 수는 지난 반세기 동안 늘었다. ❻ 위기에 놓인 벌은 야생벌, 곧 흙, 죽은 나무, 속이 빈 줄기에 둥지를 트는 수백 종의 뒤영벌과 단독 생활 벌이다. ❼ 유럽의 한 수도를 대상으로 한 연구에서 연구자들은 도시 전역의 벌통을 세고 꽃을 조사했다. ❽ 6년 사이 벌통 수는 두 배 넘게 늘었지만 꽃 피는 식물의 면적은 거의 변하지 않았다. ❾ 벌통이 가장 많은 구역에서 연구자들은 더 적은 수의 야생벌 종을 기록했다. ❿ 벌통 하나에는 벌 5만 마리가 살 수 있고, 연구진은 도시 일부 지역에서는 모두에게 돌아갈 꿀과 꽃가루가 부족하다고 추정했다. ⓫ 연구를 이끈 생태학자 마르타 린드크비스트는 \"손님은 한 명도 늘지 않았는데 한 거리에 식당 열 곳을 새로 여는 것과 같다\"고 말했다. ⓬ 관리되는 벌은 같은 꽃을 찾을 때 야생벌에게 병을 옮길 수도 있다. ⓭ 양봉가 단체들은 이 결론에 이의를 제기한다. ⓮ 이들은 그 연구가 상관관계를 보여 줄 뿐 벌통이 감소를 일으켰다는 증거는 아니며, 도시 양봉가야말로 녹지를 늘리자고 가장 열심히 운동하는 사람들인 경우가 많다고 지적한다. ⓯ 린드크비스트는 금지를 요구하지 않는다. ⓰ 돕고 싶은 기업에 주는 그녀의 조언은 벌을 사기 전에 먼저 심으라는 것이다. 잔디밭을 야생화로 바꾸고, 죽은 나무를 조금 남겨 두고, 살충제 사용을 멈추라는 것이다. ⓱ 그녀는 \"벌통은 반려동물\"이라고 말했다. ⓲ \"꽃밭이 보전이다.\" ⓳ 현재 여러 도시가 구역별 벌통 수 제한을 검토하고 있지만, 그 제한을 어떻게 집행할지 정한 곳은 아직 없다.",
+  "detail": {
+   "해석": "연구자들은 벌통이 가장 많은 구역에서 무엇을 발견했는가?",
+   "선지": "① 더 적은 수의 야생벌 종 ② 더 넓은 꽃 피는 식물 면적 ③ 벌통당 더 많은 꿀 생산량 ④ 더 적은 주민 민원",
+   "근거": "❾ \"In districts with the most hives, the researchers recorded fewer wild bee species.\"",
+   "왜 정답인가": "질문의 \"districts with the most hives\"가 지문에 그대로 있고, 정답도 지문 표현 그대로입니다.",
+   "함정": "②는 ❽(꽃 면적은 거의 변하지 않았다)과 다릅니다. ③과 ④는 지문에 없는 내용입니다.",
+   "기억할 것": "질문의 구절이 지문에 그대로 있으면 그 문장에서 답이 끝납니다. 세종대는 이렇게 거의 그대로 나오는 문제가 한 세트에 여러 개 있습니다."
+  }
+ },
+ {
+  "id": "sejong-s2-59",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 59,
+  "question": "What do beekeepers' associations argue about the study?",
+  "choices": [
+   "It counted the hives incorrectly.",
+   "It was paid for by pesticide companies.",
+   "It ignored bees outside Europe.",
+   "It does not prove that hives caused the decline."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Keeping honeybees on city rooftops has become a popular way for companies and residents to show that they care about nature. Hotels advertise their own honey, and offices install hives beside their solar panels. But a growing body of research suggests that the trend may be harming the very insects it is supposed to help.\n\nThe problem is that \"saving the bees\" is usually understood to mean saving honeybees, a single species that is managed by humans much as cattle are. Honeybees are not in danger of extinction; the number of managed hives worldwide has risen over the past half century. The bees that are in trouble are the wild ones — hundreds of species of bumblebees and solitary bees that nest in soil, dead wood, and hollow stems.\n\nIn a study of one European capital, researchers counted hives and surveyed flowers across the city. Over six years the number of hives had more than doubled, but the area of flowering plants had hardly changed. In districts with the most hives, the researchers recorded fewer wild bee species. A single hive can hold 50,000 bees, and the team estimated that in parts of the city there was simply not enough nectar and pollen to go around. \"It is like opening ten new restaurants on a street without adding a single customer,\" said ecologist Marta Lindqvist, who led the study. Managed bees can also pass diseases to wild ones when they visit the same flowers.\n\nBeekeepers' associations dispute the conclusions. They point out that the study shows a correlation, not proof that hives caused the decline, and that city beekeepers are often the people who campaign hardest for more green space.\n\nLindqvist does not call for a ban. Her advice to a company that wants to help is to plant before it buys bees: replace a lawn with wildflowers, leave some dead wood, stop using pesticides. \"A hive is a pet,\" she said. \"A meadow is conservation.\" Several cities are now considering limits on the number of hives per district, though none has yet decided how such limits would be enforced.",
+  "passage_ko": "❶ 도시 옥상에서 꿀벌을 기르는 일은 기업과 주민이 자연을 아낀다는 것을 보여 주는 인기 있는 방법이 되었다. ❷ 호텔은 자체 생산한 꿀을 광고하고, 사무실은 태양광 패널 옆에 벌통을 놓는다. ❸ 그러나 점점 늘어나는 연구들은 이 유행이 도우려던 바로 그 곤충에게 해를 끼칠 수 있다고 말한다. ❹ 문제는 \"벌을 구하자\"는 말이 보통 꿀벌을 구하자는 뜻으로 받아들여진다는 점인데, 꿀벌은 소와 마찬가지로 사람이 관리하는 단 하나의 종이다. ❺ 꿀벌은 멸종 위기에 있지 않다. 전 세계의 관리되는 벌통 수는 지난 반세기 동안 늘었다. ❻ 위기에 놓인 벌은 야생벌, 곧 흙, 죽은 나무, 속이 빈 줄기에 둥지를 트는 수백 종의 뒤영벌과 단독 생활 벌이다. ❼ 유럽의 한 수도를 대상으로 한 연구에서 연구자들은 도시 전역의 벌통을 세고 꽃을 조사했다. ❽ 6년 사이 벌통 수는 두 배 넘게 늘었지만 꽃 피는 식물의 면적은 거의 변하지 않았다. ❾ 벌통이 가장 많은 구역에서 연구자들은 더 적은 수의 야생벌 종을 기록했다. ❿ 벌통 하나에는 벌 5만 마리가 살 수 있고, 연구진은 도시 일부 지역에서는 모두에게 돌아갈 꿀과 꽃가루가 부족하다고 추정했다. ⓫ 연구를 이끈 생태학자 마르타 린드크비스트는 \"손님은 한 명도 늘지 않았는데 한 거리에 식당 열 곳을 새로 여는 것과 같다\"고 말했다. ⓬ 관리되는 벌은 같은 꽃을 찾을 때 야생벌에게 병을 옮길 수도 있다. ⓭ 양봉가 단체들은 이 결론에 이의를 제기한다. ⓮ 이들은 그 연구가 상관관계를 보여 줄 뿐 벌통이 감소를 일으켰다는 증거는 아니며, 도시 양봉가야말로 녹지를 늘리자고 가장 열심히 운동하는 사람들인 경우가 많다고 지적한다. ⓯ 린드크비스트는 금지를 요구하지 않는다. ⓰ 돕고 싶은 기업에 주는 그녀의 조언은 벌을 사기 전에 먼저 심으라는 것이다. 잔디밭을 야생화로 바꾸고, 죽은 나무를 조금 남겨 두고, 살충제 사용을 멈추라는 것이다. ⓱ 그녀는 \"벌통은 반려동물\"이라고 말했다. ⓲ \"꽃밭이 보전이다.\" ⓳ 현재 여러 도시가 구역별 벌통 수 제한을 검토하고 있지만, 그 제한을 어떻게 집행할지 정한 곳은 아직 없다.",
+  "detail": {
+   "해석": "양봉가 단체들은 그 연구에 대해 무엇을 주장하는가?",
+   "선지": "① 벌통 수를 잘못 셌다. ② 살충제 회사가 비용을 댔다. ③ 유럽 밖의 벌을 무시했다. ④ 벌통이 감소를 일으켰다는 것을 증명하지 못한다.",
+   "근거": "⓮ \"the study shows a correlation, not proof that hives caused the decline\"",
+   "왜 정답인가": "상관관계일 뿐 인과의 증거가 아니라는 주장입니다. 지문의 not proof를 does not prove로 바꿨습니다.",
+   "함정": "①과 ②는 연구를 비판할 때 흔히 나올 법한 말이지만 지문에 없습니다. 상식으로 고르면 틀립니다.",
+   "기억할 것": "correlation(상관관계)과 causation(인과관계)의 구분은 과학 기사 지문에 자주 나옵니다. 반론 문단은 dispute, point out, argue 뒤를 봅니다."
+  }
+ },
+ {
+  "id": "sejong-s2-60",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 60,
+  "question": "What does Lindqvist advise a company that wants to help bees?",
+  "choices": [
+   "To buy as many hives as possible",
+   "To create habitat such as wildflowers before getting bees",
+   "To move its hives to the countryside",
+   "To support a ban on city beekeeping"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Keeping honeybees on city rooftops has become a popular way for companies and residents to show that they care about nature. Hotels advertise their own honey, and offices install hives beside their solar panels. But a growing body of research suggests that the trend may be harming the very insects it is supposed to help.\n\nThe problem is that \"saving the bees\" is usually understood to mean saving honeybees, a single species that is managed by humans much as cattle are. Honeybees are not in danger of extinction; the number of managed hives worldwide has risen over the past half century. The bees that are in trouble are the wild ones — hundreds of species of bumblebees and solitary bees that nest in soil, dead wood, and hollow stems.\n\nIn a study of one European capital, researchers counted hives and surveyed flowers across the city. Over six years the number of hives had more than doubled, but the area of flowering plants had hardly changed. In districts with the most hives, the researchers recorded fewer wild bee species. A single hive can hold 50,000 bees, and the team estimated that in parts of the city there was simply not enough nectar and pollen to go around. \"It is like opening ten new restaurants on a street without adding a single customer,\" said ecologist Marta Lindqvist, who led the study. Managed bees can also pass diseases to wild ones when they visit the same flowers.\n\nBeekeepers' associations dispute the conclusions. They point out that the study shows a correlation, not proof that hives caused the decline, and that city beekeepers are often the people who campaign hardest for more green space.\n\nLindqvist does not call for a ban. Her advice to a company that wants to help is to plant before it buys bees: replace a lawn with wildflowers, leave some dead wood, stop using pesticides. \"A hive is a pet,\" she said. \"A meadow is conservation.\" Several cities are now considering limits on the number of hives per district, though none has yet decided how such limits would be enforced.",
+  "passage_ko": "❶ 도시 옥상에서 꿀벌을 기르는 일은 기업과 주민이 자연을 아낀다는 것을 보여 주는 인기 있는 방법이 되었다. ❷ 호텔은 자체 생산한 꿀을 광고하고, 사무실은 태양광 패널 옆에 벌통을 놓는다. ❸ 그러나 점점 늘어나는 연구들은 이 유행이 도우려던 바로 그 곤충에게 해를 끼칠 수 있다고 말한다. ❹ 문제는 \"벌을 구하자\"는 말이 보통 꿀벌을 구하자는 뜻으로 받아들여진다는 점인데, 꿀벌은 소와 마찬가지로 사람이 관리하는 단 하나의 종이다. ❺ 꿀벌은 멸종 위기에 있지 않다. 전 세계의 관리되는 벌통 수는 지난 반세기 동안 늘었다. ❻ 위기에 놓인 벌은 야생벌, 곧 흙, 죽은 나무, 속이 빈 줄기에 둥지를 트는 수백 종의 뒤영벌과 단독 생활 벌이다. ❼ 유럽의 한 수도를 대상으로 한 연구에서 연구자들은 도시 전역의 벌통을 세고 꽃을 조사했다. ❽ 6년 사이 벌통 수는 두 배 넘게 늘었지만 꽃 피는 식물의 면적은 거의 변하지 않았다. ❾ 벌통이 가장 많은 구역에서 연구자들은 더 적은 수의 야생벌 종을 기록했다. ❿ 벌통 하나에는 벌 5만 마리가 살 수 있고, 연구진은 도시 일부 지역에서는 모두에게 돌아갈 꿀과 꽃가루가 부족하다고 추정했다. ⓫ 연구를 이끈 생태학자 마르타 린드크비스트는 \"손님은 한 명도 늘지 않았는데 한 거리에 식당 열 곳을 새로 여는 것과 같다\"고 말했다. ⓬ 관리되는 벌은 같은 꽃을 찾을 때 야생벌에게 병을 옮길 수도 있다. ⓭ 양봉가 단체들은 이 결론에 이의를 제기한다. ⓮ 이들은 그 연구가 상관관계를 보여 줄 뿐 벌통이 감소를 일으켰다는 증거는 아니며, 도시 양봉가야말로 녹지를 늘리자고 가장 열심히 운동하는 사람들인 경우가 많다고 지적한다. ⓯ 린드크비스트는 금지를 요구하지 않는다. ⓰ 돕고 싶은 기업에 주는 그녀의 조언은 벌을 사기 전에 먼저 심으라는 것이다. 잔디밭을 야생화로 바꾸고, 죽은 나무를 조금 남겨 두고, 살충제 사용을 멈추라는 것이다. ⓱ 그녀는 \"벌통은 반려동물\"이라고 말했다. ⓲ \"꽃밭이 보전이다.\" ⓳ 현재 여러 도시가 구역별 벌통 수 제한을 검토하고 있지만, 그 제한을 어떻게 집행할지 정한 곳은 아직 없다.",
+  "detail": {
+   "해석": "린드크비스트는 벌을 돕고 싶은 기업에 무엇을 조언하는가?",
+   "선지": "① 벌통을 최대한 많이 사라. ② 벌을 들이기 전에 야생화 같은 서식지를 만들어라. ③ 벌통을 시골로 옮겨라. ④ 도시 양봉 금지를 지지하라.",
+   "근거": "⓰ \"Her advice … is to plant before it buys bees: replace a lawn with wildflowers, leave some dead wood, stop using pesticides.\"",
+   "왜 정답인가": "\"벌을 사기 전에 먼저 심으라\"는 조언입니다. 야생화, 죽은 나무는 ❻에서 말한 야생벌의 서식지입니다.",
+   "함정": "④는 ⓯(금지를 요구하지 않는다)과 반대입니다. ①은 글 전체의 주장과 반대입니다.",
+   "기억할 것": "마지막 문단의 조언·결론을 묻는 문제는 콜론(:) 뒤의 나열을 봅니다. 문제가 지문 순서대로 나오므로 60번의 근거는 마지막 문단입니다."
+  }
  }
 ]
