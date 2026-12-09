@@ -162,3 +162,12 @@ td .sub .pill.clash{font-size:11px}
 
 .bdg.k1{background:var(--ok-soft);color:var(--ok);border:1px solid var(--ok)}.bdg.k2{background:#fff6dc;color:#8a6400;border:1px solid #d9b44a}.bdg.k3{background:#efe3f5;color:#7a3f98;border:1px solid #b78ccc}
 .srcp.mix{background:#fff6dc;color:#8a6400}
+
+/* 모집인원 표: 행간을 줄이고 짧은 칸은 줄바꿈하지 않음 */
+#hcTbl{font-size:13.5px}
+#hcTbl th,#hcTbl td{padding:7px 12px;line-height:1.38}
+#hcTbl td:nth-child(1),#hcTbl td:nth-child(4){white-space:nowrap}
+#hcTbl td:nth-child(2),#hcTbl td:nth-child(3){width:128px;white-space:nowrap}
+#hcTbl td:nth-child(5){width:33%}
+#hcTbl td:nth-child(6){width:33%;color:var(--muted)}
+#hcTbl tbody tr:nth-child(even) td{background:rgba(0,0,0,.018)}

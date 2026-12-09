@@ -133,7 +133,7 @@ function viewSchedule(){
 }
 function viewHeadcount(){
   return `<a class="back" href="#home">← 홈</a><h2>학교별 모집인원 (일반편입)</h2><p class="muted">숫자는 일반편입 정원 내 인원. 원본은 <code>data/schools.json</code>의 hc 항목.</p>
-  <div class="tbl"><table><thead><tr><th>학교</th><th class="n">경영</th><th class="n">경제</th><th>종교</th><th>경영 유사학과</th><th>비고</th></tr></thead><tbody>
+  <div class="tbl"><table id="hcTbl"><thead><tr><th>학교</th><th class="n">경영</th><th class="n">경제</th><th>종교</th><th>경영 유사학과</th><th>비고</th></tr></thead><tbody>
   ${S.schools.map(s=>`<tr><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a></td><td class="n">${esc(s.hc.biz)}</td><td class="n">${esc(s.hc.econ)}</td><td>${esc(s.hc.rel)}</td><td>${esc(s.hc.similar)}</td><td>${esc(s.hc.note)}</td></tr>`).join('')}
   </tbody></table></div>`;
 }
