@@ -78,7 +78,7 @@ function viewHome(){
   </div>
   <div class="sec">학교별 분석<small>어휘·동의어 · 문법 · 독해 · 팁 · 연습문제</small></div>
   <div class="grid">${S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date)).map(s=>card('school-'+s.id,applied(s.id)?'✅':skipped(s.id)?'➖':'🏫',s.name,`필기 ${esc(s.exam_date.slice(5).replace('-','.'))} · ${ddayTxt(s.exam_date)}${applied(s.id)?' · 지원':skipped(s.id)?' · 지원 안 함':''}${clash(s.id).length?`<br><span class="clashtxt">⚠ ${esc(clash(s.id).join('·'))}와 시험일 겹침</span>`:''}`,applied(s.id)?true:skipped(s.id)?'off':false,'열기',s.id)).join('')}</div>
-  <p class="muted legend"><span class="bdg b1">기출 분석</span> 어휘·문법·독해 분석이 들어 있음 <span class="bdg b2">예상문제</span> 풀 수 있는 세트 문항 수 <span class="bdg b3">해설</span> 문항별 해석·근거·함정 포함 <span class="bdg b4">예상단어</span> 2027 예상 단어 시험지 문항 수 · 표시가 없는 학교는 일정·인원 정보만 있습니다.</p>
+  <p class="muted legend"><span class="bdg b1">기출 분석</span> 어휘·문법·독해 분석이 들어 있음 <span class="bdg b2">예상문제</span> 풀 수 있는 세트 문항 수 <span class="bdg b4">예상단어</span> 2027 예상 단어 시험지 문항 수 · 표시가 없는 학교는 일정·인원 정보만 있습니다.</p>
   <div class="sec">공통 학습</div>
   <div class="grid">
    ${card('vocab','🔤','필수 어휘 · 동의어','학교 구분 없이 외울 것')}
@@ -102,7 +102,7 @@ function fillBadges(){
   document.querySelectorAll('.badges[data-sid]').forEach(async el=>{
     const m=await schoolMeta(el.dataset.sid);
     const ks=sch(el.dataset.sid)?.key_src;const kc=ks&&{'학교 정답':'k1','학교 정답 + AI 풀이':'k2','AI 풀이':'k3'}[ks.label];
-    el.innerHTML=(m.analysis?'<span class="bdg b1">기출 분석</span>':'')+(m.nq?`<span class="bdg b2">예상문제 ${m.nsets}세트 · ${m.nq}문항</span>`:'')+(m.detail?'<span class="bdg b3">해설</span>':'')+(m.nw?`<span class="bdg b4">예상단어 1세트 · ${m.nw}문항</span>`:'');
+    el.innerHTML=(m.analysis?'<span class="bdg b1">기출 분석</span>':'')+(m.nq?`<span class="bdg b2">예상문제 ${m.nsets}세트 · ${m.nq}문항</span>`:'')+(m.nw?`<span class="bdg b4">예상단어 1세트 · ${m.nw}문항</span>`:'');
   });
 }
 /* ---------- 목록류 ---------- */
