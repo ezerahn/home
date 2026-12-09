@@ -267,8 +267,8 @@ function runQuiz(box,all){
       if(box.querySelector('.opt.right,.opt.wrong'))return;const k=+b.dataset.k,ok=k===q.answer;
       b.classList.add(ok?'right':'wrong');if(!ok)box.querySelectorAll('.opt')[q.answer].classList.add('right');
       if(ok&&!done.has(q.id)){score++;done.add(q.id)}
-      const d=q.detail||{};const rows=[['해석',d['해석']],['선지 뜻',d['선지']],['근거',d['근거']],['단서',d['단서 위치']],['함정',d['함정']]].filter(r=>r[1]);
-      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`+(rows.length?`<dl class="expl">${rows.map(r=>`<dt class="k-${r[0][0]}">${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`:'')+(q.passage_ko?`<details class="pko"><summary>지문 해석 보기 (번호는 문장 순서)</summary><div>${esc(q.passage_ko)}</div></details>`:'')});
+      const d=q.detail||{};const rows=[['해석',d['해석']],['완성 문장',d['완성 문장']],['관계',d['관계']],['선지 뜻',d['선지']],['선지 대입',d['선지 대입']],['근거',d['근거']],['단서',d['단서 위치']],['규칙',d['규칙']],['왜 정답',d['왜 정답인가']],['왜 틀렸나',d['왜 틀렸나']],['나머지',d['나머지']],['함정',d['함정']],['기억할 것',d['기억할 것']]].filter(r=>r[1]);
+      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`+(rows.length?`<dl class="expl">${rows.map(r=>`<dt class="k-${r[0]==='함정'?'함':r[0]==='기억할 것'?'기':r[0][0]}">${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`:'')+(q.passage_ko?`<details class="pko"><summary>지문 해석 보기 (번호는 문장 순서)</summary><div>${esc(q.passage_ko)}</div></details>`:'')});
     $('#next').onclick=()=>{i=(i+1)%items.length;draw()};$('#prev').onclick=()=>{i=(i-1+items.length)%items.length;draw()};
   };draw();
 }

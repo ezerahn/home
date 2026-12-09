@@ -1,1 +1,1372 @@
-[]
+[
+ {
+  "id": "sejong-s1-1",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 1,
+  "question": "The witness's testimony was so ______ that the jury could not decide whom to believe.",
+  "choices": [
+   "lucid",
+   "equivocal",
+   "candid",
+   "succinct"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 증인의 증언은 너무 모호해서 배심원단은 누구를 믿어야 할지 결정할 수 없었다.",
+   "선지": "① lucid 명쾌한 ② equivocal 모호한, 이렇게도 저렇게도 해석되는 ③ candid 솔직한 ④ succinct 간결한",
+   "근거": "빈칸 뒤의 \"that the jury could not decide whom to believe\". so ~ that 구문이므로 that 뒤의 결과를 만든 원인이 빈칸입니다.",
+   "왜 정답인가": "배심원이 판단하지 못했다는 결과가 나오려면 증언이 분명하지 않아야 합니다.",
+   "함정": "① lucid, ③ candid, ④ succinct는 모두 증언을 칭찬하는 말입니다. \"증언\"과 자주 어울리는 단어라서 끌리지만, 결과(판단 불가)와 반대 방향입니다.",
+   "기억할 것": "so ~ that이 보이면 that 뒤를 먼저 읽습니다. 긍정 결과면 긍정 단어, 부정 결과면 부정 단어입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-2",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 2,
+  "question": "After years of neglect, the once-grand theater had fallen into ______, with a leaking roof and broken seats.",
+  "choices": [
+   "disrepair",
+   "affluence",
+   "prominence",
+   "litigation"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "여러 해 방치된 끝에, 한때 웅장했던 그 극장은 지붕이 새고 좌석이 부서진 채 황폐해졌다.",
+   "선지": "① disrepair 황폐, 파손 상태 ② affluence 부유함 ③ prominence 명성 ④ litigation 소송",
+   "근거": "빈칸 앞의 \"After years of neglect\"와 빈칸 뒤의 \"with a leaking roof and broken seats\".",
+   "왜 정답인가": "fall into disrepair는 \"낡아서 못 쓰게 되다\"라는 굳어진 표현입니다. 뒤의 새는 지붕과 부서진 좌석이 그 상태를 설명합니다.",
+   "함정": "③ prominence는 once-grand(한때 웅장했던)와 연결되어 보이지만, 문장은 지금의 나쁜 상태를 말합니다. fall into는 나쁜 상태와 함께 씁니다(fall into decay, fall into debt).",
+   "기억할 것": "with + 명사 + 분사/형용사는 앞 단어의 구체적 모습을 보여 주는 단서입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-3",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 3,
+  "question": "The new evidence ______ the scientist's theory, which had been dismissed by her peers for a decade.",
+  "choices": [
+   "corroborated",
+   "squandered",
+   "abdicated",
+   "embezzled"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "새 증거는 동료들에게 10년 동안 무시당해 온 그 과학자의 이론을 뒷받침했다.",
+   "선지": "① corroborated 확증했다, 뒷받침했다 ② squandered 낭비했다 ③ abdicated (왕위·책임을) 내려놓았다 ④ embezzled 횡령했다",
+   "근거": "주어 \"The new evidence\"와 목적어 \"theory\". 증거가 이론에 할 수 있는 일은 뒷받침하거나 반박하는 것입니다.",
+   "왜 정답인가": "선지 중 증거와 이론을 잇는 동사는 corroborate뿐입니다.",
+   "함정": "빈칸 뒤 \"dismissed\"(무시당한) 때문에 부정적인 단어를 고르고 싶어집니다. 그러나 dismissed는 과거의 평가이고, new evidence가 그 상황을 뒤집는 구조입니다. 나머지 세 단어는 목적어로 돈·권력을 취하므로 theory와 어울리지 않습니다.",
+   "기억할 것": "동사 빈칸은 주어와 목적어의 짝을 먼저 봅니다. 2026학년도 기출의 vindicated(정당함을 입증했다)와 같은 방향의 단어입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-4",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 4,
+  "question": "Some plants are ______, meaning they complete their entire life cycle within a single growing season.",
+  "choices": [
+   "perennial",
+   "deciduous",
+   "annual",
+   "nocturnal"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "어떤 식물은 한해살이다. 즉 한 번의 생장기 안에 전체 생활 주기를 마친다.",
+   "선지": "① perennial 여러해살이의 ② deciduous 낙엽성의 ③ annual 한해살이의 ④ nocturnal 야 행성의",
+   "근거": "빈칸 뒤의 \"meaning they complete their entire life cycle within a single growing season\". 뜻풀이가 그대로 주어졌습니다.",
+   "왜 정답인가": "\"한 번의 생장기 안에 생애를 마친다\"가 annual의 정의입니다.",
+   "함정": "① perennial은 식물 용어라 가장 헷갈리지만 뜻이 정반대(여러 해 사는)입니다. ② deciduous도 식물 용어이나 잎이 지는 것과 관련됩니다.",
+   "기억할 것": "세종대 어휘에는 meaning, that is, which means 뒤에 뜻풀이가 붙는 문제가 자주 나 옵니다(innate, ineffable, onomatopoeic). 뜻풀이를 먼저 읽고 선지를 고릅니다."
+  }
+ },
+ {
+  "id": "sejong-s1-5",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 5,
+  "question": "The government decided to ______ the outdated law, which had not been enforced for half a century.",
+  "choices": [
+   "ratify",
+   "repeal",
+   "incur",
+   "bolster"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "정부는 반세기 동안 집행되지 않은 그 낡은 법을 폐지하기로 결정했다.",
+   "선지": "① ratify 비준하다 ② repeal 폐지하다 ③ incur (손해·비용을) 입다 ④ bolster 강화하다",
+   "근거": "목적어 \"the outdated law\"와 빈칸 뒤의 \"had not been enforced for half a century\".",
+   "왜 정답인가": "낡았고 쓰이지도 않는 법에 정부가 할 일은 없애는 것입니다.",
+   "함정": "① ratify는 law와 자주 쓰이지만 \"승인하다\"라는 뜻이라 outdated와 맞지 않습니다. ④ bolster도 반대 방향입니다.",
+   "기억할 것": "법과 함께 쓰는 동사를 묶어서 외웁니다. enact(제정), ratify(비준), amend(개정), enforce(집행), repeal·revoke·abolish(폐지)."
+  }
+ },
+ {
+  "id": "sejong-s1-6",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 6,
+  "question": "Unable to ______ from commenting, the senator interrupted the speaker twice.",
+  "choices": [
+   "refrain",
+   "recoil",
+   "relapse",
+   "redeem"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "한마디 하는 것을 참지 못하고, 그 상원의원은 발언자의 말을 두 번 끊었다.",
+   "선지": "① refrain 삼가다 ② recoil 움찔 물러서다 ③ relapse 다시 나빠지다 ④ redeem 되찾다, 만 회하다",
+   "근거": "빈칸 뒤의 전치사 \"from\"과 \"interrupted the speaker twice\".",
+   "왜 정답인가": "refrain from -ing는 \"~을 삼가다\"입니다. 삼가지 못했으므로(Unable to) 끼어들었 다는 뒤 내용과 이어집니다.",
+   "함정": "② recoil도 from과 쓰지만 \"무서워서 물러서다\"라는 뜻이라 commenting과 맞지 않습니다. 네 선지가 모두 re-로 시작하는 것은 철자로 혼동시키려는 구성입니다.",
+   "기억할 것": "빈칸 뒤 전치사가 가장 빠른 단서입니다. 2026학년도 기출의 confide in, revert to와 같은 유형입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-7",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 7,
+  "question": "The drought has ______ the food shortage in the region, pushing thousands more families into hunger.",
+  "choices": [
+   "alleviated",
+   "exacerbated",
+   "fabricated",
+   "commemorated"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "가뭄이 그 지역의 식량 부족을 악화시켜 수천 가구가 더 굶주리게 되었다.",
+   "선지": "① alleviated 완화했다 ② exacerbated 악화시켰다 ③ fabricated 조작했다 ④ commemorated 기념했다",
+   "근거": "빈칸 뒤의 분사구문 \"pushing thousands more families into hunger\".",
+   "왜 정답인가": "더 많은 가구가 굶주리게 되었다는 결과는 식량 부족이 심해졌다는 뜻입니다.",
+   "함정": "① alleviated는 shortage와 자주 함께 나오는 단어라 뜻을 정확히 모르면 고르기 쉽습니다. 방향이 반대입니다.",
+   "기억할 것": "문장 끝의 -ing 분사구문은 앞 동작의 결과입니다. 결과가 나쁘면 빈칸도 나쁜 방향입니다. 2022학년도 기출 aggravate와 같은 뜻입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-8",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 8,
+  "question": "Critics praised the novel for its ______ prose; not a single word seemed wasted.",
+  "choices": [
+   "verbose",
+   "turgid",
+   "terse",
+   "garbled"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "평론가들은 그 소설의 간결한 문체를 칭찬했다. 낭비된 단어가 하나도 없어 보였다.",
+   "선지": "① verbose 장황한 ② turgid 과장되고 난해한 ③ terse 간결한 ④ garbled 뒤죽박죽인",
+   "근거": "세미콜론 뒤의 \"not a single word seemed wasted\".",
+   "왜 정답인가": "세미콜론은 앞 내용을 다시 설명합니다. 낭비된 단어가 없다는 것은 간결하다는 뜻입니다.",
+   "함정": "나머지 셋은 모두 문체를 나쁘게 평가하는 말이라 praised와 맞지 않습니다. ① verbose는 word와 관련 있어 보여 끌리지만 뜻이 반대입니다.",
+   "기억할 것": "세미콜론(;)과 콜론(:) 뒤는 빈칸의 뜻풀이입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-9",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 9,
+  "question": "A person who is ______ believes whatever he or she is told and is therefore easily deceived.",
+  "choices": [
+   "gullible",
+   "astute",
+   "frugal",
+   "stoic"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "잘 속는 사람은 들은 것은 무엇이든 믿으며, 그래서 쉽게 속는다.",
+   "선지": "① gullible 잘 속는 ② astute 기민한, 눈치 빠른 ③ frugal 검소한 ④ stoic 감정을 드러내지 않는",
+   "근거": "빈칸 뒤의 \"believes whatever he or she is told and is therefore easily deceived\".",
+   "왜 정답인가": "문장 전체가 단어의 정의입니다. \"A person who is ~\" 형태는 2023학년도 기출 (belligerent)에서 쓰인 방식입니다.",
+   "함정": "② astute는 반의어입니다. 정의형 문제에서는 반의어가 오답으로 자주 들어갑니다.",
+   "기억할 것": "정의형 문제는 빈칸 뒤만 읽어도 풀립니다."
+  }
+ },
+ {
+  "id": "sejong-s1-10",
+  "type": "어휘",
+  "set": "세트 1",
+  "no": 10,
+  "question": "The treaty was meant to ______ further hostilities between the two neighboring states.",
+  "choices": [
+   "incite",
+   "forestall",
+   "divulge",
+   "extol"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 조약은 이웃한 두 나라 사이에 더 이상의 적대 행위가 일어나는 것을 미리 막기 위한 것이었다.",
+   "선지": "① incite 선동하다 ② forestall 미리 막다 ③ divulge 누설하다 ④ extol 극찬하다",
+   "근거": "주어 \"The treaty\"와 목적어 \"further hostilities\".",
+   "왜 정답인가": "조약의 목적은 적대 행위를 막는 것입니다.",
+   "함정": "① incite는 hostilities와 함께 자주 쓰이지만(적대 행위를 부추기다) 조약의 목적과 반대입니다.",
+   "기억할 것": "\"was meant to\"는 목적을 말합니다. 주어의 성격(조약, 법, 약)에 맞는 목적을 고릅니다."
+  }
+ },
+ {
+  "id": "sejong-s1-11",
+  "type": "유추",
+  "set": "세트 1",
+  "no": 11,
+  "question": "kitten : cat 와 같은 관계는?",
+  "choices": [
+   "ewe : sheep",
+   "wolf : pack",
+   "foal : horse",
+   "hen : chicken"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "선지 대입": "① ewe는 sheep의 새끼다? ewe는 암양이므로 틀림. ② wolf는 pack의 새끼다? pack 은 늑대 무리이므로 틀림. ③ foal(망아지)은 horse의 새끼다. 맞음. ④ hen은 chicken의 새끼다? hen은 암탉이므로 틀림.",
+   "함정": "①과 ④는 같은 동물의 다른 이름이라 절반은 맞아 보입니다. 암컷을 가리키는 말(ewe, hen)과 새끼를 가리키는 말(lamb, chick)을 구분해야 합니다.",
+   "기억할 것": "2026학년도 기출 nestling : bird → calf : cow와 같은 관계입니다. 새끼 이름을 정리해 둡니다. calf(소·고래), foal(말), lamb(양), cub(곰·사자), fawn(사슴), kid(염소), nestling·fledgling(새).",
+   "관계": "kitten은 cat의 새끼다. (새끼 : 성체)"
+  }
+ },
+ {
+  "id": "sejong-s1-12",
+  "type": "유추",
+  "set": "세트 1",
+  "no": 12,
+  "question": "drought : famine 와 같은 관계는?",
+  "choices": [
+   "harvest : seed",
+   "cure : disease",
+   "flood : rain",
+   "negligence : accident"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "선지 대입": "① harvest가 seed를 일으킨다? 씨앗이 수확보다 먼저이므로 순서가 반대. ② cure가 disease를 일으킨다? 치료는 병을 없앰. ③ flood가 rain을 일으킨다? 비가 홍수의 원인이므로 순 서가 반대. ④ negligence(부주의)가 accident(사고)를 일으킨다. 맞음.",
+   "함정": "③ flood : rain은 주제(자연재해)가 같고 두 단어가 인과 관계라서 가장 끌립니다. 그러나 결과 : 원인 순서입니다.",
+   "기억할 것": "인과 관계 문제는 순서를 뒤집은 선지가 반드시 들어갑니다. 2026학년도 기출 12번 (prejudice : discrimination)도 exclusion : stereotype으로 순서를 뒤집었습니다.",
+   "관계": "drought(가뭄)는 famine(기근)을 일으킨다. (원인 : 결과)"
+  }
+ },
+ {
+  "id": "sejong-s1-13",
+  "type": "유추",
+  "set": "세트 1",
+  "no": 13,
+  "question": "frugal : extravagant 와 같은 관계는?",
+  "choices": [
+   "timid : bold",
+   "weary : exhausted",
+   "candid : frank",
+   "rapid : swift"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "선지 대입": "① timid(소심한) ↔ bold(대담한). 반의어. ② weary와 exhausted는 둘 다 \"지친\"으로 동의어. ③ candid와 frank는 둘 다 \"솔직한\"으로 동의어. ④ rapid와 swift는 둘 다 \"빠른\"으로 동 의어.",
+   "함정": "오답 셋이 모두 동의어 쌍입니다. 문제의 두 단어 중 하나를 모르면 동의어인지 반의어인지 판 단할 수 없습니다.",
+   "기억할 것": "선지 넷 중 셋이 같은 관계(동의)이고 하나만 다르면(반의), 다른 하나가 정답일 가능성이 높습니다.",
+   "관계": "frugal(검소한)은 extravagant(사치스러운)의 반대말이다. (반의어, 둘 다 형용사)"
+  }
+ },
+ {
+  "id": "sejong-s1-14",
+  "type": "유추",
+  "set": "세트 1",
+  "no": 14,
+  "question": "thermometer : temperature 와 같은 관계는?",
+  "choices": [
+   "compass : map",
+   "scale : weight",
+   "clock : watch",
+   "ruler : pencil"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "선지 대입": "① compass는 map을 잰다? 나침반은 방향을 알려 줌. ② scale(저울)은 weight(무게) 를 잰다. 맞음. ③ clock은 watch를 잰다? 둘 다 시계. ④ ruler는 pencil을 잰다? 자는 길이를 잼.",
+   "함정": "①과 ④는 함께 쓰는 물건의 쌍입니다. \"같이 쓴다\"는 관계와 \"잰다\"는 관계는 다릅니다. ③은 같은 종류의 물건입니다.",
+   "기억할 것": "2024학년도 기출 microscope : magnify(도구 : 기능)와 가까운 유형입니다. 관계를 \"A는 B를 잰다\"처럼 동사로 구체화하면 \"함께 쓴다\" 수준의 선지가 걸러집니다.",
+   "관계": "thermometer(온도계)는 temperature(온도)를 재는 도구다. (측정 도구 : 측정 대상)"
+  }
+ },
+ {
+  "id": "sejong-s1-15",
+  "type": "유추",
+  "set": "세트 1",
+  "no": 15,
+  "question": "ornithology : birds 와 같은 관계는?",
+  "choices": [
+   "geology : maps",
+   "etymology : animals",
+   "entomology : insects",
+   "astrology : medicine"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "선지 대입": "① geology(지질학)는 지구·암석을 연구하며 지도가 아님. ② etymology(어원학)는 단 어의 기원을 연구하며 동물이 아님. ③ entomology(곤충학)는 insects를 연구. 맞음. ④ astrology(점성술)는 별로 운세를 보며 의학이 아님.",
+   "함정": "② etymology와 ③ entomology는 철자가 비슷합니다. etymology를 곤충학으로 착각하면 ②가 \"동물\"과 맞아 보입니다.",
+   "기억할 것": "2026학년도 기출 jurisprudence : law → epistemology : knowledge와 같은 관계입 니다. -logy 학문 이름을 정리합니다. ornithology(조류), entomology(곤충), etymology(어원), seismology(지진), anthropology(인류), paleontology(화석), meteorology(기상).",
+   "관계": "ornithology(조류학)는 birds(새)를 연구하는 학문이다. (학문 : 연구 대상)"
+  }
+ },
+ {
+  "id": "sejong-s1-16",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 16,
+  "question": "The museum houses ______ in the country.",
+  "choices": [
+   "the largest private collection of maps",
+   "largest the private collection of maps",
+   "the private largest maps of collection",
+   "collection the largest of private maps"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그 박물관은 국내에서 가장 큰 개인 지도 소장품을 보유하고 있다.",
+   "함정": "②는 관사 the가 최상급 뒤에 왔고, ③은 collection과 maps의 자리가 바뀌었으며, ④는 명사가 맨 앞에 나왔습니다. 네 선지가 같은 단어의 순서만 바꾼 것입니다.",
+   "기억할 것": "어순 문제는 관사(the, a)의 위치부터 봅니다. 관사는 명사구의 맨 앞입니다.",
+   "완성 문장": "The museum houses the largest private collection of maps in the country.",
+   "규칙": "명사구의 어순은 관사 + 최상급 + 형용사 + 명사 + of 명사입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-17",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 17,
+  "question": "The lecture was ______ half the audience left before it ended.",
+  "choices": [
+   "such boring that",
+   "so boring that",
+   "too boring that",
+   "very boring so"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "강의가 너무 지루해서 청중의 절반이 끝나기 전에 나갔다.",
+   "함정": "① such 뒤에는 명사가 있어야 합니다. ③ too는 to부정사와 짝입니다(too boring to stay). ④ very ~ so는 없는 구문입니다.",
+   "기억할 것": "so + 형용사 + that / such + (a) + 형용사 + 명사 + that / too + 형용사 + to부정사. 2024·2026학년도 기출에 so ~ that이 연속으로 나왔습니다.",
+   "완성 문장": "The lecture was so boring that half the audience left before it ended.",
+   "규칙": "so + 형용사/부사 + that절(너무 ~해서 …하다). such는 명사와 씁니다(such a boring lecture that)."
+  }
+ },
+ {
+  "id": "sejong-s1-18",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 18,
+  "question": "Not until the results were published ______ how serious the problem was.",
+  "choices": [
+   "the public realized",
+   "realized the public",
+   "did the public realize",
+   "the public did realize"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "결과가 발표되고 나서야 대중은 문제가 얼마나 심각한지 깨달았다.",
+   "함정": "①은 도치를 하지 않았습니다. ②는 조동사 없이 동사를 주어 앞에 두었습니다. ④는 did를 넣었 지만 주어 뒤에 두었습니다. Not until 바로 뒤의 절(the results were published)은 도치하지 않 는다는 점도 주의합니다.",
+   "기억할 것": "문두에 Not until, Never, Hardly, Only after, Not only가 보이면 주절 도치입니다. 2026학년도 기출 Part IV 39번(Not only people say → do people say)이 같은 규칙입니다.",
+   "완성 문장": "Not until the results were published did the public realize how serious the problem was.",
+   "규칙": "부정어구(Not until ~)가 문장 맨 앞에 오면 주절이 도치됩니다. 일반동사는 do/does/did + 주어 + 동사원형입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-19",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 19,
+  "question": "The committee recommended that the proposal ______ without delay.",
+  "choices": [
+   "is approved",
+   "be approved",
+   "approves",
+   "will be approved"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "위원회는 그 제안이 지체 없이 승인되어야 한다고 권고했다.",
+   "함정": "① is approved와 ④ will be approved는 평범한 시제라 자연스러워 보이지만 이 구문에서는 쓸 수 없습니다. ③ approves는 능동이라 뜻도 맞지 않습니다.",
+   "기억할 것": "2025학년도 기출 28번(suggested that she sit down)과 같은 규칙입니다.",
+   "완성 문장": "The committee recommended that the proposal be approved without delay.",
+   "규칙": "제안·요구·주장·명령의 동사(recommend, suggest, insist, demand, propose) 뒤 that절은 (should) + 동사원형입니다. 제안이 승인받는 것이므로 수동 be approved입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-20",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 20,
+  "question": "She had no choice ______ the offer.",
+  "choices": [
+   "but to accept",
+   "but accepting",
+   "than accept",
+   "except accepted"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 그 제안을 받아들일 수밖에 없었다.",
+   "함정": "② but 뒤에 -ing를 쓰지 않습니다. cannot help -ing(~하지 않을 수 없다)와 섞은 선지입니다. ③ than은 other와 짝입니다(no other choice than to).",
+   "기억할 것": "같은 뜻의 세 구문을 구분합니다. have no choice but to V / cannot help -ing / cannot (help) but V. 2026학년도 기출 20번이 cannot help but wish였습니다.",
+   "완성 문장": "She had no choice but to accept the offer.",
+   "규칙": "have no choice but to + 동사원형(~할 수밖에 없다)."
+  }
+ },
+ {
+  "id": "sejong-s1-21",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 21,
+  "question": "______, the bridge has become a symbol of the city.",
+  "choices": [
+   "Completing in 1932",
+   "Completed in 1932",
+   "Having completed in 1932",
+   "To complete in 1932"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "1932년에 완공된 그 다리는 도시의 상징이 되었다.",
+   "함정": "① Completing과 ③ Having completed는 능동이라 \"다리가 무언가를 완공했다\"는 뜻이 됩니다. ③은 Having been completed여야 맞습니다.",
+   "기억할 것": "분사구문 문제는 주절의 주어를 찾아 \"하는가 / 당하는가\"만 판단합니다. 2025학년도 기출 29번(Surprised by the unexpected news), 2024학년도 23번(When questioned)과 같은 유형입니다.",
+   "완성 문장": "Completed in 1932, the bridge has become a symbol of the city.",
+   "규칙": "분사구문의 주어는 주절의 주어(the bridge)입니다. 다리는 완공\"되는\" 것이므로 과거분사입 니다."
+  }
+ },
+ {
+  "id": "sejong-s1-22",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 22,
+  "question": "It was not until the 1990s ______ widely available to the public.",
+  "choices": [
+   "when the Internet became",
+   "that the Internet became",
+   "that did the Internet become",
+   "which the Internet became"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "1990년대가 되어서야 인터넷은 대중이 널리 쓸 수 있게 되었다.",
+   "함정": "③은 that절 안을 도치했습니다. Not until이 문두에 올 때만 도치하고(18번), It was not until ~ that 구문에서는 도치하지 않습니다. 18번과 22번을 함께 비교해 두세요.",
+   "기억할 것": "Not until A did B (도치) = It was not until A that B (정상 어순).",
+   "완성 문장": "It was not until the 1990s that the Internet became widely available to the public.",
+   "규칙": "It is(was) ~ that 강조 구문입니다. 강조되는 부분(not until the 1990s) 뒤에는 that이 오고, that절은 정상 어순입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-23",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 23,
+  "question": "The manager wanted to know ______.",
+  "choices": [
+   "why was the shipment delayed",
+   "why the shipment had been delayed",
+   "the shipment why had delayed",
+   "why had the shipment been delayed"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "관리자는 왜 배송이 지연되었는지 알고 싶어 했다.",
+   "함정": "①과 ④는 직접의문문 어순(의문사 + 동사 + 주어)입니다. 질문처럼 읽혀 자연스럽게 느껴지는 것이 함정입니다.",
+   "기억할 것": "know, wonder, ask, tell 뒤의 의문사절은 평서문 어순입니다. 2025학년도 기출 25번 (what work-life balance should be)과 같은 규칙입니다.",
+   "완성 문장": "The manager wanted to know why the shipment had been delayed.",
+   "규칙": "간접의문문은 의문사 + 주어 + 동사 어순입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-24",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 24,
+  "question": "The more carefully you plan, ______ you are to make mistakes.",
+  "choices": [
+   "the less likely",
+   "less the likely",
+   "the likely less",
+   "likely the less"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "더 주의 깊게 계획할수록 실수할 가능성은 더 낮아진다.",
+   "함정": "나머지는 the와 less와 likely의 순서를 섞었습니다. 뒤 절도 반드시 the + 비교급으로 시작합 니다.",
+   "기억할 것": "2024학년도 기출 26번(the more suspicious she became)과 같은 구문입니다.",
+   "완성 문장": "The more carefully you plan, the less likely you are to make mistakes.",
+   "규칙": "The + 비교급 + 주어 + 동사, the + 비교급 + 주어 + 동사."
+  }
+ },
+ {
+  "id": "sejong-s1-25",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 25,
+  "question": "The children were not ______ the top shelf.",
+  "choices": [
+   "enough tall to reach",
+   "tall enough reaching",
+   "tall enough to reach",
+   "enough tall reaching"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "아이들은 맨 위 선반에 닿을 만큼 키가 크지 않았다.",
+   "함정": "①④는 enough를 형용사 앞에 두었습니다(명사 앞에서는 enough money처럼 앞에 옵니다). ②는 to부정사 대신 -ing를 썼습니다.",
+   "기억할 것": "2024학년도 기출 24번(the straw stiff enough)과 같은 규칙입니다.",
+   "완성 문장": "The children were not tall enough to reach the top shelf.",
+   "규칙": "형용사/부사 + enough + to부정사. enough는 형용사 뒤에 옵니다."
+  }
+ },
+ {
+  "id": "sejong-s1-26",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 26,
+  "question": "______ the heavy rain, the outdoor concert went ahead as scheduled.",
+  "choices": [
+   "Although",
+   "Despite of",
+   "In spite",
+   "Despite"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "폭우에도 불구하고 야외 콘서트는 예정대로 진행되었다.",
+   "함정": "① Although는 접속사라 뒤에 절(주어 + 동사)이 와야 합니다. ② Despite of는 of가 불필요 하고, ③ In spite는 of가 빠졌습니다. 두 표현을 섞은 선지입니다.",
+   "기억할 것": "빈칸 뒤에 동사가 있는지 먼저 확인합니다. 동사가 있으면 접속사(although, though), 없으면 전치사(despite, in spite of)입니다.",
+   "완성 문장": "Despite the heavy rain, the outdoor concert went ahead as scheduled.",
+   "규칙": "빈칸 뒤가 명사구(the heavy rain)이므로 전치사가 필요합니다. despite = in spite of."
+  }
+ },
+ {
+  "id": "sejong-s1-27",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 27,
+  "question": "Hardly ______ when the phone started ringing.",
+  "choices": [
+   "I had sat down",
+   "had I sat down",
+   "I sat down",
+   "did I have sat down"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "내가 앉자마자 전화가 울리기 시작했다.",
+   "함정": "①은 도치를 하지 않았고, ③은 과거완료가 아니며, ④는 did와 have를 겹쳐 썼습니다.",
+   "기억할 것": "Hardly ~ when = No sooner ~ than. 짝이 되는 접속사(when / than)도 함께 외웁니다.",
+   "완성 문장": "Hardly had I sat down when the phone started ringing.",
+   "규칙": "Hardly(Scarcely) + had + 주어 + 과거분사 + when(before) + 과거. 부정어 문두 도치와 과거완료가 함께 쓰입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-28",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 28,
+  "question": "The city spent ______ on the new stadium.",
+  "choices": [
+   "tens of millions of dollars",
+   "ten of millions of dollars",
+   "tens of million dollar",
+   "tens million of dollars"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "시는 새 경기장에 수천만 달러를 썼다.",
+   "함정": "②는 ten에 s가 없고, ③은 million과 dollar가 단수이며, ④는 of의 위치가 틀렸습니다.",
+   "기억할 것": "2026학년도 기출 29번(hundreds of thousands of years), 2025학년도 26번(from thousands of applicants)과 같은 규칙입니다. 정확한 수는 단수로 씁니다(ten million dollars).",
+   "완성 문장": "The city spent tens of millions of dollars on the new stadium.",
+   "규칙": "막연한 큰 수는 복수형 + of를 반복합니다. tens of millions of, hundreds of thousands of."
+  }
+ },
+ {
+  "id": "sejong-s1-29",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 29,
+  "question": "If I ______ about the traffic, I would have left earlier.",
+  "choices": [
+   "knew",
+   "have known",
+   "had known",
+   "would know"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "교통 상황을 알았더라면 더 일찍 출발했을 텐데.",
+   "함정": "① knew는 가정법 과거(주절이 would + 원형일 때)입니다. ④ would know는 if절에 would 를 쓴 오류입니다.",
+   "기억할 것": "주절의 형태를 먼저 봅니다. would have p.p. ↔ had p.p. / would + 원형 ↔ 과거형.",
+   "완성 문장": "If I had known about the traffic, I would have left earlier.",
+   "규칙": "가정법 과거완료. If + 주어 + had p.p., 주어 + would have p.p. 주절의 would have left가 단서입니다."
+  }
+ },
+ {
+  "id": "sejong-s1-30",
+  "type": "문법 빈칸",
+  "set": "세트 1",
+  "no": 30,
+  "question": "Some of the students passed the exam easily, ______ struggled.",
+  "choices": [
+   "while others",
+   "while another",
+   "during others",
+   "whereas the other"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "학생들 중 일부는 시험을 쉽게 통과했지만, 다른 학생들은 고전했다.",
+   "함정": "② another는 단수라 여러 명을 가리킬 수 없습니다. ③ during은 전치사라 절을 이끌 수 없습 니다. ④ the other는 둘 중 나머지 하나를 가리킵니다.",
+   "기억할 것": "one ~ the other(둘 중) / some ~ others(여럿 중 일부) / some ~ the others(나머지 전부).",
+   "완성 문장": "Some of the students passed the exam easily, while others struggled.",
+   "규칙": "some ~ others(일부는 ~, 다른 일부는 …). 뒤에 동사(struggled)가 있으므로 접속사 while 이 필요합니다."
+  }
+ },
+ {
+  "id": "sejong-s1-31",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 31,
+  "question": "The number of students **① who** **② applies** for scholarships **③ has risen** **④ sharply** this year.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "장학금을 신청하는 학생의 수가 올해 급격히 늘었다.",
+   "왜 틀렸나": "관계대명사 who의 선행사는 바로 앞의 students(복수)이므로 who apply여야 합니다.",
+   "함정": "한 문장에 수일치가 두 번 나옵니다. The number of + 복수명사는 단수 동사(has)를 받지만, 관계사절 안의 동사는 선행사 students에 맞춥니다. ③을 틀렸다고 보기 쉽습니다.",
+   "기억할 것": "the number of ~(수) → 단수 / a number of ~(많은) → 복수. 관계사절 동사는 선행사를 봅니다.",
+   "나머지": "① who는 사람 선행사의 주격 관계대명사로 맞음. ③ has risen의 주어는 The number(단수)이므로 맞음. ④ sharply는 동사를 꾸미는 부사로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-32",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 32,
+  "question": "The travelers, **① who had been** on the road **② since** dawn, went straight to bed, **③ exhausting** by the journey and **④ too tired** to eat.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "새벽부터 길 위에 있었던 여행자들은 여정에 지치고 너무 피곤해서 먹지도 못한 채 곧장 잠자리에 들었다.",
+   "왜 틀렸나": "여행자들이 지치게 \"된\" 것이므로 과거분사 exhausted입니다. 뒤의 by the journey도 수동의 단서입니다.",
+   "함정": "and로 이어진 too tired가 형용사라서, 그 앞도 형용사 역할의 분사면 된다고 생각해 넘어가기 쉽습니다. 형태가 아니라 능동·수동을 봐야 합니다.",
+   "기억할 것": "감정·상태 동사(exhaust, surprise, bore, interest)는 사람이 주어면 -ed, 원인이 주어면 -ing입니다. 세종대 Part IV에서 가장 자주 나온 포인트입니다.",
+   "나머지": "① who had been은 went보다 앞선 일이라 과거완료로 맞음. ② since dawn은 완료 시제와 어울려 맞음. ④ too tired to eat은 too ~ to 구문으로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-33",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 33,
+  "question": "The company **① has been existed** **② for** more than a century and **③ still makes** its products **④ by hand**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그 회사는 한 세기 넘게 존재해 왔으며 여전히 제품을 손으로 만든다.",
+   "왜 틀렸나": "exist는 목적어를 취하지 않는 자동사라 수동태로 쓸 수 없습니다.",
+   "함정": "has been + p.p.는 흔한 형태라 눈에 거슬리지 않습니다. 동사가 자동사인지 확인해야 잡힙니다.",
+   "기억할 것": "수동태가 안 되는 자동사를 외웁니다. exist, emerge, appear, occur, happen, arise, remain, fall, rise, consist. 2026학년도(has been emerged)와 2024학년도(has been fallen)에 연속으로 나왔습니다.",
+   "나머지": "② for + 기간은 현재완료와 맞음. ③ still makes는 주어 The company(단수)와 일치. ④ by hand는 \"손으로\"라는 관용 표현으로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-34",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 34,
+  "question": "She explained **① that** the reason **② why** she resigned was **③ because of** she wanted **④ to study** abroad.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 사직한 이유가 해외에서 공부하고 싶었기 때문이라고 설명했다.",
+   "왜 틀렸나": "because of는 전치사라 뒤에 명사가 와야 하는데 절(she wanted)이 왔습니다. 또 The reason ~ is 뒤에는 that절이 표준입니다(The reason is that ~).",
+   "함정": "reason과 because는 뜻이 통해서 함께 써도 자연스럽게 들립니다.",
+   "기억할 것": "because of + 명사 / because + 절. The reason (why) ~ is that ~.",
+   "나머지": "① that은 explained의 목적어절을 이끌어 맞음. ② why는 the reason을 꾸미는 관계부 사로 맞음. ④ want to + 원형으로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-35",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 35,
+  "question": "Every autumn, thousands of hikers **① are attracted** **② to** the village, **③ that** lies **④ at the foot** of the mountain.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "매년 가을 수천 명의 등산객이 그 마을에 끌리는데, 그 마을은 산기슭에 있다.",
+   "왜 틀렸나": "콤마 뒤에서 앞 명사를 보충 설명하는 계속적 용법에는 that을 쓸 수 없습니다.",
+   "함정": "that은 관계대명사로 가장 흔해서 의심하지 않게 됩니다. 콤마가 단서입니다.",
+   "기억할 것": "콤마 + that은 틀린 표현입니다. 2026학년도 기출 44번(the island's ruling council, that → which)과 같은 문제입니다.",
+   "나머지": "① are attracted는 등산객이 끌리는 것이라 수동으로 맞음. ② be attracted to로 맞음. ④ at the foot of는 \"~의 기슭에\"로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-36",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 36,
+  "question": "Each of the proposals **① submitted** **② last month** **③ has been** examined, and every one of them **④ were** accepted.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "지난달 제출된 제안서 하나하나가 검토되었고, 그 모두가 채택되었다.",
+   "왜 틀렸나": "every one (of them)은 단수 취급하므로 was입니다.",
+   "함정": "동사 바로 앞의 them(복수)에 끌려 were가 맞아 보입니다. 같은 문장의 ③은 맞게 썼기 때문에 더 헷갈립니다.",
+   "기억할 것": "each, every one, either, neither, one of + 복수명사 → 단수 동사. 주어는 of 앞의 단 어입니다.",
+   "나머지": "① submitted는 제출\"된\" 제안서를 꾸미는 과거분사로 맞음. ② last month는 시점 표현으로 맞음. ③ has been의 주어는 Each(단수)이므로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-37",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 37,
+  "question": "Many employees find the new policy **① difficult** **② to accept**, **③ even though** it is **④ economic** sound.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "새 정책이 경제적으로는 타당하지만, 많은 직원이 받아들이기 어렵다고 여긴다.",
+   "왜 틀렸나": "형용사 sound(타당한)를 꾸미는 말은 부사여야 합니다.",
+   "함정": "sound를 명사(소리)로 읽으면 economic sound가 형용사 + 명사로 보입니다. it is 뒤이므로 sound는 형용사 보어입니다.",
+   "기억할 것": "품사 문제는 밑줄 단어가 무엇을 꾸미는지 봅니다. 형용사·동사를 꾸미면 부사입니다. 2026학년도 기출 45번(voluntary choose → voluntarily)과 같은 유형입니다.",
+   "나머지": "① find + 목적어 + 형용사(목적격 보어)로 맞음. ② difficult to accept로 맞음. ③ even though + 절로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-38",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 38,
+  "question": "**① Too tired** **② to answer** the phone **③ that** kept ringing, he **④ laid** on the sofa all afternoon.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "계속 울리는 전화를 받기에도 너무 피곤해서, 그는 오후 내내 소파에 누워 있었다.",
+   "왜 틀렸나": "\"눕다\"는 자동사 lie - lay - lain입니다. laid는 타동사 lay(놓다)의 과거형이라 목적어가 필요합니다. 여기에는 목적어가 없습니다.",
+   "함정": "lay가 \"눕다\"의 과거형이면서 \"놓다\"의 현재형이라 가장 헷갈리는 동사 쌍입니다.",
+   "기억할 것": "lie - lay - lain(눕다, 목적어 없음) / lay - laid - laid(놓다, 목적어 있음). 2026학년도 기출 31번은 반대로 to lie her tiny body → lay(목적어가 있으므로 타동사)였습니다.",
+   "나머지": "① (Being) too tired는 분사구문으로 맞음. ② too ~ to 구문으로 맞음. ③ that은 the phone을 꾸미는 주격 관계대명사로 맞음(콤마가 없음)."
+  }
+ },
+ {
+  "id": "sejong-s1-39",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 39,
+  "question": "The scientists were **① interested in** **② to find out** **③ how** the virus **④ spreads** among birds.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "과학자들은 그 바이러스가 새들 사이에서 어떻게 퍼지는지 알아내는 데 관심이 있었다.",
+   "왜 틀렸나": "전치사 in 뒤에는 동명사가 옵니다.",
+   "함정": "interested 뒤에 to부정사가 오는 형태(interested to hear)도 있어 익숙하게 느껴집니다. 그러나 in이 있으면 반드시 -ing입니다.",
+   "기억할 것": "전치사 + -ing. 2026학년도 기출 36번(getting closer to understand → understanding)처럼 to가 전치사인 경우도 같은 규칙입니다.",
+   "나머지": "① be interested in으로 맞음. ③ how는 간접의문문을 이끌어 맞음. ④ spreads는 주어 the virus(단수)와 일치하고, 일반적 사실이라 현재 시제로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-40",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 40,
+  "question": "**① Despite** the store was crowded, the staff **② managed** **③ to serve** every customer **④ politely**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "가게가 붐비는데도 직원들은 모든 손님을 정중하게 응대해 냈다.",
+   "왜 틀렸나": "뒤에 절(the store was crowded)이 왔으므로 접속사가 필요합니다. Despite는 전치 사입니다.",
+   "함정": "Part III 26번과 같은 규칙을 반대로 묻는 문제입니다. 뜻이 같아서 문장을 해석만 하면 이상함을 느끼지 못합니다.",
+   "기억할 것": "despite / in spite of / because of / during + 명사, although / though / because / while + 절.",
+   "나머지": "② managed는 과거 시제로 맞음. ③ manage to + 원형으로 맞음. ④ politely는 serve를 꾸미는 부사로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-41",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 41,
+  "question": "The film, **① directed** by a first-time director, **② was received** **③ praise** from critics **④ around** the world.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "신인 감독이 연출한 그 영화는 전 세계 비평가들에게서 찬사를 받았다.",
+   "왜 틀렸나": "뒤에 목적어 praise가 있으므로 능동태여야 합니다. 영화가 찬사를 \"받았다\"는 뜻은 receive 자체에 들어 있습니다.",
+   "함정": "우리말 \"받았다\" 때문에 수동태가 맞다고 느끼기 쉽습니다.",
+   "기억할 것": "동사 뒤에 목적어가 있으면 능동, 없으면 수동을 의심합니다.",
+   "나머지": "① directed는 영화가 연출\"된\" 것이라 과거분사로 맞음. ③ praise는 셀 수 없는 명사로 맞음. ④ around the world로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-42",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 42,
+  "question": "The children enjoyed **① themselves** at the party, and **② so** **③ does** their parents, **④ who** stayed until midnight.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "아이들은 파티에서 즐거운 시간을 보냈고, 자정까지 머문 부모들도 그랬다.",
+   "왜 틀렸나": "so + 동사 + 주어(~도 그렇다)에서 동사는 앞 절의 시제(enjoyed, 과거)와 뒤의 주어 (their parents, 복수)에 맞춰야 합니다. does는 시제도 수도 틀렸습니다.",
+   "함정": "so does라는 덩어리가 익숙해서 지나치기 쉽습니다.",
+   "기억할 것": "긍정문 뒤는 so + 동사 + 주어, 부정문 뒤는 neither + 동사 + 주어. 2026학년도 기출 25 번(so does the experience of emotion)이 이 구문이었습니다.",
+   "나머지": "① enjoy oneself로 맞음. ② so는 긍정문 뒤의 \"~도 그렇다\"로 맞음. ④ who는 parents를 보충 설명하는 관계대명사로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-43",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 43,
+  "question": "The report explains **① how** the disease **② is transmitted** from animals to humans and contains **③ many informations** **④ about** its symptoms.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 보고서는 그 질병이 동물에서 사람으로 어떻게 전파되는지 설명하고, 증상에 대한 많은 정보를 담고 있다.",
+   "왜 틀렸나": "information은 셀 수 없는 명사라 복수형이 없고 many와도 쓸 수 없습니다.",
+   "기억할 것": "셀 수 없는 명사를 외웁니다. information, advice, evidence, equipment, furniture, research, knowledge, luggage, news. 2024학년도 기출 35번(one of the most critical thing → things)과 함께 명사의 수를 묻는 유형입니다.",
+   "나머지": "① how는 간접의문문으로 맞음. ② is transmitted는 질병이 전파\"되는\" 것이라 수동으로 맞음. ④ information about으로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-44",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 44,
+  "question": "**① Whether** the bridge will be rebuilt **② depend on** **③ how much** money the city **④ can raise**.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 다리가 다시 지어질지는 시가 얼마나 많은 돈을 모을 수 있느냐에 달려 있다.",
+   "왜 틀렸나": "주어가 Whether절 전체입니다. 명사절 주어는 단수 취급합니다.",
+   "함정": "동사 앞에 단수 명사가 보이지 않고 rebuilt로 끝나서 주어를 놓치기 쉽습니다.",
+   "기억할 것": "주어가 절(What ~, Whether ~, That ~)이나 동명사구면 단수 동사입니다. 2026학년도 기출 38번(What distinguishes ~ are → is)과 같은 규칙입니다.",
+   "나머지": "① Whether는 주어 자리의 명사절을 이끌어 맞음(if는 주어 자리에 못 씀). ③ how much money로 맞음(money는 셀 수 없음). ④ can raise로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-45",
+  "type": "틀린 것",
+  "set": "세트 1",
+  "no": 45,
+  "question": "The lawyer objected **① to** **② be asked** the same question **③ again and again** **④ during** the trial.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 변호사는 재판 중에 같은 질문을 거듭 받는 것에 이의를 제기했다.",
+   "왜 틀렸나": "object to의 to는 전치사이므로 뒤에 동명사가 옵니다.",
+   "함정": "to 뒤에는 동사원형이 온다는 습관 때문에 to be asked가 맞아 보입니다. ①을 틀렸다고 고르는 실수도 많습니다.",
+   "기억할 것": "to가 전치사인 표현을 외웁니다. object to, look forward to, be used to, be accustomed to, be committed to, be close to, when it comes to + -ing.",
+   "나머지": "① object to로 맞음. ③ again and again은 부사구로 맞음. ④ during + 명사로 맞음."
+  }
+ },
+ {
+  "id": "sejong-s1-46",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 46,
+  "question": "Which of the following is most suitable for the blank (A)?",
+  "choices": [
+   "durable",
+   "malleable",
+   "irrelevant",
+   "identical"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Most people think of memory as a kind of video recording: an event happens, the brain stores it, and later we simply press \"play.\" Decades of research suggest otherwise. Each time we recall an event, the brain rebuilds it from scattered pieces — a face, a smell, a feeling — and fills the gaps with guesses. Because of this, memories are surprisingly (A) ______. In one well-known experiment, participants watched a film of a car accident. Those who were later asked how fast the cars were going when they \"smashed\" into each other gave higher estimates than those who heard the word \"hit.\" A week later, many in the first group even remembered seeing broken glass, although there had been none.\n\nNone of this means that memory is useless. For everyday purposes, a rebuilt memory is usually good enough, and the ability to recombine pieces of the past may be exactly what allows us to imagine the future. But it does mean that confidence is a poor guide to accuracy. As one researcher put it, \"A memory can feel as solid as a photograph and still be closer to a painting.\"",
+  "detail": {
+   "해석": "빈칸 (A)에 가장 알맞은 것은?",
+   "선지": "① durable 오래가는 ② malleable 모양이 쉽게 바뀌는 ③ irrelevant 관련 없는 ④ identical 똑같은",
+   "근거": "빈칸 앞 ❸(뇌가 다시 짓고 추측으로 메운다)과 빈칸 뒤 ❺~❼(질문의 단어 하나가 기억을 바꾼 실험). 빈칸 문장의 \"Because of this\"가 ❸을 가리킵니다.",
+   "왜 정답인가": "떠올릴 때마다 다시 짓는다면 기억은 바뀌기 쉽습니다. 뒤의 실험이 그 예입니다.",
+   "함정": "① durable은 기억에 대한 상식(오래 남는다)과 맞아 보이지만, ❷ \"suggest otherwise\"가 그 상식을 뒤집습니다. surprisingly도 상식과 반대라는 신호입니다.",
+   "기억할 것": "빈칸 문장에 this, such, these가 있으면 바로 앞 문장이 근거입니다."
+  },
+  "passage_ko": "❶ 대부분의 사람은 기억을 일종의 비디오 녹화로 생각한다. 사건이 일어나고, 뇌가 그것을 저장하고, 나중에 우리는 그저 \"재생\"을 누른다는 것이다. ❷ 수십 년의 연구는 그렇지 않다고 말 한다. ❸ 사건을 떠올릴 때마다 뇌는 흩어진 조각(얼굴, 냄새, 느낌)으로 그것을 다시 짓고, 빈 곳은 추측으로 메운다. ❹ 이 때문에 기억은 놀라울 만큼 (A) 쉽게 변한다. ❺ 잘 알려진 한 실험에서 참가 자들은 자동차 사고 영상을 보았다. ❻ 나중에 차들이 서로 \"박살났을(smashed)\" 때 얼마나 빨리 달리고 있었느냐는 질문을 받은 사람들은 \"부딪혀을(hit)\"이라는 단어를 들은 사람들보다 더 높은 속도를 답했다. ❼ 일주일 뒤, 첫 번째 집단의 많은 사람은 깨진 유리를 본 것까지 기억했는데, 실제로는 깨진 유리가 없었다. ❽ 이 중 어느 것도 기억이 쓸모없다는 뜻은 아니다. ❾ 일상적인 목적에는 다 시 지은 기억으로도 대개 충분하며, 과거의 조각을 다시 조합하는 능력이야말로 우리가 미래를 상상할 수 있게 해 주는 것일지 모른다. ❿ 그러나 이것은 확신이 정확성의 좋은 기준이 되지 못한다는 뜻 이기는 하다. ⓫ 한 연구자의 말처럼 \"기억은 사진처럼 확실하게 느껴지면서도 실제로는 그림에 더 가까울 수 있다.\""
+ },
+ {
+  "id": "sejong-s1-47",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 47,
+  "question": "What is implied by the researcher's quote in this passage?",
+  "choices": [
+   "Vivid memories are more accurate than vague ones.",
+   "Photographs help people recall events precisely.",
+   "A memory that feels certain may still have been altered.",
+   "Artists remember events better than scientists do."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Most people think of memory as a kind of video recording: an event happens, the brain stores it, and later we simply press \"play.\" Decades of research suggest otherwise. Each time we recall an event, the brain rebuilds it from scattered pieces — a face, a smell, a feeling — and fills the gaps with guesses. Because of this, memories are surprisingly (A) ______. In one well-known experiment, participants watched a film of a car accident. Those who were later asked how fast the cars were going when they \"smashed\" into each other gave higher estimates than those who heard the word \"hit.\" A week later, many in the first group even remembered seeing broken glass, although there had been none.\n\nNone of this means that memory is useless. For everyday purposes, a rebuilt memory is usually good enough, and the ability to recombine pieces of the past may be exactly what allows us to imagine the future. But it does mean that confidence is a poor guide to accuracy. As one researcher put it, \"A memory can feel as solid as a photograph and still be closer to a painting.\"",
+  "detail": {
+   "해석": "이 글에서 연구자의 인용문이 함축하는 것은?",
+   "선지": "① 생생한 기억은 흐릿한 기억보다 정확하다. ② 사진은 사람들이 사건을 정확히 떠올리도록 돕 는다. ③ 확실하게 느껴지는 기억도 바뀌었을 수 있다. ④ 예술가는 과학자보다 사건을 더 잘 기억한다.",
+   "근거": "⓫(마지막 문장)과 바로 앞 ❿ \"confidence is a poor guide to accuracy\".",
+   "왜 정답인가": "사진은 있는 그대로의 기록, 그림은 사람이 그려 넣은 것입니다. \"사진처럼 느껴져도 그 림에 가깝다\"는 말은 확신이 들어도 실제로는 고쳐진 기억일 수 있다는 뜻입니다. ❿의 내용을 비유로 다시 말한 것입니다.",
+   "함정": "②와 ④는 인용문의 단어(photograph, painting)를 글자 그대로 받아들인 선지입니다. 인용 문은 비유이므로 사진이나 예술가에 대한 이야기가 아닙니다. ①은 ❿과 정반대입니다.",
+   "기억할 것": "인용문의 뜻을 묻는 문제는 인용문 바로 앞 문장을 봅니다. 필자가 자기 주장을 말한 뒤 인 용문으로 뒷받침하기 때문입니다. 2026학년도 기출 47번(아인슈타인 인용문)이 같은 유형이었습 니다."
+  },
+  "passage_ko": "❶ 대부분의 사람은 기억을 일종의 비디오 녹화로 생각한다. 사건이 일어나고, 뇌가 그것을 저장하고, 나중에 우리는 그저 \"재생\"을 누른다는 것이다. ❷ 수십 년의 연구는 그렇지 않다고 말 한다. ❸ 사건을 떠올릴 때마다 뇌는 흩어진 조각(얼굴, 냄새, 느낌)으로 그것을 다시 짓고, 빈 곳은 추측으로 메운다. ❹ 이 때문에 기억은 놀라울 만큼 (A) 쉽게 변한다. ❺ 잘 알려진 한 실험에서 참가 자들은 자동차 사고 영상을 보았다. ❻ 나중에 차들이 서로 \"박살났을(smashed)\" 때 얼마나 빨리 달리고 있었느냐는 질문을 받은 사람들은 \"부딪혀을(hit)\"이라는 단어를 들은 사람들보다 더 높은 속도를 답했다. ❼ 일주일 뒤, 첫 번째 집단의 많은 사람은 깨진 유리를 본 것까지 기억했는데, 실제로는 깨진 유리가 없었다. ❽ 이 중 어느 것도 기억이 쓸모없다는 뜻은 아니다. ❾ 일상적인 목적에는 다 시 지은 기억으로도 대개 충분하며, 과거의 조각을 다시 조합하는 능력이야말로 우리가 미래를 상상할 수 있게 해 주는 것일지 모른다. ❿ 그러나 이것은 확신이 정확성의 좋은 기준이 되지 못한다는 뜻 이기는 하다. ⓫ 한 연구자의 말처럼 \"기억은 사진처럼 확실하게 느껴지면서도 실제로는 그림에 더 가까울 수 있다.\""
+ },
+ {
+  "id": "sejong-s1-48",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 48,
+  "question": "According to the passage, which of the following is true?",
+  "choices": [
+   "The brain stores each event as a complete, unchangeable record.",
+   "Participants who heard the word \"hit\" reported seeing broken glass.",
+   "The author argues that rebuilt memories are of no practical use.",
+   "The wording of a question influenced what participants later remembered."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Most people think of memory as a kind of video recording: an event happens, the brain stores it, and later we simply press \"play.\" Decades of research suggest otherwise. Each time we recall an event, the brain rebuilds it from scattered pieces — a face, a smell, a feeling — and fills the gaps with guesses. Because of this, memories are surprisingly (A) ______. In one well-known experiment, participants watched a film of a car accident. Those who were later asked how fast the cars were going when they \"smashed\" into each other gave higher estimates than those who heard the word \"hit.\" A week later, many in the first group even remembered seeing broken glass, although there had been none.\n\nNone of this means that memory is useless. For everyday purposes, a rebuilt memory is usually good enough, and the ability to recombine pieces of the past may be exactly what allows us to imagine the future. But it does mean that confidence is a poor guide to accuracy. As one researcher put it, \"A memory can feel as solid as a photograph and still be closer to a painting.\"",
+  "detail": {
+   "해석": "글에 따르면 다음 중 옳은 것은?",
+   "선지": "① 뇌는 각 사건을 완전하고 바뀌지 않는 기록으로 저장한다. ② \"hit\"이라는 단어를 들은 참가 자들이 깨진 유리를 보았다고 말했다. ③ 필자는 다시 지은 기억이 실용적 쓸모가 없다고 주장한다. ④ 질문의 표현이 참가자들이 나중에 기억한 내용에 영향을 주었다.",
+   "근거": "❻~❼. \"smashed\"라는 단어를 들은 집단이 속도를 더 높게 답했고 깨진 유리까지 기억했습니다.",
+   "왜 정답인가": "단어 하나의 차이가 기억을 바꿨으므로 \"질문의 표현(wording)이 기억에 영향을 주었 다\"가 됩니다. 지문의 smashed / hit를 wording of a question으로 묶어 말한 선지입니다.",
+   "함정": "②는 집단을 바꾸었습니다. 깨진 유리를 기억한 쪽은 \"the first group\", 즉 smashed를 들은 집단입니다. 지문 단어(hit, broken glass)가 그대로 들어 있어 가장 위험한 오답입니다. ①은 ❶의 통념이고 ❷가 부정합니다. ③은 ❽\"None of this means that memory is useless\"와 반대입니다.",
+   "기억할 것": "the first group, the former, the latter가 나오면 누구를 가리키는지 지문에 표시해 둡 니다. 일치 문제의 오답은 이 대상을 바꿔서 만듭니다."
+  },
+  "passage_ko": "❶ 대부분의 사람은 기억을 일종의 비디오 녹화로 생각한다. 사건이 일어나고, 뇌가 그것을 저장하고, 나중에 우리는 그저 \"재생\"을 누른다는 것이다. ❷ 수십 년의 연구는 그렇지 않다고 말 한다. ❸ 사건을 떠올릴 때마다 뇌는 흩어진 조각(얼굴, 냄새, 느낌)으로 그것을 다시 짓고, 빈 곳은 추측으로 메운다. ❹ 이 때문에 기억은 놀라울 만큼 (A) 쉽게 변한다. ❺ 잘 알려진 한 실험에서 참가 자들은 자동차 사고 영상을 보았다. ❻ 나중에 차들이 서로 \"박살났을(smashed)\" 때 얼마나 빨리 달리고 있었느냐는 질문을 받은 사람들은 \"부딪혀을(hit)\"이라는 단어를 들은 사람들보다 더 높은 속도를 답했다. ❼ 일주일 뒤, 첫 번째 집단의 많은 사람은 깨진 유리를 본 것까지 기억했는데, 실제로는 깨진 유리가 없었다. ❽ 이 중 어느 것도 기억이 쓸모없다는 뜻은 아니다. ❾ 일상적인 목적에는 다 시 지은 기억으로도 대개 충분하며, 과거의 조각을 다시 조합하는 능력이야말로 우리가 미래를 상상할 수 있게 해 주는 것일지 모른다. ❿ 그러나 이것은 확신이 정확성의 좋은 기준이 되지 못한다는 뜻 이기는 하다. ⓫ 한 연구자의 말처럼 \"기억은 사진처럼 확실하게 느껴지면서도 실제로는 그림에 더 가까울 수 있다.\""
+ },
+ {
+  "id": "sejong-s1-49",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 49,
+  "question": "How was the construction of the canal mainly paid for?",
+  "choices": [
+   "By grants from the federal government",
+   "By bonds sold by the state of New York",
+   "By tolls collected before construction began",
+   "By donations from towns along the route"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "When construction of the Erie Canal began in 1817, critics mocked it as \"Clinton's Ditch,\" after New York Governor DeWitt Clinton, its chief supporter. The plan was to dig a waterway 363 miles long between the Hudson River and Lake Erie, through forests and swamps, at a time when the United States had almost no trained engineers. The federal government refused to pay, so the state of New York financed the project itself, mainly by selling bonds. [1]\n\nThe work was done largely by hand. Thousands of laborers, many of them recent Irish immigrants, cut trees, moved earth, and blasted rock with gunpowder. Along the way, local workers invented tools that made the job faster, including a device that allowed one man to pull down a tree. The canal's amateur engineers learned as they went, and several later became leading figures in American engineering. [2]\n\nThe canal opened in 1825, and its effects were immediate. Shipping a ton of grain from Buffalo to New York City had cost about $100 and taken three weeks; by canal it cost under $10 and took eight days. [3] Tolls paid off the construction debt within a decade. Towns along the route, such as Rochester and Syracuse, grew into cities, and New York City became the nation's busiest port. [4] Although railroads eventually took most of its traffic, the canal had already shown that large public works could transform a regional economy.",
+  "detail": {
+   "해석": "운하 건설 비용은 주로 어떻게 마련되었는가?",
+   "선지": "① 연방 정부의 보조금으로 ② 뉴욕주가 판 채권으로 ③ 건설 전에 걷은 통행료로 ④ 노선 주변 마을의 기부금으로",
+   "근거": "❸(첫 문단 마지막 문장) \"the state of New York financed the project itself, mainly by selling bonds\".",
+   "왜 정답인가": "질문의 mainly paid for가 지문의 financed … mainly와 짝입니다. selling bonds → bonds sold로 품사만 바꾸었습니다.",
+   "함정": "①은 ❸ 앞부분 \"The federal government refused to pay\"와 반대입니다. federal government가 지문에 나오므로 고르기 쉽습니다. ③ 통행료(tolls)는 ❿에 나오지만 개통 뒤에 빚을 갚는 데 쓰였습니다. 시점을 바꾼 선지입니다.",
+   "기억할 것": "질문에 mainly, primarily, most가 있으면 지문에서 같은 뜻의 단어(mainly, the bulk of, chiefly)를 찾습니다. 2026학년도 기출 49번이 \"mainly used for\"를 \"The bulk of the money went to\"에서 찾는 문제였습니다."
+  },
+  "passage_ko": "❶ 1817년 이리 운하 건설이 시작되었을 때, 비판자들은 주요 지지자였던 뉴욕 주지사 드윗 클린턴의 이름을 따 그것을 \"클린턴의 도랑\"이라고 조롱했다. ❷ 계획은 미국에 훈련된 기술자가 거의 없던 시절에 허드슨강과 이리호 사이에 숲과 늪을 가로지르는 363마일 길이의 물길을 파는 것 이었다. ❸ 연방 정부가 비용 부담을 거부하자, 뉴욕주가 주로 채권을 팔아 사업비를 직접 마련했다. [1] ❹ 작업은 대부분 손으로 이루어졌다. ❺ 수천 명의 노동자가, 그중 다수는 갓 건너온 아일랜드 이 민자였는데, 나무를 베고 흙을 옮기고 화약으로 바위를 폭파했다. ❻ 그 과정에서 현지 일꾼들은 한 사람이 나무를 쓰러뜨릴 수 있게 해 주는 장치를 비롯해 일을 빠르게 해 주는 도구를 발명했다. ❼ 운 하의 아마추어 기술자들은 일하면서 배웠고, 몇몇은 훗날 미국 공학계의 주요 인물이 되었다. [2] ❽ 운하는 1825년에 개통되었고 효과는 즉각적이었다. ❾ 버펄로에서 뉴욕시까지 곡물 1톤을 운송하는 데 약 100달러가 들고 3주가 걸렸었는데, 운하로는 10달러 미만에 8일이 걸렸다. [3] ❿ 통행료로 10 년 안에 건설 부채를 다 갚았다. ⓫ 로체스터와 시러큐스 같은 노선 주변의 마을이 도시로 성장했고, 뉴욕시는 미국에서 가장 붐비는 항구가 되었다. [4] ⓬ 결국 철도가 물동량의 대부분을 가져갔지만, 운하는 이미 대규모 공공사업이 지역 경제를 바꿀 수 있음을 보여 준 뒤였다."
+ },
+ {
+  "id": "sejong-s1-50",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 50,
+  "question": "What happened to the cost of shipping grain after the canal opened?",
+  "choices": [
+   "It fell to less than one tenth of what it had been.",
+   "It rose because of the tolls charged on the canal.",
+   "It stayed the same, but the trip became shorter.",
+   "It fell by about half."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "When construction of the Erie Canal began in 1817, critics mocked it as \"Clinton's Ditch,\" after New York Governor DeWitt Clinton, its chief supporter. The plan was to dig a waterway 363 miles long between the Hudson River and Lake Erie, through forests and swamps, at a time when the United States had almost no trained engineers. The federal government refused to pay, so the state of New York financed the project itself, mainly by selling bonds. [1]\n\nThe work was done largely by hand. Thousands of laborers, many of them recent Irish immigrants, cut trees, moved earth, and blasted rock with gunpowder. Along the way, local workers invented tools that made the job faster, including a device that allowed one man to pull down a tree. The canal's amateur engineers learned as they went, and several later became leading figures in American engineering. [2]\n\nThe canal opened in 1825, and its effects were immediate. Shipping a ton of grain from Buffalo to New York City had cost about $100 and taken three weeks; by canal it cost under $10 and took eight days. [3] Tolls paid off the construction debt within a decade. Towns along the route, such as Rochester and Syracuse, grew into cities, and New York City became the nation's busiest port. [4] Although railroads eventually took most of its traffic, the canal had already shown that large public works could transform a regional economy.",
+  "detail": {
+   "해석": "운하 개통 후 곡물 운송 비용은 어떻게 되었는가?",
+   "선지": "① 이전의 10분의 1 미만으로 떨어졌다. ② 운하 통행료 때문에 올랐다. ③ 그대로였지만 이동 시 간이 짧아졌다. ④ 약 절반으로 떨어졌다.",
+   "근거": "❾ \"had cost about $100 … by canal it cost under $10\".",
+   "왜 정답인가": "100달러에서 10달러 미만이므로 10분의 1 미만입니다. 지문에 \"one tenth\"라는 말은 없고 계산해야 나옵니다.",
+   "함정": "④ \"약 절반\"은 시간(3주 → 8일, 약 3분의 1)과 비용을 어림으로 본 사람이 고르는 선지입니다. ②는 ❿의 tolls를 가져와 만든 선지입니다.",
+   "기억할 것": "숫자가 두 개 나오면 배수·차이를 묻는 선지가 나올 수 있습니다. 여백에 100 → 10 미만처럼 적어 둡니다."
+  },
+  "passage_ko": "❶ 1817년 이리 운하 건설이 시작되었을 때, 비판자들은 주요 지지자였던 뉴욕 주지사 드윗 클린턴의 이름을 따 그것을 \"클린턴의 도랑\"이라고 조롱했다. ❷ 계획은 미국에 훈련된 기술자가 거의 없던 시절에 허드슨강과 이리호 사이에 숲과 늪을 가로지르는 363마일 길이의 물길을 파는 것 이었다. ❸ 연방 정부가 비용 부담을 거부하자, 뉴욕주가 주로 채권을 팔아 사업비를 직접 마련했다. [1] ❹ 작업은 대부분 손으로 이루어졌다. ❺ 수천 명의 노동자가, 그중 다수는 갓 건너온 아일랜드 이 민자였는데, 나무를 베고 흙을 옮기고 화약으로 바위를 폭파했다. ❻ 그 과정에서 현지 일꾼들은 한 사람이 나무를 쓰러뜨릴 수 있게 해 주는 장치를 비롯해 일을 빠르게 해 주는 도구를 발명했다. ❼ 운 하의 아마추어 기술자들은 일하면서 배웠고, 몇몇은 훗날 미국 공학계의 주요 인물이 되었다. [2] ❽ 운하는 1825년에 개통되었고 효과는 즉각적이었다. ❾ 버펄로에서 뉴욕시까지 곡물 1톤을 운송하는 데 약 100달러가 들고 3주가 걸렸었는데, 운하로는 10달러 미만에 8일이 걸렸다. [3] ❿ 통행료로 10 년 안에 건설 부채를 다 갚았다. ⓫ 로체스터와 시러큐스 같은 노선 주변의 마을이 도시로 성장했고, 뉴욕시는 미국에서 가장 붐비는 항구가 되었다. [4] ⓬ 결국 철도가 물동량의 대부분을 가져갔지만, 운하는 이미 대규모 공공사업이 지역 경제를 바꿀 수 있음을 보여 준 뒤였다."
+ },
+ {
+  "id": "sejong-s1-51",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 51,
+  "question": "According to the passage, which of the following is NOT true?",
+  "choices": [
+   "Critics initially ridiculed the canal project.",
+   "Much of the labor was performed by immigrant workers.",
+   "Railroads later carried most of the traffic that the canal once had.",
+   "The canal was designed by experienced engineers brought from Europe."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "When construction of the Erie Canal began in 1817, critics mocked it as \"Clinton's Ditch,\" after New York Governor DeWitt Clinton, its chief supporter. The plan was to dig a waterway 363 miles long between the Hudson River and Lake Erie, through forests and swamps, at a time when the United States had almost no trained engineers. The federal government refused to pay, so the state of New York financed the project itself, mainly by selling bonds. [1]\n\nThe work was done largely by hand. Thousands of laborers, many of them recent Irish immigrants, cut trees, moved earth, and blasted rock with gunpowder. Along the way, local workers invented tools that made the job faster, including a device that allowed one man to pull down a tree. The canal's amateur engineers learned as they went, and several later became leading figures in American engineering. [2]\n\nThe canal opened in 1825, and its effects were immediate. Shipping a ton of grain from Buffalo to New York City had cost about $100 and taken three weeks; by canal it cost under $10 and took eight days. [3] Tolls paid off the construction debt within a decade. Towns along the route, such as Rochester and Syracuse, grew into cities, and New York City became the nation's busiest port. [4] Although railroads eventually took most of its traffic, the canal had already shown that large public works could transform a regional economy.",
+  "detail": {
+   "해석": "글에 따르면 다음 중 옳지 않은 것은?",
+   "선지": "① 비판자들은 처음에 운하 사업을 조롱했다. ② 노동의 많은 부분을 이민 노동자가 맡았다. ③ 나중에 철도가 운하의 물동량 대부분을 실어 날랐다. ④ 운하는 유럽에서 데려온 경험 많은 기술자들 이 설계했다.",
+   "근거": "❷ \"the United States had almost no trained engineers\"와 ❼ \"The canal's amateur engineers learned as they went\".",
+   "왜 정답인가": "기술자들은 아마추어였고 일하면서 배웠습니다. 유럽에서 데려왔다는 내용은 지문에 없습니다.",
+   "함정": "④는 engineers라는 지문 단어를 쓰면서 수식어(amateur → experienced)를 바꾸고 없는 정보(from Europe)를 덧붙였습니다.",
+   "기억할 것": "NOT 문제는 선지의 형용사와 숫자를 지문과 하나씩 대조합니다. 2026학년도 기출 51번 이 boarding을 day로 한 단어만 바꾼 선지였습니다.",
+   "나머지": "①은 ❶(mocked → ridiculed), ②는 ❺(many of them recent Irish immigrants), ③은 ⓬(railroads eventually took most of its traffic)에서 확인됩니다. 선지 ①②③의 근거가 지문 순서대로(첫 문단 → 둘째 문단 → 셋째 문단) 나옵니다."
+  },
+  "passage_ko": "❶ 1817년 이리 운하 건설이 시작되었을 때, 비판자들은 주요 지지자였던 뉴욕 주지사 드윗 클린턴의 이름을 따 그것을 \"클린턴의 도랑\"이라고 조롱했다. ❷ 계획은 미국에 훈련된 기술자가 거의 없던 시절에 허드슨강과 이리호 사이에 숲과 늪을 가로지르는 363마일 길이의 물길을 파는 것 이었다. ❸ 연방 정부가 비용 부담을 거부하자, 뉴욕주가 주로 채권을 팔아 사업비를 직접 마련했다. [1] ❹ 작업은 대부분 손으로 이루어졌다. ❺ 수천 명의 노동자가, 그중 다수는 갓 건너온 아일랜드 이 민자였는데, 나무를 베고 흙을 옮기고 화약으로 바위를 폭파했다. ❻ 그 과정에서 현지 일꾼들은 한 사람이 나무를 쓰러뜨릴 수 있게 해 주는 장치를 비롯해 일을 빠르게 해 주는 도구를 발명했다. ❼ 운 하의 아마추어 기술자들은 일하면서 배웠고, 몇몇은 훗날 미국 공학계의 주요 인물이 되었다. [2] ❽ 운하는 1825년에 개통되었고 효과는 즉각적이었다. ❾ 버펄로에서 뉴욕시까지 곡물 1톤을 운송하는 데 약 100달러가 들고 3주가 걸렸었는데, 운하로는 10달러 미만에 8일이 걸렸다. [3] ❿ 통행료로 10 년 안에 건설 부채를 다 갚았다. ⓫ 로체스터와 시러큐스 같은 노선 주변의 마을이 도시로 성장했고, 뉴욕시는 미국에서 가장 붐비는 항구가 되었다. [4] ⓬ 결국 철도가 물동량의 대부분을 가져갔지만, 운하는 이미 대규모 공공사업이 지역 경제를 바꿀 수 있음을 보여 준 뒤였다."
+ },
+ {
+  "id": "sejong-s1-52",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 52,
+  "question": "Which is the most appropriate place for the sentence below? For this reason, the project is sometimes called America's first school of engineering.",
+  "choices": [
+   "[1]",
+   "[2]",
+   "[3]",
+   "[4]"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "When construction of the Erie Canal began in 1817, critics mocked it as \"Clinton's Ditch,\" after New York Governor DeWitt Clinton, its chief supporter. The plan was to dig a waterway 363 miles long between the Hudson River and Lake Erie, through forests and swamps, at a time when the United States had almost no trained engineers. The federal government refused to pay, so the state of New York financed the project itself, mainly by selling bonds. [1]\n\nThe work was done largely by hand. Thousands of laborers, many of them recent Irish immigrants, cut trees, moved earth, and blasted rock with gunpowder. Along the way, local workers invented tools that made the job faster, including a device that allowed one man to pull down a tree. The canal's amateur engineers learned as they went, and several later became leading figures in American engineering. [2]\n\nThe canal opened in 1825, and its effects were immediate. Shipping a ton of grain from Buffalo to New York City had cost about $100 and taken three weeks; by canal it cost under $10 and took eight days. [3] Tolls paid off the construction debt within a decade. Towns along the route, such as Rochester and Syracuse, grew into cities, and New York City became the nation's busiest port. [4] Although railroads eventually took most of its traffic, the canal had already shown that large public works could transform a regional economy.",
+  "detail": {
+   "해석": "아래 문장이 들어갈 가장 알맞은 곳은? \"이런 이유로 이 사업은 때때로 미국 최초의 공학 학교 라고 불린다.\"",
+   "근거": "주어진 문장의 \"For this reason\"과 \"school of engineering\". ❼의 \"amateur engineers learned as they went, and several later became leading figures in American engineering\"이 그 이유입니다.",
+   "왜 정답인가": "일하면서 배운 사람들이 공학계의 주요 인물이 되었으므로 \"학교\"라고 불린다는 말이 이어집니다. engineers, engineering이라는 단어가 앞 문장에 있는 곳은 [2]뿐입니다.",
+   "함정": "[1] 앞 ❷에도 trained engineers가 나오지만, 거기서는 기술자가 \"없었다\"는 내용이고 바로 앞 문장 ❸은 자금 이야기입니다. [3]·[4] 주변은 경제적 효과입니다.",
+   "기억할 것": "삽입 문장의 지시어(this, these, such)와 연결어(For this reason, However, Also) 가 가리키는 내용을 지문에서 찾고, 그 문장 바로 뒤에 넣습니다."
+  },
+  "passage_ko": "❶ 1817년 이리 운하 건설이 시작되었을 때, 비판자들은 주요 지지자였던 뉴욕 주지사 드윗 클린턴의 이름을 따 그것을 \"클린턴의 도랑\"이라고 조롱했다. ❷ 계획은 미국에 훈련된 기술자가 거의 없던 시절에 허드슨강과 이리호 사이에 숲과 늪을 가로지르는 363마일 길이의 물길을 파는 것 이었다. ❸ 연방 정부가 비용 부담을 거부하자, 뉴욕주가 주로 채권을 팔아 사업비를 직접 마련했다. [1] ❹ 작업은 대부분 손으로 이루어졌다. ❺ 수천 명의 노동자가, 그중 다수는 갓 건너온 아일랜드 이 민자였는데, 나무를 베고 흙을 옮기고 화약으로 바위를 폭파했다. ❻ 그 과정에서 현지 일꾼들은 한 사람이 나무를 쓰러뜨릴 수 있게 해 주는 장치를 비롯해 일을 빠르게 해 주는 도구를 발명했다. ❼ 운 하의 아마추어 기술자들은 일하면서 배웠고, 몇몇은 훗날 미국 공학계의 주요 인물이 되었다. [2] ❽ 운하는 1825년에 개통되었고 효과는 즉각적이었다. ❾ 버펄로에서 뉴욕시까지 곡물 1톤을 운송하는 데 약 100달러가 들고 3주가 걸렸었는데, 운하로는 10달러 미만에 8일이 걸렸다. [3] ❿ 통행료로 10 년 안에 건설 부채를 다 갚았다. ⓫ 로체스터와 시러큐스 같은 노선 주변의 마을이 도시로 성장했고, 뉴욕시는 미국에서 가장 붐비는 항구가 되었다. [4] ⓬ 결국 철도가 물동량의 대부분을 가져갔지만, 운하는 이미 대규모 공공사업이 지역 경제를 바꿀 수 있음을 보여 준 뒤였다."
+ },
+ {
+  "id": "sejong-s1-53",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 53,
+  "question": "Which of the following best states the main point of the passage?",
+  "choices": [
+   "Shorter working hours brought benefits in Iceland, but how widely they apply is unclear.",
+   "Iceland's trials show that all industries should adopt a four-day week.",
+   "Unions in Iceland opposed the reduction in working hours.",
+   "Shorter hours inevitably reduce productivity and raise costs."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Iceland's experiment with a shorter working week is often described as a success story, and the numbers help explain why. Between 2015 and 2019, about 2,500 public employees — roughly one percent of the country's working population — moved from a 40-hour week to 35 or 36 hours without a cut in pay. Researchers who followed the trials reported that productivity stayed the same or improved in most workplaces, while workers said they felt less stressed and had more time for their families.\n\nThe results quickly changed the country's labor market. According to a report by a research group that studied the trials, unions used the findings to renegotiate contracts, and within a few years a majority of Icelandic workers had won the right to shorter hours. \"This was not a gift from employers,\" one union official said. \"It was bargained for, workplace by workplace.\"\n\nOther countries have taken notice. Trials have since been launched in Spain, Britain, and Japan, and several large firms have adopted a four-day week on their own. Supporters argue that rested employees make fewer mistakes and are less likely to quit.\n\nStill, economists warn against drawing (A) sweeping conclusions. The Icelandic trials involved mostly office workers and staff at preschools and hospitals, where schedules could be reorganized by cutting meetings and overlapping shifts. Whether the same approach would work in factories or small shops remains uncertain. In some hospitals, moreover, managers had to hire additional staff to cover the lost hours, which raised costs. \"The lesson is not that everyone should work four days,\" one economist noted. \"It is that working time is something we can actually test rather than simply argue about.\"",
+  "detail": {
+   "해석": "다음 중 이 글의 요지를 가장 잘 말한 것은?",
+   "선지": "① 근무시간 단축은 아이슬란드에서 이점을 가져왔지만, 얼마나 넓게 적용될지는 불분명하다. ② 아이슬란드의 실험은 모든 산업이 주 4일제를 도입해야 함을 보여 준다. ③ 아이슬란드의 노조는 근무시간 단축에 반대했다. ④ 근무시간 단축은 필연적으로 생산성을 떨어뜨리고 비용을 높인다.",
+   "근거": "앞부분 ❶~❸(성과)과 넷째 문단의 ⓫ \"Still, economists warn against drawing sweeping conclusions\", ⓭ \"remains uncertain\".",
+   "왜 정답인가": "글이 성과(1~3문단) → Still → 한계(4문단)의 구조입니다. 두 부분을 모두 담은 선지가 요지입니다.",
+   "함정": "②는 앞 세 문단만 읽은 사람이 고르는 선지이고, ⓯ \"The lesson is not that everyone should work four days\"가 직접 부정합니다. ④는 넷째 문단만 보고 과장한 선지입니다 (inevitably라는 극단어). ③은 ❺과 반대입니다.",
+   "기억할 것": "기사체 글은 앞에서 사실을 전하고 Still, However, But 뒤에서 한계나 반론을 붙입니다. 요지는 두 부분을 합친 것입니다. all, inevitably, never 같은 극단어가 들어간 선지는 의심합니다."
+  },
+  "passage_ko": "❶ 아이슬란드의 근무 주 단축 실험은 흔히 성공 사례로 묘사되며, 수치가 그 이유를 설명 해 준다. ❷ 2015년부터 2019년 사이에 약 2,500명의 공공 부문 직원, 즉 이 나라 노동 인구의 약 1%가 임금 삭감 없이 주 40시간에서 35~36시간으로 옮겨 갔다. ❸ 실험을 추적한 연구자들은 대부 분의 일터에서 생산성이 유지되거나 향상되었고, 근로자들은 스트레스가 줄고 가족과 보낼 시간이 늘었다고 말했다고 보고했다. ❹ 그 결과는 이 나라의 노동 시장을 빠르게 바꾸었다. ❺ 실험을 연구 한 한 연구 단체의 보고서에 따르면, 노조들은 그 결과를 이용해 계약을 재협상했고, 몇 년 안에 아이 슬란드 근로자의 과반수가 더 짧은 근무시간에 대한 권리를 얻었다. ❻ 한 노조 간부는 \"이것은 고용 주가 준 선물이 아니었다\"라고 말했다. ❼ \"일터마다 교섭해서 얻어낸 것이다.\" ❽ 다른 나라들도 주 목했다. ❾ 그 뒤로 스페인, 영국, 일본에서 실험이 시작되었고, 몇몇 대기업은 자체적으로 주 4일제를 도입했다. ❿ 지지자들은 휴식을 취한 직원이 실수를 덜 하고 그만둘 가능성도 낮다고 주장한다. ⓫ 그래도 경제학자들은 (A) 지나치게 포괄적인 결론을 내리는 것을 경계한다. ⓬ 아이슬란드의 실 험은 주로 사무직 근로자와 유치원·병원 직원을 대상으로 했는데, 이런 곳에서는 회의를 줄이고 교대 근무를 겹치게 하여 일정을 다시 짤 수 있었다. ⓭ 같은 방식이 공장이나 작은 가게에서도 통할지는 여전히 불확실하다. ⓮ 게다가 일부 병원에서는 줄어든 시간을 메우기 위해 관리자가 추가 인력을 채용해야 했고, 그로 인해 비용이 늘었다. ⓯ 한 경제학자는 \"교훈은 모두가 주 4일 일해야 한다는 것이 아니다\"라고 말했다. ⓰ \"근무시간이란 그저 논쟁만 할 것이 아니라 실제로 시험해 볼 수 있는 것이라는 점이 교훈이다.\""
+ },
+ {
+  "id": "sejong-s1-54",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 54,
+  "question": "According to the passage, how did most Icelandic workers obtain shorter hours?",
+  "choices": [
+   "The government passed a law requiring them.",
+   "Employers offered them voluntarily.",
+   "Unions negotiated them using the trial results.",
+   "Workers accepted lower pay in exchange."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Iceland's experiment with a shorter working week is often described as a success story, and the numbers help explain why. Between 2015 and 2019, about 2,500 public employees — roughly one percent of the country's working population — moved from a 40-hour week to 35 or 36 hours without a cut in pay. Researchers who followed the trials reported that productivity stayed the same or improved in most workplaces, while workers said they felt less stressed and had more time for their families.\n\nThe results quickly changed the country's labor market. According to a report by a research group that studied the trials, unions used the findings to renegotiate contracts, and within a few years a majority of Icelandic workers had won the right to shorter hours. \"This was not a gift from employers,\" one union official said. \"It was bargained for, workplace by workplace.\"\n\nOther countries have taken notice. Trials have since been launched in Spain, Britain, and Japan, and several large firms have adopted a four-day week on their own. Supporters argue that rested employees make fewer mistakes and are less likely to quit.\n\nStill, economists warn against drawing (A) sweeping conclusions. The Icelandic trials involved mostly office workers and staff at preschools and hospitals, where schedules could be reorganized by cutting meetings and overlapping shifts. Whether the same approach would work in factories or small shops remains uncertain. In some hospitals, moreover, managers had to hire additional staff to cover the lost hours, which raised costs. \"The lesson is not that everyone should work four days,\" one economist noted. \"It is that working time is something we can actually test rather than simply argue about.\"",
+  "detail": {
+   "해석": "글에 따르면 대부분의 아이슬란드 근로자는 어떻게 짧은 근무시간을 얻었는가?",
+   "선지": "① 정부가 이를 의무화하는 법을 통과시켰다. ② 고용주가 자발적으로 제공했다. ③ 노조가 실험 결과를 이용해 협상했다. ④ 근로자들이 대신 낮은 임금을 받아들였다.",
+   "근거": "둘째 문단 ❺ \"unions used the findings to renegotiate contracts\"와 ❻~❼의 인용문.",
+   "왜 정답인가": "findings → trial results, renegotiate contracts → negotiated로 바꾸었을 뿐 거의 그대로입니다.",
+   "함정": "②는 ❻ \"This was not a gift from employers\"가 부정합니다. ④는 ❷ \"without a cut in pay\"와 반대입니다. ① 법은 지문에 없습니다.",
+   "기억할 것": "기사체 지문의 인용문은 정답의 근거이거나 오답을 지우는 근거입니다. \"not A, (but) B\" 형태의 인용문에서는 A가 오답 선지로 나옵니다."
+  },
+  "passage_ko": "❶ 아이슬란드의 근무 주 단축 실험은 흔히 성공 사례로 묘사되며, 수치가 그 이유를 설명 해 준다. ❷ 2015년부터 2019년 사이에 약 2,500명의 공공 부문 직원, 즉 이 나라 노동 인구의 약 1%가 임금 삭감 없이 주 40시간에서 35~36시간으로 옮겨 갔다. ❸ 실험을 추적한 연구자들은 대부 분의 일터에서 생산성이 유지되거나 향상되었고, 근로자들은 스트레스가 줄고 가족과 보낼 시간이 늘었다고 말했다고 보고했다. ❹ 그 결과는 이 나라의 노동 시장을 빠르게 바꾸었다. ❺ 실험을 연구 한 한 연구 단체의 보고서에 따르면, 노조들은 그 결과를 이용해 계약을 재협상했고, 몇 년 안에 아이 슬란드 근로자의 과반수가 더 짧은 근무시간에 대한 권리를 얻었다. ❻ 한 노조 간부는 \"이것은 고용 주가 준 선물이 아니었다\"라고 말했다. ❼ \"일터마다 교섭해서 얻어낸 것이다.\" ❽ 다른 나라들도 주 목했다. ❾ 그 뒤로 스페인, 영국, 일본에서 실험이 시작되었고, 몇몇 대기업은 자체적으로 주 4일제를 도입했다. ❿ 지지자들은 휴식을 취한 직원이 실수를 덜 하고 그만둘 가능성도 낮다고 주장한다. ⓫ 그래도 경제학자들은 (A) 지나치게 포괄적인 결론을 내리는 것을 경계한다. ⓬ 아이슬란드의 실 험은 주로 사무직 근로자와 유치원·병원 직원을 대상으로 했는데, 이런 곳에서는 회의를 줄이고 교대 근무를 겹치게 하여 일정을 다시 짤 수 있었다. ⓭ 같은 방식이 공장이나 작은 가게에서도 통할지는 여전히 불확실하다. ⓮ 게다가 일부 병원에서는 줄어든 시간을 메우기 위해 관리자가 추가 인력을 채용해야 했고, 그로 인해 비용이 늘었다. ⓯ 한 경제학자는 \"교훈은 모두가 주 4일 일해야 한다는 것이 아니다\"라고 말했다. ⓰ \"근무시간이란 그저 논쟁만 할 것이 아니라 실제로 시험해 볼 수 있는 것이라는 점이 교훈이다.\""
+ },
+ {
+  "id": "sejong-s1-55",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 55,
+  "question": "What is the closest meaning of the underlined (A)?",
+  "choices": [
+   "cautious",
+   "temporary",
+   "overly broad",
+   "accurate"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Iceland's experiment with a shorter working week is often described as a success story, and the numbers help explain why. Between 2015 and 2019, about 2,500 public employees — roughly one percent of the country's working population — moved from a 40-hour week to 35 or 36 hours without a cut in pay. Researchers who followed the trials reported that productivity stayed the same or improved in most workplaces, while workers said they felt less stressed and had more time for their families.\n\nThe results quickly changed the country's labor market. According to a report by a research group that studied the trials, unions used the findings to renegotiate contracts, and within a few years a majority of Icelandic workers had won the right to shorter hours. \"This was not a gift from employers,\" one union official said. \"It was bargained for, workplace by workplace.\"\n\nOther countries have taken notice. Trials have since been launched in Spain, Britain, and Japan, and several large firms have adopted a four-day week on their own. Supporters argue that rested employees make fewer mistakes and are less likely to quit.\n\nStill, economists warn against drawing (A) sweeping conclusions. The Icelandic trials involved mostly office workers and staff at preschools and hospitals, where schedules could be reorganized by cutting meetings and overlapping shifts. Whether the same approach would work in factories or small shops remains uncertain. In some hospitals, moreover, managers had to hire additional staff to cover the lost hours, which raised costs. \"The lesson is not that everyone should work four days,\" one economist noted. \"It is that working time is something we can actually test rather than simply argue about.\"",
+  "detail": {
+   "해석": "밑줄 친 (A) sweeping과 뜻이 가장 가까운 것은?",
+   "선지": "① cautious 신중한 ② temporary 일시적인 ③ overly broad 지나치게 포괄적인 ④ accurate 정확한",
+   "근거": "밑줄 앞의 \"warn against drawing\"과 밑줄 뒤 ⓬~⓭(실험 대상이 일부 직종이었고 다른 곳 에서도 통할지 불확실).",
+   "왜 정답인가": "경제학자들이 경계하는 것은 일부 직종의 결과를 전체에 적용하는 것입니다. sweeping은 \"(빗자루로 쓸듯) 전체를 다 포함하는\"이라는 뜻입니다.",
+   "함정": "① cautious는 warn과 어울려 보이지만, 신중한 결론을 경계할 이유는 없습니다. 뜻이 반대입 니다.",
+   "기억할 것": "밑줄 단어를 몰라도 앞뒤로 풀립니다. 밑줄 뒤 문장이 그 단어를 풀어 설명하는 경우가 많 습니다. 2026학년도 기출 55번(quantifying → measuring)과 같은 유형입니다."
+  },
+  "passage_ko": "❶ 아이슬란드의 근무 주 단축 실험은 흔히 성공 사례로 묘사되며, 수치가 그 이유를 설명 해 준다. ❷ 2015년부터 2019년 사이에 약 2,500명의 공공 부문 직원, 즉 이 나라 노동 인구의 약 1%가 임금 삭감 없이 주 40시간에서 35~36시간으로 옮겨 갔다. ❸ 실험을 추적한 연구자들은 대부 분의 일터에서 생산성이 유지되거나 향상되었고, 근로자들은 스트레스가 줄고 가족과 보낼 시간이 늘었다고 말했다고 보고했다. ❹ 그 결과는 이 나라의 노동 시장을 빠르게 바꾸었다. ❺ 실험을 연구 한 한 연구 단체의 보고서에 따르면, 노조들은 그 결과를 이용해 계약을 재협상했고, 몇 년 안에 아이 슬란드 근로자의 과반수가 더 짧은 근무시간에 대한 권리를 얻었다. ❻ 한 노조 간부는 \"이것은 고용 주가 준 선물이 아니었다\"라고 말했다. ❼ \"일터마다 교섭해서 얻어낸 것이다.\" ❽ 다른 나라들도 주 목했다. ❾ 그 뒤로 스페인, 영국, 일본에서 실험이 시작되었고, 몇몇 대기업은 자체적으로 주 4일제를 도입했다. ❿ 지지자들은 휴식을 취한 직원이 실수를 덜 하고 그만둘 가능성도 낮다고 주장한다. ⓫ 그래도 경제학자들은 (A) 지나치게 포괄적인 결론을 내리는 것을 경계한다. ⓬ 아이슬란드의 실 험은 주로 사무직 근로자와 유치원·병원 직원을 대상으로 했는데, 이런 곳에서는 회의를 줄이고 교대 근무를 겹치게 하여 일정을 다시 짤 수 있었다. ⓭ 같은 방식이 공장이나 작은 가게에서도 통할지는 여전히 불확실하다. ⓮ 게다가 일부 병원에서는 줄어든 시간을 메우기 위해 관리자가 추가 인력을 채용해야 했고, 그로 인해 비용이 늘었다. ⓯ 한 경제학자는 \"교훈은 모두가 주 4일 일해야 한다는 것이 아니다\"라고 말했다. ⓰ \"근무시간이란 그저 논쟁만 할 것이 아니라 실제로 시험해 볼 수 있는 것이라는 점이 교훈이다.\""
+ },
+ {
+  "id": "sejong-s1-56",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 56,
+  "question": "According to the passage, which of the following is NOT true?",
+  "choices": [
+   "The trials covered about one percent of Iceland's working population.",
+   "Workers in the trials kept the same pay.",
+   "Some hospitals needed more staff after hours were reduced.",
+   "Economists agree that the approach will succeed in factories."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Iceland's experiment with a shorter working week is often described as a success story, and the numbers help explain why. Between 2015 and 2019, about 2,500 public employees — roughly one percent of the country's working population — moved from a 40-hour week to 35 or 36 hours without a cut in pay. Researchers who followed the trials reported that productivity stayed the same or improved in most workplaces, while workers said they felt less stressed and had more time for their families.\n\nThe results quickly changed the country's labor market. According to a report by a research group that studied the trials, unions used the findings to renegotiate contracts, and within a few years a majority of Icelandic workers had won the right to shorter hours. \"This was not a gift from employers,\" one union official said. \"It was bargained for, workplace by workplace.\"\n\nOther countries have taken notice. Trials have since been launched in Spain, Britain, and Japan, and several large firms have adopted a four-day week on their own. Supporters argue that rested employees make fewer mistakes and are less likely to quit.\n\nStill, economists warn against drawing (A) sweeping conclusions. The Icelandic trials involved mostly office workers and staff at preschools and hospitals, where schedules could be reorganized by cutting meetings and overlapping shifts. Whether the same approach would work in factories or small shops remains uncertain. In some hospitals, moreover, managers had to hire additional staff to cover the lost hours, which raised costs. \"The lesson is not that everyone should work four days,\" one economist noted. \"It is that working time is something we can actually test rather than simply argue about.\"",
+  "detail": {
+   "해석": "글에 따르면 다음 중 옳지 않은 것은?",
+   "선지": "① 실험은 아이슬란드 노동 인구의 약 1%를 대상으로 했다. ② 실험에 참여한 근로자들은 같은 임금을 받았다. ③ 일부 병원은 근무시간이 줄어든 뒤 더 많은 인력이 필요했다. ④ 경제학자들은 이 방식이 공장에서도 성공할 것이라는 데 동의한다.",
+   "근거": "⓭ \"Whether the same approach would work in factories or small shops remains uncertain\".",
+   "왜 정답인가": "지문은 \"불확실하다\"인데 선지는 \"성공할 것이라는 데 동의한다\"입니다. 미확정을 확정 으로 바꾼 선지입니다.",
+   "함정": "③은 단축의 단점이라 \"성공 사례\"라는 인상과 어긋나 틀린 것처럼 보이지만 지문에 있는 내용 입니다.",
+   "기억할 것": "remains uncertain, appears to, may, is expected to는 확정이 아닙니다. 이를 agree, proved, will로 바꾼 선지가 NOT 문제의 정답입니다. 2026학년도 기출 56번(\"little is known\" → proved to be efficient)과 같은 방식입니다.",
+   "나머지": "①은 ❷(roughly one percent), ②는 ❷(without a cut in pay → kept the same pay), ③은 ⓮(had to hire additional staff)에서 확인됩니다."
+  },
+  "passage_ko": "❶ 아이슬란드의 근무 주 단축 실험은 흔히 성공 사례로 묘사되며, 수치가 그 이유를 설명 해 준다. ❷ 2015년부터 2019년 사이에 약 2,500명의 공공 부문 직원, 즉 이 나라 노동 인구의 약 1%가 임금 삭감 없이 주 40시간에서 35~36시간으로 옮겨 갔다. ❸ 실험을 추적한 연구자들은 대부 분의 일터에서 생산성이 유지되거나 향상되었고, 근로자들은 스트레스가 줄고 가족과 보낼 시간이 늘었다고 말했다고 보고했다. ❹ 그 결과는 이 나라의 노동 시장을 빠르게 바꾸었다. ❺ 실험을 연구 한 한 연구 단체의 보고서에 따르면, 노조들은 그 결과를 이용해 계약을 재협상했고, 몇 년 안에 아이 슬란드 근로자의 과반수가 더 짧은 근무시간에 대한 권리를 얻었다. ❻ 한 노조 간부는 \"이것은 고용 주가 준 선물이 아니었다\"라고 말했다. ❼ \"일터마다 교섭해서 얻어낸 것이다.\" ❽ 다른 나라들도 주 목했다. ❾ 그 뒤로 스페인, 영국, 일본에서 실험이 시작되었고, 몇몇 대기업은 자체적으로 주 4일제를 도입했다. ❿ 지지자들은 휴식을 취한 직원이 실수를 덜 하고 그만둘 가능성도 낮다고 주장한다. ⓫ 그래도 경제학자들은 (A) 지나치게 포괄적인 결론을 내리는 것을 경계한다. ⓬ 아이슬란드의 실 험은 주로 사무직 근로자와 유치원·병원 직원을 대상으로 했는데, 이런 곳에서는 회의를 줄이고 교대 근무를 겹치게 하여 일정을 다시 짤 수 있었다. ⓭ 같은 방식이 공장이나 작은 가게에서도 통할지는 여전히 불확실하다. ⓮ 게다가 일부 병원에서는 줄어든 시간을 메우기 위해 관리자가 추가 인력을 채용해야 했고, 그로 인해 비용이 늘었다. ⓯ 한 경제학자는 \"교훈은 모두가 주 4일 일해야 한다는 것이 아니다\"라고 말했다. ⓰ \"근무시간이란 그저 논쟁만 할 것이 아니라 실제로 시험해 볼 수 있는 것이라는 점이 교훈이다.\""
+ },
+ {
+  "id": "sejong-s1-57",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 57,
+  "question": "Why were farmers often unable to repair their own tractors?",
+  "choices": [
+   "Repairing them was prohibited by law.",
+   "Spare parts were no longer manufactured.",
+   "Farmers had little interest in learning about software.",
+   "The diagnostic tools were restricted to authorized dealers."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "For years, a farmer whose tractor broke down in the middle of harvest often had only one option: wait for a technician from the manufacturer. Modern tractors run on software, and the tools needed to diagnose a fault were available only to authorized dealers. Similar restrictions applied to smartphones, wheelchairs, and even hospital ventilators. Now a growing number of governments are rewriting the rules.\n\nIn recent years, several U.S. states have passed \"right to repair\" laws, which require manufacturers to make parts, tools, and repair manuals available to owners and independent shops. The European Union has adopted comparable rules for household appliances and phones. Supporters say the laws save consumers money and reduce electronic waste, since devices that can be fixed are less likely to be thrown away. One advocacy group estimates that an average household could save several hundred dollars a year by repairing rather than replacing its electronics.\n\nManufacturers have resisted. They argue that opening up their products could expose trade secrets and that untrained repairers might disable safety features or create security holes. \"A phone is not a toaster,\" one industry representative said. \"A badly installed battery can catch fire.\" Critics of the industry respond that such warnings are exaggerated and that the real concern is revenue: repairs and replacement sales are a major source of profit.\n\nThe laws that have passed are often weaker than their sponsors intended. In one state, the final bill excluded medical devices and farm equipment after intense lobbying, and it applied only to products made after the law took effect. Some companies, meanwhile, have complied on paper while making repair impractical — for example, by pricing a replacement screen almost as high as a new device.\n\nEven so, the direction of change seems clear. Several manufacturers have begun selling repair kits directly to customers, and designers report growing pressure to make products easier to open. Whether these steps reflect a real change of heart or simply an attempt to avoid stricter regulation is a question that lawmakers are still asking.",
+  "detail": {
+   "해석": "농부들은 왜 자기 트랙터를 직접 수리하지 못하는 경우가 많았는가?",
+   "선지": "① 수리가 법으로 금지되어 있었다. ② 예비 부품이 더 이상 생산되지 않았다. ③ 농부들이 소프 트웨어를 배우는 데 관심이 없었다. ④ 진단 도구가 공인 대리점에만 제한되어 있었다.",
+   "근거": "첫 문단 ❷ \"the tools needed to diagnose a fault were available only to authorized dealers\".",
+   "왜 정답인가": "tools needed to diagnose → diagnostic tools, available only to → restricted to. 거의 그대로 옮긴 선지입니다.",
+   "함정": "①은 \"법\"이 글의 주제라서 끌립니다. 그러나 법은 수리를 막은 것이 아니라 나중에 수리를 허용 하려고 만들어졌습니다. ③은 ❷의 software를 가져와 만든 선지입니다.",
+   "기억할 것": "Why 질문은 질문의 명사(farmers, tractors)가 있는 문단에서 이유를 찾습니다. 첫 문 제의 근거는 대개 첫 문단입니다."
+  },
+  "passage_ko": "❶ 오랫동안, 수확 한창때 트랙터가 고장 난 농부에게는 선택지가 하나뿐인 경우가 많았다. 제조사의 기술자를 기다리는 것이다. ❷ 현대의 트랙터는 소프트웨어로 작동하며, 고장을 진단 하는 데 필요한 도구는 공인 대리점만 쓸 수 있었다. ❸ 비슷한 제한이 스마트폰, 휠체어, 심지어 병원 인공호흡기에도 적용되었다. ❹ 이제 점점 더 많은 정부가 규칙을 다시 쓰고 있다. ❺ 최근 몇 년 사이 미국의 여러 주가 \"수리할 권리\" 법을 통과시켰는데, 이 법은 제조사가 부품, 도구, 수리 설명서를 소 유자와 독립 수리점에 제공하도록 요구한다. ❻ 유럽연합은 가전제품과 전화기에 대해 비슷한 규칙을 채택했다. ❼ 지지자들은 고칠 수 있는 기기는 버려질 가능성이 낮으므로 이 법이 소비자의 돈을 아껴 주고 전자 폐기물을 줄인다고 말한다. ❽ 한 시민 단체는 평균적인 가구가 전자제품을 교체하는 대신 수리하면 연간 수백 달러를 아낄 수 있다고 추산한다. ❾ 제조사들은 저항해 왔다. ❿ 그들은 제 품을 개방하면 영업 비밀이 드러날 수 있고, 훈련받지 않은 수리공이 안전 기능을 망가뜨리거나 보안 구멍을 만들 수 있다고 주장한다. ⓫ 한 업계 대표는 \"전화기는 토스터가 아니다\"라고 말했다. ⓬ \"잘 못 설치된 배터리는 불이 날 수 있다.\" ⓭ 업계를 비판하는 사람들은 그런 경고가 과장되었으며 진짜 걱정은 수입이라고 반박한다. 수리와 교체 판매가 주요 수익원이라는 것이다. ⓮ 통과된 법들은 발 의자들이 의도한 것보다 약한 경우가 많다. ⓯ 한 주에서는 집중적인 로비 끝에 최종 법안에서 의료 기기와 농기계가 빠졌고, 법 시행 이후에 만들어진 제품에만 적용되었다. ⓰ 한편 일부 회사는 서류 상으로는 법을 지키면서 수리를 비현실적으로 만들었다. 예를 들어 교체용 화면 가격을 새 기기만큼 높게 매기는 식이다. ⓱ 그렇더라도 변화의 방향은 분명해 보인다. ⓲ 몇몇 제조사는 수리 키트를 고 객에게 직접 팔기 시작했고, 디자이너들은 제품을 더 쉽게 열 수 있게 만들라는 압력이 커지고 있다고 전한다. ⓳ 이런 조치가 진정한 태도 변화인지, 아니면 더 엄격한 규제를 피하려는 시도일 뿐인지는 입법자들이 여전히 묻고 있는 질문이다."
+ },
+ {
+  "id": "sejong-s1-58",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 58,
+  "question": "What do manufacturers claim about repairs done by untrained people?",
+  "choices": [
+   "They could compromise safety and security.",
+   "They would make products more expensive to design.",
+   "They mainly benefit foreign competitors.",
+   "They increase electronic waste."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "For years, a farmer whose tractor broke down in the middle of harvest often had only one option: wait for a technician from the manufacturer. Modern tractors run on software, and the tools needed to diagnose a fault were available only to authorized dealers. Similar restrictions applied to smartphones, wheelchairs, and even hospital ventilators. Now a growing number of governments are rewriting the rules.\n\nIn recent years, several U.S. states have passed \"right to repair\" laws, which require manufacturers to make parts, tools, and repair manuals available to owners and independent shops. The European Union has adopted comparable rules for household appliances and phones. Supporters say the laws save consumers money and reduce electronic waste, since devices that can be fixed are less likely to be thrown away. One advocacy group estimates that an average household could save several hundred dollars a year by repairing rather than replacing its electronics.\n\nManufacturers have resisted. They argue that opening up their products could expose trade secrets and that untrained repairers might disable safety features or create security holes. \"A phone is not a toaster,\" one industry representative said. \"A badly installed battery can catch fire.\" Critics of the industry respond that such warnings are exaggerated and that the real concern is revenue: repairs and replacement sales are a major source of profit.\n\nThe laws that have passed are often weaker than their sponsors intended. In one state, the final bill excluded medical devices and farm equipment after intense lobbying, and it applied only to products made after the law took effect. Some companies, meanwhile, have complied on paper while making repair impractical — for example, by pricing a replacement screen almost as high as a new device.\n\nEven so, the direction of change seems clear. Several manufacturers have begun selling repair kits directly to customers, and designers report growing pressure to make products easier to open. Whether these steps reflect a real change of heart or simply an attempt to avoid stricter regulation is a question that lawmakers are still asking.",
+  "detail": {
+   "해석": "제조사들은 훈련받지 않은 사람이 하는 수리에 대해 무엇을 주장하는가?",
+   "선지": "① 안전과 보안을 해칠 수 있다. ② 제품 설계 비용을 높일 것이다. ③ 주로 해외 경쟁사에 이득이 된다. ④ 전자 폐기물을 늘린다.",
+   "근거": "셋째 문단 ❿ \"untrained repairers might disable safety features or create security holes\".",
+   "왜 정답인가": "disable safety features, create security holes → compromise safety and security. 두 가지를 하나의 동사(compromise, 해치다)로 묶었습니다.",
+   "함정": "④ 전자 폐기물은 ❼에 나오지만 지지자의 주장이고 방향도 반대(줄인다)입니다. 누가 말했는 지를 바꾼 선지입니다.",
+   "기억할 것": "기사체 지문은 찬성 측과 반대 측의 말을 번갈아 싣습니다. 질문이 \"manufacturers claim\"이면 They argue, Manufacturers say 뒤만 봅니다. 문단마다 여백에 찬성 / 반대를 표시해 두면 헷갈리지 않습니다."
+  },
+  "passage_ko": "❶ 오랫동안, 수확 한창때 트랙터가 고장 난 농부에게는 선택지가 하나뿐인 경우가 많았다. 제조사의 기술자를 기다리는 것이다. ❷ 현대의 트랙터는 소프트웨어로 작동하며, 고장을 진단 하는 데 필요한 도구는 공인 대리점만 쓸 수 있었다. ❸ 비슷한 제한이 스마트폰, 휠체어, 심지어 병원 인공호흡기에도 적용되었다. ❹ 이제 점점 더 많은 정부가 규칙을 다시 쓰고 있다. ❺ 최근 몇 년 사이 미국의 여러 주가 \"수리할 권리\" 법을 통과시켰는데, 이 법은 제조사가 부품, 도구, 수리 설명서를 소 유자와 독립 수리점에 제공하도록 요구한다. ❻ 유럽연합은 가전제품과 전화기에 대해 비슷한 규칙을 채택했다. ❼ 지지자들은 고칠 수 있는 기기는 버려질 가능성이 낮으므로 이 법이 소비자의 돈을 아껴 주고 전자 폐기물을 줄인다고 말한다. ❽ 한 시민 단체는 평균적인 가구가 전자제품을 교체하는 대신 수리하면 연간 수백 달러를 아낄 수 있다고 추산한다. ❾ 제조사들은 저항해 왔다. ❿ 그들은 제 품을 개방하면 영업 비밀이 드러날 수 있고, 훈련받지 않은 수리공이 안전 기능을 망가뜨리거나 보안 구멍을 만들 수 있다고 주장한다. ⓫ 한 업계 대표는 \"전화기는 토스터가 아니다\"라고 말했다. ⓬ \"잘 못 설치된 배터리는 불이 날 수 있다.\" ⓭ 업계를 비판하는 사람들은 그런 경고가 과장되었으며 진짜 걱정은 수입이라고 반박한다. 수리와 교체 판매가 주요 수익원이라는 것이다. ⓮ 통과된 법들은 발 의자들이 의도한 것보다 약한 경우가 많다. ⓯ 한 주에서는 집중적인 로비 끝에 최종 법안에서 의료 기기와 농기계가 빠졌고, 법 시행 이후에 만들어진 제품에만 적용되었다. ⓰ 한편 일부 회사는 서류 상으로는 법을 지키면서 수리를 비현실적으로 만들었다. 예를 들어 교체용 화면 가격을 새 기기만큼 높게 매기는 식이다. ⓱ 그렇더라도 변화의 방향은 분명해 보인다. ⓲ 몇몇 제조사는 수리 키트를 고 객에게 직접 팔기 시작했고, 디자이너들은 제품을 더 쉽게 열 수 있게 만들라는 압력이 커지고 있다고 전한다. ⓳ 이런 조치가 진정한 태도 변화인지, 아니면 더 엄격한 규제를 피하려는 시도일 뿐인지는 입법자들이 여전히 묻고 있는 질문이다."
+ },
+ {
+  "id": "sejong-s1-59",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 59,
+  "question": "According to the passage, how have some companies limited the effect of the laws?",
+  "choices": [
+   "By refusing to sell any spare parts",
+   "By setting part prices so high that repair makes little sense",
+   "By moving production to other countries",
+   "By suing customers who repair their own devices"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "For years, a farmer whose tractor broke down in the middle of harvest often had only one option: wait for a technician from the manufacturer. Modern tractors run on software, and the tools needed to diagnose a fault were available only to authorized dealers. Similar restrictions applied to smartphones, wheelchairs, and even hospital ventilators. Now a growing number of governments are rewriting the rules.\n\nIn recent years, several U.S. states have passed \"right to repair\" laws, which require manufacturers to make parts, tools, and repair manuals available to owners and independent shops. The European Union has adopted comparable rules for household appliances and phones. Supporters say the laws save consumers money and reduce electronic waste, since devices that can be fixed are less likely to be thrown away. One advocacy group estimates that an average household could save several hundred dollars a year by repairing rather than replacing its electronics.\n\nManufacturers have resisted. They argue that opening up their products could expose trade secrets and that untrained repairers might disable safety features or create security holes. \"A phone is not a toaster,\" one industry representative said. \"A badly installed battery can catch fire.\" Critics of the industry respond that such warnings are exaggerated and that the real concern is revenue: repairs and replacement sales are a major source of profit.\n\nThe laws that have passed are often weaker than their sponsors intended. In one state, the final bill excluded medical devices and farm equipment after intense lobbying, and it applied only to products made after the law took effect. Some companies, meanwhile, have complied on paper while making repair impractical — for example, by pricing a replacement screen almost as high as a new device.\n\nEven so, the direction of change seems clear. Several manufacturers have begun selling repair kits directly to customers, and designers report growing pressure to make products easier to open. Whether these steps reflect a real change of heart or simply an attempt to avoid stricter regulation is a question that lawmakers are still asking.",
+  "detail": {
+   "해석": "글에 따르면 일부 회사는 어떻게 법의 효과를 제한해 왔는가?",
+   "선지": "① 예비 부품 판매를 일절 거부함으로써 ② 부품 가격을 수리가 의미 없을 만큼 높게 매김으로써 ③ 생산을 다른 나라로 옮김으로써 ④ 자기 기기를 수리하는 고객을 고소함으로써",
+   "근거": "넷째 문단 ⓰ \"by pricing a replacement screen almost as high as a new device\".",
+   "왜 정답인가": "교체 화면이 새 기기만큼 비싸면 수리할 이유가 없습니다. making repair impractical → repair makes little sense.",
+   "함정": "①은 ⓰ \"complied on paper\"(서류상으로는 법을 지켰다)와 맞지 않습니다. 부품을 팔기는 했습니다. 극단어 any가 들어 있습니다.",
+   "기억할 것": "\"for example\" 뒤의 구체적 예가 How 질문의 답이 되는 경우가 많습니다. 57 → 58 → 59번의 근거가 첫째 → 셋째 → 넷째 문단 순서로 나온다는 점도 확인하세요."
+  },
+  "passage_ko": "❶ 오랫동안, 수확 한창때 트랙터가 고장 난 농부에게는 선택지가 하나뿐인 경우가 많았다. 제조사의 기술자를 기다리는 것이다. ❷ 현대의 트랙터는 소프트웨어로 작동하며, 고장을 진단 하는 데 필요한 도구는 공인 대리점만 쓸 수 있었다. ❸ 비슷한 제한이 스마트폰, 휠체어, 심지어 병원 인공호흡기에도 적용되었다. ❹ 이제 점점 더 많은 정부가 규칙을 다시 쓰고 있다. ❺ 최근 몇 년 사이 미국의 여러 주가 \"수리할 권리\" 법을 통과시켰는데, 이 법은 제조사가 부품, 도구, 수리 설명서를 소 유자와 독립 수리점에 제공하도록 요구한다. ❻ 유럽연합은 가전제품과 전화기에 대해 비슷한 규칙을 채택했다. ❼ 지지자들은 고칠 수 있는 기기는 버려질 가능성이 낮으므로 이 법이 소비자의 돈을 아껴 주고 전자 폐기물을 줄인다고 말한다. ❽ 한 시민 단체는 평균적인 가구가 전자제품을 교체하는 대신 수리하면 연간 수백 달러를 아낄 수 있다고 추산한다. ❾ 제조사들은 저항해 왔다. ❿ 그들은 제 품을 개방하면 영업 비밀이 드러날 수 있고, 훈련받지 않은 수리공이 안전 기능을 망가뜨리거나 보안 구멍을 만들 수 있다고 주장한다. ⓫ 한 업계 대표는 \"전화기는 토스터가 아니다\"라고 말했다. ⓬ \"잘 못 설치된 배터리는 불이 날 수 있다.\" ⓭ 업계를 비판하는 사람들은 그런 경고가 과장되었으며 진짜 걱정은 수입이라고 반박한다. 수리와 교체 판매가 주요 수익원이라는 것이다. ⓮ 통과된 법들은 발 의자들이 의도한 것보다 약한 경우가 많다. ⓯ 한 주에서는 집중적인 로비 끝에 최종 법안에서 의료 기기와 농기계가 빠졌고, 법 시행 이후에 만들어진 제품에만 적용되었다. ⓰ 한편 일부 회사는 서류 상으로는 법을 지키면서 수리를 비현실적으로 만들었다. 예를 들어 교체용 화면 가격을 새 기기만큼 높게 매기는 식이다. ⓱ 그렇더라도 변화의 방향은 분명해 보인다. ⓲ 몇몇 제조사는 수리 키트를 고 객에게 직접 팔기 시작했고, 디자이너들은 제품을 더 쉽게 열 수 있게 만들라는 압력이 커지고 있다고 전한다. ⓳ 이런 조치가 진정한 태도 변화인지, 아니면 더 엄격한 규제를 피하려는 시도일 뿐인지는 입법자들이 여전히 묻고 있는 질문이다."
+ },
+ {
+  "id": "sejong-s1-60",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 60,
+  "question": "What is the main concern expressed in the conclusion of the passage?",
+  "choices": [
+   "Repair kits are too difficult for customers to use.",
+   "Lawmakers plan to repeal right-to-repair laws.",
+   "It is uncertain whether manufacturers' recent steps are sincere.",
+   "Designers refuse to make products easier to open."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "For years, a farmer whose tractor broke down in the middle of harvest often had only one option: wait for a technician from the manufacturer. Modern tractors run on software, and the tools needed to diagnose a fault were available only to authorized dealers. Similar restrictions applied to smartphones, wheelchairs, and even hospital ventilators. Now a growing number of governments are rewriting the rules.\n\nIn recent years, several U.S. states have passed \"right to repair\" laws, which require manufacturers to make parts, tools, and repair manuals available to owners and independent shops. The European Union has adopted comparable rules for household appliances and phones. Supporters say the laws save consumers money and reduce electronic waste, since devices that can be fixed are less likely to be thrown away. One advocacy group estimates that an average household could save several hundred dollars a year by repairing rather than replacing its electronics.\n\nManufacturers have resisted. They argue that opening up their products could expose trade secrets and that untrained repairers might disable safety features or create security holes. \"A phone is not a toaster,\" one industry representative said. \"A badly installed battery can catch fire.\" Critics of the industry respond that such warnings are exaggerated and that the real concern is revenue: repairs and replacement sales are a major source of profit.\n\nThe laws that have passed are often weaker than their sponsors intended. In one state, the final bill excluded medical devices and farm equipment after intense lobbying, and it applied only to products made after the law took effect. Some companies, meanwhile, have complied on paper while making repair impractical — for example, by pricing a replacement screen almost as high as a new device.\n\nEven so, the direction of change seems clear. Several manufacturers have begun selling repair kits directly to customers, and designers report growing pressure to make products easier to open. Whether these steps reflect a real change of heart or simply an attempt to avoid stricter regulation is a question that lawmakers are still asking.",
+  "detail": {
+   "해석": "글의 결론에서 드러난 주된 관심사는 무엇인가?",
+   "선지": "① 수리 키트는 고객이 쓰기에 너무 어렵다. ② 입법자들은 수리할 권리 법을 폐지할 계획이다. ③ 제조사들의 최근 조치가 진심인지 불확실하다. ④ 디자이너들이 제품을 더 쉽게 열 수 있게 만들기를 거부한다.",
+   "근거": "⓳(마지막 문장) \"Whether these steps reflect a real change of heart or simply an attempt to avoid stricter regulation is a question that lawmakers are still asking\".",
+   "왜 정답인가": "a real change of heart → sincere, a question … still asking → uncertain. 마지 막 문장을 바꿔 쓴 것입니다.",
+   "함정": "②와 ④는 ⓲~⓳의 단어(lawmakers, designers, easier to open)를 쓰면서 내용을 뒤집었 습니다. 디자이너들은 거부하는 것이 아니라 압력을 받고 있고, 입법자들은 폐지가 아니라 의도를 묻고 있습니다.",
+   "기억할 것": "\"결론의 주된 관심사\"를 묻는 문제는 마지막 문장이 답입니다. 2026학년도 기출 60번이 같은 질문이었고, 마지막 문장 \"no one is quite sure who should answer for them\"이 정답 \"Responsibility … remains unclear\"로 바뀌었습니다."
+  },
+  "passage_ko": "❶ 오랫동안, 수확 한창때 트랙터가 고장 난 농부에게는 선택지가 하나뿐인 경우가 많았다. 제조사의 기술자를 기다리는 것이다. ❷ 현대의 트랙터는 소프트웨어로 작동하며, 고장을 진단 하는 데 필요한 도구는 공인 대리점만 쓸 수 있었다. ❸ 비슷한 제한이 스마트폰, 휠체어, 심지어 병원 인공호흡기에도 적용되었다. ❹ 이제 점점 더 많은 정부가 규칙을 다시 쓰고 있다. ❺ 최근 몇 년 사이 미국의 여러 주가 \"수리할 권리\" 법을 통과시켰는데, 이 법은 제조사가 부품, 도구, 수리 설명서를 소 유자와 독립 수리점에 제공하도록 요구한다. ❻ 유럽연합은 가전제품과 전화기에 대해 비슷한 규칙을 채택했다. ❼ 지지자들은 고칠 수 있는 기기는 버려질 가능성이 낮으므로 이 법이 소비자의 돈을 아껴 주고 전자 폐기물을 줄인다고 말한다. ❽ 한 시민 단체는 평균적인 가구가 전자제품을 교체하는 대신 수리하면 연간 수백 달러를 아낄 수 있다고 추산한다. ❾ 제조사들은 저항해 왔다. ❿ 그들은 제 품을 개방하면 영업 비밀이 드러날 수 있고, 훈련받지 않은 수리공이 안전 기능을 망가뜨리거나 보안 구멍을 만들 수 있다고 주장한다. ⓫ 한 업계 대표는 \"전화기는 토스터가 아니다\"라고 말했다. ⓬ \"잘 못 설치된 배터리는 불이 날 수 있다.\" ⓭ 업계를 비판하는 사람들은 그런 경고가 과장되었으며 진짜 걱정은 수입이라고 반박한다. 수리와 교체 판매가 주요 수익원이라는 것이다. ⓮ 통과된 법들은 발 의자들이 의도한 것보다 약한 경우가 많다. ⓯ 한 주에서는 집중적인 로비 끝에 최종 법안에서 의료 기기와 농기계가 빠졌고, 법 시행 이후에 만들어진 제품에만 적용되었다. ⓰ 한편 일부 회사는 서류 상으로는 법을 지키면서 수리를 비현실적으로 만들었다. 예를 들어 교체용 화면 가격을 새 기기만큼 높게 매기는 식이다. ⓱ 그렇더라도 변화의 방향은 분명해 보인다. ⓲ 몇몇 제조사는 수리 키트를 고 객에게 직접 팔기 시작했고, 디자이너들은 제품을 더 쉽게 열 수 있게 만들라는 압력이 커지고 있다고 전한다. ⓳ 이런 조치가 진정한 태도 변화인지, 아니면 더 엄격한 규제를 피하려는 시도일 뿐인지는 입법자들이 여전히 묻고 있는 질문이다."
+ }
+]
