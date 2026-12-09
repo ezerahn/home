@@ -1,1 +1,2507 @@
-[]
+[
+ {
+  "id": "cau-s1-1",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 1,
+  "question": "The board remained **intransigent**, refusing every compromise the union proposed.",
+  "choices": [
+   "tentative",
+   "unyielding",
+   "jubilant",
+   "frugal"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "이사회는 완강한 태도를 굽히지 않고 노조가 내놓은 타협안을 모두 거부했다.",
+   "선지": "① tentative 잠정적인 ② unyielding 굽히지 않는 ③ jubilant 기뻐 날뛰는 ④ frugal 검소한",
+   "왜 정답인가": "intransigent는 \"타협하지 않는, 완강한\"입니다. refusing every compromise가 뜻을 풀어 줍니다.",
+   "기억할 것": "2026학년도 기출(obdurate → intransigent)의 정답 단어입니다. 완고 묶음: intransigent, obdurate, unyielding, adamant, inflexible."
+  }
+ },
+ {
+  "id": "cau-s1-2",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 2,
+  "question": "His **munificent** gift paid for the entire new wing of the hospital.",
+  "choices": [
+   "belated",
+   "anonymous",
+   "modest",
+   "lavish"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그의 후한 기부로 병원의 신관 전체를 지을 수 있었다.",
+   "선지": "① belated 뒤늦은 ② anonymous 익명의 ③ modest 소박한 ④ lavish 아낌없는, 후한",
+   "왜 정답인가": "munificent는 \"아낌없이 후한\"입니다. 신관 전체를 지을 만큼의 기부라는 내용과 맞습니다.",
+   "기억할 것": "2026학년도 기출(munificent → generous)입니다. ①과 ②도 gift에 붙을 수 있는 말이라 단어를 알아야 풉니다. munificent, lavish, bountiful, generous."
+  }
+ },
+ {
+  "id": "cau-s1-3",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 3,
+  "question": "She launched into a **tirade** against the airline's baggage policy.",
+  "choices": [
+   "harangue",
+   "eulogy",
+   "query",
+   "jest"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 그 항공사의 수하물 정책에 대해 장광설의 비난을 퍼붓기 시작했다.",
+   "선지": "① harangue 열변, 장황한 비난 ② eulogy 찬사 ③ query 질문 ④ jest 농담",
+   "왜 정답인가": "tirade는 \"길고 격한 비난\"입니다. against가 비난의 대상을 가리킵니다.",
+   "기억할 것": "2026학년도 기출(diatribe → tirade)입니다. 반대말 선지(eulogy)를 넣는 것이 중앙대 방식입니다. tirade, diatribe, harangue, invective ↔ eulogy, paean, panegyric."
+  }
+ },
+ {
+  "id": "cau-s1-4",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 4,
+  "question": "The essay is spoiled by **inane** jokes that add nothing to the argument.",
+  "choices": [
+   "caustic",
+   "arcane",
+   "silly",
+   "topical"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 글은 논지에 아무 보탬이 안 되는 실없는 농담 때문에 망가졌다.",
+   "선지": "① caustic 신랄한 ② arcane 난해한 ③ silly 어리석은, 실없는 ④ topical 시사적인",
+   "왜 정답인가": "inane은 \"알맹이 없이 어리석은\"입니다. add nothing이 뒷받침합니다.",
+   "기억할 것": "선지로 3개 연도(2016·2024·2026)에 나온 단어이고 2026학년도에는 정답(fatuous → inane)이었습니다. inane, fatuous, vacuous, asinine."
+  }
+ },
+ {
+  "id": "cau-s1-5",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 5,
+  "question": "He was an **irascible** old man who shouted at anyone crossing his lawn.",
+  "choices": [
+   "affable",
+   "short-tempered",
+   "absent-minded",
+   "tight-fisted"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그는 자기 잔디밭을 지나가는 사람이면 누구에게나 소리를 지르는 성마른 노인이었다.",
+   "선지": "① affable 상냥한 ② short-tempered 화를 잘 내는 ③ absent-minded 정신이 없는 ④ tight-fisted 인색한",
+   "왜 정답인가": "irascible은 \"쉽게 화를 내는\"입니다(ire = 분노). shouted at anyone이 뒷받침합니다.",
+   "기억할 것": "2023학년도 기출(irascible → choleric)입니다. ③과 ④도 노인의 성격으로 흔히 붙는 말입니다. irascible, choleric, cantankerous, testy."
+  }
+ },
+ {
+  "id": "cau-s1-6",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 6,
+  "question": "The volunteers set about the task with **alacrity**.",
+  "choices": [
+   "eagerness",
+   "reluctance",
+   "secrecy",
+   "clumsiness"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "자원봉사자들은 선뜻 기꺼이 그 일에 착수했다.",
+   "선지": "① eagerness 열의 ② reluctance 마지못함 ③ secrecy 비밀 ④ clumsiness 서투름",
+   "왜 정답인가": "alacrity는 \"선뜻 나서는 민첩함\"입니다.",
+   "기억할 것": "2023학년도 기출(alacrity → eagerness)과 같은 짝입니다. 문장이 짧아 문맥 단서가 없습니다. 반대말 reluctance가 함께 나옵니다."
+  }
+ },
+ {
+  "id": "cau-s1-7",
+  "type": "동의어",
+  "set": "세트 1",
+  "no": 7,
+  "question": "The salesman tried to **inveigle** her into signing the contract.",
+  "choices": [
+   "frighten",
+   "bore",
+   "forbid",
+   "coax"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 판매원은 그녀를 구슬려 계약서에 서명하게 하려 했다.",
+   "선지": "① frighten 겁주다 ② bore 지루하게 하다 ③ forbid 금지하다 ④ coax 구슬리다",
+   "왜 정답인가": "inveigle A into -ing는 \"A를 꾀어 ~하게 하다\"입니다.",
+   "기억할 것": "2025학년도 기출(wheedle → inveigle)의 정답 단어입니다. ① frighten A into -ing도 가능한 형태라 into로는 가릴 수 없습니다. inveigle, wheedle, coax, cajole."
+  }
+ },
+ {
+  "id": "cau-s1-8",
+  "type": "대화 흐름",
+  "set": "세트 1",
+  "no": 8,
+  "question": "다음 대화 중 흐름이 가장 적절하지 않은 것은?",
+  "choices": [
+   "A: I finally told my parents about the accident. / B: Good. It's better to face the music than to keep hiding it.",
+   "A: Did Jane tell you about the surprise party? / B: Yes, she spilled the beans this morning.",
+   "A: He and his brother never see eye to eye. / B: I know. They agree on almost everything.",
+   "A: You look like you're on cloud nine. / B: I just got accepted to my first-choice school."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "선지": "① face the music 잘못의 결과를 받아들이다 ② spill the beans 비밀을 털어놓다 ③ see eye to eye 의견이 같다 ④ on cloud nine 몹시 행복한",
+   "왜 정답인가": "never see eye to eye는 \"의견이 맞는 법이 없다\"는 뜻인데, B는 \"맞아\"라고 하고서 \"거의 모든 일에 의견이 같다\"고 반대로 말했습니다.",
+   "기억할 것": "네 표현 모두 2026학년도 기출 8번에 나온 것입니다. B가 동의하는 말(I know, Right, Yes) 뒤에 반대 내용을 말하면 그것이 답입니다."
+  }
+ },
+ {
+  "id": "cau-s1-9",
+  "type": "대화 흐름",
+  "set": "세트 1",
+  "no": 9,
+  "question": "다음 대화 중 흐름이 가장 적절하지 않은 것은?",
+  "choices": [
+   "A: We opened the café on a shoestring. / B: So you didn't need much money to start?",
+   "A: The news came out of the blue. / B: Yes, everyone had been expecting it for months.",
+   "A: I've been racking my brain all day over this puzzle. / B: Take a break. The answer may come to you later.",
+   "A: Winning that award is a feather in her cap. / B: She must be very proud."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "선지": "① on a shoestring 아주 적은 돈으로 ② out of the blue 난데없이 ③ rack one's brain 머리를 쥐어짜다 ④ a feather in one's cap 자랑거리",
+   "왜 정답인가": "out of the blue는 \"아무 예고 없이\"인데, B는 \"모두가 몇 달 동안 예상하고 있었다\"고 답해 앞뒤가 맞지 않습니다.",
+   "기억할 것": "네 표현 모두 2023학년도 기출 9번에 나온 것입니다. 관용 표현을 뜻으로 바꾼 뒤 B의 대답과 방향이 같은지 봅니다."
+  }
+ },
+ {
+  "id": "cau-s1-10",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 10,
+  "question": "The committee, along with its two advisers, **① has reviewed** the proposals that **② was submitted** last month and **③ is expected** to announce a decision soon. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "위원회는 두 자문 위원과 함께 지난달 제출된 제안서들을 검토했으며 곧 결정을 발표할 것으로 예상된다.",
+   "왜 틀렸나": "관계대명사 that의 선행사는 the proposals(복수)이므로 were submitted여야 합니다.",
+   "나머지": "① 주어는 The committee(단수)이고 along with ~는 수에 영향을 주지 않으므로 has가 맞음. ③ is expected의 주어도 The committee라 맞음."
+  }
+ },
+ {
+  "id": "cau-s1-11",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 11,
+  "question": "Not until the archive was opened **① did historians realize** how much of the correspondence **② had been destroyed** and how little **③ remained**. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 문서고가 열리고 나서야 역사가들은 서신이 얼마나 많이 파기되었고 얼마나 적게 남았는지 깨달았다.",
+   "왜 정답인가": "세 밑줄이 모두 맞으므로 No error입니다. Not until이 문두에 오면 주절이 도치되고(did historians realize), 깨달은 시점보다 먼저 파기되었으므로 과거완료 수동이 맞으며, remained는 how little을 주어로 하는 과거 동사입니다.",
+   "나머지": "① Not until + 절 + did + 주어 + 동사원형의 도치로 맞음. ② how much of the correspondence가 주어인 과거완료 수동으로 맞음. ③ how little (of it) remained로 맞음."
+  }
+ },
+ {
+  "id": "cau-s1-12",
+  "type": "문법",
+  "set": "세트 1",
+  "no": 12,
+  "question": "The new regulations require companies to disclose their emissions, **① to reduce** waste, and **② to submit** annual reports, **③ which critics say them** impose heavy costs. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "새 규정은 기업에 배출량을 공개하고, 폐기물을 줄이고, 연례 보고서를 제출하도록 요구하는데, 비판자들은 이 규정이 무거운 비용을 지운다고 말한다.",
+   "왜 틀렸나": "which가 impose의 주어 역할을 하므로 them을 다시 쓸 수 없습니다. which critics say impose heavy costs여야 합니다.",
+   "나머지": "① to disclose와 나란한 to부정사로 맞음. ② to disclose, to reduce와 나란한 형태로 맞음. critics say는 삽입절입니다."
+  }
+ },
+ {
+  "id": "cau-s1-13",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 13,
+  "question": "The scent of pine was ______ of the winters he had spent in his grandfather's cabin.",
+  "choices": [
+   "devoid",
+   "wary",
+   "redolent",
+   "ignorant"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "소나무 향은 그가 할아버지의 오두막에서 보낸 겨울들을 떠올리게 했다.",
+   "선지": "① devoid (of) ~이 없는 ② wary (of) ~을 경계하는 ③ redolent (of) ~을 떠올리게 하는, ~의 냄새가 나는 ④ ignorant (of) ~을 모르는",
+   "근거": "주어 The scent(향)와 뒤의 \"the winters he had spent\". 향이 기억을 불러오는 관계입니다. 네 선지 모두 of와 쓰이므로 뜻으로 골라야 합니다. 2026학년도 기출 16번 정답(redolent of wood violets)입니다."
+  }
+ },
+ {
+  "id": "cau-s1-14",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 14,
+  "question": "The senator's reply was pure ______: twenty minutes of words that avoided the question entirely.",
+  "choices": [
+   "circumlocution",
+   "brevity",
+   "candor",
+   "erudition"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그 상원의원의 답변은 순전히 에두르는 말이었다. 20분 동안 말했지만 질문은 완전히 피해 갔다.",
+   "선지": "① circumlocution 에둘러 말하기 ② brevity 간결함 ③ candor 솔직함 ④ erudition 박식",
+   "근거": "콜론 뒤의 \"twenty minutes of words that avoided the question entirely\". 길게 말하면서 핵심을 피하는 것이 circumlocution입니다(circum 둘레 + locution 말). 2026학년도 기출 5번 선지입니다."
+  }
+ },
+ {
+  "id": "cau-s1-15",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 15,
+  "question": "Behind the company's sudden collapse lay months of secret ______ by two rival directors.",
+  "choices": [
+   "benedictions",
+   "accolades",
+   "ovations",
+   "machinations"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 회사가 갑자기 무너진 배경에는 경쟁하던 두 이사가 몇 달 동안 벌인 은밀한 음모가 있었다.",
+   "선지": "① benediction 축복 ② accolade 찬사 ③ ovation 박수갈채 ④ machination 음모, 책략",
+   "근거": "secret(은밀한), rival directors(경쟁하는 이사들), collapse(붕괴). 은밀하게 꾸민 나쁜 일이므로 음모입니다. 나머지 셋은 모두 좋은 뜻입니다. 2026학년도 기출 18번 정답입니다."
+  }
+ },
+ {
+  "id": "cau-s1-16",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 16,
+  "question": "The auditors found that the firm had not ______ the errors it had promised to correct.",
+  "choices": [
+   "ratified",
+   "rectified",
+   "rarefied",
+   "reified"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "감사인들은 그 회사가 고치겠다고 약속한 오류를 바로잡지 않았음을 발견했다.",
+   "선지": "① ratify 비준하다 ② rectify 바로잡다 ③ rarefy 희박하게 하다 ④ reify 구체화하다",
+   "근거": "뒤의 \"it had promised to correct\". correct와 같은 뜻이 필요합니다. 네 선지가 철자가 비슷한데, 중앙대는 이런 묶음을 자주 냅니다(2026학년도 20번 rectified / redacted / resented / reasserted)."
+  }
+ },
+ {
+  "id": "cau-s1-17",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 17,
+  "question": "A judge known for ______ could not be bribed, flattered, or frightened.",
+  "choices": [
+   "probity",
+   "levity",
+   "avarice",
+   "duplicity"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "청렴하기로 알려진 판사는 매수할 수도, 아첨으로 움직일 수도, 겁줄 수도 없었다.",
+   "선지": "① probity 청렴, 정직 ② levity 경솔함 ③ avarice 탐욕 ④ duplicity 이중성",
+   "근거": "\"could not be bribed, flattered, or frightened\". 매수되지 않는 성품은 청렴입니다. ③ avarice라면 오히려 매수될 것입니다. 2026학년도 기출 19번 선지입니다."
+  }
+ },
+ {
+  "id": "cau-s1-18",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 18,
+  "question": "The king's power was ______ by a council of nobles, without whose consent he could neither tax nor make war.",
+  "choices": [
+   "augmented",
+   "sanctified",
+   "circumscribed",
+   "bequeathed"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "왕의 권력은 귀족 회의에 의해 제한되었는데, 그들의 동의 없이는 세금을 걷을 수도 전쟁을 할 수도 없었다.",
+   "선지": "① augment 늘리다 ② sanctify 신성하게 하다 ③ circumscribe 제한하다 ④ bequeath 물려주다",
+   "근거": "뒤의 \"without whose consent he could neither tax nor make war\". 동의 없이는 아무것도 못 했으므로 권력이 제한된 것입니다. 2026학년도 기출 14번 정답(circumscribed)입니다."
+  }
+ },
+ {
+  "id": "cau-s1-19",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 19,
+  "question": "The story that Newton was hit on the head by an apple is almost certainly ______.",
+  "choices": [
+   "canonical",
+   "apocryphal",
+   "prophetic",
+   "verbatim"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "뉴턴이 사과에 머리를 맞았다는 이야기는 거의 틀림없이 지어낸 것이다.",
+   "선지": "① canonical 정전의, 공인된 ② apocryphal 출처가 의심스러운, 지어낸 ③ prophetic 예언적인 ④ verbatim 글자 그대로의",
+   "근거": "The story that ~ is almost certainly ____. 널리 퍼졌지만 사실이 아닐 가능성이 높은 이야기를 apocryphal이라고 합니다. 2026학년도 기출 16번 선지입니다."
+  }
+ },
+ {
+  "id": "cau-s1-20",
+  "type": "빈칸",
+  "set": "세트 1",
+  "no": 20,
+  "question": "Her moods were ______; she could be laughing at breakfast and in tears by noon.",
+  "choices": [
+   "placid",
+   "saturnine",
+   "phlegmatic",
+   "mercurial"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀의 기분은 변덕스러웠다. 아침 식사 때는 웃다가 정오에는 울고 있을 수 있었다.",
+   "선지": "① placid 차분한 ② saturnine 음울한 ③ phlegmatic 침착하고 무덤덤한 ④ mercurial 변덕스러운",
+   "근거": "세미콜론 뒤의 \"laughing at breakfast and in tears by noon\". 기분이 빠르게 바뀌므로 mercurial입니다. 2017·2026학년도 선지에 나온 단어입니다. ①과 ③은 변하지 않는 쪽이라 반대입니다."
+  }
+ },
+ {
+  "id": "cau-s1-21",
+  "type": "문단 빈칸",
+  "set": "세트 1",
+  "no": 21,
+  "question": "We tend to think of a photograph as a faithful (A) ______ of a moment, yet psychologists have shown that looking at old pictures does not simply retrieve memories; it reshapes them. Details visible in the image crowd out those that were never captured, until the photograph gradually (B) ______ the experience it was meant to preserve.",
+  "choices": [
+   "distortion — restores",
+   "record — supplants",
+   "record — confirms",
+   "invention — supplants"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "우리는 사진을 한 순간의 충실한 기록으로 여기지만, 옛 사진을 보는 일은 기억을 되찾는 데 그치지 않고 기억을 바꾼다. 사진에 보이는 세부가 찍히지 않은 세부를 밀어내고, 마침내 사진이 보존하려던 경험을 대신 차지한다.",
+   "근거": "(A) faithful(충실한)과 어울리는 것은 record입니다. (B) 앞의 crowd out(밀어내다)과 같은 방향이므로 supplants(대신 차지하다)입니다.",
+   "함정": "③은 (A)는 맞지만 confirms(확인해 준다)가 reshapes, crowd out과 반대 방향입니다. (A)로 ①과 ④를 지우고 (B)로 결정합니다."
+  }
+ },
+ {
+  "id": "cau-s1-22",
+  "type": "문단 빈칸",
+  "set": "세트 1",
+  "no": 22,
+  "question": "Peer review is often described as the guardian of scientific quality, but its record is (A) ______. Reviewers reliably catch careless errors, yet they have also rejected papers that later won Nobel Prizes, largely because truly original work tends to look, at first sight, like a mistake. A system designed to filter out the wrong is thus prone to filtering out the (B) ______ as well.",
+  "choices": [
+   "spotless — trivial",
+   "mixed — familiar",
+   "mixed — novel",
+   "spotless — novel"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "동료 심사는 과학의 질을 지키는 수호자로 불리지만 그 실적은 엇갈린다. 부주의한 오류는 잘 잡아내지만 훗날 노벨상을 받은 논문을 거절하기도 했는데, 참으로 독창적인 연구는 처음에는 실수처럼 보이기 때문이다. 틀린 것을 걸러 내도록 만든 제도는 새로운 것까지 걸러 내기 쉽다.",
+   "근거": "(A) but 뒤이고, 잘한 점과 못한 점이 함께 나오므로 mixed입니다. (B) 앞의 truly original work와 같은 뜻이므로 novel입니다.",
+   "함정": "②의 familiar는 original의 반대입니다. (A)에서 spotless(흠 없는)는 but과 맞지 않으므로 ①과 ④가 먼저 지워집니다."
+  }
+ },
+ {
+  "id": "cau-s1-23",
+  "type": "문단 빈칸",
+  "set": "세트 1",
+  "no": 23,
+  "question": "A translator faces two masters. Fidelity to the original demands that every oddity of the source be kept, even at the cost of awkward prose; fluency demands a text that reads as though it had been written in the reader's own tongue. The two aims are rarely (A) ______, and every translation is therefore a (B) ______ between them.",
+  "choices": [
+   "compatible — compromise",
+   "compatible — contradiction",
+   "hostile — compromise",
+   "distinct — competition"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "번역가는 두 주인을 섬긴다. 원문에 대한 충실함은 어색한 문장을 감수하고라도 원문의 낯선 점을 모두 살리라고 요구하고, 유창함은 독자의 모국어로 쓴 것처럼 읽히는 글을 요구한다. 두 목표는 좀처럼 양립하지 않으며, 그래서 모든 번역은 둘 사이의 타협이다.",
+   "근거": "(A) 두 요구가 서로 반대이므로 \"좀처럼 양립하지 않는다(rarely compatible)\"입니다. (B) therefore가 있으므로 그 결과는 둘 사이의 타협입니다.",
+   "함정": "③ rarely hostile은 \"좀처럼 적대적이지 않다\"가 되어 앞 내용과 반대입니다. rarely가 부정어라는 점을 놓치면 고르게 됩니다."
+  }
+ },
+ {
+  "id": "cau-s1-24",
+  "type": "문단 빈칸",
+  "set": "세트 1",
+  "no": 24,
+  "question": "City planners once assumed that widening a congested road would (A) ______ traffic. Decades of data suggest the opposite: new lanes attract new drivers, who had previously stayed home, taken the train, or traveled at other hours. Within a few years the wider road is as crowded as the old one. The phenomenon, known as induced demand, implies that supply does not merely meet demand but (B) ______ it.",
+  "choices": [
+   "worsen — reduces",
+   "ease — reduces",
+   "worsen — creates",
+   "ease — creates"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "도시 계획가들은 한때 막히는 도로를 넓히면 교통이 풀릴 것이라고 생각했다. 수십 년의 자료는 반대를 보여 준다. 새 차로는 새 운전자를 끌어들이고, 몇 년 안에 넓힌 도로는 옛 도로만큼 막힌다. 유발 수요라 불리는 이 현상은 공급이 수요를 채울 뿐 아니라 수요를 만들어 낸다는 것을 뜻한다.",
+   "근거": "(A) 뒤에 suggest the opposite(반대를 시사한다)가 있고 실제로는 더 막혔으므로, 원래 가정은 ease(완화하다)입니다. (B) 새 차로가 새 운전자를 끌어들였으므로 creates입니다.",
+   "함정": "(A)에 worsen을 넣으면 \"the opposite\"와 맞지 않습니다. 실제 결과가 아니라 \"처음의 가정\"을 묻는 빈칸입니다."
+  }
+ },
+ {
+  "id": "cau-s1-25",
+  "type": "문단 빈칸",
+  "set": "세트 1",
+  "no": 25,
+  "question": "Children do not learn their first language by being taught its rules. No parent explains the difference between \"a\" and \"the,\" yet by the age of four most children use both correctly. Their knowledge is (A) ______: they can follow the rule without being able to state it. Adults learning a second language often have the reverse problem, possessing rules they can recite but cannot (B) ______ in real time.",
+  "choices": [
+   "explicit — apply",
+   "tacit — memorize",
+   "tacit — apply",
+   "explicit — forget"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "아이들은 규칙을 배워서 모국어를 익히지 않는다. 어떤 부모도 a와 the의 차이를 설명하지 않지만 네 살이면 대부분 둘을 바르게 쓴다. 아이들의 지식은 암묵적이다. 규칙을 말하지는 못해도 따를 수 있다. 제2언어를 배우는 어른은 반대의 문제를 겪는다. 외울 수는 있지만 실시간으로 적용하지 못하는 규칙을 갖고 있다.",
+   "근거": "(A) 콜론 뒤 \"follow the rule without being able to state it\"이 tacit(암묵적인)의 뜻풀이입니다. (B) the reverse problem이므로 아이와 반대, 곧 말할 수는 있지만 쓰지는 못하는 것입니다.",
+   "함정": "② memorize는 can recite(외울 수 있다)와 모순됩니다. reverse가 가리키는 대칭(아이: 쓰지만 말 못 함 / 어른: 말하지만 못 씀)을 맞춥니다."
+  }
+ },
+ {
+  "id": "cau-s1-26",
+  "type": "문단 빈칸",
+  "set": "세트 1",
+  "no": 26,
+  "question": "In a world flooded with information, what becomes scarce is not data but attention. Each new source of news or entertainment competes for the same limited hours, and the easiest way to win is to (A) ______ rather than to inform. The result is a paradox: the more information is available, the less (B) ______ the average citizen may become.",
+  "choices": [
+   "educate — distracted",
+   "provoke — informed",
+   "provoke — entertained",
+   "educate — informed"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "정보가 넘치는 세상에서 귀해지는 것은 자료가 아니라 주의력이다. 새로운 뉴스·오락 매체는 저마다 같은 한정된 시간을 두고 경쟁하며, 이기는 가장 쉬운 길은 알려 주기보다 자극하는 것이다. 그 결과는 역설이다. 정보가 많아질수록 보통 시민은 오히려 덜 알게 될 수 있다.",
+   "근거": "(A) rather than to inform과 대비되고 주의를 끄는 쉬운 방법이므로 provoke입니다. (B) paradox(역설)이므로 정보가 많은데 덜 informed해진다가 되어야 합니다.",
+   "함정": "③ the less entertained는 역설이 되지 않습니다. paradox라는 단어가 \"많은 정보 ↔ 적은 앎\"의 대비를 요구합니다."
+  }
+ },
+ {
+  "id": "cau-s1-27",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 27,
+  "question": "위 글에서 아래의 문장이 들어가기에 가장 적합한 곳을 고르시오. The documentary evidence, however, is thin.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "For three centuries, viewers have wondered how Johannes Vermeer achieved the almost photographic stillness of his interiors. (A) One theory holds that he used a camera obscura, a darkened box that projects an image of a scene onto a flat surface. (B) Supporters point to features of his paintings that the naked eye does not normally register: soft, out-of-focus highlights, and objects in the foreground that loom larger than a painter working by sight would draw them. (C) No such device is listed among Vermeer's possessions, and no letter or contemporary account mentions one. (D) Whatever the truth, the debate has changed how we look: we now see in his canvases not only a master's hand but a question about where craft ends and technology begins.",
+  "passage_ko": "❶ 3세기 동안 관람자들은 요하네스 페르메이르가 실내 그림의 거의 사진 같은 고요함을 어떻게 이루었는지 궁금해했다. (A) ❷ 한 이론은 그가 장면의 상을 평면에 비추는 어두운 상자인 카메라 옵스큐라를 썼다고 본다. (B) ❸ 지지자들은 맨눈으로는 보통 잡히지 않는 특징, 곧 초점이 흐린 부드러운 하이라이트와 눈으로 보고 그리는 화가라면 그리지 않았을 만큼 크게 그려진 앞쪽 사물을 든다. (C) ❹ 그런 장치는 페르메이르의 소유물 목록에 없고, 어떤 편지나 당대 기록도 그것을 언급하지 않는다. (D) ❺ 진실이 무엇이든 이 논쟁은 우리가 보는 방식을 바꿨다. 이제 우리는 그의 캔버스에서 거장의 손뿐 아니라 솜씨가 어디서 끝나고 기술이 어디서 시작하는가 하는 질문을 본다.",
+  "detail": {
+   "근거": "❸(지지자들이 드는 그림 속 특징)과 ❹ \"No such device is listed among Vermeer's possessions, and no letter … mentions one.\"",
+   "왜 정답인가": "주어진 문장의 however는 지지 근거(❸) 뒤에서 방향을 바꾸고, documentary evidence is thin(문헌 증거가 빈약하다)의 구체적인 내용이 ❹(소유물 목록에도 편지에도 없음)입니다.",
+   "함정": "(D)도 ❹ 뒤라 끌리지만, 문헌 증거가 빈약하다는 일반 진술은 그 구체적 예(❹) 앞에 와야 합니다. 2026학년도 기출 27번과 같은 유형입니다."
+  }
+ },
+ {
+  "id": "cau-s1-28",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 28,
+  "question": "위 글의 제목으로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "Vermeer and the Camera Obscura: An Unsettled Question",
+   "How to Build a Camera Obscura at Home",
+   "The Lost Letters of Johannes Vermeer",
+   "Why Photography Replaced Painting"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "For three centuries, viewers have wondered how Johannes Vermeer achieved the almost photographic stillness of his interiors. (A) One theory holds that he used a camera obscura, a darkened box that projects an image of a scene onto a flat surface. (B) Supporters point to features of his paintings that the naked eye does not normally register: soft, out-of-focus highlights, and objects in the foreground that loom larger than a painter working by sight would draw them. (C) No such device is listed among Vermeer's possessions, and no letter or contemporary account mentions one. (D) Whatever the truth, the debate has changed how we look: we now see in his canvases not only a master's hand but a question about where craft ends and technology begins.",
+  "passage_ko": "❶ 3세기 동안 관람자들은 요하네스 페르메이르가 실내 그림의 거의 사진 같은 고요함을 어떻게 이루었는지 궁금해했다. (A) ❷ 한 이론은 그가 장면의 상을 평면에 비추는 어두운 상자인 카메라 옵스큐라를 썼다고 본다. (B) ❸ 지지자들은 맨눈으로는 보통 잡히지 않는 특징, 곧 초점이 흐린 부드러운 하이라이트와 눈으로 보고 그리는 화가라면 그리지 않았을 만큼 크게 그려진 앞쪽 사물을 든다. (C) ❹ 그런 장치는 페르메이르의 소유물 목록에 없고, 어떤 편지나 당대 기록도 그것을 언급하지 않는다. (D) ❺ 진실이 무엇이든 이 논쟁은 우리가 보는 방식을 바꿨다. 이제 우리는 그의 캔버스에서 거장의 손뿐 아니라 솜씨가 어디서 끝나고 기술이 어디서 시작하는가 하는 질문을 본다.",
+  "detail": {
+   "근거": "❷ \"One theory holds that he used a camera obscura\", ❹(증거 없음), ❺ \"Whatever the truth, the debate …\"",
+   "왜 정답인가": "카메라 옵스큐라 사용설을 소개하고, 찬성 근거와 반대 근거를 든 뒤, 결론 없이 논쟁의 의미를 말합니다. 미결의 질문입니다.",
+   "함정": "③은 ❹의 letter에서 가져온 것이고, ④는 글에 없는 내용입니다."
+  }
+ },
+ {
+  "id": "cau-s1-29",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 29,
+  "question": "위 글의 흐름상 가장 적합하지 않은 문장을 고르시오.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The human gut contains trillions of bacteria, and researchers increasingly suspect that they influence not only digestion but mood. (A) In several experiments, mice raised without gut bacteria behaved more anxiously than normal mice, and their behavior changed when bacteria were introduced. (B) Certain gut microbes produce chemicals, such as serotonin precursors, that are known to act on the nervous system. (C) Human studies are harder to interpret: people with depression often have less diverse gut bacteria, but depression also changes what people eat, so the direction of cause is unclear. (D) Yogurt has been part of the human diet for thousands of years and is produced in nearly every country. For now, scientists caution that \"psychobiotic\" supplements sold to improve mood have run far ahead of the evidence.",
+  "passage_ko": "❶ 사람의 장에는 수조 마리의 세균이 있으며, 연구자들은 그것들이 소화뿐 아니라 기분에도 영향을 준다고 점점 더 의심한다. (A) ❷ 여러 실험에서 장내 세균 없이 기른 쥐는 보통 쥐보다 더 불안하게 행동했고, 세균을 넣어 주자 행동이 달라졌다. (B) ❸ 일부 장내 미생물은 신경계에 작용한다고 알려진 세로토닌 전구체 같은 화학 물질을 만든다. (C) ❹ 사람 대상 연구는 해석하기 더 어렵다. 우울증이 있는 사람은 장내 세균의 다양성이 낮은 경우가 많지만, 우울증은 먹는 것도 바꾸므로 원인의 방향이 분명하지 않다. (D) ❺ 요구르트는 수천 년 동안 인간 식단의 일부였고 거의 모든 나라에서 생산된다. ❻ 지금으로서는 과학자들은 기분을 좋게 한다며 파는 \"사이코바이오틱\" 보충제가 증거를 훨씬 앞질러 갔다고 경고한다.",
+  "detail": {
+   "근거": "❶(장내 세균이 기분에 영향을 준다는 의심)과 ❺ \"Yogurt has been part of the human diet for thousands of years\".",
+   "왜 정답인가": "(A), (B), (C)는 모두 장내 세균과 기분의 관계에 대한 증거와 그 한계입니다. (D)는 요구르트의 역사와 생산 이야기로, 기분과의 관계를 말하지 않습니다.",
+   "함정": "요구르트가 세균과 관련 있는 식품이라 주제에 맞아 보입니다. 소재가 같아도 논점(세균 → 기분)이 다르면 흐름에서 벗어난 문장입니다. 중앙대에 매년 나오는 유형입니다."
+  }
+ },
+ {
+  "id": "cau-s1-30",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 30,
+  "question": "위 글의 내용과 일치하지 않는 것을 고르시오.",
+  "choices": [
+   "Mice raised without gut bacteria behaved more anxiously than normal mice.",
+   "Human studies have clearly proved that gut bacteria cause depression.",
+   "Some gut microbes make chemicals that act on the nervous system.",
+   "Scientists think claims for mood supplements go beyond the evidence."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The human gut contains trillions of bacteria, and researchers increasingly suspect that they influence not only digestion but mood. (A) In several experiments, mice raised without gut bacteria behaved more anxiously than normal mice, and their behavior changed when bacteria were introduced. (B) Certain gut microbes produce chemicals, such as serotonin precursors, that are known to act on the nervous system. (C) Human studies are harder to interpret: people with depression often have less diverse gut bacteria, but depression also changes what people eat, so the direction of cause is unclear. (D) Yogurt has been part of the human diet for thousands of years and is produced in nearly every country. For now, scientists caution that \"psychobiotic\" supplements sold to improve mood have run far ahead of the evidence.",
+  "passage_ko": "❶ 사람의 장에는 수조 마리의 세균이 있으며, 연구자들은 그것들이 소화뿐 아니라 기분에도 영향을 준다고 점점 더 의심한다. (A) ❷ 여러 실험에서 장내 세균 없이 기른 쥐는 보통 쥐보다 더 불안하게 행동했고, 세균을 넣어 주자 행동이 달라졌다. (B) ❸ 일부 장내 미생물은 신경계에 작용한다고 알려진 세로토닌 전구체 같은 화학 물질을 만든다. (C) ❹ 사람 대상 연구는 해석하기 더 어렵다. 우울증이 있는 사람은 장내 세균의 다양성이 낮은 경우가 많지만, 우울증은 먹는 것도 바꾸므로 원인의 방향이 분명하지 않다. (D) ❺ 요구르트는 수천 년 동안 인간 식단의 일부였고 거의 모든 나라에서 생산된다. ❻ 지금으로서는 과학자들은 기분을 좋게 한다며 파는 \"사이코바이오틱\" 보충제가 증거를 훨씬 앞질러 갔다고 경고한다.",
+  "detail": {
+   "근거": "❹ \"Human studies are harder to interpret … so the direction of cause is unclear.\"",
+   "왜 정답인가": "사람 대상 연구는 원인의 방향이 분명하지 않다고 했으므로 \"분명히 증명했다\"는 지문과 어긋납니다.",
+   "함정": "①은 ❷, ③은 ❸, ④는 ❻과 일치합니다. clearly proved처럼 단정하는 선지는 지문의 unclear, suspect, caution과 대조합니다."
+  }
+ },
+ {
+  "id": "cau-s1-31",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 31,
+  "question": "위 글의 주제로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "How unreliable narrators require readers to infer the truth behind the narration",
+   "Why first-person novels are easier to write than third-person novels",
+   "The life and career of Kazuo Ishiguro",
+   "The history of detective fiction in Britain"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "When we read a novel told in the first person, we usually begin by trusting the voice that speaks to us. The unreliable narrator exploits that trust. He may lie outright, but more often he simply fails to understand what he reports: the butler in Kazuo Ishiguro's The Remains of the Day describes a lifetime of loyal service without seeing that he has wasted his life on an unworthy master. The reader's pleasure lies in the gap between the tale and the truth. We are asked to read ______, assembling from the narrator's evasions a story he cannot or will not tell. The technique makes reading an act of detection, and it reminds us that every account of events comes from somewhere.",
+  "passage_ko": "❶ 1인칭으로 서술된 소설을 읽을 때 우리는 보통 우리에게 말하는 목소리를 믿으면서 시작한다. ❷ 신뢰할 수 없는 서술자는 그 믿음을 이용한다. ❸ 그는 대놓고 거짓말을 할 수도 있지만, 더 흔하게는 자기가 전하는 일을 스스로 이해하지 못한다. 가즈오 이시구로의 『남아 있는 나날』의 집사는 자격 없는 주인에게 인생을 허비했다는 것을 보지 못한 채 평생의 충직한 봉사를 묘사한다. ❹ 독자의 즐거움은 이야기와 진실 사이의 틈에 있다. ❺ 우리는 서술을 거슬러 읽도록, 서술자의 회피에서 그가 말할 수 없거나 말하지 않으려는 이야기를 짜 맞추도록 요구받는다. ❻ 이 기법은 읽기를 탐정의 일로 만들고, 사건에 대한 모든 서술은 어떤 자리에서 나온다는 것을 일깨운다.",
+  "detail": {
+   "근거": "❷ \"The unreliable narrator exploits that trust.\"와 ❺.",
+   "왜 정답인가": "신뢰할 수 없는 서술자가 무엇이고 독자가 어떻게 읽어야 하는지를 설명하는 글입니다.",
+   "함정": "③은 예로 든 작가, ④는 ❻의 detection에서 가져온 것입니다. 예시나 비유의 단어를 주제로 삼은 선지는 지웁니다."
+  }
+ },
+ {
+  "id": "cau-s1-32",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 32,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "as quickly as possible",
+   "only for the plot",
+   "against the grain of the narration",
+   "with complete trust"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "When we read a novel told in the first person, we usually begin by trusting the voice that speaks to us. The unreliable narrator exploits that trust. He may lie outright, but more often he simply fails to understand what he reports: the butler in Kazuo Ishiguro's The Remains of the Day describes a lifetime of loyal service without seeing that he has wasted his life on an unworthy master. The reader's pleasure lies in the gap between the tale and the truth. We are asked to read ______, assembling from the narrator's evasions a story he cannot or will not tell. The technique makes reading an act of detection, and it reminds us that every account of events comes from somewhere.",
+  "passage_ko": "❶ 1인칭으로 서술된 소설을 읽을 때 우리는 보통 우리에게 말하는 목소리를 믿으면서 시작한다. ❷ 신뢰할 수 없는 서술자는 그 믿음을 이용한다. ❸ 그는 대놓고 거짓말을 할 수도 있지만, 더 흔하게는 자기가 전하는 일을 스스로 이해하지 못한다. 가즈오 이시구로의 『남아 있는 나날』의 집사는 자격 없는 주인에게 인생을 허비했다는 것을 보지 못한 채 평생의 충직한 봉사를 묘사한다. ❹ 독자의 즐거움은 이야기와 진실 사이의 틈에 있다. ❺ 우리는 서술을 거슬러 읽도록, 서술자의 회피에서 그가 말할 수 없거나 말하지 않으려는 이야기를 짜 맞추도록 요구받는다. ❻ 이 기법은 읽기를 탐정의 일로 만들고, 사건에 대한 모든 서술은 어떤 자리에서 나온다는 것을 일깨운다.",
+  "detail": {
+   "근거": "빈칸 뒤 \"assembling from the narrator's evasions a story he cannot or will not tell\".",
+   "왜 정답인가": "서술자가 말하지 않는 이야기를 그의 회피에서 짜 맞추려면 서술을 그대로 따르지 않고 거슬러 읽어야 합니다. against the grain은 \"결을 거슬러\"입니다.",
+   "함정": "④ with complete trust는 ❶의 trusting에서 가져왔지만, 신뢰할 수 없는 서술자를 완전히 믿으면 진실을 놓칩니다."
+  }
+ },
+ {
+  "id": "cau-s1-33",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 33,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "hidden",
+   "unrecoverable",
+   "future",
+   "trivial"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Suppose you have paid for a concert ticket and, on the night, feel tired and would rather stay home. Economists say the price of the ticket should play no part in your decision: the money is gone whether you go or not. All that matters is which evening you would now enjoy more. Yet most people go, reasoning that otherwise the money would be \"wasted.\" This tendency to let ______ costs steer present choices is known as the sunk cost fallacy, and its effects are not confined to concert tickets. Governments continue failing projects because billions have already been spent; investors hold falling shares rather than admit a loss. In each case the past, which cannot be changed, is allowed to tax the future, which can.",
+  "passage_ko": "❶ 공연 표 값을 이미 냈는데 당일 저녁 피곤해서 집에 있고 싶다고 해 보자. ❷ 경제학자들은 표 값이 결정에 아무 영향도 주어서는 안 된다고 말한다. 가든 안 가든 그 돈은 이미 사라졌다. ❸ 중요한 것은 지금 어느 쪽 저녁을 더 즐길 것인가뿐이다. ❹ 그런데도 대부분은 그러지 않으면 돈이 \"아깝다\"고 생각하며 간다. ❺ 되찾을 수 없는 비용이 현재의 선택을 이끌게 두는 이 경향은 매몰 비용 오류라 불리며, 그 영향은 공연 표에 그치지 않는다. ❻ 정부는 이미 수십억을 썼다는 이유로 실패하는 사업을 계속하고, 투자자는 손실을 인정하기보다 떨어지는 주식을 쥐고 있다. ❼ 어느 경우든 바꿀 수 없는 과거가 바꿀 수 있는 미래에 세금을 물리도록 허용된다.",
+  "detail": {
+   "근거": "❷ \"the money is gone whether you go or not\"과 ❼ \"the past, which cannot be changed\".",
+   "왜 정답인가": "이미 써 버려 되찾을 수 없는 비용이 매몰 비용(sunk cost)입니다.",
+   "함정": "③ future는 정반대입니다. 미래의 비용은 결정에 반영해야 하는 것입니다."
+  }
+ },
+ {
+  "id": "cau-s1-34",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 34,
+  "question": "위 글의 요지로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "People should never buy concert tickets in advance.",
+   "Governments spend too little on public projects.",
+   "Investors should always sell shares as soon as prices fall.",
+   "Choices should be based on what lies ahead, not on costs that cannot be recovered."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Suppose you have paid for a concert ticket and, on the night, feel tired and would rather stay home. Economists say the price of the ticket should play no part in your decision: the money is gone whether you go or not. All that matters is which evening you would now enjoy more. Yet most people go, reasoning that otherwise the money would be \"wasted.\" This tendency to let ______ costs steer present choices is known as the sunk cost fallacy, and its effects are not confined to concert tickets. Governments continue failing projects because billions have already been spent; investors hold falling shares rather than admit a loss. In each case the past, which cannot be changed, is allowed to tax the future, which can.",
+  "passage_ko": "❶ 공연 표 값을 이미 냈는데 당일 저녁 피곤해서 집에 있고 싶다고 해 보자. ❷ 경제학자들은 표 값이 결정에 아무 영향도 주어서는 안 된다고 말한다. 가든 안 가든 그 돈은 이미 사라졌다. ❸ 중요한 것은 지금 어느 쪽 저녁을 더 즐길 것인가뿐이다. ❹ 그런데도 대부분은 그러지 않으면 돈이 \"아깝다\"고 생각하며 간다. ❺ 되찾을 수 없는 비용이 현재의 선택을 이끌게 두는 이 경향은 매몰 비용 오류라 불리며, 그 영향은 공연 표에 그치지 않는다. ❻ 정부는 이미 수십억을 썼다는 이유로 실패하는 사업을 계속하고, 투자자는 손실을 인정하기보다 떨어지는 주식을 쥐고 있다. ❼ 어느 경우든 바꿀 수 없는 과거가 바꿀 수 있는 미래에 세금을 물리도록 허용된다.",
+  "detail": {
+   "근거": "❷~❸ \"All that matters is which evening you would now enjoy more.\"와 ❼.",
+   "왜 정답인가": "이미 쓴 돈이 아니라 앞으로의 이익으로 결정해야 한다는 것이 글의 요지입니다.",
+   "함정": "①과 ③은 예시를 과장한 선지입니다(never, always). 요지는 예시가 아니라 예시들이 공통으로 보여 주는 원리입니다."
+  }
+ },
+ {
+  "id": "cau-s1-35",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 35,
+  "question": "위 글을 통해 추론할 수 없는 것을 고르시오.",
+  "choices": [
+   "Facial recognition is equally accurate for every group of people.",
+   "The quality of training images affects how accurate a system is.",
+   "Mistaken arrests based on the technology have occurred.",
+   "Cities have responded to the technology in different ways."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Police forces in several countries now use facial recognition software to compare images from street cameras with databases of photographs. Supporters argue that the technology finds missing children and identifies suspects in minutes rather than weeks. Critics reply that its errors are not evenly distributed. Independent tests have found that some systems misidentify women and people with darker skin far more often than white men, largely because the images used to train them were unrepresentative. A false match can lead to the arrest of an innocent person, and several such cases have already been documented. Some cities have banned police use of the technology altogether; others have required that any match be confirmed by a human officer before action is taken.",
+  "passage_ko": "❶ 여러 나라의 경찰이 이제 얼굴 인식 소프트웨어로 거리 카메라의 영상을 사진 데이터베이스와 대조한다. ❷ 지지자들은 이 기술이 실종 아동을 찾고 용의자를 몇 주가 아니라 몇 분 만에 가려낸다고 주장한다. ❸ 비판자들은 그 오류가 고르게 분포하지 않는다고 응수한다. ❹ 독립적인 검사에서 일부 시스템은 여성과 피부색이 어두운 사람을 백인 남성보다 훨씬 자주 잘못 식별했는데, 주로 학습에 쓴 사진이 대표성이 없었기 때문이다. ❺ 잘못된 일치는 무고한 사람의 체포로 이어질 수 있고, 그런 사례가 이미 여러 건 기록되었다. ❻ 어떤 도시는 경찰의 이 기술 사용을 전면 금지했고, 다른 도시는 조치를 취하기 전에 사람인 경찰관이 일치 결과를 확인하도록 했다.",
+  "detail": {
+   "근거": "❸ \"its errors are not evenly distributed\"와 ❹.",
+   "왜 정답인가": "오류가 고르게 분포하지 않고 여성과 피부색이 어두운 사람에게 더 많다고 했으므로 \"모든 집단에 똑같이 정확하다\"는 추론할 수 없습니다.",
+   "함정": "②는 ❹(largely because the images … were unrepresentative), ③은 ❺, ④는 ❻에서 추론됩니다."
+  }
+ },
+ {
+  "id": "cau-s1-36",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 36,
+  "question": "위 글의 제목으로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "How Street Cameras Are Manufactured",
+   "The End of Police Work",
+   "Promise and Bias in Police Facial Recognition",
+   "Why Photographs Never Lie"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Police forces in several countries now use facial recognition software to compare images from street cameras with databases of photographs. Supporters argue that the technology finds missing children and identifies suspects in minutes rather than weeks. Critics reply that its errors are not evenly distributed. Independent tests have found that some systems misidentify women and people with darker skin far more often than white men, largely because the images used to train them were unrepresentative. A false match can lead to the arrest of an innocent person, and several such cases have already been documented. Some cities have banned police use of the technology altogether; others have required that any match be confirmed by a human officer before action is taken.",
+  "passage_ko": "❶ 여러 나라의 경찰이 이제 얼굴 인식 소프트웨어로 거리 카메라의 영상을 사진 데이터베이스와 대조한다. ❷ 지지자들은 이 기술이 실종 아동을 찾고 용의자를 몇 주가 아니라 몇 분 만에 가려낸다고 주장한다. ❸ 비판자들은 그 오류가 고르게 분포하지 않는다고 응수한다. ❹ 독립적인 검사에서 일부 시스템은 여성과 피부색이 어두운 사람을 백인 남성보다 훨씬 자주 잘못 식별했는데, 주로 학습에 쓴 사진이 대표성이 없었기 때문이다. ❺ 잘못된 일치는 무고한 사람의 체포로 이어질 수 있고, 그런 사례가 이미 여러 건 기록되었다. ❻ 어떤 도시는 경찰의 이 기술 사용을 전면 금지했고, 다른 도시는 조치를 취하기 전에 사람인 경찰관이 일치 결과를 확인하도록 했다.",
+  "detail": {
+   "근거": "❷(지지자들의 주장)와 ❸~❺(오류의 편향), ❻(도시들의 대응).",
+   "왜 정답인가": "기술의 이점(Promise)과 편향된 오류(Bias)를 함께 다룬 글입니다.",
+   "함정": "④는 글의 내용(잘못된 식별)과 반대입니다. 찬반을 모두 다룬 글의 제목은 양쪽을 담습니다."
+  }
+ },
+ {
+  "id": "cau-s1-37",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 37,
+  "question": "위 글의 흐름상 가장 적합하지 않은 문장을 고르시오.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The term \"Silk Road\" suggests a single highway along which caravans carried silk from China to Rome. (A) In fact the name was coined only in 1877, by the German geographer Ferdinand von Richthofen, and no ancient traveler would have recognized it. (B) What existed was a shifting web of routes across deserts and mountains, along which goods were passed from one group of merchants to the next. (C) Few traders ever made the whole journey, and silk was only one item among many: horses, glass, spices, and paper all moved along the same paths. (D) Today China is the world's largest exporter of manufactured goods. Ideas traveled too, and the spread of Buddhism from India to China may have been the routes' most lasting cargo.",
+  "passage_ko": "❶ \"실크로드\"라는 말은 대상들이 중국에서 로마로 비단을 실어 나른 하나의 큰길을 떠올리게 한다. (A) ❷ 사실 이 이름은 1877년에야 독일 지리학자 페르디난트 폰 리히트호펜이 지은 것이고, 고대의 어떤 여행자도 알아듣지 못했을 것이다. (B) ❸ 실제로 있었던 것은 사막과 산을 가로지르는, 수시로 바뀌는 길들의 그물이었고, 물건은 그 길을 따라 한 무리의 상인에게서 다음 무리로 넘겨졌다. (C) ❹ 전 구간을 다 간 상인은 거의 없었고, 비단은 여러 품목 가운데 하나일 뿐이었다. 말, 유리, 향신료, 종이가 모두 같은 길로 오갔다. (D) ❺ 오늘날 중국은 세계 최대의 공산품 수출국이다. ❻ 사상도 함께 이동했으며, 인도에서 중국으로 퍼진 불교가 이 길의 가장 오래 남은 화물이었을지 모른다.",
+  "detail": {
+   "근거": "❶~❹(실크로드라는 이름과 실제 모습)와 ❺ \"Today China is the world's largest exporter of manufactured goods.\"",
+   "왜 정답인가": "글은 옛 교역로의 실제 모습을 설명합니다. (D)는 오늘날 중국의 수출 이야기로 시점과 논점이 모두 다릅니다.",
+   "함정": "중국·교역이라는 소재가 같아 자연스러워 보입니다. Today로 시점이 바뀌는 문장은 의심합니다."
+  }
+ },
+ {
+  "id": "cau-s1-38",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 38,
+  "question": "위 글의 내용과 일치하는 것을 고르시오.",
+  "choices": [
+   "Most traders traveled the entire route from China to Rome.",
+   "The name \"Silk Road\" was invented in the nineteenth century.",
+   "Silk was the only product carried along the routes.",
+   "Buddhism spread from China to India along the routes."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The term \"Silk Road\" suggests a single highway along which caravans carried silk from China to Rome. (A) In fact the name was coined only in 1877, by the German geographer Ferdinand von Richthofen, and no ancient traveler would have recognized it. (B) What existed was a shifting web of routes across deserts and mountains, along which goods were passed from one group of merchants to the next. (C) Few traders ever made the whole journey, and silk was only one item among many: horses, glass, spices, and paper all moved along the same paths. (D) Today China is the world's largest exporter of manufactured goods. Ideas traveled too, and the spread of Buddhism from India to China may have been the routes' most lasting cargo.",
+  "passage_ko": "❶ \"실크로드\"라는 말은 대상들이 중국에서 로마로 비단을 실어 나른 하나의 큰길을 떠올리게 한다. (A) ❷ 사실 이 이름은 1877년에야 독일 지리학자 페르디난트 폰 리히트호펜이 지은 것이고, 고대의 어떤 여행자도 알아듣지 못했을 것이다. (B) ❸ 실제로 있었던 것은 사막과 산을 가로지르는, 수시로 바뀌는 길들의 그물이었고, 물건은 그 길을 따라 한 무리의 상인에게서 다음 무리로 넘겨졌다. (C) ❹ 전 구간을 다 간 상인은 거의 없었고, 비단은 여러 품목 가운데 하나일 뿐이었다. 말, 유리, 향신료, 종이가 모두 같은 길로 오갔다. (D) ❺ 오늘날 중국은 세계 최대의 공산품 수출국이다. ❻ 사상도 함께 이동했으며, 인도에서 중국으로 퍼진 불교가 이 길의 가장 오래 남은 화물이었을지 모른다.",
+  "detail": {
+   "근거": "❷ \"the name was coined only in 1877\".",
+   "왜 정답인가": "1877년은 19세기입니다. coined를 invented로 바꿨습니다.",
+   "함정": "①은 ❹(Few traders)와 반대, ③은 ❹(only one item among many)와 반대, ④는 ❻의 방향(인도 → 중국)을 뒤집었습니다."
+  }
+ },
+ {
+  "id": "cau-s1-39",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 39,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "its name",
+   "its age",
+   "the material it is made of",
+   "its owner"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The ancient Greeks told of a ship that the Athenians preserved for centuries in honor of the hero Theseus. As its planks rotted, they were replaced one by one, until none of the original timber remained. Philosophers asked whether it was still the same ship. If it was, then identity cannot depend on ______, for all the matter had changed. If it was not, we must say at which plank it ceased to be itself, and no answer seems better than any other. The puzzle is not merely antique. The cells of the human body are continually replaced, and a company may outlive every one of its founders, employees, and buildings. In calling these things \"the same,\" we seem to rely on continuity of form and history rather than of substance.",
+  "passage_ko": "❶ 고대 그리스인들은 아테네인들이 영웅 테세우스를 기려 수백 년 동안 보존한 배 이야기를 전했다. ❷ 널빤지가 썩으면 하나씩 갈아 끼웠고, 마침내 원래의 목재는 하나도 남지 않았다. ❸ 철학자들은 그것이 여전히 같은 배인지 물었다. ❹ 같은 배라면 동일성은 그것을 이루는 재료에 달려 있을 수 없다. 재료가 모두 바뀌었기 때문이다. ❺ 같은 배가 아니라면 어느 널빤지에서 그 배가 자기 자신이기를 그쳤는지 말해야 하는데, 어떤 답도 다른 답보다 나아 보이지 않는다. ❻ 이 수수께끼는 옛이야기에 그치지 않는다. ❼ 사람 몸의 세포는 끊임없이 교체되고, 회사는 창업자, 직원, 건물이 모두 바뀐 뒤에도 살아남을 수 있다. ❽ 이런 것들을 \"같다\"고 부를 때 우리는 물질의 연속성이 아니라 형태와 역사의 연속성에 기대는 듯하다.",
+  "detail": {
+   "근거": "빈칸 뒤 \"for all the matter had changed\"와 ❽ \"rather than of substance\".",
+   "왜 정답인가": "재료가 전부 바뀌었는데도 같은 배라면, 동일성은 재료에 달려 있지 않습니다. matter, substance가 같은 뜻입니다.",
+   "함정": "for(왜냐하면) 뒤의 이유가 빈칸의 내용을 그대로 알려 줍니다."
+  }
+ },
+ {
+  "id": "cau-s1-40",
+  "type": "독해",
+  "set": "세트 1",
+  "no": 40,
+  "question": "위 글을 통해 추론할 수 없는 것을 고르시오.",
+  "choices": [
+   "Philosophers agree on the exact plank at which the ship stopped being the same.",
+   "The puzzle can be applied to living bodies as well as to ships.",
+   "The Athenians replaced the ship's planks gradually.",
+   "Calling something \"the same\" may depend on continuity of form rather than of matter."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The ancient Greeks told of a ship that the Athenians preserved for centuries in honor of the hero Theseus. As its planks rotted, they were replaced one by one, until none of the original timber remained. Philosophers asked whether it was still the same ship. If it was, then identity cannot depend on ______, for all the matter had changed. If it was not, we must say at which plank it ceased to be itself, and no answer seems better than any other. The puzzle is not merely antique. The cells of the human body are continually replaced, and a company may outlive every one of its founders, employees, and buildings. In calling these things \"the same,\" we seem to rely on continuity of form and history rather than of substance.",
+  "passage_ko": "❶ 고대 그리스인들은 아테네인들이 영웅 테세우스를 기려 수백 년 동안 보존한 배 이야기를 전했다. ❷ 널빤지가 썩으면 하나씩 갈아 끼웠고, 마침내 원래의 목재는 하나도 남지 않았다. ❸ 철학자들은 그것이 여전히 같은 배인지 물었다. ❹ 같은 배라면 동일성은 그것을 이루는 재료에 달려 있을 수 없다. 재료가 모두 바뀌었기 때문이다. ❺ 같은 배가 아니라면 어느 널빤지에서 그 배가 자기 자신이기를 그쳤는지 말해야 하는데, 어떤 답도 다른 답보다 나아 보이지 않는다. ❻ 이 수수께끼는 옛이야기에 그치지 않는다. ❼ 사람 몸의 세포는 끊임없이 교체되고, 회사는 창업자, 직원, 건물이 모두 바뀐 뒤에도 살아남을 수 있다. ❽ 이런 것들을 \"같다\"고 부를 때 우리는 물질의 연속성이 아니라 형태와 역사의 연속성에 기대는 듯하다.",
+  "detail": {
+   "근거": "❺ \"no answer seems better than any other\".",
+   "왜 정답인가": "어느 널빤지에서 달라졌는지에 대해 어떤 답도 더 낫지 않다고 했으므로 철학자들이 합의했다고 볼 수 없습니다.",
+   "함정": "②는 ❼, ③은 ❷(one by one), ④는 ❽에서 추론됩니다."
+  }
+ },
+ {
+  "id": "cau-s2-1",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 1,
+  "question": "Despite the evidence, the minister remained **obdurate**.",
+  "choices": [
+   "penitent",
+   "evasive",
+   "stubborn",
+   "cheerful"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "증거가 있는데도 장관은 완강한 태도를 굽히지 않았다.",
+   "선지": "① penitent 뉘우치는 ② evasive 얼버무리는 ③ stubborn 고집 센 ④ cheerful 쾌활한",
+   "왜 정답인가": "obdurate는 \"설득해도 꿈쩍하지 않는\"입니다. Despite the evidence가 뒷받침합니다.",
+   "기억할 것": "2026학년도 기출(obdurate → intransigent)입니다. ② evasive도 문맥에는 맞아 보여 단어를 알아야 풉니다. 세트 1의 1번과 같은 묶음입니다."
+  }
+ },
+ {
+  "id": "cau-s2-2",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 2,
+  "question": "The host's **fatuous** grin irritated the guests.",
+  "choices": [
+   "foolish",
+   "sinister",
+   "weary",
+   "polite"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "주인의 바보 같은 웃음이 손님들의 신경을 거슬렀다.",
+   "선지": "① foolish 어리석은 ② sinister 불길한 ③ weary 지친 ④ polite 공손한",
+   "왜 정답인가": "fatuous는 \"자기만족에 빠진 듯 어리석은\"입니다.",
+   "기억할 것": "2016·2018학년도 선지, 2026학년도 밑줄(fatuous → inane)입니다. 세트 1의 4번(inane → silly)과 짝으로 외웁니다."
+  }
+ },
+ {
+  "id": "cau-s2-3",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 3,
+  "question": "The defeat **chastened** the once boastful champion.",
+  "choices": [
+   "enriched",
+   "amused",
+   "emboldened",
+   "humbled"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 패배는 한때 큰소리치던 챔피언을 겸손하게 만들었다.",
+   "선지": "① enrich 부유하게 하다 ② amuse 즐겁게 하다 ③ embolden 대담하게 하다 ④ humble 겸손하게 만들다",
+   "왜 정답인가": "chasten은 \"혼쭐을 내 기를 누그러뜨리다\"입니다. once boastful(한때 큰소리치던)과 대비됩니다.",
+   "기억할 것": "2023학년도 기출(chasten → moderate)입니다. ③ emboldened는 반대 방향입니다. chasten, humble, subdue, sober."
+  }
+ },
+ {
+  "id": "cau-s2-4",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 4,
+  "question": "The comedian's **ribald** jokes were cut from the broadcast.",
+  "choices": [
+   "stale",
+   "bawdy",
+   "political",
+   "subtle"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 코미디언의 음담패설은 방송에서 잘렸다.",
+   "선지": "① stale 진부한 ② bawdy 음란하고 익살스러운 ③ political 정치적인 ④ subtle 미묘한",
+   "왜 정답인가": "ribald는 \"성적인 내용으로 웃기는, 음란한\"입니다.",
+   "기억할 것": "2023학년도 기출(ribald → salacious)입니다. ③ political도 방송에서 잘릴 만한 이유라 문맥으로는 가려지지 않습니다. ribald, bawdy, salacious, risqué."
+  }
+ },
+ {
+  "id": "cau-s2-5",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 5,
+  "question": "A single false entry can **vitiate** the entire report.",
+  "choices": [
+   "impair",
+   "summarize",
+   "lengthen",
+   "certify"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "거짓 기재 하나가 보고서 전체를 못 쓰게 만들 수 있다.",
+   "선지": "① impair 손상하다 ② summarize 요약하다 ③ lengthen 늘이다 ④ certify 인증하다",
+   "왜 정답인가": "vitiate는 \"가치나 효력을 떨어뜨리다, 무효로 만들다\"입니다.",
+   "기억할 것": "2024학년도 기출(vitiated → invalidated)입니다. vitiate, invalidate, impair, undermine, nullify."
+  }
+ },
+ {
+  "id": "cau-s2-6",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 6,
+  "question": "The dancers wore **diaphanous** scarves that floated behind them.",
+  "choices": [
+   "woolen",
+   "gaudy",
+   "sheer",
+   "tattered"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "무용수들은 뒤로 나부끼는 속이 비치는 얇은 스카프를 둘렀다.",
+   "선지": "① woolen 모직의 ② gaudy 야한 ③ sheer 비칠 만큼 얇은 ④ tattered 누더기가 된",
+   "왜 정답인가": "diaphanous는 \"빛이 비칠 만큼 얇고 가벼운\"입니다. floated(나부꼈다)와 어울립니다.",
+   "기억할 것": "2025학년도 기출(diaphanous → filmy)입니다. sheer를 \"순전한\"으로만 알면 고르지 못합니다. diaphanous, filmy, sheer, gossamer."
+  }
+ },
+ {
+  "id": "cau-s2-7",
+  "type": "동의어",
+  "set": "세트 2",
+  "no": 7,
+  "question": "Reporters **waylaid** the minister as he left the building.",
+  "choices": [
+   "applauded",
+   "intercepted",
+   "ignored",
+   "escorted"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "기자들은 건물을 나서는 장관을 길목에서 붙잡았다.",
+   "선지": "① applaud 박수 치다 ② intercept 가로막다 ③ ignore 무시하다 ④ escort 호위하다",
+   "왜 정답인가": "waylay는 \"길목에서 기다렸다가 붙잡다\"입니다.",
+   "기억할 것": "2025학년도 기출(waylay → detain)입니다. way(길) + lay(매복하다). waylay, intercept, accost, ambush."
+  }
+ },
+ {
+  "id": "cau-s2-8",
+  "type": "대화 흐름",
+  "set": "세트 2",
+  "no": 8,
+  "question": "다음 대화 중 흐름이 가장 적절하지 않은 것은?",
+  "choices": [
+   "A: She's been sitting on the fence about the merger. / B: Right. She made her position clear from the very start.",
+   "A: He let the cat out of the bag about the layoffs. / B: So the staff already know?",
+   "A: You're skating on thin ice by skipping these meetings. / B: I know. I'd better start attending.",
+   "A: Ever since she won the prize, she's been feeling her oats. / B: Yes, she seems far more confident."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "선지": "① sit on the fence 어느 편도 들지 않다 ② let the cat out of the bag 비밀을 누설하다 ③ skate on thin ice 위험한 짓을 하다 ④ feel one's oats 자신만만해하다",
+   "왜 정답인가": "sitting on the fence는 \"태도를 정하지 않고 있다\"인데, B는 \"맞아\"라고 하고서 \"처음부터 입장을 분명히 했다\"고 반대로 말했습니다.",
+   "기억할 것": "네 표현 모두 2026학년도 기출 8번에 나온 것입니다. 세트 1의 8번과 같은 방식(동의 + 반대 내용)의 오답입니다."
+  }
+ },
+ {
+  "id": "cau-s2-9",
+  "type": "대화 흐름",
+  "set": "세트 2",
+  "no": 9,
+  "question": "다음 대화 중 흐름이 가장 적절하지 않은 것은?",
+  "choices": [
+   "A: I'm going to put all my savings into that one company. / B: Careful. Don't put all your eggs in one basket.",
+   "A: He promised to finish three reports by tonight. / B: He may have bitten off more than he can chew.",
+   "A: Why did you ask about her divorce in front of everyone? / B: I'm sorry. I didn't mean to put her on the spot.",
+   "A: The two of them argued about family matters at the party. / B: Good for them. It's wise not to air your dirty laundry in public."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "선지": "① put all one's eggs in one basket 한 곳에 모든 것을 걸다 ② bite off more than one can chew 감당 못 할 일을 벌이다 ③ put someone on the spot 난처하게 만들다 ④ air one's dirty laundry in public 집안 허물을 남 앞에 드러내다",
+   "왜 정답인가": "두 사람은 파티에서 집안일로 다퉜으므로 바로 \"허물을 남 앞에 드러낸\" 것입니다. B가 \"드러내지 않은 것이 현명하다\"며 칭찬하는 것은 상황과 맞지 않습니다.",
+   "기억할 것": "네 표현 모두 2025학년도 기출 9번에 나온 것입니다. B가 표현을 바르게 쓰더라도 A가 말한 상황과 반대이면 어색한 대화입니다."
+  }
+ },
+ {
+  "id": "cau-s2-10",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 10,
+  "question": "**① Had the bridge inspected** more carefully, the cracks **② would have been** discovered long before they **③ became** dangerous. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그 다리를 더 꼼꼼히 점검했더라면 균열은 위험해지기 훨씬 전에 발견되었을 것이다.",
+   "왜 틀렸나": "다리는 점검\"받는\" 것이므로 수동태 Had the bridge been inspected여야 합니다.",
+   "나머지": "② 가정법 과거완료의 주절(would have been p.p.)로 맞음. ③ before절의 과거 시제로 맞음."
+  }
+ },
+ {
+  "id": "cau-s2-11",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 11,
+  "question": "The curator explained that the vase, as well as the two bowls found beside it, **① dates** from a period **② in which** trade with the south **③ have** scarcely begun. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "큐레이터는 그 꽃병이, 곁에서 발견된 그릇 두 점과 마찬가지로, 남쪽과의 교역이 막 시작되던 시기의 것이라고 설명했다.",
+   "왜 틀렸나": "주어 trade는 단수이고, 그 시기를 기준으로 그때까지의 일을 말하므로 had (scarcely begun)여야 합니다.",
+   "나머지": "① 주어는 the vase(단수)이고 as well as ~는 수에 영향을 주지 않으므로 dates가 맞음. ② a period in which ~로 맞음."
+  }
+ },
+ {
+  "id": "cau-s2-12",
+  "type": "문법",
+  "set": "세트 2",
+  "no": 12,
+  "question": "Scarcely **① had the speaker finished** when a member of the audience, **② whose** question had been ignored earlier, **③ rose** to object. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "연사가 말을 마치자마자, 앞서 질문을 무시당했던 청중 한 사람이 일어나 이의를 제기했다.",
+   "왜 정답인가": "세 밑줄이 모두 맞으므로 No error입니다. Scarcely + had + 주어 + p.p. + when의 도치가 맞고, whose + 명사가 맞으며, rise의 과거형 rose가 맞습니다.",
+   "나머지": "① Scarcely ~ when 도치로 맞음. ② whose question으로 맞음. ③ rise-rose-risen(일어나다)의 과거형으로 맞음. raised였다면 목적어가 필요해 틀립니다."
+  }
+ },
+ {
+  "id": "cau-s2-13",
+  "type": "빈칸",
+  "set": "세트 2",
+  "no": 13,
+  "question": "The philosopher held that moral rules are not discovered but ______: they exist only because societies have agreed upon them.",
+  "choices": [
+   "innate",
+   "conventional",
+   "eternal",
+   "divine"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 철학자는 도덕 규칙이 발견되는 것이 아니라 관습적인 것이라고 보았다. 사회가 합의했기 때문에 존재할 뿐이라는 것이다.",
+   "선지": "① innate 타고난 ② conventional 관습적인, 합의에 따른 ③ eternal 영원한 ④ divine 신성한",
+   "근거": "콜론 뒤의 \"exist only because societies have agreed upon them\". 합의로 생긴 것은 관습(convention)입니다. 나머지 셋은 모두 \"원래부터 있는 것\"이라 not discovered but과 맞지 않습니다. 2026학년도 13번(constitutive rather than passively accumulated)과 같은 구조입니다."
+  }
+ },
+ {
+  "id": "cau-s2-14",
+  "type": "빈칸",
+  "set": "세트 2",
+  "no": 14,
+  "question": "The essay's ______ tone — every sentence a moral lesson — soon wearies the reader.",
+  "choices": [
+   "playful",
+   "tentative",
+   "laconic",
+   "sententious"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "문장마다 도덕적 교훈인 그 글의 훈계조는 금세 독자를 지치게 한다.",
+   "선지": "① playful 장난스러운 ② tentative 머뭇거리는 ③ laconic 말수가 적은 ④ sententious 훈계조의",
+   "근거": "줄표 사이의 \"every sentence a moral lesson\". 문장마다 교훈을 늘어놓는 어조가 sententious입니다. 2026학년도 기출 6번 선지입니다."
+  }
+ },
+ {
+  "id": "cau-s2-15",
+  "type": "빈칸",
+  "set": "세트 2",
+  "no": 15,
+  "question": "Stone walls a meter thick kept the cellar cool, ______ the wine from the summer heat.",
+  "choices": [
+   "insulating",
+   "exposing",
+   "fermenting",
+   "decanting"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "1미터 두께의 돌벽이 지하 저장고를 서늘하게 유지해 포도주를 여름 더위로부터 막아 주었다.",
+   "선지": "① insulate 차단하다, 단열하다 ② expose 노출시키다 ③ ferment 발효시키다 ④ decant 다른 병에 옮겨 따르다",
+   "근거": "앞의 \"kept the cellar cool\"과 뒤의 from the summer heat. insulate A from B가 짝입니다. ③과 ④는 wine과 어울리는 단어지만 from the heat과 이어지지 않습니다."
+  }
+ },
+ {
+  "id": "cau-s2-16",
+  "type": "빈칸",
+  "set": "세트 2",
+  "no": 16,
+  "question": "The government sought to ______ public anger by postponing the tax increase.",
+  "choices": [
+   "kindle",
+   "vindicate",
+   "mollify",
+   "chronicle"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "정부는 세금 인상을 미뤄 대중의 분노를 달래려 했다.",
+   "선지": "① kindle 불붙이다 ② vindicate 정당함을 입증하다 ③ mollify 달래다 ④ chronicle 기록하다",
+   "근거": "수단 \"by postponing the tax increase\". 인상을 미루는 것은 분노를 가라앉히려는 것입니다. 2026학년도 기출 7번 선지(mollifying)입니다."
+  }
+ },
+ {
+  "id": "cau-s2-17",
+  "type": "빈칸",
+  "set": "세트 2",
+  "no": 17,
+  "question": "Layer upon layer of silt, the slow ______ of centuries, had buried the ancient harbor.",
+  "choices": [
+   "erosion",
+   "excavation",
+   "eruption",
+   "accretion"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "겹겹이 쌓인 토사, 곧 수백 년에 걸친 느린 퇴적이 옛 항구를 묻어 버렸다.",
+   "선지": "① erosion 침식 ② excavation 발굴 ③ eruption 분출 ④ accretion 축적, 퇴적",
+   "근거": "앞의 \"Layer upon layer\"와 slow. 겹겹이 천천히 쌓이는 것이 accretion입니다. ① erosion은 깎여 나가는 것이라 반대입니다. 2026학년도 기출 5번 선지(accretions)입니다."
+  }
+ },
+ {
+  "id": "cau-s2-18",
+  "type": "빈칸",
+  "set": "세트 2",
+  "no": 18,
+  "question": "His farewell speech was suitably ______, looking back with gratitude on forty years at the school.",
+  "choices": [
+   "valedictory",
+   "inaugural",
+   "incendiary",
+   "impromptu"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그의 고별 연설은 그 자리에 어울리게 작별의 성격을 띠었고, 학교에서 보낸 40년을 감사하며 돌아보았다.",
+   "선지": "① valedictory 고별의 ② inaugural 취임의 ③ incendiary 선동적인 ④ impromptu 즉석의",
+   "근거": "farewell과 looking back. 떠나며 돌아보는 연설이 valedictory입니다. ② inaugural은 시작할 때의 연설이라 반대입니다. 2026학년도 기출 4번 선지입니다."
+  }
+ },
+ {
+  "id": "cau-s2-19",
+  "type": "빈칸",
+  "set": "세트 2",
+  "no": 19,
+  "question": "Asked directly whether he had signed the order, the official ______, speaking at length without ever saying yes or no.",
+  "choices": [
+   "confessed",
+   "concurred",
+   "prevaricated",
+   "capitulated"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 명령서에 서명했느냐는 직접적인 질문을 받자 그 관리는 얼버무렸고, 예라고도 아니라고도 하지 않은 채 길게 말했다.",
+   "선지": "① confess 자백하다 ② concur 동의하다 ③ prevaricate 얼버무리다 ④ capitulate 굴복하다",
+   "근거": "뒤의 \"without ever saying yes or no\". 예·아니오를 피하며 말을 돌리는 것이 prevaricate입니다. 2026학년도 기출 7번 선지입니다."
+  }
+ },
+ {
+  "id": "cau-s2-20",
+  "type": "빈칸",
+  "set": "세트 2",
+  "no": 20,
+  "question": "The swallow has long been seen as a ______ of spring, arriving just before the weather turns.",
+  "choices": [
+   "relic",
+   "harbinger",
+   "casualty",
+   "parody"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "제비는 날씨가 바뀌기 직전에 찾아와 오래전부터 봄의 전령으로 여겨졌다.",
+   "선지": "① relic 유물 ② harbinger 전조, 전령 ③ casualty 희생자 ④ parody 풍자적 모방",
+   "근거": "뒤의 \"arriving just before the weather turns\". 앞서 와서 알리는 것이 harbinger입니다. 2018·2026학년도 선지에 나온 단어입니다."
+  }
+ },
+ {
+  "id": "cau-s2-21",
+  "type": "문단 빈칸",
+  "set": "세트 2",
+  "no": 21,
+  "question": "Of the roughly seven thousand languages spoken today, linguists expect half to fall silent within a century. The loss is often described as purely (A) ______, a matter for scholars alone, but each language also encodes knowledge of plants, weather, and landscape gathered over generations. When the last speaker dies, that knowledge is not translated; it is (B) ______.",
+  "choices": [
+   "practical — preserved",
+   "academic — preserved",
+   "academic — extinguished",
+   "practical — extinguished"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "오늘날 쓰이는 약 7천 개 언어 가운데 절반이 한 세기 안에 사라질 것으로 예상된다. 이 손실은 흔히 순전히 학문적인 문제로 묘사되지만, 언어마다 여러 세대에 걸쳐 모은 식물, 날씨, 지형에 대한 지식이 담겨 있다. 마지막 화자가 죽으면 그 지식은 번역되지 않는다. 소멸한다.",
+   "근거": "(A) 바로 뒤의 \"a matter for scholars alone(학자들만의 문제)\"이 뜻풀이이므로 academic입니다. (B) not translated; it is ~에서 번역(보존)의 반대이므로 extinguished입니다.",
+   "함정": "②의 preserved는 not translated와 모순됩니다. 세미콜론 앞뒤는 같은 방향입니다."
+  }
+ },
+ {
+  "id": "cau-s2-22",
+  "type": "문단 빈칸",
+  "set": "세트 2",
+  "no": 22,
+  "question": "A placebo contains no active ingredient, yet patients who receive one frequently report real relief. The effect is strongest for conditions in which (A) ______ experience plays a large part, such as pain and nausea, and weakest for those that can be measured objectively, such as the size of a tumor. A placebo, in other words, changes how illness is (B) ______ more than it changes the illness itself.",
+  "choices": [
+   "subjective — felt",
+   "objective — felt",
+   "subjective — cured",
+   "objective — measured"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "위약에는 유효 성분이 없지만 그것을 받은 환자들은 흔히 실제로 나아졌다고 말한다. 이 효과는 통증이나 메스꺼움처럼 주관적 경험의 비중이 큰 증상에서 가장 강하고, 종양의 크기처럼 객관적으로 잴 수 있는 것에서 가장 약하다. 다시 말해 위약은 병 자체보다 병이 느껴지는 방식을 바꾼다.",
+   "근거": "(A) 뒤의 \"measured objectively\"와 대비되므로 subjective입니다. (B) more than it changes the illness itself와 대비되므로 병 자체가 아니라 병을 \"느끼는\" 방식입니다.",
+   "함정": "③의 cured는 \"병 자체는 바꾸지 못한다\"는 문장과 맞지 않습니다. strongest ↔ weakest의 대비로 (A)를 먼저 정합니다."
+  }
+ },
+ {
+  "id": "cau-s2-23",
+  "type": "문단 빈칸",
+  "set": "세트 2",
+  "no": 23,
+  "question": "Museums that hold objects taken during the colonial era once argued that they were the safest (A) ______ of the world's heritage, better equipped than the countries of origin to preserve fragile works. That claim has grown harder to (B) ______ as those countries have built modern museums of their own and as the circumstances in which many objects were acquired have become better known.",
+  "choices": [
+   "critics — sustain",
+   "owners — refute",
+   "custodians — refute",
+   "custodians — sustain"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "식민지 시대에 가져온 유물을 소장한 박물관들은 한때 자신들이 세계 유산의 가장 안전한 관리자이며 원산국보다 깨지기 쉬운 작품을 보존할 준비가 잘 되어 있다고 주장했다. 그 나라들이 현대식 박물관을 짓고 많은 유물이 취득된 경위가 더 잘 알려지면서 그 주장은 유지하기가 더 어려워졌다.",
+   "근거": "(A) 뒤의 preserve(보존하다)와 어울리는 것은 custodians(관리자)입니다. (B) 원산국도 박물관을 지었으므로 그 주장을 \"유지하기\" 어려워진 것입니다.",
+   "함정": "③ harder to refute(반박하기 더 어려워졌다)는 주장이 더 강해졌다는 뜻이라 뒤의 근거와 반대입니다. harder to ~ 뒤의 동사 방향을 확인합니다."
+  }
+ },
+ {
+  "id": "cau-s2-24",
+  "type": "문단 빈칸",
+  "set": "세트 2",
+  "no": 24,
+  "question": "Standardized tests were introduced to make admission to universities more (A) ______, replacing the judgment of interviewers who tended to favor applicants like themselves. Critics now charge that the tests have become a barrier of another kind, since scores rise with family income and with access to paid coaching. A tool meant to reward ability may thus end by rewarding (B) ______.",
+  "choices": [
+   "arbitrary — effort",
+   "impartial — privilege",
+   "impartial — ability",
+   "exclusive — privilege"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "표준화 시험은 자기와 비슷한 지원자를 편들던 면접관의 판단을 대신해 대학 입학을 더 공정하게 만들려고 도입되었다. 비판자들은 이제 점수가 가계 소득과 유료 과외에 따라 오르므로 시험이 또 다른 장벽이 되었다고 말한다. 능력을 보상하려던 도구가 결국 특권을 보상하게 될 수 있다.",
+   "근거": "(A) 편드는 면접관을 대신했으므로 impartial(공정한)입니다. (B) meant to reward ability와 대비되고 소득·과외와 같은 뜻이므로 privilege입니다.",
+   "함정": "③은 ability를 되풀이해 \"meant to A may end by B\"의 대비가 생기지 않습니다."
+  }
+ },
+ {
+  "id": "cau-s2-25",
+  "type": "문단 빈칸",
+  "set": "세트 2",
+  "no": 25,
+  "question": "Sleep was long regarded as a passive state in which the brain simply switched off. Recordings of brain activity have (A) ______ that picture. During sleep the brain replays the day's experiences, strengthening some memories and discarding others, and clears away waste products that accumulate during waking hours. Far from being idle, the sleeping brain is engaged in essential (B) ______.",
+  "choices": [
+   "overturned — maintenance",
+   "confirmed — maintenance",
+   "overturned — idleness",
+   "confirmed — idleness"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "잠은 오랫동안 뇌가 그저 꺼지는 수동적 상태로 여겨졌다. 뇌 활동 기록은 그 그림을 뒤집었다. 잠자는 동안 뇌는 하루의 경험을 되풀이해 재생하며 어떤 기억은 강화하고 어떤 것은 버리고, 깨어 있는 동안 쌓인 노폐물을 치운다. 잠든 뇌는 쉬기는커녕 꼭 필요한 정비를 하고 있다.",
+   "근거": "(A) 뒤에 나오는 내용(활발히 일함)이 앞의 통념(꺼짐)과 반대이므로 overturned입니다. (B) Far from being idle이므로 idle의 반대, 곧 기억 정리와 노폐물 청소를 묶는 maintenance입니다.",
+   "함정": "was long regarded as ~는 뒤집힐 통념을 소개하는 표현입니다. confirmed가 들어간 ②와 ④가 먼저 지워집니다."
+  }
+ },
+ {
+  "id": "cau-s2-26",
+  "type": "문단 빈칸",
+  "set": "세트 2",
+  "no": 26,
+  "question": "Every map is a selection. To show everything would require a map as large as the territory itself, and such a map would be (A) ______. The cartographer's art therefore lies in omission: deciding which roads, rivers, and names to leave out so that the rest can be read. What a map excludes is not a (B) ______ in its accuracy but the condition of its being a map at all.",
+  "choices": [
+   "invaluable — flaw",
+   "useless — proof",
+   "invaluable — proof",
+   "useless — flaw"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "모든 지도는 선택이다. 모든 것을 보여 주려면 영토만큼 큰 지도가 필요할 텐데, 그런 지도는 쓸모가 없을 것이다. 그러므로 지도 제작자의 기술은 생략에 있다. 나머지를 읽을 수 있도록 어떤 길과 강과 이름을 뺄지 정하는 것이다. 지도가 빼는 것은 정확성의 결함이 아니라 지도가 지도이기 위한 조건이다.",
+   "근거": "(A) 영토만큼 큰 지도는 쓸 수 없으므로 useless입니다. (B) not A but the condition(조건)에서 A는 부정적인 말이어야 하므로 flaw(결함)입니다.",
+   "함정": "invaluable은 \"값을 매길 수 없이 귀중한\"으로 valueless의 반대입니다. in-을 부정으로 읽으면 ①이나 ③을 고르게 됩니다."
+  }
+ },
+ {
+  "id": "cau-s2-27",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 27,
+  "question": "위 글의 흐름상 가장 적합하지 않은 문장을 고르시오.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In the Japanese craft of kintsugi, a broken bowl is not thrown away or mended invisibly. The pieces are joined with lacquer mixed with powdered gold, so that the cracks become bright lines across the surface. (A) The repaired object is often valued more highly than it was before it broke. (B) Gold has been mined in Japan since at least the eighth century and was once exported in large quantities. (C) Behind the practice lies a view of objects, and perhaps of people, in which damage is part of a history rather than something to be concealed. (D) A bowl that shows where it was broken and how it was restored is thought to possess a beauty that a flawless one cannot have.",
+  "passage_ko": "❶ 일본의 공예 긴쓰기에서는 깨진 그릇을 버리지도, 티 나지 않게 고치지도 않는다. ❷ 조각을 금가루 섞은 옻으로 이어 붙여 금이 간 자리가 표면을 가로지르는 밝은 선이 되게 한다. (A) ❸ 고친 물건은 흔히 깨지기 전보다 더 높이 평가된다. (B) ❹ 일본에서는 적어도 8세기부터 금을 캤고 한때 대량으로 수출했다. (C) ❺ 이 관습의 바탕에는 물건을, 그리고 어쩌면 사람을 보는 관점이 있는데, 거기서 상처는 감출 것이 아니라 내력의 일부다. (D) ❻ 어디가 깨졌고 어떻게 되살렸는지를 보여 주는 그릇은 흠 없는 그릇이 가질 수 없는 아름다움을 지닌다고 여겨진다.",
+  "detail": {
+   "근거": "❶~❸(깨진 그릇을 금으로 이어 붙이고 더 높이 평가함)과 ❹ \"Gold has been mined in Japan since at least the eighth century\".",
+   "왜 정답인가": "글은 깨짐과 수리를 대하는 태도를 설명합니다. (B)는 일본의 금 채굴과 수출의 역사로, 긴쓰기의 의미와 관계가 없습니다.",
+   "함정": "금이라는 소재가 같아 자연스러워 보입니다. 세트 1의 29번(요구르트)과 같은 방식의 함정입니다."
+  }
+ },
+ {
+  "id": "cau-s2-28",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 28,
+  "question": "위 글의 요지로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "Broken bowls should be replaced as soon as possible.",
+   "Gold is the most valuable material in Japanese art.",
+   "Kintsugi is cheaper than buying new pottery.",
+   "Kintsugi treats breakage and repair as part of an object's value rather than something to hide."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "In the Japanese craft of kintsugi, a broken bowl is not thrown away or mended invisibly. The pieces are joined with lacquer mixed with powdered gold, so that the cracks become bright lines across the surface. (A) The repaired object is often valued more highly than it was before it broke. (B) Gold has been mined in Japan since at least the eighth century and was once exported in large quantities. (C) Behind the practice lies a view of objects, and perhaps of people, in which damage is part of a history rather than something to be concealed. (D) A bowl that shows where it was broken and how it was restored is thought to possess a beauty that a flawless one cannot have.",
+  "passage_ko": "❶ 일본의 공예 긴쓰기에서는 깨진 그릇을 버리지도, 티 나지 않게 고치지도 않는다. ❷ 조각을 금가루 섞은 옻으로 이어 붙여 금이 간 자리가 표면을 가로지르는 밝은 선이 되게 한다. (A) ❸ 고친 물건은 흔히 깨지기 전보다 더 높이 평가된다. (B) ❹ 일본에서는 적어도 8세기부터 금을 캤고 한때 대량으로 수출했다. (C) ❺ 이 관습의 바탕에는 물건을, 그리고 어쩌면 사람을 보는 관점이 있는데, 거기서 상처는 감출 것이 아니라 내력의 일부다. (D) ❻ 어디가 깨졌고 어떻게 되살렸는지를 보여 주는 그릇은 흠 없는 그릇이 가질 수 없는 아름다움을 지닌다고 여겨진다.",
+  "detail": {
+   "근거": "❺ \"damage is part of a history rather than something to be concealed\"와 ❻.",
+   "왜 정답인가": "상처를 감추지 않고 내력의 일부로 드러내는 것이 긴쓰기의 관점입니다.",
+   "함정": "②는 금에만 초점을 맞춘 선지입니다. 요지는 재료가 아니라 관점에 있습니다."
+  }
+ },
+ {
+  "id": "cau-s2-29",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 29,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "independently of",
+   "in imitation of",
+   "as a result of",
+   "in competition with"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The octopus is separated from humans by more than five hundred million years of evolution, yet it solves puzzles, uses tools, and recognizes individual people. Its intelligence is built on a very different plan. Two-thirds of its neurons lie not in its head but in its arms, each of which can taste, touch, and make simple decisions without consulting the brain. An arm that has been cut off will continue for a time to reach for food. For researchers, the animal offers a rare chance to study a mind that arose ______ our own. If intelligence has evolved twice along such different lines, it may be less a lucky accident than a solution that nature tends to find.",
+  "passage_ko": "❶ 문어는 5억 년이 넘는 진화의 시간으로 인간과 떨어져 있지만 퍼즐을 풀고, 도구를 쓰고, 사람을 개인별로 알아본다. ❷ 문어의 지능은 전혀 다른 설계 위에 세워져 있다. ❸ 신경 세포의 3분의 2가 머리가 아니라 팔에 있고, 팔 하나하나가 뇌에 묻지 않고도 맛보고 만지고 간단한 결정을 내릴 수 있다. ❹ 잘린 팔도 한동안 먹이를 향해 뻗는다. ❺ 연구자들에게 이 동물은 우리 정신과 독립적으로 생겨난 정신을 연구할 드문 기회다. ❻ 지능이 그토록 다른 계통에서 두 번 진화했다면, 지능은 운 좋은 우연이라기보다 자연이 찾아내기 쉬운 해법일지 모른다.",
+  "detail": {
+   "근거": "❶ \"separated from humans by more than five hundred million years of evolution\"과 ❻ \"evolved twice along such different lines\".",
+   "왜 정답인가": "5억 년 넘게 갈라져 따로 진화했으므로 문어의 정신은 우리 정신과 \"독립적으로\" 생겨난 것입니다.",
+   "함정": "② in imitation of는 문어가 사람을 알아본다는 내용에서 떠올릴 수 있지만, 진화의 계통이 다르다는 글의 요점과 맞지 않습니다."
+  }
+ },
+ {
+  "id": "cau-s2-30",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 30,
+  "question": "위 글의 내용과 일치하지 않는 것을 고르시오.",
+  "choices": [
+   "Octopuses can recognize individual humans.",
+   "Most of an octopus's neurons are located in its arms.",
+   "An octopus's arm cannot act without instructions from the brain.",
+   "The author suggests that intelligence may be something nature tends to produce."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The octopus is separated from humans by more than five hundred million years of evolution, yet it solves puzzles, uses tools, and recognizes individual people. Its intelligence is built on a very different plan. Two-thirds of its neurons lie not in its head but in its arms, each of which can taste, touch, and make simple decisions without consulting the brain. An arm that has been cut off will continue for a time to reach for food. For researchers, the animal offers a rare chance to study a mind that arose ______ our own. If intelligence has evolved twice along such different lines, it may be less a lucky accident than a solution that nature tends to find.",
+  "passage_ko": "❶ 문어는 5억 년이 넘는 진화의 시간으로 인간과 떨어져 있지만 퍼즐을 풀고, 도구를 쓰고, 사람을 개인별로 알아본다. ❷ 문어의 지능은 전혀 다른 설계 위에 세워져 있다. ❸ 신경 세포의 3분의 2가 머리가 아니라 팔에 있고, 팔 하나하나가 뇌에 묻지 않고도 맛보고 만지고 간단한 결정을 내릴 수 있다. ❹ 잘린 팔도 한동안 먹이를 향해 뻗는다. ❺ 연구자들에게 이 동물은 우리 정신과 독립적으로 생겨난 정신을 연구할 드문 기회다. ❻ 지능이 그토록 다른 계통에서 두 번 진화했다면, 지능은 운 좋은 우연이라기보다 자연이 찾아내기 쉬운 해법일지 모른다.",
+  "detail": {
+   "근거": "❸ \"make simple decisions without consulting the brain\"과 ❹.",
+   "왜 정답인가": "팔은 뇌에 묻지 않고도 결정을 내리고, 잘린 팔도 먹이를 향해 뻗는다고 했습니다.",
+   "함정": "①은 ❶, ②는 ❸(two-thirds), ④는 ❻과 일치합니다. cannot이 들어간 선지를 지문의 can, without과 대조합니다."
+  }
+ },
+ {
+  "id": "cau-s2-31",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 31,
+  "question": "위 글의 제목으로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "The Life of Mary Shelley",
+   "How Horror Films Are Made",
+   "Milton's Influence on English Poetry",
+   "What Popular Memory Gets Wrong About Frankenstein"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Ask people who Frankenstein is, and most will describe a tall, stitched-together monster. In Mary Shelley's novel of 1818, however, Frankenstein is the young scientist who makes the creature; the creature itself is never given a name. The confusion is more than a slip. Shelley's creature is articulate, reads Milton, and turns violent only after every human being he approaches, beginning with his maker, drives him away. The films that made the story famous replaced this speaking, suffering figure with a mute brute, and the moral weight of the tale shifted with it. In the book the question is not what the monster will do to us but what we owe to what we create.",
+  "passage_ko": "❶ 사람들에게 프랑켄슈타인이 누구냐고 물으면 대부분 키 크고 꿰매 붙인 괴물을 묘사할 것이다. ❷ 그러나 메리 셸리의 1818년 소설에서 프랑켄슈타인은 그 피조물을 만든 젊은 과학자이고, 피조물 자신은 이름을 받지 못한다. ❸ 이 혼동은 단순한 실수 이상이다. ❹ 셸리의 피조물은 말을 잘하고 밀턴을 읽으며, 자신을 만든 이를 비롯해 다가가는 모든 사람이 그를 쫓아낸 뒤에야 폭력적으로 변한다. ❺ 이 이야기를 유명하게 만든 영화들은 말하고 고통받는 이 인물을 말 못 하는 짐승으로 바꿨고, 이야기의 도덕적 무게도 함께 옮겨 갔다. ❻ 책에서 질문은 괴물이 우리에게 무엇을 할 것인가가 아니라 우리가 만든 것에 우리가 무엇을 빚지고 있는가다.",
+  "detail": {
+   "근거": "❶~❷(이름의 혼동)와 ❸ \"The confusion is more than a slip.\", ❺.",
+   "왜 정답인가": "대중이 기억하는 프랑켄슈타인(말 못 하는 괴물)과 소설 속 모습이 어떻게 다른지를 다룬 글입니다.",
+   "함정": "③은 ❹에 잠깐 나온 Milton을 가져온 것입니다."
+  }
+ },
+ {
+  "id": "cau-s2-32",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 32,
+  "question": "위 글을 통해 추론할 수 없는 것을 고르시오.",
+  "choices": [
+   "In the novel, Frankenstein is the name of the scientist.",
+   "The creature in the novel is unable to speak.",
+   "The creature's violence follows repeated rejection by humans.",
+   "Film versions changed how the story's meaning is understood."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Ask people who Frankenstein is, and most will describe a tall, stitched-together monster. In Mary Shelley's novel of 1818, however, Frankenstein is the young scientist who makes the creature; the creature itself is never given a name. The confusion is more than a slip. Shelley's creature is articulate, reads Milton, and turns violent only after every human being he approaches, beginning with his maker, drives him away. The films that made the story famous replaced this speaking, suffering figure with a mute brute, and the moral weight of the tale shifted with it. In the book the question is not what the monster will do to us but what we owe to what we create.",
+  "passage_ko": "❶ 사람들에게 프랑켄슈타인이 누구냐고 물으면 대부분 키 크고 꿰매 붙인 괴물을 묘사할 것이다. ❷ 그러나 메리 셸리의 1818년 소설에서 프랑켄슈타인은 그 피조물을 만든 젊은 과학자이고, 피조물 자신은 이름을 받지 못한다. ❸ 이 혼동은 단순한 실수 이상이다. ❹ 셸리의 피조물은 말을 잘하고 밀턴을 읽으며, 자신을 만든 이를 비롯해 다가가는 모든 사람이 그를 쫓아낸 뒤에야 폭력적으로 변한다. ❺ 이 이야기를 유명하게 만든 영화들은 말하고 고통받는 이 인물을 말 못 하는 짐승으로 바꿨고, 이야기의 도덕적 무게도 함께 옮겨 갔다. ❻ 책에서 질문은 괴물이 우리에게 무엇을 할 것인가가 아니라 우리가 만든 것에 우리가 무엇을 빚지고 있는가다.",
+  "detail": {
+   "근거": "❹ \"Shelley's creature is articulate, reads Milton\".",
+   "왜 정답인가": "소설의 피조물은 말을 잘하고 책을 읽습니다. 말을 못 하는 것은 영화 속 모습입니다.",
+   "함정": "②는 영화의 특징(a mute brute)을 소설의 것으로 바꿨습니다. 소설과 영화를 대비하는 글에서는 둘을 바꾼 선지가 나옵니다."
+  }
+ },
+ {
+  "id": "cau-s2-33",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 33,
+  "question": "위 글에서 아래의 문장이 들어가기에 가장 적합한 곳을 고르시오. The political scientist Elinor Ostrom showed that this conclusion ignored a third possibility.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "In 1968 the biologist Garrett Hardin described what he called the tragedy of the commons. Imagine a pasture open to all. Each herder gains by adding one more animal, while the cost of overgrazing is shared by everyone. (A) Acting rationally, each adds animals until the pasture is ruined. (B) Hardin concluded that shared resources must be either privatized or controlled by the state. (C) Villages in Switzerland, Japan, and Nepal had managed common pastures, forests, and irrigation canals for centuries without ruin, by means of local rules, mutual monitoring, and modest penalties. (D) Her work, which earned a Nobel Prize in 2009, suggested that the tragedy is a possibility, not a law.",
+  "passage_ko": "❶ 1968년 생물학자 개릿 하딘은 자신이 공유지의 비극이라 부른 것을 설명했다. ❷ 모두에게 열린 목초지를 상상해 보자. ❸ 목동은 저마다 가축을 한 마리 더 늘려 이익을 얻지만 과도한 방목의 비용은 모두가 나눈다. (A) ❹ 각자 합리적으로 행동하면서 목초지가 망가질 때까지 가축을 늘린다. (B) ❺ 하딘은 공유 자원을 사유화하거나 국가가 통제해야 한다고 결론지었다. (C) ❻ 스위스, 일본, 네팔의 마을들은 지역 규칙, 상호 감시, 가벼운 벌칙으로 공동 목초지와 숲과 관개 수로를 수백 년 동안 망가뜨리지 않고 관리해 왔다. (D) ❼ 2009년 노벨상을 받은 그녀의 연구는 그 비극이 법칙이 아니라 하나의 가능성임을 시사했다.",
+  "detail": {
+   "근거": "❺ \"Hardin concluded that shared resources must be either privatized or controlled by the state.\"와 ❼ \"Her work\".",
+   "왜 정답인가": "this conclusion은 하딘의 결론(❺)을 가리키고, a third possibility는 사유화와 국가 통제 말고 세 번째 길(마을의 자치, ❻)을 예고합니다. ❼의 Her가 가리킬 사람(오스트롬)도 그 앞에 나와야 합니다.",
+   "함정": "(D)에 넣으면 ❻의 마을 사례가 누구의 연구인지 알 수 없습니다. 대명사(this, Her)가 가리킬 말이 앞에 있는 자리를 찾습니다."
+  }
+ },
+ {
+  "id": "cau-s2-34",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 34,
+  "question": "위 글의 주제로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "Hardin's theory of the commons and Ostrom's evidence that communities can manage shared resources",
+   "The history of cattle farming in Switzerland",
+   "Why governments should own all natural resources",
+   "How to win a Nobel Prize in economics"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "In 1968 the biologist Garrett Hardin described what he called the tragedy of the commons. Imagine a pasture open to all. Each herder gains by adding one more animal, while the cost of overgrazing is shared by everyone. (A) Acting rationally, each adds animals until the pasture is ruined. (B) Hardin concluded that shared resources must be either privatized or controlled by the state. (C) Villages in Switzerland, Japan, and Nepal had managed common pastures, forests, and irrigation canals for centuries without ruin, by means of local rules, mutual monitoring, and modest penalties. (D) Her work, which earned a Nobel Prize in 2009, suggested that the tragedy is a possibility, not a law.",
+  "passage_ko": "❶ 1968년 생물학자 개릿 하딘은 자신이 공유지의 비극이라 부른 것을 설명했다. ❷ 모두에게 열린 목초지를 상상해 보자. ❸ 목동은 저마다 가축을 한 마리 더 늘려 이익을 얻지만 과도한 방목의 비용은 모두가 나눈다. (A) ❹ 각자 합리적으로 행동하면서 목초지가 망가질 때까지 가축을 늘린다. (B) ❺ 하딘은 공유 자원을 사유화하거나 국가가 통제해야 한다고 결론지었다. (C) ❻ 스위스, 일본, 네팔의 마을들은 지역 규칙, 상호 감시, 가벼운 벌칙으로 공동 목초지와 숲과 관개 수로를 수백 년 동안 망가뜨리지 않고 관리해 왔다. (D) ❼ 2009년 노벨상을 받은 그녀의 연구는 그 비극이 법칙이 아니라 하나의 가능성임을 시사했다.",
+  "detail": {
+   "근거": "❶~❺(하딘의 이론)와 ❻~❼(오스트롬의 반례).",
+   "왜 정답인가": "앞 절반은 하딘의 비극론, 뒤 절반은 그것을 반박한 사례입니다.",
+   "함정": "③은 하딘의 결론 가운데 한쪽만, 그것도 필자가 반박하는 쪽을 담았습니다."
+  }
+ },
+ {
+  "id": "cau-s2-35",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 35,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "narrower",
+   "wider",
+   "cheaper",
+   "older"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Recommendation systems decide which videos, songs, and news stories most of us see. They are designed to predict what we will click on, and the best predictor of what we will click on tomorrow is what we clicked on yesterday. The result, critics warn, is a narrowing loop: the system shows us more of what we already like, we respond, and it becomes still more confident. Whether this produces sealed \"filter bubbles\" is disputed; some studies find that people who use such services encounter a ______ range of sources than those who do not, simply because they consume so much more. What is not disputed is that the choice of what to show is being made by a system whose goal is our attention, not our understanding.",
+  "passage_ko": "❶ 추천 시스템은 우리 대부분이 보는 영상, 노래, 뉴스를 정한다. ❷ 그것은 우리가 무엇을 누를지 예측하도록 설계되었고, 내일 무엇을 누를지를 가장 잘 예측하는 것은 어제 무엇을 눌렀는가다. ❸ 비판자들은 그 결과가 좁아지는 고리라고 경고한다. 시스템은 우리가 이미 좋아하는 것을 더 보여 주고, 우리는 반응하고, 시스템은 더 확신하게 된다. ❹ 이것이 밀폐된 \"필터 버블\"을 만드는지는 논란이 있다. 일부 연구는 그런 서비스를 쓰는 사람이 쓰지 않는 사람보다 더 넓은 범위의 출처를 접한다고 보는데, 그저 훨씬 많이 소비하기 때문이다. ❺ 논란이 없는 것은 무엇을 보여 줄지의 선택이 우리의 이해가 아니라 우리의 주의를 목표로 하는 시스템에 의해 이루어진다는 점이다.",
+  "detail": {
+   "근거": "❹ \"Whether this produces sealed 'filter bubbles' is disputed\"와 \"simply because they consume so much more\".",
+   "왜 정답인가": "필터 버블이 생기는지 \"논란이 있다\"고 했으므로 뒤의 연구는 통념과 반대, 곧 더 넓은 범위를 접한다는 결과여야 합니다. 훨씬 많이 소비하기 때문이라는 이유와도 맞습니다.",
+   "함정": "① narrower는 ❸의 narrowing loop를 그대로 이은 것이라 가장 끌립니다. is disputed 뒤에는 반대 증거가 옵니다."
+  }
+ },
+ {
+  "id": "cau-s2-36",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 36,
+  "question": "위 글의 내용과 일치하는 것을 고르시오.",
+  "choices": [
+   "All researchers agree that filter bubbles exist.",
+   "The systems are designed mainly to improve users' understanding.",
+   "What users clicked on in the past has little value for prediction.",
+   "Recommendation systems are built to predict what users will click on."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Recommendation systems decide which videos, songs, and news stories most of us see. They are designed to predict what we will click on, and the best predictor of what we will click on tomorrow is what we clicked on yesterday. The result, critics warn, is a narrowing loop: the system shows us more of what we already like, we respond, and it becomes still more confident. Whether this produces sealed \"filter bubbles\" is disputed; some studies find that people who use such services encounter a ______ range of sources than those who do not, simply because they consume so much more. What is not disputed is that the choice of what to show is being made by a system whose goal is our attention, not our understanding.",
+  "passage_ko": "❶ 추천 시스템은 우리 대부분이 보는 영상, 노래, 뉴스를 정한다. ❷ 그것은 우리가 무엇을 누를지 예측하도록 설계되었고, 내일 무엇을 누를지를 가장 잘 예측하는 것은 어제 무엇을 눌렀는가다. ❸ 비판자들은 그 결과가 좁아지는 고리라고 경고한다. 시스템은 우리가 이미 좋아하는 것을 더 보여 주고, 우리는 반응하고, 시스템은 더 확신하게 된다. ❹ 이것이 밀폐된 \"필터 버블\"을 만드는지는 논란이 있다. 일부 연구는 그런 서비스를 쓰는 사람이 쓰지 않는 사람보다 더 넓은 범위의 출처를 접한다고 보는데, 그저 훨씬 많이 소비하기 때문이다. ❺ 논란이 없는 것은 무엇을 보여 줄지의 선택이 우리의 이해가 아니라 우리의 주의를 목표로 하는 시스템에 의해 이루어진다는 점이다.",
+  "detail": {
+   "근거": "❷ \"They are designed to predict what we will click on\".",
+   "왜 정답인가": "지문 문장 그대로입니다.",
+   "함정": "①은 ❹(disputed)와 반대, ②는 ❺(주의가 목표)와 반대, ③은 ❷(가장 좋은 예측 변수)와 반대입니다."
+  }
+ },
+ {
+  "id": "cau-s2-37",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 37,
+  "question": "위 글의 흐름상 가장 적합하지 않은 문장을 고르시오.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Between 1347 and 1351 the Black Death killed perhaps a third of the population of Europe. (A) Modern antibiotics can cure plague if it is treated early. (B) For those who survived, the catastrophe had an unexpected consequence: labor became scarce. (C) Landowners who had once had their pick of workers now competed for them, and wages in many regions rose sharply despite laws that tried to hold them down. (D) Peasants who were refused better terms simply left for estates that offered them. Some historians see in these decades the beginning of the end of serfdom in western Europe, as lords found that people who could walk away could no longer be commanded.",
+  "passage_ko": "❶ 1347년에서 1351년 사이 흑사병은 유럽 인구의 3분의 1쯤을 죽였다. (A) ❷ 현대의 항생제는 일찍 치료하면 페스트를 고칠 수 있다. (B) ❸ 살아남은 이들에게 이 재앙은 뜻밖의 결과를 가져왔다. 노동력이 귀해진 것이다. (C) ❹ 한때 일꾼을 골라 쓰던 지주들은 이제 일꾼을 두고 경쟁했고, 임금을 묶어 두려는 법이 있었는데도 많은 지역에서 임금이 크게 올랐다. (D) ❺ 더 나은 조건을 거절당한 농민들은 그 조건을 내놓는 영지로 그냥 떠났다. ❻ 일부 역사가는 이 수십 년에서 서유럽 농노제의 종말이 시작되었다고 본다. 떠날 수 있는 사람들은 더는 명령으로 부릴 수 없음을 영주들이 알게 되었기 때문이다.",
+  "detail": {
+   "근거": "❶(흑사병의 인명 피해)과 ❸ 이하(노동력 부족과 임금 상승), ❷ \"Modern antibiotics can cure plague\".",
+   "왜 정답인가": "글은 흑사병이 중세 사회의 노동과 임금에 미친 영향을 다룹니다. (A)는 현대 의학의 치료 이야기로 시점과 논점이 다릅니다.",
+   "함정": "첫 문장 바로 뒤라 병에 대한 보충 설명처럼 읽힙니다. Modern으로 시점이 바뀌는 문장을 의심합니다."
+  }
+ },
+ {
+  "id": "cau-s2-38",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 38,
+  "question": "위 글을 통해 추론할 수 없는 것을 고르시오.",
+  "choices": [
+   "The shortage of workers strengthened the bargaining position of those who survived.",
+   "Some peasants moved to estates that offered better terms.",
+   "Laws limiting wages succeeded in keeping pay at its old level.",
+   "The plague may have contributed to the decline of serfdom."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "Between 1347 and 1351 the Black Death killed perhaps a third of the population of Europe. (A) Modern antibiotics can cure plague if it is treated early. (B) For those who survived, the catastrophe had an unexpected consequence: labor became scarce. (C) Landowners who had once had their pick of workers now competed for them, and wages in many regions rose sharply despite laws that tried to hold them down. (D) Peasants who were refused better terms simply left for estates that offered them. Some historians see in these decades the beginning of the end of serfdom in western Europe, as lords found that people who could walk away could no longer be commanded.",
+  "passage_ko": "❶ 1347년에서 1351년 사이 흑사병은 유럽 인구의 3분의 1쯤을 죽였다. (A) ❷ 현대의 항생제는 일찍 치료하면 페스트를 고칠 수 있다. (B) ❸ 살아남은 이들에게 이 재앙은 뜻밖의 결과를 가져왔다. 노동력이 귀해진 것이다. (C) ❹ 한때 일꾼을 골라 쓰던 지주들은 이제 일꾼을 두고 경쟁했고, 임금을 묶어 두려는 법이 있었는데도 많은 지역에서 임금이 크게 올랐다. (D) ❺ 더 나은 조건을 거절당한 농민들은 그 조건을 내놓는 영지로 그냥 떠났다. ❻ 일부 역사가는 이 수십 년에서 서유럽 농노제의 종말이 시작되었다고 본다. 떠날 수 있는 사람들은 더는 명령으로 부릴 수 없음을 영주들이 알게 되었기 때문이다.",
+  "detail": {
+   "근거": "❹ \"wages in many regions rose sharply despite laws that tried to hold them down\".",
+   "왜 정답인가": "법이 있었는데도(despite) 임금이 크게 올랐으므로 법은 성공하지 못했습니다.",
+   "함정": "①은 ❹, ②는 ❺, ④는 ❻에서 추론됩니다. despite를 놓치면 법이 효과가 있었다고 읽게 됩니다."
+  }
+ },
+ {
+  "id": "cau-s2-39",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 39,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "a mistake",
+   "something she had forgotten",
+   "a fact about roses",
+   "something beyond the physical facts"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "The philosopher Frank Jackson asks us to imagine Mary, a brilliant scientist who has spent her whole life in a black-and-white room. From books and screens she has learned every physical fact about color: the wavelengths of light, the workings of the eye, the firing of neurons. One day she steps outside and sees a red rose. Does she learn anything new? Most people feel that she does: she learns what it is like to see red. But if she already knew all the physical facts, then what she learns must be ______. Jackson took this to show that a complete physical science would still leave something out. His critics reply that Mary gains not a new fact but a new ability — to recognize and imagine red — and the debate continues.",
+  "passage_ko": "❶ 철학자 프랭크 잭슨은 평생을 흑백 방에서 보낸 뛰어난 과학자 메리를 상상해 보라고 한다. ❷ 그녀는 책과 화면으로 색에 관한 모든 물리적 사실, 곧 빛의 파장, 눈의 작동, 신경 세포의 발화를 배웠다. ❸ 어느 날 그녀는 밖으로 나가 붉은 장미를 본다. ❹ 그녀는 새로운 것을 배우는가? ❺ 대부분의 사람은 그렇다고 느낀다. 빨강을 보는 것이 어떤 것인지를 배운다. ❻ 그러나 그녀가 이미 모든 물리적 사실을 알았다면, 그녀가 배우는 것은 물리적 사실을 넘어서는 무언가여야 한다. ❼ 잭슨은 이것이 완전한 물리 과학도 무언가를 빠뜨린다는 것을 보여 준다고 여겼다. ❽ 비판자들은 메리가 얻는 것이 새로운 사실이 아니라 새로운 능력, 곧 빨강을 알아보고 상상하는 능력이라고 응수하며, 논쟁은 계속된다.",
+  "detail": {
+   "근거": "❻ \"if she already knew all the physical facts\"와 ❼ \"a complete physical science would still leave something out\".",
+   "왜 정답인가": "물리적 사실을 이미 다 아는데도 새로 배운 것이 있다면, 그것은 물리적 사실 밖의 것이어야 합니다.",
+   "함정": "③은 rose에서 가져온 것입니다. 장미는 예일 뿐이고, 색에 관한 물리적 사실은 이미 다 안다고 했습니다."
+  }
+ },
+ {
+  "id": "cau-s2-40",
+  "type": "독해",
+  "set": "세트 2",
+  "no": 40,
+  "question": "위 글의 요지로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "Scientists should spend more time outdoors.",
+   "The thought experiment is used to question whether physical facts can fully account for conscious experience.",
+   "Color blindness can be cured by education.",
+   "Jackson proved beyond doubt that science is useless."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "The philosopher Frank Jackson asks us to imagine Mary, a brilliant scientist who has spent her whole life in a black-and-white room. From books and screens she has learned every physical fact about color: the wavelengths of light, the workings of the eye, the firing of neurons. One day she steps outside and sees a red rose. Does she learn anything new? Most people feel that she does: she learns what it is like to see red. But if she already knew all the physical facts, then what she learns must be ______. Jackson took this to show that a complete physical science would still leave something out. His critics reply that Mary gains not a new fact but a new ability — to recognize and imagine red — and the debate continues.",
+  "passage_ko": "❶ 철학자 프랭크 잭슨은 평생을 흑백 방에서 보낸 뛰어난 과학자 메리를 상상해 보라고 한다. ❷ 그녀는 책과 화면으로 색에 관한 모든 물리적 사실, 곧 빛의 파장, 눈의 작동, 신경 세포의 발화를 배웠다. ❸ 어느 날 그녀는 밖으로 나가 붉은 장미를 본다. ❹ 그녀는 새로운 것을 배우는가? ❺ 대부분의 사람은 그렇다고 느낀다. 빨강을 보는 것이 어떤 것인지를 배운다. ❻ 그러나 그녀가 이미 모든 물리적 사실을 알았다면, 그녀가 배우는 것은 물리적 사실을 넘어서는 무언가여야 한다. ❼ 잭슨은 이것이 완전한 물리 과학도 무언가를 빠뜨린다는 것을 보여 준다고 여겼다. ❽ 비판자들은 메리가 얻는 것이 새로운 사실이 아니라 새로운 능력, 곧 빨강을 알아보고 상상하는 능력이라고 응수하며, 논쟁은 계속된다.",
+  "detail": {
+   "근거": "❼ \"Jackson took this to show that a complete physical science would still leave something out.\"와 ❽.",
+   "왜 정답인가": "메리의 사례는 물리적 사실만으로 경험(빨강을 보는 느낌)을 다 설명할 수 있는지를 묻는 사고 실험입니다.",
+   "함정": "④는 지나칩니다(proved beyond doubt, useless). ❽에서 논쟁이 계속된다고 했습니다."
+  }
+ },
+ {
+  "id": "cau-s3-1",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 1,
+  "question": "The coach **upbraided** the players for arriving late.",
+  "choices": [
+   "thanked",
+   "excused",
+   "trained",
+   "scolded"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "코치는 늦게 온 선수들을 꾸짖었다.",
+   "선지": "① thank 감사하다 ② excuse 용서하다 ③ train 훈련시키다 ④ scold 꾸짖다",
+   "왜 정답인가": "upbraid는 \"심하게 꾸짖다\"입니다. for arriving late가 꾸짖는 이유입니다.",
+   "기억할 것": "2021·2023학년도 선지에 나온 단어입니다. ① thanked ~ for, ② excused ~ for도 for와 쓰여 형태로는 가려지지 않습니다. upbraid, reprehend(2024 기출), reprimand, berate."
+  }
+ },
+ {
+  "id": "cau-s3-2",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 2,
+  "question": "The film's **lugubrious** score made even its happy scenes feel sad.",
+  "choices": [
+   "lively",
+   "mournful",
+   "repetitive",
+   "deafening"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 영화의 구슬픈 음악은 행복한 장면조차 슬프게 느껴지게 했다.",
+   "선지": "① lively 활기찬 ② mournful 구슬픈 ③ repetitive 반복적인 ④ deafening 귀가 먹먹한",
+   "왜 정답인가": "lugubrious는 \"지나치게 침울한\"입니다. feel sad가 뒷받침합니다.",
+   "기억할 것": "2022·2024학년도 선지에 나온 단어이고 홍익대 2026학년도 기출 밑줄이기도 합니다. lugubrious, mournful, doleful, dolorous."
+  }
+ },
+ {
+  "id": "cau-s3-3",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 3,
+  "question": "Fame proved **evanescent**; within a year no one remembered his name.",
+  "choices": [
+   "fleeting",
+   "lucrative",
+   "burdensome",
+   "deserved"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "명성은 덧없었다. 1년도 안 되어 아무도 그의 이름을 기억하지 못했다.",
+   "선지": "① fleeting 잠깐뿐인 ② lucrative 수익성 좋은 ③ burdensome 부담스러운 ④ deserved 마땅한",
+   "왜 정답인가": "evanescent는 \"금세 사라지는\"입니다. 세미콜론 뒤가 뜻을 풀어 줍니다.",
+   "기억할 것": "2014·2024학년도 선지에 나온 단어입니다. evanescent, fleeting, ephemeral, transient."
+  }
+ },
+ {
+  "id": "cau-s3-4",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 4,
+  "question": "Smoking has a **deleterious** effect on the lungs.",
+  "choices": [
+   "negligible",
+   "curious",
+   "harmful",
+   "delayed"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "흡연은 폐에 해로운 영향을 준다.",
+   "선지": "① negligible 무시해도 될 만한 ② curious 기이한 ③ harmful 해로운 ④ delayed 지연된",
+   "왜 정답인가": "deleterious는 \"해로운\"입니다.",
+   "기억할 것": "2021·2024학년도 선지에 나온 단어입니다. ④ delayed effect도 실제로 쓰는 표현이라 끌릴 수 있습니다. deleterious, detrimental, injurious, pernicious."
+  }
+ },
+ {
+  "id": "cau-s3-5",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 5,
+  "question": "She faced a **redoubtable** opponent in the final round.",
+  "choices": [
+   "formidable",
+   "feeble",
+   "familiar",
+   "dishonest"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀는 결승에서 만만치 않은 상대를 만났다.",
+   "선지": "① formidable 만만치 않은, 두려움을 주는 ② feeble 약한 ③ familiar 낯익은 ④ dishonest 부정직한",
+   "왜 정답인가": "redoubtable은 \"두려움과 존경을 불러일으키는\"입니다.",
+   "기억할 것": "2017·2024학년도 선지에 나온 단어입니다. doubt(의심)와 관계가 없습니다. redoubtable, formidable, fearsome."
+  }
+ },
+ {
+  "id": "cau-s3-6",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 6,
+  "question": "He gave a **nonchalant** shrug when told he had won.",
+  "choices": [
+   "triumphant",
+   "nervous",
+   "grateful",
+   "casual"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그는 자기가 이겼다는 말을 듣고 태연하게 어깨를 으쓱했다.",
+   "선지": "① triumphant 의기양양한 ② nervous 긴장한 ③ grateful 감사하는 ④ casual 무심한",
+   "왜 정답인가": "nonchalant는 \"아무렇지 않은 듯 태연한\"입니다.",
+   "기억할 것": "2016·2021학년도 선지에 나온 단어입니다. 이긴 사람의 반응으로는 ①과 ③이 더 자연스러워 문맥으로 고르면 틀립니다. nonchalant, casual, blithe, insouciant."
+  }
+ },
+ {
+  "id": "cau-s3-7",
+  "type": "동의어",
+  "set": "세트 3",
+  "no": 7,
+  "question": "The plan met **vociferous** opposition from local residents.",
+  "choices": [
+   "muted",
+   "belated",
+   "clamorous",
+   "legal"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 계획은 지역 주민들의 떠들썩한 반대에 부딪혔다.",
+   "선지": "① muted 소리를 죽인 ② belated 뒤늦은 ③ clamorous 떠들썩한 ④ legal 법적인",
+   "왜 정답인가": "vociferous는 \"목소리를 높여 강하게 주장하는\"입니다(voc- = 목소리).",
+   "기억할 것": "2015·2022학년도 선지에 나온 단어입니다. ① muted는 반의어입니다. vociferous, clamorous, strident, vocal."
+  }
+ },
+ {
+  "id": "cau-s3-8",
+  "type": "대화 흐름",
+  "set": "세트 3",
+  "no": 8,
+  "question": "다음 대화 중 흐름이 가장 적절하지 않은 것은?",
+  "choices": [
+   "A: I can't swing a trip abroad this year. / B: Money's tight for us too.",
+   "A: She's really pushing the envelope with this design. / B: Yes, it's exactly like everything we've seen before.",
+   "A: Don't count your chickens before they hatch. / B: You're right. The contract isn't signed yet.",
+   "A: He's head over heels in love with her. / B: I've never seen him so happy."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "선지": "① can't swing it 형편이 안 되다 ② push the envelope 기존의 한계를 넘다 ③ count one's chickens before they hatch 김칫국부터 마시다 ④ head over heels 홀딱 반한",
+   "왜 정답인가": "pushing the envelope는 \"지금까지 없던 새로운 시도를 한다\"인데, B는 \"맞아\"라고 하고서 \"전에 본 것과 똑같다\"고 말했습니다.",
+   "기억할 것": "2023학년도(swing it), 2024학년도(count chickens, head over heels), 2025학년도(push the envelope) 기출 표현입니다."
+  }
+ },
+ {
+  "id": "cau-s3-9",
+  "type": "대화 흐름",
+  "set": "세트 3",
+  "no": 9,
+  "question": "다음 대화 중 흐름이 가장 적절하지 않은 것은?",
+  "choices": [
+   "A: I had to wade through four hundred pages of contracts. / B: That must have taken you all weekend.",
+   "A: If we want this client, we'll have to go the extra mile. / B: Then let's offer free delivery as well.",
+   "A: Since losing his job, he's been hard up. / B: Lucky him. He must be taking expensive vacations.",
+   "A: She hit the jackpot with her first novel. / B: I heard it sold a million copies."
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "선지": "① wade through 힘들게 읽어 나가다 ② go the extra mile 한층 더 애쓰다 ③ hard up 돈에 쪼들리는 ④ hit the jackpot 대박을 터뜨리다",
+   "왜 정답인가": "hard up은 \"돈이 없어 쪼들린다\"는 뜻인데, B는 \"운도 좋지. 비싼 휴가를 다니겠네\"라고 답해 뜻과 반대입니다.",
+   "기억할 것": "2023학년도(hard up), 2024학년도(wade through, go the extra mile, hit the jackpot) 기출 표현입니다. hard를 \"열심히\"로 읽으면 놓칩니다."
+  }
+ },
+ {
+  "id": "cau-s3-10",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 10,
+  "question": "The report concludes that the reforms, far from reducing inequality, **① have widened** the gap and **② that** further measures **③ is needed**. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 보고서는 개혁이 불평등을 줄이기는커녕 격차를 넓혔으며 추가 조치가 필요하다고 결론짓는다.",
+   "왜 틀렸나": "주어 further measures가 복수이므로 are needed여야 합니다.",
+   "나머지": "① 주어 the reforms(복수)에 맞는 현재완료로 맞음. ② concludes that ~ and that ~으로 두 번째 that절을 이끌어 맞음."
+  }
+ },
+ {
+  "id": "cau-s3-11",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 11,
+  "question": "The painter, **① whose** early work was ignored, **② he** later became one of the most **③ admired** artists of the age. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "초기 작품이 외면당했던 그 화가는 나중에 당대에 가장 존경받는 예술가 가운데 한 사람이 되었다.",
+   "왜 틀렸나": "주어 The painter가 이미 있으므로 he를 다시 쓸 수 없습니다. he를 빼야 합니다.",
+   "나머지": "① whose + 명사(early work)로 맞음. ③ artists를 꾸미는 과거분사(존경받는)로 맞음."
+  }
+ },
+ {
+  "id": "cau-s3-12",
+  "type": "문법",
+  "set": "세트 3",
+  "no": 12,
+  "question": "**① Considered** the evidence incomplete, the committee **② declined** to draw any conclusion **③ until** further tests were done. No error.",
+  "choices": [
+   "①",
+   "②",
+   "③",
+   "④ No error"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "증거가 불완전하다고 보아 위원회는 추가 검사가 끝날 때까지 어떤 결론도 내리기를 거절했다.",
+   "왜 틀렸나": "위원회가 증거를 불완전하다고 \"여긴\" 것이고 뒤에 목적어(the evidence)가 있으므로 능동의 Considering이어야 합니다.",
+   "나머지": "② decline + to V로 맞음. ③ until + 주어 + 동사로 맞음."
+  }
+ },
+ {
+  "id": "cau-s3-13",
+  "type": "빈칸",
+  "set": "세트 3",
+  "no": 13,
+  "question": "The drug does not cure the disease; it merely ______ the symptoms for a few hours.",
+  "choices": [
+   "palliates",
+   "aggravates",
+   "diagnoses",
+   "transmits"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "그 약은 병을 고치지 못한다. 몇 시간 동안 증상을 누그러뜨릴 뿐이다.",
+   "선지": "① palliate 완화하다 ② aggravate 악화시키다 ③ diagnose 진단하다 ④ transmit 옮기다",
+   "근거": "\"does not cure; it merely ~\". 고치지는 못하고 그보다 약한 일, 곧 증상을 잠시 덜어 주는 것입니다. not A; merely B에서 B는 A에 못 미치는 것입니다."
+  }
+ },
+ {
+  "id": "cau-s3-14",
+  "type": "빈칸",
+  "set": "세트 3",
+  "no": 14,
+  "question": "The novelist's style is ______: long sentences are rare, and adjectives rarer still.",
+  "choices": [
+   "florid",
+   "prolix",
+   "spare",
+   "ornate"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "그 소설가의 문체는 군더더기가 없다. 긴 문장은 드물고 형용사는 더 드물다.",
+   "선지": "① florid 화려한 ② prolix 장황한 ③ spare 꾸밈없이 간결한 ④ ornate 장식이 많은",
+   "근거": "콜론 뒤의 \"long sentences are rare, and adjectives rarer still\". ①, ②, ④는 모두 길고 화려한 쪽이라 반대입니다. spare를 \"여분의\"로만 알면 고르지 못합니다."
+  }
+ },
+ {
+  "id": "cau-s3-15",
+  "type": "빈칸",
+  "set": "세트 3",
+  "no": 15,
+  "question": "The minister's resignation was not voluntary but ______; the prime minister had given him an hour to write the letter.",
+  "choices": [
+   "spontaneous",
+   "coerced",
+   "premature",
+   "symbolic"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그 장관의 사임은 자발적인 것이 아니라 강요된 것이었다. 총리가 그에게 한 시간을 주고 사직서를 쓰게 했다.",
+   "선지": "① spontaneous 자발적인 ② coerced 강요된 ③ premature 너무 이른 ④ symbolic 상징적인",
+   "근거": "not voluntary but ~. voluntary의 반대가 필요하고, 세미콜론 뒤(한 시간을 주고 쓰게 함)가 강요임을 보여 줍니다. ① spontaneous는 voluntary와 같은 쪽입니다."
+  }
+ },
+ {
+  "id": "cau-s3-16",
+  "type": "빈칸",
+  "set": "세트 3",
+  "no": 16,
+  "question": "The peace was ______ at best: both armies remained in their trenches, rifles loaded.",
+  "choices": [
+   "durable",
+   "celebrated",
+   "overdue",
+   "precarious"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "평화는 잘 봐줘야 위태로운 것이었다. 두 군대는 총을 장전한 채 참호에 남아 있었다.",
+   "선지": "① durable 오래가는 ② celebrated 유명한 ③ overdue 진작 왔어야 할 ④ precarious 위태로운",
+   "근거": "at best(잘 봐줘야)와 콜론 뒤의 \"rifles loaded\". 언제든 깨질 수 있는 평화입니다. at best 앞에는 낮은 평가가 옵니다."
+  }
+ },
+ {
+  "id": "cau-s3-17",
+  "type": "빈칸",
+  "set": "세트 3",
+  "no": 17,
+  "question": "Her argument is ______: each step follows so tightly from the last that no objection finds a foothold.",
+  "choices": [
+   "tenuous",
+   "cogent",
+   "rambling",
+   "circular"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "그녀의 논증은 설득력이 있다. 단계마다 앞 단계에서 빈틈없이 이어져 어떤 반론도 발붙일 곳이 없다.",
+   "선지": "① tenuous 빈약한 ② cogent 설득력 있는 ③ rambling 두서없는 ④ circular 순환적인",
+   "근거": "콜론 뒤의 \"no objection finds a foothold\". 반론의 여지가 없는 논증은 cogent합니다. 나머지 셋은 모두 논증의 결함입니다."
+  }
+ },
+ {
+  "id": "cau-s3-18",
+  "type": "빈칸",
+  "set": "세트 3",
+  "no": 18,
+  "question": "The council's decision was ______ by the court, which found that it had exceeded its powers.",
+  "choices": [
+   "annulled",
+   "endorsed",
+   "drafted",
+   "applauded"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "의회의 결정은 법원에서 무효가 되었다. 법원은 의회가 권한을 넘어섰다고 판단했다.",
+   "선지": "① annul 무효로 하다 ② endorse 지지하다 ③ draft 초안을 쓰다 ④ applaud 박수 치다",
+   "근거": "관계절 \"found that it had exceeded its powers\". 권한을 넘었다고 판단했으므로 법원은 결정을 무효로 했습니다. annul, nullify, invalidate, vitiate(2024 기출)."
+  }
+ },
+ {
+  "id": "cau-s3-19",
+  "type": "빈칸",
+  "set": "세트 3",
+  "no": 19,
+  "question": "The memoir is marred by ______; the author cannot mention a rival without a sneer.",
+  "choices": [
+   "modesty",
+   "brevity",
+   "nostalgia",
+   "rancor"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "그 회고록은 원한 때문에 흠이 갔다. 저자는 경쟁자를 언급할 때마다 비웃음을 빼놓지 못한다.",
+   "선지": "① modesty 겸손 ② brevity 간결함 ③ nostalgia 향수 ④ rancor 원한, 앙심",
+   "근거": "is marred by(~때문에 망가지다)와 세미콜론 뒤의 \"without a sneer\". 경쟁자마다 비웃는 것은 앙심입니다. ①과 ②는 좋은 뜻이라 marred와 맞지 않습니다."
+  }
+ },
+ {
+  "id": "cau-s3-20",
+  "type": "빈칸",
+  "set": "세트 3",
+  "no": 20,
+  "question": "Years of drought had left the riverbed ______, its mud cracked into pale tiles.",
+  "choices": [
+   "verdant",
+   "submerged",
+   "desiccated",
+   "fertile"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "여러 해의 가뭄으로 강바닥은 바싹 말랐고, 진흙은 희끄무레한 타일처럼 갈라졌다.",
+   "선지": "① verdant 푸르른 ② submerged 물에 잠긴 ③ desiccated 바싹 마른 ④ fertile 비옥한",
+   "근거": "drought(가뭄)와 \"mud cracked\". 2018·2020학년도 선지에 나온 단어입니다. 나머지 셋은 물이 넉넉한 상태라 반대입니다."
+  }
+ },
+ {
+  "id": "cau-s3-21",
+  "type": "문단 빈칸",
+  "set": "세트 3",
+  "no": 21,
+  "question": "A statistic can be perfectly accurate and still (A) ______. To say that a town's average income rose last year is true even if the whole increase went to a single millionaire who moved in. The figure does not lie; it simply (B) ______ what the reader most needs to know, which is how the gain was shared.",
+  "choices": [
+   "inform — reveals",
+   "mislead — conceals",
+   "mislead — exaggerates",
+   "inform — conceals"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "detail": {
+   "해석": "통계는 완벽하게 정확하면서도 사람을 오도할 수 있다. 마을의 평균 소득이 올랐다는 말은 그 증가분이 이사 온 백만장자 한 사람에게 다 갔더라도 참이다. 그 수치는 거짓말을 하지 않는다. 독자가 가장 알아야 할 것, 곧 이익이 어떻게 나뉘었는지를 감출 뿐이다.",
+   "근거": "(A) accurate and still ~에서 still은 \"그런데도\"이므로 정확함과 대비되는 mislead입니다. (B) does not lie; it simply ~에서 거짓말은 아니지만 알아야 할 것을 보여 주지 않으므로 conceals입니다.",
+   "함정": "③ exaggerates는 수치를 부풀린다는 뜻이라 \"does not lie\"와 맞지 않습니다."
+  }
+ },
+ {
+  "id": "cau-s3-22",
+  "type": "문단 빈칸",
+  "set": "세트 3",
+  "no": 22,
+  "question": "Anthropologists once treated ritual as a relic of pre-scientific thinking, destined to (A) ______ as societies modernized. Yet modern life is full of ceremonies: graduations, oaths of office, the singing of anthems before games. Their persistence suggests that ritual does not explain the world so much as (B) ______ the group that performs it.",
+  "choices": [
+   "flourish — divide",
+   "vanish — divide",
+   "flourish — bind",
+   "vanish — bind"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "인류학자들은 한때 의례를 과학 이전 사고의 유물로, 사회가 근대화하면 사라질 운명으로 보았다. 그러나 현대 생활은 졸업식, 취임 선서, 경기 전 국가 제창 같은 의식으로 가득하다. 의례가 이어진다는 사실은 의례가 세상을 설명한다기보다 그것을 치르는 집단을 묶어 준다는 것을 시사한다.",
+   "근거": "(A) relic(유물)이고 뒤에 Yet이 오므로 처음 예상은 사라진다(vanish)입니다. (B) 졸업식, 선서, 국가 제창은 모두 집단을 하나로 묶는(bind) 의식입니다.",
+   "함정": "② divide는 예로 든 의식들과 맞지 않습니다. Yet 앞뒤의 반대 관계로 (A)를 먼저 정합니다."
+  }
+ },
+ {
+  "id": "cau-s3-23",
+  "type": "문단 빈칸",
+  "set": "세트 3",
+  "no": 23,
+  "question": "Every use of an antibiotic is a small experiment in evolution. The drug kills the bacteria that are (A) ______ to it and leaves the few that are not, which then multiply without competition. Used carelessly, the very medicines that conquered infection therefore (B) ______ the strains that can defeat them.",
+  "choices": [
+   "vulnerable — breed",
+   "resistant — breed",
+   "vulnerable — destroy",
+   "resistant — cure"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "항생제를 쓸 때마다 작은 진화 실험이 벌어진다. 약은 그것에 취약한 세균을 죽이고 그렇지 않은 소수를 남기며, 남은 세균은 경쟁자 없이 불어난다. 그러므로 함부로 쓰면 감염을 정복한 바로 그 약이 자신을 이길 수 있는 균주를 길러 낸다.",
+   "근거": "(A) 약이 죽이는 것은 약에 취약한(vulnerable) 세균입니다. (B) 살아남은 내성균이 불어나므로 약이 내성균을 길러 내는(breed) 셈입니다.",
+   "함정": "②는 (A)에 resistant를 넣어 \"내성 있는 세균을 죽인다\"가 되므로 맞지 않습니다. kills의 목적어가 무엇인지 확인합니다."
+  }
+ },
+ {
+  "id": "cau-s3-24",
+  "type": "문단 빈칸",
+  "set": "세트 3",
+  "no": 24,
+  "question": "Winners, it is said, write the history. The saying is only partly true. The defeated also leave records, and later generations, having no stake in the old quarrel, often read them with more (A) ______ than the victors' own accounts. What survives the centuries is less the winner's version than the version that later readers find (B) ______.",
+  "choices": [
+   "suspicion — credible",
+   "sympathy — incredible",
+   "sympathy — credible",
+   "suspicion — incredible"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "detail": {
+   "해석": "역사는 승자가 쓴다고들 한다. 이 말은 일부만 맞다. 패자도 기록을 남기고, 옛 다툼에 이해관계가 없는 후대는 흔히 승자의 기록보다 그것을 더 공감하며 읽는다. 수백 년을 살아남는 것은 승자의 판본이라기보다 후대 독자가 믿을 만하다고 보는 판본이다.",
+   "근거": "(A) \"only partly true\"이므로 패자의 기록이 오히려 잘 받아들여진다는 방향, 곧 sympathy입니다. (B) 살아남는 판본은 독자가 믿을 만하다고(credible) 보는 것입니다.",
+   "함정": "②의 incredible은 \"믿을 수 없는\"이라 살아남는 이유가 되지 못합니다. credible / incredible / credulous를 구분합니다."
+  }
+ },
+ {
+  "id": "cau-s3-25",
+  "type": "문단 빈칸",
+  "set": "세트 3",
+  "no": 25,
+  "question": "When John Cage presented a piece in which the pianist sat at the instrument for four and a half minutes without playing a note, many in the audience felt (A) ______. Cage's point, however, was that the hall was never silent: coughs, rain on the roof, and the listeners' own breathing filled the time. The piece did not offer nothing; it redirected attention to sounds that music ordinarily (B) ______.",
+  "choices": [
+   "flattered — imitates",
+   "cheated — celebrates",
+   "flattered — excludes",
+   "cheated — excludes"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "detail": {
+   "해석": "존 케이지가 피아니스트가 한 음도 치지 않고 4분 30초 동안 악기 앞에 앉아 있는 작품을 내놓았을 때 많은 청중은 속았다고 느꼈다. 그러나 케이지의 요점은 공연장이 결코 조용하지 않았다는 것이었다. 기침, 지붕의 빗소리, 청중 자신의 숨소리가 그 시간을 채웠다. 그 작품은 아무것도 내놓지 않은 것이 아니었다. 음악이 평소 배제하는 소리로 주의를 돌렸다.",
+   "근거": "(A) 아무 음도 듣지 못한 청중의 반응이고 뒤에 however가 오므로 cheated입니다. (B) 기침과 빗소리는 음악이 평소 배제하는(excludes) 소리입니다.",
+   "함정": "② celebrates는 기침과 빗소리에 맞지 않습니다. ordinarily(평소에는)가 \"이 작품에서는 달랐다\"는 대비를 만듭니다."
+  }
+ },
+ {
+  "id": "cau-s3-26",
+  "type": "문단 빈칸",
+  "set": "세트 3",
+  "no": 26,
+  "question": "Laws are written in general terms, but cases arrive in particular ones. No legislature can foresee every situation, so judges must decide how a rule made for one set of circumstances applies to another. This is why the law, though it aims at (A) ______, can never do without (B) ______.",
+  "choices": [
+   "certainty — interpretation",
+   "flexibility — interpretation",
+   "certainty — legislation",
+   "flexibility — punishment"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "detail": {
+   "해석": "법은 일반적인 말로 쓰이지만 사건은 구체적인 모습으로 온다. 어떤 입법부도 모든 상황을 내다볼 수 없으므로, 판사는 한 상황을 위해 만든 규칙이 다른 상황에 어떻게 적용되는지 정해야 한다. 이것이 법이 확실성을 목표로 하면서도 해석 없이는 결코 해 나갈 수 없는 이유다.",
+   "근거": "(A) though가 있으므로 뒤의 내용(판사의 판단이 필요함)과 대비되는 certainty입니다. (B) 판사가 규칙의 적용을 정하는 일이 interpretation입니다.",
+   "함정": "②는 flexibility와 interpretation이 같은 방향이라 though의 대비가 생기지 않습니다."
+  }
+ },
+ {
+  "id": "cau-s3-27",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 27,
+  "question": "위 글에서 아래의 문장이 들어가기에 가장 적합한 곳을 고르시오. Nor does the soloist play alone.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "A jazz solo may sound as though it is invented from nothing, but improvisation is closer to conversation than to chaos. (A) Before a note is played, the musicians agree on a tune whose chords will repeat, and the soloist builds new melodies over that fixed pattern. (B) Years of practice supply a vocabulary of phrases that can be combined and varied at speed, much as a fluent speaker draws on familiar words to say something new. (C) The rest of the band listens and answers, echoing a rhythm here or pushing the soloist in a fresh direction there. (D) What the audience hears as freedom is therefore the product of structure, memory, and attention to others.",
+  "passage_ko": "❶ 재즈 독주는 무에서 만들어 내는 것처럼 들릴 수 있지만, 즉흥 연주는 혼돈보다 대화에 가깝다. (A) ❷ 한 음도 치기 전에 연주자들은 화음이 반복되는 곡을 정하고, 독주자는 그 고정된 틀 위에 새 선율을 쌓는다. (B) ❸ 여러 해의 연습은 빠르게 조합하고 변형할 수 있는 악구의 어휘를 마련해 주는데, 유창한 화자가 익숙한 단어로 새로운 말을 하는 것과 같다. (C) ❹ 나머지 연주자들은 듣고 응답하며, 여기서는 리듬을 되받고 저기서는 독주자를 새로운 방향으로 민다. (D) ❺ 그러므로 청중이 자유로 듣는 것은 구조, 기억, 그리고 남에게 기울이는 주의의 산물이다.",
+  "detail": {
+   "근거": "❹ \"The rest of the band listens and answers\".",
+   "왜 정답인가": "Nor(~도 아니다)는 앞의 내용에 하나를 더합니다. 독주자의 준비(❷ 틀, ❸ 연습) 다음에 \"혼자 연주하는 것도 아니다\"가 오고, 그 내용이 ❹(나머지 연주자들이 듣고 응답함)로 이어집니다.",
+   "함정": "(D)에 넣으면 이미 밴드 이야기(❹)가 끝난 뒤라 순서가 뒤집힙니다. 삽입 문장은 뒤에 올 구체적 내용의 바로 앞에 둡니다."
+  }
+ },
+ {
+  "id": "cau-s3-28",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 28,
+  "question": "위 글의 주제로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "The history of jazz in New Orleans",
+   "The structure and preparation that lie behind jazz improvisation",
+   "Why classical music is harder than jazz",
+   "How to choose a musical instrument"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "A jazz solo may sound as though it is invented from nothing, but improvisation is closer to conversation than to chaos. (A) Before a note is played, the musicians agree on a tune whose chords will repeat, and the soloist builds new melodies over that fixed pattern. (B) Years of practice supply a vocabulary of phrases that can be combined and varied at speed, much as a fluent speaker draws on familiar words to say something new. (C) The rest of the band listens and answers, echoing a rhythm here or pushing the soloist in a fresh direction there. (D) What the audience hears as freedom is therefore the product of structure, memory, and attention to others.",
+  "passage_ko": "❶ 재즈 독주는 무에서 만들어 내는 것처럼 들릴 수 있지만, 즉흥 연주는 혼돈보다 대화에 가깝다. (A) ❷ 한 음도 치기 전에 연주자들은 화음이 반복되는 곡을 정하고, 독주자는 그 고정된 틀 위에 새 선율을 쌓는다. (B) ❸ 여러 해의 연습은 빠르게 조합하고 변형할 수 있는 악구의 어휘를 마련해 주는데, 유창한 화자가 익숙한 단어로 새로운 말을 하는 것과 같다. (C) ❹ 나머지 연주자들은 듣고 응답하며, 여기서는 리듬을 되받고 저기서는 독주자를 새로운 방향으로 민다. (D) ❺ 그러므로 청중이 자유로 듣는 것은 구조, 기억, 그리고 남에게 기울이는 주의의 산물이다.",
+  "detail": {
+   "근거": "❶ \"improvisation is closer to conversation than to chaos\"와 ❺ \"the product of structure, memory, and attention to others\".",
+   "왜 정답인가": "즉흥 연주가 실은 틀, 연습, 다른 연주자와의 주고받음 위에 서 있다는 내용입니다.",
+   "함정": "①과 ③은 글에 없는 내용입니다. 첫 문장과 마지막 문장이 같은 말을 하면 그것이 주제입니다."
+  }
+ },
+ {
+  "id": "cau-s3-29",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 29,
+  "question": "위 글의 흐름상 가장 적합하지 않은 문장을 고르시오.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Coral reefs owe their color, and most of their food, to microscopic algae that live inside the coral's tissue. (A) When the sea becomes too warm, the coral expels the algae and turns white, a process known as bleaching. (B) A bleached coral is not dead, but it is starving, and if the water does not cool within a few weeks it will die. (C) Mass bleaching, once rare, has struck reefs around the world several times since the 1990s. (D) Many tourists prefer snorkeling to diving because it requires less equipment. Scientists are now breeding corals that tolerate heat, though they warn that such efforts can only buy time unless the warming itself is slowed.",
+  "passage_ko": "❶ 산호초의 색과 먹이 대부분은 산호 조직 안에 사는 미세한 조류에서 나온다. (A) ❷ 바다가 너무 따뜻해지면 산호는 조류를 내보내고 하얗게 변하는데, 이를 백화라고 한다. (B) ❸ 백화한 산호는 죽은 것이 아니라 굶주리고 있는 것이며, 몇 주 안에 물이 식지 않으면 죽는다. (C) ❹ 한때 드물던 대규모 백화는 1990년대 이후 전 세계 산호초를 여러 차례 덮쳤다. (D) ❺ 많은 관광객은 장비가 덜 필요해서 다이빙보다 스노클링을 선호한다. ❻ 과학자들은 이제 열에 견디는 산호를 기르고 있지만, 온난화 자체를 늦추지 않으면 그런 노력은 시간을 벌 뿐이라고 경고한다.",
+  "detail": {
+   "근거": "❶~❹(산호와 조류, 백화의 과정과 확산)와 ❺ \"Many tourists prefer snorkeling to diving\".",
+   "왜 정답인가": "글은 산호 백화의 원인과 결과를 설명합니다. (D)는 관광객의 취향으로 백화와 관계가 없습니다.",
+   "함정": "산호초와 관광은 흔히 함께 떠올라 자연스러워 보입니다. 논점(백화)과 이어지는지로 판단합니다."
+  }
+ },
+ {
+  "id": "cau-s3-30",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 30,
+  "question": "위 글의 내용과 일치하는 것을 고르시오.",
+  "choices": [
+   "Bleaching occurs when corals expel the algae living in their tissue.",
+   "A bleached coral is already dead.",
+   "Mass bleaching has become rarer since the 1990s.",
+   "Scientists believe heat-tolerant corals will solve the problem completely."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "Coral reefs owe their color, and most of their food, to microscopic algae that live inside the coral's tissue. (A) When the sea becomes too warm, the coral expels the algae and turns white, a process known as bleaching. (B) A bleached coral is not dead, but it is starving, and if the water does not cool within a few weeks it will die. (C) Mass bleaching, once rare, has struck reefs around the world several times since the 1990s. (D) Many tourists prefer snorkeling to diving because it requires less equipment. Scientists are now breeding corals that tolerate heat, though they warn that such efforts can only buy time unless the warming itself is slowed.",
+  "passage_ko": "❶ 산호초의 색과 먹이 대부분은 산호 조직 안에 사는 미세한 조류에서 나온다. (A) ❷ 바다가 너무 따뜻해지면 산호는 조류를 내보내고 하얗게 변하는데, 이를 백화라고 한다. (B) ❸ 백화한 산호는 죽은 것이 아니라 굶주리고 있는 것이며, 몇 주 안에 물이 식지 않으면 죽는다. (C) ❹ 한때 드물던 대규모 백화는 1990년대 이후 전 세계 산호초를 여러 차례 덮쳤다. (D) ❺ 많은 관광객은 장비가 덜 필요해서 다이빙보다 스노클링을 선호한다. ❻ 과학자들은 이제 열에 견디는 산호를 기르고 있지만, 온난화 자체를 늦추지 않으면 그런 노력은 시간을 벌 뿐이라고 경고한다.",
+  "detail": {
+   "근거": "❷ \"the coral expels the algae and turns white, a process known as bleaching\".",
+   "왜 정답인가": "지문 내용 그대로입니다.",
+   "함정": "②는 ❸(not dead)과 반대, ③은 ❹(once rare, 여러 차례)와 반대, ④는 ❻(시간을 벌 뿐)과 반대입니다."
+  }
+ },
+ {
+  "id": "cau-s3-31",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 31,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "breaking the law",
+   "calling up mental pictures of them",
+   "offending the enemy",
+   "using any adjectives"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "In his 1946 essay \"Politics and the English Language,\" George Orwell argued that bad writing and bad politics feed each other. Political speech, he observed, is largely the defense of the indefensible, and it therefore relies on vagueness. Villages are bombed and the act is called \"pacification\"; people are imprisoned without trial and this becomes \"the elimination of unreliable elements.\" Such phrases allow one to name things without ______. Orwell did not think the decay was irreversible. He offered writers a handful of plain rules — prefer the short word, cut every word that can be cut, avoid the stale metaphor — and insisted that to think clearly is a necessary first step toward political renewal.",
+  "passage_ko": "❶ 1946년의 글 「정치와 영어」에서 조지 오웰은 나쁜 글과 나쁜 정치가 서로를 키운다고 주장했다. ❷ 그가 보기에 정치의 말은 대체로 변호할 수 없는 것을 변호하는 일이며, 그래서 모호함에 기댄다. ❸ 마을을 폭격하고 그것을 \"평정\"이라 부르고, 사람들을 재판 없이 가두고 그것을 \"불온 분자 제거\"라 한다. ❹ 그런 문구는 사물을 이름하면서도 그 모습을 머릿속에 떠올리지 않게 해 준다. ❺ 오웰은 이 타락이 되돌릴 수 없다고 생각하지 않았다. ❻ 그는 글 쓰는 이들에게 몇 가지 쉬운 규칙(짧은 단어를 택하라, 뺄 수 있는 단어는 다 빼라, 낡은 은유를 피하라)을 내놓았고, 분명하게 생각하는 것이 정치적 쇄신을 향한 꼭 필요한 첫걸음이라고 강조했다.",
+  "detail": {
+   "근거": "❷ \"relies on vagueness\"와 ❸의 예(폭격 → pacification).",
+   "왜 정답인가": "\"평정\"이라는 말은 폭격당한 마을의 모습을 떠올리지 않게 합니다. 모호한 문구는 이름은 붙이되 그 실제 모습은 그려지지 않게 하는 것입니다.",
+   "함정": "① 법을 어기는지는 글의 논점이 아닙니다. 예시 두 개가 공통으로 하는 일(끔찍한 장면을 가림)을 찾습니다."
+  }
+ },
+ {
+  "id": "cau-s3-32",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 32,
+  "question": "위 글을 통해 추론할 수 없는 것을 고르시오.",
+  "choices": [
+   "Vague language can be used to hide brutal acts.",
+   "Orwell saw a connection between clear thinking and politics.",
+   "Orwell preferred short words to long ones.",
+   "Orwell believed that the decline of language could not be reversed."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "In his 1946 essay \"Politics and the English Language,\" George Orwell argued that bad writing and bad politics feed each other. Political speech, he observed, is largely the defense of the indefensible, and it therefore relies on vagueness. Villages are bombed and the act is called \"pacification\"; people are imprisoned without trial and this becomes \"the elimination of unreliable elements.\" Such phrases allow one to name things without ______. Orwell did not think the decay was irreversible. He offered writers a handful of plain rules — prefer the short word, cut every word that can be cut, avoid the stale metaphor — and insisted that to think clearly is a necessary first step toward political renewal.",
+  "passage_ko": "❶ 1946년의 글 「정치와 영어」에서 조지 오웰은 나쁜 글과 나쁜 정치가 서로를 키운다고 주장했다. ❷ 그가 보기에 정치의 말은 대체로 변호할 수 없는 것을 변호하는 일이며, 그래서 모호함에 기댄다. ❸ 마을을 폭격하고 그것을 \"평정\"이라 부르고, 사람들을 재판 없이 가두고 그것을 \"불온 분자 제거\"라 한다. ❹ 그런 문구는 사물을 이름하면서도 그 모습을 머릿속에 떠올리지 않게 해 준다. ❺ 오웰은 이 타락이 되돌릴 수 없다고 생각하지 않았다. ❻ 그는 글 쓰는 이들에게 몇 가지 쉬운 규칙(짧은 단어를 택하라, 뺄 수 있는 단어는 다 빼라, 낡은 은유를 피하라)을 내놓았고, 분명하게 생각하는 것이 정치적 쇄신을 향한 꼭 필요한 첫걸음이라고 강조했다.",
+  "detail": {
+   "근거": "❺ \"Orwell did not think the decay was irreversible.\"",
+   "왜 정답인가": "되돌릴 수 없다고 생각하지 \"않았다\"고 했으므로 ④는 지문과 반대입니다.",
+   "함정": "not ~ irreversible은 이중 부정으로 \"되돌릴 수 있다\"입니다. ①은 ❸, ②는 ❻, ③은 ❻(prefer the short word)에서 추론됩니다."
+  }
+ },
+ {
+  "id": "cau-s3-33",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 33,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "diffusion",
+   "acceptance",
+   "concentration",
+   "burden"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "One might suppose that a person who collapses on a crowded street is more likely to be helped than one who collapses in front of a single passer-by. Experiments suggest the reverse. In a classic study, students who believed they alone had overheard a stranger in distress nearly always went to help; when they believed others had heard too, far fewer moved. Psychologists call this the bystander effect and explain it by the ______ of responsibility: each witness assumes that someone else will act, or looks to the others for a cue and, seeing them calm, concludes that nothing is wrong. Knowing about the effect appears to weaken it. People who have been taught the research are more likely to step forward.",
+  "passage_ko": "❶ 붐비는 거리에서 쓰러진 사람이 행인 한 명 앞에서 쓰러진 사람보다 도움을 받을 가능성이 높다고 생각할 수 있다. ❷ 실험은 그 반대를 시사한다. ❸ 한 고전적 연구에서, 곤경에 처한 낯선 이의 소리를 자기 혼자 들었다고 믿은 학생들은 거의 언제나 도우러 갔지만, 다른 사람도 들었다고 믿었을 때는 훨씬 적은 수만 움직였다. ❹ 심리학자들은 이를 방관자 효과라 부르고 책임의 분산으로 설명한다. 목격자마다 다른 누군가가 나설 것이라 여기거나, 남들의 반응을 살피다가 그들이 침착한 것을 보고 아무 문제 없다고 결론짓는다는 것이다. ❺ 이 효과를 아는 것은 효과를 약하게 하는 듯하다. ❻ 이 연구를 배운 사람들은 앞으로 나설 가능성이 더 높다.",
+  "detail": {
+   "근거": "콜론 뒤 \"each witness assumes that someone else will act\".",
+   "왜 정답인가": "목격자마다 남이 하겠지 하고 생각하면 책임이 여럿에게 흩어집니다. 흩어짐이 diffusion입니다.",
+   "함정": "③ concentration(집중)은 반대입니다. 혼자 들었을 때 책임이 한 사람에게 집중되어 도우러 갑니다."
+  }
+ },
+ {
+  "id": "cau-s3-34",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 34,
+  "question": "위 글의 제목으로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "How to Give First Aid",
+   "The Dangers of Crowded Streets",
+   "Why More Witnesses Can Mean Less Help",
+   "Students and Their Study Habits"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "One might suppose that a person who collapses on a crowded street is more likely to be helped than one who collapses in front of a single passer-by. Experiments suggest the reverse. In a classic study, students who believed they alone had overheard a stranger in distress nearly always went to help; when they believed others had heard too, far fewer moved. Psychologists call this the bystander effect and explain it by the ______ of responsibility: each witness assumes that someone else will act, or looks to the others for a cue and, seeing them calm, concludes that nothing is wrong. Knowing about the effect appears to weaken it. People who have been taught the research are more likely to step forward.",
+  "passage_ko": "❶ 붐비는 거리에서 쓰러진 사람이 행인 한 명 앞에서 쓰러진 사람보다 도움을 받을 가능성이 높다고 생각할 수 있다. ❷ 실험은 그 반대를 시사한다. ❸ 한 고전적 연구에서, 곤경에 처한 낯선 이의 소리를 자기 혼자 들었다고 믿은 학생들은 거의 언제나 도우러 갔지만, 다른 사람도 들었다고 믿었을 때는 훨씬 적은 수만 움직였다. ❹ 심리학자들은 이를 방관자 효과라 부르고 책임의 분산으로 설명한다. 목격자마다 다른 누군가가 나설 것이라 여기거나, 남들의 반응을 살피다가 그들이 침착한 것을 보고 아무 문제 없다고 결론짓는다는 것이다. ❺ 이 효과를 아는 것은 효과를 약하게 하는 듯하다. ❻ 이 연구를 배운 사람들은 앞으로 나설 가능성이 더 높다.",
+  "detail": {
+   "근거": "❶~❷(많을수록 도움받을 것 같지만 실험은 반대)와 ❹.",
+   "왜 정답인가": "목격자가 많을수록 오히려 돕는 사람이 줄어든다는 방관자 효과를 다룬 글입니다.",
+   "함정": "②는 첫 문장의 crowded street만 가져온 것입니다."
+  }
+ },
+ {
+  "id": "cau-s3-35",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 35,
+  "question": "위 글의 내용과 일치하지 않는 것을 고르시오.",
+  "choices": [
+   "Most people surveyed think the car should minimize deaths.",
+   "Many people would not buy a car programmed to sacrifice its passenger.",
+   "Errors by human drivers kill more than a million people a year.",
+   "Engineers consider the dilemma the most urgent problem to solve."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Discussions of self-driving cars often turn to a dramatic dilemma: should the car swerve to save five pedestrians if doing so will kill its single passenger? Surveys find that most people think the car should minimize deaths, yet most also say they would not buy a car programmed to sacrifice them. Engineers tend to regard the debate as a distraction. Such choices, they point out, would arise extremely rarely, whereas ordinary errors by human drivers kill more than a million people a year. If automated cars are even modestly safer than people, delaying them while philosophers argue has a cost of its own, measured in lives.",
+  "passage_ko": "❶ 자율 주행차 논의는 흔히 극적인 딜레마로 흐른다. 방향을 틀면 탑승자 한 명이 죽는다 해도 보행자 다섯 명을 살리기 위해 그래야 하는가? ❷ 설문에서 대부분의 사람은 차가 사망자를 최소화해야 한다고 생각하지만, 대부분은 또 자기를 희생하도록 설정된 차는 사지 않겠다고 말한다. ❸ 기술자들은 이 논쟁을 곁가지로 보는 경향이 있다. ❹ 그들은 그런 선택이 극히 드물게 생기는 반면, 사람 운전자의 평범한 실수는 해마다 백만 명 넘게 죽인다고 지적한다. ❺ 자동화된 차가 사람보다 조금이라도 더 안전하다면, 철학자들이 다투는 동안 도입을 미루는 데에는 사람 목숨으로 재는 대가가 따른다.",
+  "detail": {
+   "근거": "❸ \"Engineers tend to regard the debate as a distraction.\"",
+   "왜 정답인가": "기술자들은 이 논쟁을 곁가지(distraction)로 봅니다. 가장 급한 문제로 보는 것이 아닙니다.",
+   "함정": "①과 ②는 ❷, ③은 ❹와 일치합니다."
+  }
+ },
+ {
+  "id": "cau-s3-36",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 36,
+  "question": "위 글의 요지로 가장 적합한 것을 고르시오.",
+  "choices": [
+   "Self-driving cars should never be allowed on public roads.",
+   "Focusing on rare moral dilemmas may distract from the larger safety benefits of automated cars.",
+   "Philosophers are better than engineers at designing cars.",
+   "Pedestrians are responsible for most accidents."
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Discussions of self-driving cars often turn to a dramatic dilemma: should the car swerve to save five pedestrians if doing so will kill its single passenger? Surveys find that most people think the car should minimize deaths, yet most also say they would not buy a car programmed to sacrifice them. Engineers tend to regard the debate as a distraction. Such choices, they point out, would arise extremely rarely, whereas ordinary errors by human drivers kill more than a million people a year. If automated cars are even modestly safer than people, delaying them while philosophers argue has a cost of its own, measured in lives.",
+  "passage_ko": "❶ 자율 주행차 논의는 흔히 극적인 딜레마로 흐른다. 방향을 틀면 탑승자 한 명이 죽는다 해도 보행자 다섯 명을 살리기 위해 그래야 하는가? ❷ 설문에서 대부분의 사람은 차가 사망자를 최소화해야 한다고 생각하지만, 대부분은 또 자기를 희생하도록 설정된 차는 사지 않겠다고 말한다. ❸ 기술자들은 이 논쟁을 곁가지로 보는 경향이 있다. ❹ 그들은 그런 선택이 극히 드물게 생기는 반면, 사람 운전자의 평범한 실수는 해마다 백만 명 넘게 죽인다고 지적한다. ❺ 자동화된 차가 사람보다 조금이라도 더 안전하다면, 철학자들이 다투는 동안 도입을 미루는 데에는 사람 목숨으로 재는 대가가 따른다.",
+  "detail": {
+   "근거": "❹~❺ \"Such choices … would arise extremely rarely … delaying them … has a cost of its own, measured in lives.\"",
+   "왜 정답인가": "드문 딜레마를 두고 다투느라 더 안전한 차의 도입이 늦어지면 그만큼 사람이 죽는다는 것이 글의 결론입니다.",
+   "함정": "①은 글의 방향과 반대입니다. 글은 뒤쪽(기술자들의 견해)에 무게를 둡니다."
+  }
+ },
+ {
+  "id": "cau-s3-37",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 37,
+  "question": "위 글의 흐름상 가장 적합하지 않은 문장을 고르시오.",
+  "choices": [
+   "(A)",
+   "(B)",
+   "(C)",
+   "(D)"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "passage": "The destruction of the Library of Alexandria is often imagined as a single night of fire in which the wisdom of the ancient world went up in smoke. (A) The sources tell a less dramatic story. (B) A fire during Julius Caesar's campaign in 48 B.C. may have burned warehouses of books near the harbor, but the library was still at work generations later. (C) Papyrus was made from a reed that grew along the banks of the Nile. (D) What actually ended the library was neglect: royal funding dried up, scholars drifted to other cities, and scrolls that were not recopied simply crumbled. The legend of the fire survives because it is a better story than slow decline.",
+  "passage_ko": "❶ 알렉산드리아 도서관의 파괴는 흔히 고대 세계의 지혜가 연기로 사라진 단 하룻밤의 화재로 상상된다. (A) ❷ 사료는 덜 극적인 이야기를 들려준다. (B) ❸ 기원전 48년 율리우스 카이사르의 원정 중에 난 불이 항구 근처의 책 창고를 태웠을 수는 있지만, 도서관은 여러 세대 뒤에도 운영되고 있었다. (C) ❹ 파피루스는 나일강 기슭에서 자라는 갈대로 만들었다. (D) ❺ 도서관을 실제로 끝낸 것은 방치였다. 왕실의 지원이 끊기고, 학자들이 다른 도시로 흩어지고, 다시 베껴 쓰지 않은 두루마리는 그냥 바스러졌다. ❻ 화재의 전설이 살아남는 것은 그것이 느린 쇠퇴보다 더 나은 이야기이기 때문이다.",
+  "detail": {
+   "근거": "❶~❸(화재 전설과 실제)과 ❹ \"Papyrus was made from a reed\".",
+   "왜 정답인가": "글은 도서관이 어떻게 사라졌는가를 다룹니다. (C)는 파피루스의 재료 이야기로 논점에서 벗어납니다.",
+   "함정": "책과 두루마리라는 소재가 같아 자연스러워 보입니다. 세트 1·2의 같은 유형과 마찬가지로 소재가 아니라 논점을 봅니다."
+  }
+ },
+ {
+  "id": "cau-s3-38",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 38,
+  "question": "위 글을 통해 추론할 수 없는 것을 고르시오.",
+  "choices": [
+   "The library stopped functioning immediately after Caesar's fire.",
+   "The loss of royal funding contributed to the library's end.",
+   "Scrolls had to be recopied in order to survive.",
+   "The popular account is more dramatic than the evidence supports."
+  ],
+  "answer": 0,
+  "explanation": "",
+  "passage": "The destruction of the Library of Alexandria is often imagined as a single night of fire in which the wisdom of the ancient world went up in smoke. (A) The sources tell a less dramatic story. (B) A fire during Julius Caesar's campaign in 48 B.C. may have burned warehouses of books near the harbor, but the library was still at work generations later. (C) Papyrus was made from a reed that grew along the banks of the Nile. (D) What actually ended the library was neglect: royal funding dried up, scholars drifted to other cities, and scrolls that were not recopied simply crumbled. The legend of the fire survives because it is a better story than slow decline.",
+  "passage_ko": "❶ 알렉산드리아 도서관의 파괴는 흔히 고대 세계의 지혜가 연기로 사라진 단 하룻밤의 화재로 상상된다. (A) ❷ 사료는 덜 극적인 이야기를 들려준다. (B) ❸ 기원전 48년 율리우스 카이사르의 원정 중에 난 불이 항구 근처의 책 창고를 태웠을 수는 있지만, 도서관은 여러 세대 뒤에도 운영되고 있었다. (C) ❹ 파피루스는 나일강 기슭에서 자라는 갈대로 만들었다. (D) ❺ 도서관을 실제로 끝낸 것은 방치였다. 왕실의 지원이 끊기고, 학자들이 다른 도시로 흩어지고, 다시 베껴 쓰지 않은 두루마리는 그냥 바스러졌다. ❻ 화재의 전설이 살아남는 것은 그것이 느린 쇠퇴보다 더 나은 이야기이기 때문이다.",
+  "detail": {
+   "근거": "❸ \"the library was still at work generations later\".",
+   "왜 정답인가": "카이사르 때의 화재 뒤에도 여러 세대 동안 운영되었다고 했으므로 ①은 지문과 어긋납니다.",
+   "함정": "②와 ③은 ❺, ④는 ❷와 ❻에서 추론됩니다."
+  }
+ },
+ {
+  "id": "cau-s3-39",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 39,
+  "question": "빈 칸에 들어가기에 가장 적합한 것을 고르시오.",
+  "choices": [
+   "historical records",
+   "self-interest",
+   "religious authority",
+   "scientific proof"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "passage": "Blaise Pascal, a mathematician as well as a believer, proposed that the question of God be treated as a bet. If God exists and you have believed, you gain eternal happiness; if he does not, you have lost little. If you have not believed and he exists, your loss is infinite. A rational gambler, Pascal concluded, would wager on belief. The argument is unusual in that it offers no evidence that God exists; it appeals only to ______. Critics have raised many objections. One cannot simply decide to believe, they say, and a god worth the name might not reward belief adopted as an insurance policy. The wager also ignores the possibility that there are many gods to choose among.",
+  "passage_ko": "❶ 신자이자 수학자였던 블레즈 파스칼은 신의 문제를 내기로 다루자고 제안했다. ❷ 신이 존재하고 당신이 믿었다면 영원한 행복을 얻는다. 신이 존재하지 않는다 해도 잃은 것은 거의 없다. ❸ 믿지 않았는데 신이 존재한다면 손실은 무한하다. ❹ 파스칼은 합리적인 도박사라면 믿음에 걸 것이라고 결론지었다. ❺ 이 논증은 신이 존재한다는 증거를 전혀 내놓지 않는다는 점에서 특이하다. 오직 자기 이익에만 호소한다. ❻ 비판자들은 여러 반론을 제기했다. ❼ 그들은 사람이 믿기로 마음먹는다고 믿어지는 것이 아니며, 신다운 신이라면 보험 삼아 택한 믿음에 보상하지 않을 수 있다고 말한다. ❽ 이 내기는 또 고를 수 있는 신이 여럿일 가능성을 무시한다.",
+  "detail": {
+   "근거": "❷~❹(얻을 것과 잃을 것의 계산)와 빈칸 앞 \"offers no evidence that God exists\".",
+   "왜 정답인가": "증거는 내놓지 않고 믿는 쪽이 이익이라는 계산만 내놓으므로 자기 이익에 호소하는 것입니다.",
+   "함정": "①과 ④는 증거의 일종이라 \"no evidence\"와 맞지 않습니다."
+  }
+ },
+ {
+  "id": "cau-s3-40",
+  "type": "독해",
+  "set": "세트 3",
+  "no": 40,
+  "question": "위 글의 내용과 일치하는 것을 고르시오.",
+  "choices": [
+   "Pascal offered a proof that God exists.",
+   "According to the wager, nonbelievers lose little if God exists.",
+   "Pascal was a painter as well as a believer.",
+   "Critics point out that belief cannot simply be chosen at will."
+  ],
+  "answer": 3,
+  "explanation": "",
+  "passage": "Blaise Pascal, a mathematician as well as a believer, proposed that the question of God be treated as a bet. If God exists and you have believed, you gain eternal happiness; if he does not, you have lost little. If you have not believed and he exists, your loss is infinite. A rational gambler, Pascal concluded, would wager on belief. The argument is unusual in that it offers no evidence that God exists; it appeals only to ______. Critics have raised many objections. One cannot simply decide to believe, they say, and a god worth the name might not reward belief adopted as an insurance policy. The wager also ignores the possibility that there are many gods to choose among.",
+  "passage_ko": "❶ 신자이자 수학자였던 블레즈 파스칼은 신의 문제를 내기로 다루자고 제안했다. ❷ 신이 존재하고 당신이 믿었다면 영원한 행복을 얻는다. 신이 존재하지 않는다 해도 잃은 것은 거의 없다. ❸ 믿지 않았는데 신이 존재한다면 손실은 무한하다. ❹ 파스칼은 합리적인 도박사라면 믿음에 걸 것이라고 결론지었다. ❺ 이 논증은 신이 존재한다는 증거를 전혀 내놓지 않는다는 점에서 특이하다. 오직 자기 이익에만 호소한다. ❻ 비판자들은 여러 반론을 제기했다. ❼ 그들은 사람이 믿기로 마음먹는다고 믿어지는 것이 아니며, 신다운 신이라면 보험 삼아 택한 믿음에 보상하지 않을 수 있다고 말한다. ❽ 이 내기는 또 고를 수 있는 신이 여럿일 가능성을 무시한다.",
+  "detail": {
+   "근거": "❼ \"One cannot simply decide to believe, they say\".",
+   "왜 정답인가": "decide to believe를 chosen at will로 바꿨습니다.",
+   "함정": "①은 ❺(no evidence)와 반대, ②는 ❸(손실이 무한)과 반대, ③은 ❶(mathematician)을 바꾼 것입니다."
+  }
+ }
+]
