@@ -139,10 +139,12 @@ td .sub .pill.clash{font-size:11px}
 .wt-ans{display:none}.wt-ans.show{display:block}
 @media(max-width:640px){.wt-list{columns:1}}
 @media print{
-  .topnav,.noprint{display:none!important}
+  .topnav,.noprint,.tabs,.back,#app>.row{display:none!important}
   body{background:#fff!important}#app{padding:0!important;margin:0!important;max-width:none!important}
   .wt-sheet{border:0;padding:0;margin:0;max-width:none}
   .wt-ans{display:block!important;break-before:page}
   .wt-list{font-size:12.5pt}.wt-list li{padding:5.5pt 0}
   @page{margin:16mm 14mm}
 }
+
+.filters .row[hidden]{display:none}

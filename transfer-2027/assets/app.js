@@ -233,7 +233,7 @@ function tabOverview(s,d){
   <h3>시험 개요</h3><div class="md wide">${md(d.overview)}</div>`;
 }
 function tabTips(d){return `<div class="md wide">${md(d.tips)}</div>`}
-const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['grammar','② 문법'],['reading','③ 독해'],['tips','풀이 팁 (전체)'],['qna','Q&A'],['quiz','연습문제']];
+const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['grammar','② 문법'],['reading','③ 독해'],['tips','풀이 팁 (전체)'],['qna','Q&A'],['quiz','연습문제 (예상문제)'],['wordtest','연습문제 (2027 예상 단어시험)']];
 async function viewSchool(id){
   const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
   const d=await loadSchool(id);
@@ -243,7 +243,8 @@ async function viewSchool(id){
 function bindSchool(id){
   const s=sch(id),d=S.cache[id];const body=$('#tabBody');if(!body)return;
   const show=k=>{document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.t===k));
-    body.innerHTML={overview:()=>tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>'<div id="quizBox"></div>'}[k]();
+    body.innerHTML={overview:()=>tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>'<div id="quizBox"></div>',wordtest:()=>'<div id="wtBox"></div>'}[k]();
+    if(k==='wordtest')loadWT().then(()=>wtMount($('#wtBox'),id));
     if(k==='quiz')runQuiz($('#quizBox'),[...d.practice,...glossQuiz(id,d.gloss),...(S.common.practice||[])]);};
   document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.t));show('overview');
 }
@@ -289,34 +290,36 @@ async function loadWT(){
   if(WT.data)return;WT.data={};
   await Promise.all(S.schools.map(async s=>{const rows=parseCSV(await tryTxt(`schools/${s.id}/predicted.csv`)).filter(r=>r['단어']&&r['뜻']);if(rows.length)WT.data[s.id]=rows}));
 }
-function wtList(){
+function wtList(only){
   const seen=new Map();
-  S.schools.forEach(s=>{if(!WT.on.has(s.id)||!WT.data[s.id])return;WT.data[s.id].forEach(r=>{if(WT.pri!=='all'&&r['우선순위']!==WT.pri)return;const k=r['단어'].toLowerCase();if(seen.has(k))seen.get(k).sch.push(s.name);else seen.set(k,{w:r['단어'],m:r['뜻'],sch:[s.name]})})});
+  S.schools.forEach(s=>{if(!(only?s.id===only:WT.on.has(s.id))||!WT.data[s.id])return;WT.data[s.id].forEach(r=>{if(WT.pri!=='all'&&r['우선순위']!==WT.pri)return;const k=r['단어'].toLowerCase();if(seen.has(k))seen.get(k).sch.push(s.name);else seen.set(k,{w:r['단어'],m:r['뜻'],sch:[s.name]})})});
   let a=[...seen.values()];
   if(WT.seed){let x=WT.seed;const rnd=()=>(x=(x*1103515245+12345)%2147483648)/2147483648;for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}}
   return a;
 }
-function viewWordtest(){
-  const ids=S.schools.filter(s=>WT.data[s.id]);const a=wtList();const en=WT.dir==='en';
-  const names=ids.filter(s=>WT.on.has(s.id)).map(s=>s.name).join(' · ');
+function viewWordtest(only){
+  const ids=S.schools.filter(s=>WT.data[s.id]);const a=wtList(only);const en=WT.dir==='en';
+  const names=ids.filter(s=>only?s.id===only:WT.on.has(s.id)).map(s=>s.name).join(' · ');
   const sheet=(ans)=>`<div class="wt-sheet${ans?' wt-ans':''}"><div class="wt-head"><h3>2027 예상 단어 시험${ans?' · 정답':''}</h3><div class="wt-meta">${esc(names)} · ${a.length}문항 · ${en?'영어 → 뜻':'뜻 → 영어'}</div>${ans?'':'<div class="wt-name">이름 ____________　날짜 ____________　점수 ______ / '+a.length+'</div>'}</div><ol class="wt-list">${a.map(x=>`<li><span class="n">${a.indexOf(x)+1}.</span><span class="wq">${esc(en?x.w:x.m)}</span><span class="wa">${ans?esc(en?x.m:x.w):''}</span></li>`).join('')}</ol></div>`;
-  return `<div class="noprint"><a class="back" href="#home">← 홈</a><h2>2027 예상 단어 시험지</h2><p class="muted">학교별 기출 분석의 "2027 예상 단어"로 만든 시험지입니다. 학교를 고르고 인쇄하면 시험지 뒤에 정답지가 따로 나옵니다. 여러 학교에 겹치는 단어는 한 번만 나옵니다.</p>
-  <div class="filters"><div class="row"><span class="flabel">학교</span>${ids.map(s=>`<button class="chip" aria-pressed="${!!(WT.on.has(s.id))}" data-wt="s:${s.id}">${esc(s.name)} ${WT.data[s.id].length}</button>`).join('')}</div>
+  if(only&&!WT.data[only])return `<div class="empty">아직 2027 예상 단어가 없습니다. <code>schools/${only}/predicted.csv</code>에 단어를 넣으면 시험지가 만들어집니다.</div>`;
+  return `<div class="noprint">${only?`<p class="muted">이 학교 기출 분석의 "2027 예상 단어"로 만든 시험지입니다. 인쇄하면 시험지 뒤에 정답지가 따로 나옵니다. 여러 학교를 합친 시험지는 <a href="#wordtest">홈 › 2027 예상 단어 시험지</a>에서 만들 수 있습니다.</p>`:`<a class="back" href="#home">← 홈</a><h2>2027 예상 단어 시험지</h2><p class="muted">학교별 기출 분석의 "2027 예상 단어"로 만든 시험지입니다. 학교를 고르고 인쇄하면 시험지 뒤에 정답지가 따로 나옵니다. 여러 학교에 겹치는 단어는 한 번만 나옵니다.</p>`}
+  <div class="filters"><div class="row"${only?' hidden':''}><span class="flabel">학교</span>${ids.map(s=>`<button class="chip" aria-pressed="${!!(WT.on.has(s.id))}" data-wt="s:${s.id}">${esc(s.name)} ${WT.data[s.id].length}</button>`).join('')}</div>
   <div class="row"><span class="flabel">방향</span><button class="chip" aria-pressed="${!!(en)}" data-wt="d:en">영어 → 뜻 쓰기</button><button class="chip" aria-pressed="${!en}" data-wt="d:ko">뜻 → 영어 쓰기</button></div>
   <div class="row"><span class="flabel">우선순위</span>${[['all','전체'],['상','상'],['중','중'],['하','하']].map(([k,t])=>`<button class="chip" aria-pressed="${!!(WT.pri===k)}" data-wt="p:${k}">${t}</button>`).join('')}</div>
   <div class="row"><span class="flabel">순서</span><button class="chip" aria-pressed="${!WT.seed}" data-wt="o:0">목록 순서</button><button class="chip" aria-pressed="${!!(WT.seed)}" data-wt="o:1">섞기 (누를 때마다 새로)</button><button class="chip bigchip" data-wt="print">🖨 인쇄 · PDF 저장</button><button class="chip" data-wt="ans">정답 보기·숨기기</button></div></div></div>
-  ${a.length?sheet(false)+sheet(true):'<div class="empty">학교를 하나 이상 고르세요.</div>'}`;
+  ${a.length?sheet(false)+sheet(true):'<div class="empty">'+(only?'이 조건에 맞는 단어가 없습니다.':'학교를 하나 이상 고르세요.')+'</div>'}`;
 }
-function bindWordtest(){
-  document.querySelectorAll('[data-wt]').forEach(b=>b.onclick=()=>{
+function wtMount(box,only){if(!box)return;box.innerHTML=viewWordtest(only);bindWordtest(box,only)}
+function bindWordtest(box,only){
+  box.querySelectorAll('[data-wt]').forEach(b=>b.onclick=()=>{
     const v=b.dataset.wt;
     if(v==='print'){window.print();return}
-    if(v==='ans'){document.querySelector('.wt-ans')?.classList.toggle('show');return}
+    if(v==='ans'){box.querySelector('.wt-ans')?.classList.toggle('show');return}
     const [k,x]=v.split(':');
     if(k==='s'){WT.on.has(x)?WT.on.delete(x):WT.on.add(x)}
     if(k==='d')WT.dir=x;if(k==='p')WT.pri=x;
     if(k==='o')WT.seed=x==='1'?Math.floor(Math.random()*1e9)+1:0;
-    $('#app').innerHTML=viewWordtest();bindWordtest();
+    wtMount(box,only);
   });
 }
 async function route(){
@@ -324,7 +327,7 @@ async function route(){
   try{
     let html;
     if(h.startsWith('school-')){const id=h.slice(7);html=await viewSchool(id);app.innerHTML=html;bindSchool(id);window.scrollTo(0,0);return}
-    if(h==='wordtest'){await loadWT();app.innerHTML=viewWordtest();bindWordtest();window.scrollTo(0,0);return}
+    if(h==='wordtest'){await loadWT();wtMount(app);window.scrollTo(0,0);return}
     html={home:viewHome,schools:viewSchools,schedule:viewSchedule,headcount:viewHeadcount,competition:viewCompetition,vocab:viewVocab,grammar:()=>viewMd('문법 체크리스트','grammar'),genres:()=>viewMd('독해 지문 장르 가이드','genres'),quiz:viewQuiz}[h];
     app.innerHTML=(html||viewHome)();
     if(!html||h==='home')fillBadges();
