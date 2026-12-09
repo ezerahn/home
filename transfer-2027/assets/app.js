@@ -78,7 +78,7 @@ function viewHome(){
   </div>
   <div class="sec">학교별 분석<small>어휘·동의어 · 문법 · 독해 · 팁 · 연습문제</small></div>
   <div class="grid">${S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date)).map(s=>card('school-'+s.id,applied(s.id)?'✅':skipped(s.id)?'➖':'🏫',s.name,`필기 ${esc(s.exam_date.slice(5).replace('-','.'))} · ${ddayTxt(s.exam_date)}${applied(s.id)?' · 지원':skipped(s.id)?' · 지원 안 함':''}${clash(s.id).length?`<br><span class="clashtxt">⚠ ${esc(clash(s.id).join('·'))}와 시험일 겹침</span>`:''}`,applied(s.id)?true:skipped(s.id)?'off':false,'열기',s.id)).join('')}</div>
-  <p class="muted legend"><span class="bdg b1">기출 분석</span> 어휘·문법·독해 분석이 들어 있음 <span class="bdg b2">예상문제</span> 풀 수 있는 세트 문항 수 <span class="bdg b3">AI 해설</span> AI가 쓴 문항별 해석·근거·함정 (학교 공식 해설 아님) <span class="bdg b4">예상단어</span> 2027 예상 단어 시험지 문항 수 · 표시가 없는 학교는 일정·인원 정보만 있습니다.</p>
+  <p class="muted legend"><span class="bdg b1">기출 분석</span> 어휘·문법·독해 분석이 들어 있음 <span class="bdg b2">예상문제</span> 풀 수 있는 세트 문항 수 <span class="bdg b3">해설</span> 문항별 해석·근거·함정 포함 <span class="bdg b4">예상단어</span> 2027 예상 단어 시험지 문항 수 · 표시가 없는 학교는 일정·인원 정보만 있습니다.</p>
   <div class="sec">공통 학습</div>
   <div class="grid">
    ${card('vocab','🔤','필수 어휘 · 동의어','학교 구분 없이 외울 것')}
@@ -101,7 +101,8 @@ async function schoolMeta(id){
 function fillBadges(){
   document.querySelectorAll('.badges[data-sid]').forEach(async el=>{
     const m=await schoolMeta(el.dataset.sid);
-    el.innerHTML=(m.analysis?'<span class="bdg b1">기출 분석</span>':'')+(m.nq?`<span class="bdg b2">예상문제 ${m.nsets}세트 · ${m.nq}문항</span>`:'')+(m.detail?'<span class="bdg b3">AI 해설</span>':'')+(m.nw?`<span class="bdg b4">예상단어 1세트 · ${m.nw}문항</span>`:'');
+    const ks=sch(el.dataset.sid)?.key_src;const kc=ks&&{'학교 정답':'k1','학교 정답 + AI 풀이':'k2','AI 풀이':'k3'}[ks.label];
+    el.innerHTML=(m.analysis?'<span class="bdg b1">기출 분석</span>':'')+(m.nq?`<span class="bdg b2">예상문제 ${m.nsets}세트 · ${m.nq}문항</span>`:'')+(m.detail?'<span class="bdg b3">해설</span>':'')+(m.nw?`<span class="bdg b4">예상단어 1세트 · ${m.nw}문항</span>`:'');
   });
 }
 /* ---------- 목록류 ---------- */
@@ -240,20 +241,15 @@ async function viewSchool(id){
   return `<a class="back" href="#home">← 홈</a><div class="row"><h2 style="margin:0">${esc(s.name)}</h2>${applied(id)?'<span class="pill ok">지원</span>':skipped(id)?'<span class="pill">지원 안 함</span>':''}${ddayPill(s.exam_date)}${clashPill(id)}</div>
   <div class="tabs" role="tablist">${TABS.map(([k,l],i)=>`<button class="tab${['vocab','grammar','reading'].includes(k)?' part':''}" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
 }
-function srcBox(s,d,quiz){
-  const k=s.key_src;const has=d.practice.some(x=>x.set);const ex=d.practice.some(x=>x.detail);
-  const cls=k?({'학교 정답':'ok','AI 풀이':'ai'}[k.label]||'unk'):'unk';
-  const rows=[];
-  if(!quiz)rows.push(`<div><b>기출 정답</b><span class="srcp ${cls}">${esc(k?k.label:'자료 없음')}</span>${esc(k?k.note:'기출 분석 자료가 아직 없습니다.')}</div>`);
-  if(has)rows.push(`<div><b>예상문제</b><span class="srcp ai">AI 제작</span>기출 유형을 따라 AI가 만든 문제입니다. 학교가 낸 문제가 아닙니다.</div>`);
-  if(has)rows.push(`<div><b>해설</b><span class="srcp ai">AI 해설</span>${ex?'예상문제의 정답과 해설(해석·근거·함정)은 모두 AI가 쓴 것입니다. 학교 공식 해설은 없습니다.':'아직 해설이 없습니다.'}</div>`);
-  if(!quiz&&d.pred.length)rows.push(`<div><b>예상 단어</b><span class="srcp ai">AI 추정</span>기출 선지 패턴에 근거한 추정입니다.</div>`);
-  return rows.length?`<div class="srcbox noprint"><div class="srct">정답 · 해설 출처</div>${rows.join('')}</div>`:'';
+function srcBox(s,d){
+  const k=s.key_src;if(!k)return '';
+  const cls={'학교 정답':'ok','학교 정답 + AI 풀이':'mix','AI 풀이':'ai'}[k.label]||'unk';
+  return `<div class="srcbox noprint"><div><b>기출 정답</b><span class="srcp ${cls}">${esc(k.label)}</span>${esc(k.note)}</div></div>`;
 }
 function bindSchool(id){
   const s=sch(id),d=S.cache[id];const body=$('#tabBody');if(!body)return;
   const show=k=>{document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.t===k));
-    body.innerHTML={overview:()=>srcBox(s,d)+tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>srcBox(s,d,true)+'<div id="quizBox"></div>',wordtest:()=>'<div id="wtBox"></div>'}[k]();
+    body.innerHTML={overview:()=>srcBox(s,d)+tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>'<div id="quizBox"></div>',wordtest:()=>'<div id="wtBox"></div>'}[k]();
     if(k==='wordtest')loadWT().then(()=>wtMount($('#wtBox'),id));
     if(k==='quiz')runQuiz($('#quizBox'),[...d.practice,...glossQuiz(id,d.gloss),...(S.common.practice||[])]);};
   document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.t));show('overview');
@@ -280,7 +276,7 @@ function runQuiz(box,all){
       b.classList.add(ok?'right':'wrong');if(!ok)box.querySelectorAll('.opt')[q.answer].classList.add('right');
       if(ok&&!done.has(q.id)){score++;done.add(q.id)}
       const d=q.detail||{};const rows=[['해석',d['해석']],['완성 문장',d['완성 문장']],['관계',d['관계']],['선지 뜻',d['선지']],['선지 대입',d['선지 대입']],['근거',d['근거']],['단서',d['단서 위치']],['규칙',d['규칙']],['왜 정답',d['왜 정답인가']],['왜 틀렸나',d['왜 틀렸나']],['나머지',d['나머지']],['함정',d['함정']],['기억할 것',d['기억할 것']]].filter(r=>r[1]);
-      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`+(rows.length?`<div class="ainote">AI 해설 · 학교 공식 해설 아님</div><dl class="expl">${rows.map(r=>`<dt class="k-${r[0]==='함정'?'함':r[0]==='기억할 것'?'기':r[0][0]}">${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`:'')+(q.passage_ko?`<details class="pko"><summary>지문 해석 보기 (번호는 문장 순서)</summary><div>${esc(q.passage_ko)}</div></details>`:'')});
+      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`+(rows.length?`<dl class="expl">${rows.map(r=>`<dt class="k-${r[0]==='함정'?'함':r[0]==='기억할 것'?'기':r[0][0]}">${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`:'')+(q.passage_ko?`<details class="pko"><summary>지문 해석 보기 (번호는 문장 순서)</summary><div>${esc(q.passage_ko)}</div></details>`:'')});
     $('#next').onclick=()=>{i=(i+1)%items.length;draw()};$('#prev').onclick=()=>{i=(i-1+items.length)%items.length;draw()};
   };draw();
 }

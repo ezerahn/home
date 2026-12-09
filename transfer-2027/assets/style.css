@@ -159,3 +159,6 @@ td .sub .pill.clash{font-size:11px}
 .srcp{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:1px 8px;margin-right:8px;white-space:nowrap}
 .srcp.ok{background:var(--ok-soft);color:var(--ok)}.srcp.ai{background:#efe3f5;color:#7a3f98}.srcp.unk{background:#ececec;color:#666}
 .ainote{font-size:12px;font-weight:700;color:#7a3f98;margin:10px 0 -6px}
+
+.bdg.k1{background:var(--ok-soft);color:var(--ok);border:1px solid var(--ok)}.bdg.k2{background:#fff6dc;color:#8a6400;border:1px solid #d9b44a}.bdg.k3{background:#efe3f5;color:#7a3f98;border:1px solid #b78ccc}
+.srcp.mix{background:#fff6dc;color:#8a6400}
