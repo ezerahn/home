@@ -300,14 +300,22 @@ function wtList(only){
 function viewWordtest(only){
   const ids=S.schools.filter(s=>WT.data[s.id]);const a=wtList(only);const en=WT.dir==='en';
   const names=ids.filter(s=>only?s.id===only:WT.on.has(s.id)).map(s=>s.name).join(' · ');
+  const basis=wtBasis(only);
   const sheet=(ans)=>`<div class="wt-sheet${ans?' wt-ans':''}"><div class="wt-head"><h3>2027 예상 단어 시험${ans?' · 정답':''}</h3><div class="wt-meta">${esc(names)} · ${a.length}문항 · ${en?'영어 → 뜻':'뜻 → 영어'}</div>${ans?'':'<div class="wt-name">이름 ____________　날짜 ____________　점수 ______ / '+a.length+'</div>'}</div><ol class="wt-list">${a.map(x=>`<li><span class="n">${a.indexOf(x)+1}.</span><span class="wq">${esc(en?x.w:x.m)}</span><span class="wa">${ans?esc(en?x.m:x.w):''}</span></li>`).join('')}</ol></div>`;
   if(only&&!WT.data[only])return `<div class="empty">아직 2027 예상 단어가 없습니다. <code>schools/${only}/predicted.csv</code>에 단어를 넣으면 시험지가 만들어집니다.</div>`;
   return `<div class="noprint">${only?`<p class="muted">이 학교 기출 분석의 "2027 예상 단어"로 만든 시험지입니다. 인쇄하면 시험지 뒤에 정답지가 따로 나옵니다. 여러 학교를 합친 시험지는 <a href="#wordtest">홈 › 2027 예상 단어 시험지</a>에서 만들 수 있습니다.</p>`:`<a class="back" href="#home">← 홈</a><h2>2027 예상 단어 시험지</h2><p class="muted">학교별 기출 분석의 "2027 예상 단어"로 만든 시험지입니다. 학교를 고르고 인쇄하면 시험지 뒤에 정답지가 따로 나옵니다. 여러 학교에 겹치는 단어는 한 번만 나옵니다.</p>`}
   <div class="filters"><div class="row"${only?' hidden':''}><span class="flabel">학교</span>${ids.map(s=>`<button class="chip" aria-pressed="${!!(WT.on.has(s.id))}" data-wt="s:${s.id}">${esc(s.name)} ${WT.data[s.id].length}</button>`).join('')}</div>
   <div class="row"><span class="flabel">방향</span><button class="chip" aria-pressed="${!!(en)}" data-wt="d:en">영어 → 뜻 쓰기</button><button class="chip" aria-pressed="${!en}" data-wt="d:ko">뜻 → 영어 쓰기</button></div>
-  <div class="row"><span class="flabel">우선순위</span>${[['all','전체'],['상','상'],['중','중'],['하','하']].map(([k,t])=>`<button class="chip" aria-pressed="${!!(WT.pri===k)}" data-wt="p:${k}">${t}</button>`).join('')}</div>
-  <div class="row"><span class="flabel">순서</span><button class="chip" aria-pressed="${!WT.seed}" data-wt="o:0">목록 순서</button><button class="chip" aria-pressed="${!!(WT.seed)}" data-wt="o:1">섞기 (누를 때마다 새로)</button><button class="chip bigchip" data-wt="print">🖨 인쇄 · PDF 저장</button><button class="chip" data-wt="ans">정답 보기·숨기기</button></div></div></div>
+  <div class="row"><span class="flabel">우선순위</span>${[['all','전체'],['상','상'],['중','중'],['하','하']].map(([k,t])=>`<button class="chip" aria-pressed="${!!(WT.pri===k)}" data-wt="p:${k}">${t} ${basis.cnt[k]}</button>`).join('')}</div>
+  <div class="row"><span class="flabel">순서</span><button class="chip" aria-pressed="${!WT.seed}" data-wt="o:0">목록 순서</button><button class="chip" aria-pressed="${!!(WT.seed)}" data-wt="o:1">섞기 (누를 때마다 새로)</button><button class="chip bigchip" data-wt="print">🖨 인쇄 · PDF 저장</button><button class="chip" data-wt="ans">정답 보기·숨기기</button></div></div>${basis.html}</div>
   ${a.length?sheet(false)+sheet(true):'<div class="empty">'+(only?'이 조건에 맞는 단어가 없습니다.':'학교를 하나 이상 고르세요.')+'</div>'}`;
+}
+function wtBasis(only){
+  const rows=[];const cnt={all:0,'상':0,'중':0,'하':0};
+  S.schools.forEach(sc=>{if(!(only?sc.id===only:WT.on.has(sc.id))||!WT.data[sc.id])return;const g=new Map();
+    WT.data[sc.id].forEach(r=>{const k=(r['우선순위']||'')+'|'+(r['예상근거']||'').replace(/\s*\(.*\)\s*$/,'');g.set(k,(g.get(k)||0)+1);cnt.all++;if(r['우선순위'] in cnt)cnt[r['우선순위']]++});
+    [...g].sort((a,b)=>'상중하'.indexOf(a[0][0])-'상중하'.indexOf(b[0][0])).forEach(([k,n])=>{const [pr,why]=k.split('|');rows.push(`<tr><td>${esc(sc.name)}</td><td><b>${esc(pr)}</b></td><td>${esc(why)}</td><td class="n">${n}</td></tr>`)})});
+  return {cnt,html:rows.length?`<details class="wt-basis" open><summary>단어를 고른 기준</summary><p>기출에 <b>선지로는 나왔지만 아직 정답이 된 적 없는 단어</b>가 중심입니다. 우선순위 '상'일수록 여러 해에 반복된 단어입니다. 단어별 출제 연도는 "① 어휘·동의어" 탭의 예상 단어 표에 있습니다.</p><div class="tbl"><table class="nw"><thead><tr><th>학교</th><th>우선순위</th><th>기준</th><th>단어 수</th></tr></thead><tbody>${rows.join('')}</tbody></table></div></details>`:''};
 }
 function wtMount(box,only){if(!box)return;box.innerHTML=viewWordtest(only);bindWordtest(box,only)}
 function bindWordtest(box,only){
