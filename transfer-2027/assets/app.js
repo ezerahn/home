@@ -127,8 +127,8 @@ function bindSchools(){
 function viewSchedule(){
   const list=S.schools.slice().sort((a,b)=>a.exam_date.localeCompare(b.exam_date));
   return `<a class="back" href="#home">← 홈</a><h2>시험·발표 일정</h2><p class="muted">필기고사 날짜순. 학교 사정에 따라 바뀔 수 있으니 입학처 공지를 확인하세요. 초록 배경은 원서를 접수한 학교, 회색은 지원하지 않는 학교입니다. <span class="pill clash">⚠ 같은 날</span> 표시는 필기고사 날짜가 겹치는 학교입니다.</p>
-  <div class="tbl"><table class="nw" id="schdTbl"><thead><tr><th>필기고사</th><th>학교</th><th>D-day</th><th>원서 접수마감</th><th>고사장 확인</th><th>서류제출</th><th>1단계 발표</th><th>합격자 발표</th></tr></thead><tbody>
-  ${list.map(s=>`<tr data-ap="${applied(s.id)?1:skipped(s.id)?'x':0}"><td>${cell(s.exam)}${clash(s.id).length?`<span class="sub">${clashPill(s.id)}</span>`:''}</td><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a>${applied(s.id)?' <span class="pill ok">접수</span>':''}</td><td>${ddayPill(s.exam_date)}</td><td>${(()=>{const [x,...r]=(s.open||'').split('~').pop().trim().split('\n');const d=dday(s.deadline);return (x?esc(x):'(안내문에 없음)')+(s.deadline?' '+(d<0?'<span class="pill">마감</span>':ddayPill(s.deadline)):'')+(r.length?`<span class="sub">${esc(r.join(' '))}</span>`:'')})()}</td><td>${cell(s.venue)}</td><td>${cell(s.docs)}</td><td>${cell(s.stage1)}</td><td>${cell(s.final)}</td></tr>`).join('')}
+  <div class="tbl"><table class="nw" id="schdTbl"><thead><tr><th>필기고사</th><th>학교</th><th>D-day</th><th>원서 접수마감</th><th>고사장 확인</th><th>서류제출</th><th>1단계 발표</th><th>합격자 발표</th><th>추가합격 통보</th></tr></thead><tbody>
+  ${list.map(s=>`<tr data-ap="${applied(s.id)?1:skipped(s.id)?'x':0}"><td>${cell(s.exam)}${clash(s.id).length?`<span class="sub">${clashPill(s.id)}</span>`:''}</td><td><a href="#school-${s.id}"><b>${esc(s.name)}</b></a>${applied(s.id)?' <span class="pill ok">접수</span>':''}</td><td>${ddayPill(s.exam_date)}</td><td>${(()=>{const [x,...r]=(s.open||'').split('~').pop().trim().split('\n');const d=dday(s.deadline);return (x?esc(x):'(안내문에 없음)')+(s.deadline?' '+(d<0?'<span class="pill">마감</span>':ddayPill(s.deadline)):'')+(r.length?`<span class="sub">${esc(r.join(' '))}</span>`:'')})()}</td><td>${cell(s.venue)}</td><td>${cell(s.docs)}</td><td>${cell(s.stage1)}</td><td>${cell(s.final)}</td><td>${cell(s.add||'-')}</td></tr>`).join('')}
   </tbody></table></div>`;
 }
 function viewHeadcount(){
@@ -227,7 +227,7 @@ function tabReading(id,d){
    +tallyTbl('일치·불일치 선지 순서 (선지 1→4가 지문 순서와 같은지)',tally(d.reading,'선지순서',isTF));
 }
 function tabOverview(s,d){
-  const kv=[['원서접수',s.open],['서류제출',s.docs],['고사장 확인',s.venue],['필기고사',s.exam],['1단계 발표',s.stage1],['합격자 발표',s.final],['전형료',won(s.fee)+(s.fee_note?'\n'+s.fee_note:'')],['모집(경영)',s.hc.biz],['모집(경제)',s.hc.econ],['모집(종교)',s.hc.rel],['유사학과',s.hc.similar],['인원 비고',s.hc.note]];
+  const kv=[['원서접수',s.open],['서류제출',s.docs],['고사장 확인',s.venue],['필기고사',s.exam],['1단계 발표',s.stage1],['합격자 발표',s.final],['추가합격 통보',s.add||'-'],...(s.last?[['전년도 입시결과',s.last]]:[]),['전형료',won(s.fee)+(s.fee_note?'\n'+s.fee_note:'')],['모집(경영)',s.hc.biz],['모집(경제)',s.hc.econ],['모집(종교)',s.hc.rel],['유사학과',s.hc.similar],['인원 비고',s.hc.note]];
   const a=appOf(s.id);
   return `<dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}<dt>내 지원</dt><dd>${applied(s.id)?'지원 · '+esc(a['지원학과']||'')+' · 결제 '+esc(a['결제']):skipped(s.id)?'지원 안 함':'미지원'}</dd></dl>
   <h3>경쟁률</h3>${compTable(S.comp.filter(r=>r['학교ID']===s.id),false)}
