@@ -192,7 +192,7 @@ B의 첫 마디도 신호입니다.
 | 17 | ~ his political opponents | To lessen tensions, by offering compromises | 달랬다 | appeased | mediated (중재는 제3자가 하는 일) |
 | 18 | training is ~ for pilots | To maintain safety | 꼭 해야 하는 | mandatory | deterministic |
 | 19 | ~ a spot in the finals | with a 3-2 win | 따내다, 확정하다 | clinch | fortify |
-| 20 | render people ~ to diseases | so 감염 걱정이 없다 | 영향받지 않는 | impervious | innocuous (무해한 것은 병이 아니라 사람이 아님) |
+| 20 | render people ~ to diseases | so 감염 걱정이 없다 | 영향받지 않는 | impervious | innocuous (무해한: 사람이 아니라 물질·말에 쓰는 말) |
 
 ### 2025학년도 11~20번
 | 번호 | 빈칸 옆 | 신호와 건너편 내용 | 먼저 정한 뜻 | 정답 | 끌리는 오답 |
