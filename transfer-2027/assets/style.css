@@ -184,3 +184,5 @@ td .sub .pill.clash{font-size:11px}
 .qsum{max-width:760px;margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px}
 .qsum.fin{border:2px solid var(--ok);background:var(--ok-soft)}
 .qsum details{margin-top:6px}.qsum summary{cursor:pointer;color:var(--muted)}.qsum .btn{margin-top:8px;font-size:13px}
+.md.interp .tbl.mdt th:first-child:empty,.md.interp .tbl.mdt table:has(th:first-child:empty) td:first-child{width:34px!important}
+.md.interp .tbl.mdt table:has(th:first-child:empty) td:first-child{font-weight:700}

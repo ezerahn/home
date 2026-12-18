@@ -172,9 +172,9 @@ const viewMd=(title,key)=>`<a class="back" href="#home">← 홈</a><h2>${title}<
 async function loadSchool(id){
   if(S.cache[id])return S.cache[id];
   const b=`schools/${id}/`;
-  const [v,g,r,p,o,t,q,vm,gm,rm,gl,qa,nm,ip,bl,bx,dt,wk]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json','vocab.md','grammar.md','reading.md','glossary.csv','qna.md','numbers.md','interp.md','blank.md','blankex.md','detail.md','walk.md'].map(f=>tryTxt(b+f)));
+  const [v,g,r,p,o,t,q,vm,gm,rm,gl,qa,nm,ip,bl,bx,dt,wk,dg]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json','vocab.md','grammar.md','reading.md','glossary.csv','qna.md','numbers.md','interp.md','blank.md','blankex.md','detail.md','walk.md','dlg.md'].map(f=>tryTxt(b+f)));
   let prac=[];try{prac=JSON.parse(q||'[]')}catch(e){console.warn('practice.json 오류',e)}
-  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac,vocabMd:vm,grammarMd:gm,readingMd:rm,gloss:parseCSV(gl),qna:qa,numbers:nm||'',interp:ip||'',blank:bl||'',blankex:bx||'',rdetail:dt||'',rwalk:wk||''};
+  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac,vocabMd:vm,grammarMd:gm,readingMd:rm,gloss:parseCSV(gl),qna:qa,numbers:nm||'',interp:ip||'',blank:bl||'',blankex:bx||'',rdetail:dt||'',rwalk:wk||'',dlg:dg||''};
 }
 function tabVocab(id,d){
   const words=new Map(),groups=new Map();
@@ -234,12 +234,12 @@ function tabOverview(s,d){
   <h3>시험 개요</h3><div class="md wide">${md(d.overview)}</div>`;
 }
 function tabTips(d){return `<div class="md wide">${md(d.tips)}</div>`}
-const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['blank','문장 빈칸'],['blankex','문장 빈칸 예시'],['grammar','② 문법'],['reading','③ 독해'],['rdetail','독해 세부 문제'],['rwalk','독해 문항별 풀이'],['tips','풀이 팁 (전체)'],['interp','해석 연습'],['numbers','정답 번호 정리'],['qna','Q&A'],['quiz','연습문제 (예상문제)'],['wordtest','연습문제 (2027 예상 단어시험)']];
+const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['dlg','대화문 풀이'],['blank','문장 빈칸'],['blankex','문장 빈칸 예시'],['grammar','② 문법'],['reading','③ 독해'],['rdetail','독해 세부 문제'],['rwalk','독해 문항별 풀이'],['tips','풀이 팁 (전체)'],['interp','해석 연습'],['numbers','정답 번호 정리'],['qna','Q&A'],['quiz','연습문제 (예상문제)'],['wordtest','연습문제 (2027 예상 단어시험)']];
 async function viewSchool(id){
   const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
   const d=await loadSchool(id);
   return `<a class="back" href="#home">← 홈</a><div class="row"><h2 style="margin:0">${esc(s.name)}</h2>${applied(id)?'<span class="pill ok">지원</span>':skipped(id)?'<span class="pill">지원 안 함</span>':''}${ddayPill(s.exam_date)}${clashPill(id)}</div>
-  <div class="tabs" role="tablist">${TABS.filter(([k])=>!['numbers','interp','blank','blankex','rdetail','rwalk'].includes(k)||d[k].trim()).map(([k,l],i)=>`<button class="tab${['vocab','grammar','reading'].includes(k)?' part':''}" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
+  <div class="tabs" role="tablist">${TABS.filter(([k])=>!['numbers','interp','blank','blankex','rdetail','rwalk','dlg'].includes(k)||d[k].trim()).map(([k,l],i)=>`<button class="tab${['vocab','grammar','reading'].includes(k)?' part':''}" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
 }
 function srcBox(s,d){
   const k=s.key_src;if(!k)return '';
@@ -249,7 +249,7 @@ function srcBox(s,d){
 function bindSchool(id){
   const s=sch(id),d=S.cache[id];const body=$('#tabBody');if(!body)return;
   const show=k=>{document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.t===k));
-    body.innerHTML={overview:()=>srcBox(s,d)+tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),numbers:()=>`<div class="md wide">${md(d.numbers)}</div>`,interp:()=>`<div class="md wide interp">${md(d.interp)}</div>`,blank:()=>`<div class="md wide">${md(d.blank)}</div>`,blankex:()=>`<div class="md wide">${md(d.blankex)}</div>`,rdetail:()=>`<div class="md wide">${md(d.rdetail)}</div>`,rwalk:()=>`<div class="md wide">${md(d.rwalk)}</div>`,qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>'<div id="quizBox"></div>',wordtest:()=>'<div id="wtBox"></div>'}[k]();
+    body.innerHTML={overview:()=>srcBox(s,d)+tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),numbers:()=>`<div class="md wide">${md(d.numbers)}</div>`,interp:()=>`<div class="md wide interp">${md(d.interp)}</div>`,blank:()=>`<div class="md wide">${md(d.blank)}</div>`,blankex:()=>`<div class="md wide">${md(d.blankex)}</div>`,rdetail:()=>`<div class="md wide">${md(d.rdetail)}</div>`,rwalk:()=>`<div class="md wide">${md(d.rwalk)}</div>`,dlg:()=>`<div class="md wide interp">${md(d.dlg)}</div>`,qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>'<div id="quizBox"></div>',wordtest:()=>'<div id="wtBox"></div>'}[k]();
     if(k==='wordtest')loadWT().then(()=>wtMount($('#wtBox'),id));
     if(k==='quiz')runQuiz($('#quizBox'),[...d.practice,...glossQuiz(id,d.gloss),...(S.common.practice||[])]);};
   document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.t));show('overview');
