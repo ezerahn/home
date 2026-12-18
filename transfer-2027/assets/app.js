@@ -260,23 +260,48 @@ function mark(h,q){
   if(/\(D\)/.test(h)&&!/밑줄|어법|문맥/.test(q.type+q.question))return h;
   return h.replace(/\(([A-E])\) ?([A-Za-z][\w\-']*)/g,'($1) <u>$2</u>');
 }
+const QS={get(){try{return JSON.parse(localStorage.getItem('tq_v1')||'{}')}catch(e){return {}}},set(o){try{localStorage.setItem('tq_v1',JSON.stringify(o))}catch(e){}},
+  has(k,id){return !!((this.get()[k]||{})[id])},put(k,id,on){const o=this.get();o[k]=o[k]||{};if(on)o[k][id]=1;else delete o[k][id];this.set(o)}};
+const fmtT=x=>{x=Math.round(x);return x<60?x+'초':Math.floor(x/60)+'분 '+String(x%60).padStart(2,'0')+'초'};
 function runQuiz(box,all){
   if(!all.length){box.innerHTML='<div class="empty">문제가 없습니다. <code>practice.json</code>에 문제를 추가하세요.</div>';return}
-  const types=['전체',...new Set(all.map(q=>q.type))];const sets=[...new Set(all.map(q=>q.set).filter(Boolean))];let type='전체',set='전체',i=0,score=0,done=new Set(),items=all;
+  const types=['전체',...new Set(all.map(q=>q.type))];const sets=[...new Set(all.map(q=>q.set).filter(Boolean))];
+  let type='전체',set='전체',coll='all',collIds=null,i=0,items=all,t0=0,tick=0;const rec=new Map();
+  const ids=new Set(all.map(q=>q.id));const cnt=k=>Object.keys(QS.get()[k]||{}).filter(x=>ids.has(x)).length;
+  const label=q=>q.set?`${q.set} ${q.no}번`:q.question.slice(0,18);
+  const summary=()=>{
+    const got=items.filter(q=>rec.has(q.id)).map(q=>[q,rec.get(q.id)]);if(!got.length)return '';
+    const tot=got.reduce((x,[,r])=>x+r.t,0),ok=got.filter(([,r])=>r.ok).length,fin=got.length===items.length;
+    return `<div class="qsum${fin?' fin':''}"><div><b>${fin?`${items.length}문제 완료`:`${got.length} / ${items.length}문제 풂`}</b> · 맞힘 ${ok}개 · 걸린 시간 <b>${fmtT(tot)}</b> · 문제당 평균 <b>${fmtT(tot/got.length)}</b></div>
+    <details${fin?' open':''}><summary>문제별 시간 보기</summary><div class="tbl"><table class="nw"><thead><tr><th>문제</th><th>유형</th><th>걸린 시간</th><th>결과</th></tr></thead><tbody>${got.map(([q,r])=>`<tr><td>${esc(label(q))}</td><td>${esc(q.type)}</td><td class="n">${fmtT(r.t)}</td><td>${r.ok?'맞음':'<b style="color:var(--accent)">틀림</b>'}</td></tr>`).join('')}</tbody></table></div>
+    <button class="btn" id="qreset">시간 기록 지우고 처음부터</button></details></div>`};
   const draw=()=>{
-    items=all.filter(q=>(type==='전체'||q.type===type)&&(set==='전체'||q.set===set));if(!items.length){set='전체';items=all.filter(q=>type==='전체'||q.type===type)}if(i>=items.length)i=0;const q=items[i];
-    box.innerHTML=`<div class="filters"><div class="row"><span class="flabel">유형</span>${types.map(t=>`<button class="chip" aria-pressed="${t===type}" data-ty="${esc(t)}">${esc(t)}</button>`).join('')}</div>${sets.length?`<div class="row"><span class="flabel">예상문제</span>${['전체',...sets].map(t=>`<button class="chip set" aria-pressed="${t===set}" data-st="${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}</div>
-    <div class="q"><div class="row"><span class="pill">${esc(q.type)}</span>${q.set?`<span class="pill warn">${esc(q.set)} · ${q.no}번</span>`:''}<span class="muted">${i+1} / ${items.length} · 맞힌 문제 ${score}개</span></div>
+    clearInterval(tick);
+    items=all.filter(q=>(type==='전체'||q.type===type)&&(set==='전체'||q.set===set)&&(coll==='all'||collIds.has(q.id)));
+    if(!items.length&&coll==='all'){set='전체';items=all.filter(q=>type==='전체'||q.type===type)}
+    const filters=`<div class="filters"><div class="row"><span class="flabel">유형</span>${types.map(t=>`<button class="chip" aria-pressed="${t===type}" data-ty="${esc(t)}">${esc(t)}</button>`).join('')}</div>${sets.length?`<div class="row"><span class="flabel">예상문제</span>${['전체',...sets].map(t=>`<button class="chip set" aria-pressed="${t===set}" data-st="${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}
+    <div class="row"><span class="flabel">모아 보기</span><button class="chip" aria-pressed="${coll==='all'}" data-cl="all">전체</button><button class="chip" aria-pressed="${coll==='wrong'}" data-cl="wrong">틀린 문제 ${cnt('wrong')}</button><button class="chip" aria-pressed="${coll==='star'}" data-cl="star">★ 별표 ${cnt('star')}</button></div></div>`;
+    const bindF=()=>{box.querySelectorAll('[data-ty]').forEach(b=>b.onclick=()=>{type=b.dataset.ty;i=0;draw()});box.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{set=b.dataset.st;i=0;draw()});
+      box.querySelectorAll('[data-cl]').forEach(b=>b.onclick=()=>{coll=b.dataset.cl;collIds=coll==='all'?null:new Set(Object.keys(QS.get()[coll]||{}));i=0;draw()})};
+    if(!items.length){box.innerHTML=filters+`<div class="empty">${coll==='wrong'?'이 조건에 틀린 문제가 없습니다. 문제를 풀다 틀리면 여기에 자동으로 모입니다.':'이 조건에 별표한 문제가 없습니다. 문제 위의 ☆ 별표를 누르면 여기에 모입니다.'}</div>`;bindF();return}
+    if(i>=items.length)i=0;const q=items[i];const st=QS.has('star',q.id);
+    box.innerHTML=filters+`
+    <div class="q"><div class="row"><span class="pill">${esc(q.type)}</span>${q.set?`<span class="pill warn">${esc(q.set)} · ${q.no}번</span>`:''}<span class="muted">${i+1} / ${items.length}</span><span class="qtimer" id="qtm" title="이 문제에 쓴 시간">⏱ 0초</span><button class="chip qstar" id="qstar" aria-pressed="${st}">${st?'★ 별표됨':'☆ 별표'}</button></div>
     ${q.passage?`<div class="passage">${mark(esc(q.passage),q)}</div>`:''}<p class="qtext">${mark(esc(q.question),q).replace(/\*\*(.+?)\*\*/g,'<u>$1</u>')}</p>
     ${q.choices.map((c,k)=>`<button class="opt" data-k="${k}">${/^[①②③④⑤]/.test(c)?'':'①②③④⑤'[k]+' '}${esc(c)}</button>`).join('')}
-    <div id="fb"></div><div class="row" style="margin-top:10px"><button class="btn" id="prev">이전</button><button class="btn primary" id="next">다음</button></div></div>`;
-    box.querySelectorAll('[data-ty]').forEach(b=>b.onclick=()=>{type=b.dataset.ty;i=0;draw()});box.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{set=b.dataset.st;i=0;draw()});
+    <div id="fb"></div><div class="row" style="margin-top:10px"><button class="btn" id="prev">이전</button><button class="btn primary" id="next">다음</button></div></div><div id="qsumBox">${summary()}</div>`;
+    bindF();t0=Date.now();const tm=$('#qtm');
+    tick=setInterval(()=>{if(!document.body.contains(tm)){clearInterval(tick);return}tm.textContent='⏱ '+fmtT((Date.now()-t0)/1000)},500);
+    $('#qstar').onclick=e=>{const on=!QS.has('star',q.id);QS.put('star',q.id,on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'★ 별표됨':'☆ 별표';const c=box.querySelector('[data-cl="star"]');if(c)c.textContent='★ 별표 '+cnt('star')};
+    const bindSum=()=>{const r=$('#qreset');if(r)r.onclick=()=>{rec.clear();i=0;draw()}};bindSum();
     box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
-      if(box.querySelector('.opt.right,.opt.wrong'))return;const k=+b.dataset.k,ok=k===q.answer;
+      if(box.querySelector('.opt.right,.opt.wrong'))return;const k=+b.dataset.k,ok=k===q.answer;const sec=(Date.now()-t0)/1000;clearInterval(tick);tm.textContent='⏱ '+fmtT(sec);tm.classList.add('stop');
       b.classList.add(ok?'right':'wrong');if(!ok)box.querySelectorAll('.opt')[q.answer].classList.add('right');
-      if(ok&&!done.has(q.id)){score++;done.add(q.id)}
+      const was=QS.has('wrong',q.id);rec.set(q.id,{t:sec,ok});QS.put('wrong',q.id,!ok);const c=box.querySelector('[data-cl="wrong"]');if(c)c.textContent='틀린 문제 '+cnt('wrong');
+      const note=ok?(was?' 틀린 문제 모음에서 뺐습니다.':''):' 틀린 문제 모음에 넣었습니다.';
       const d=q.detail||{};const rows=[['해석',d['해석']],['완성 문장',d['완성 문장']],['관계',d['관계']],['선지 뜻',d['선지']],['선지 대입',d['선지 대입']],['근거',d['근거']],['단서',d['단서 위치']],['규칙',d['규칙']],['왜 정답',d['왜 정답인가']],['왜 틀렸나',d['왜 틀렸나']],['나머지',d['나머지']],['함정',d['함정']],['기억할 것',d['기억할 것']]].filter(r=>r[1]);
-      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> ${esc(q.explanation||'')}</p>`+(rows.length?`<dl class="expl">${rows.map(r=>`<dt class="k-${r[0]==='함정'?'함':r[0]==='기억할 것'?'기':r[0][0]}">${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`:'')+(q.passage_ko?`<details class="pko"><summary>지문 해석 보기 (번호는 문장 순서)</summary><div>${esc(q.passage_ko)}</div></details>`:'')});
+      $('#fb').innerHTML=`<p><b>${ok?'정답입니다.':'오답입니다.'}</b> <span class="muted">걸린 시간 ${fmtT(sec)}.${note}</span> ${esc(q.explanation||'')}</p>`+(rows.length?`<dl class="expl">${rows.map(r=>`<dt class="k-${r[0]==='함정'?'함':r[0]==='기억할 것'?'기':r[0][0]}">${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`:'')+(q.passage_ko?`<details class="pko"><summary>지문 해석 보기 (번호는 문장 순서)</summary><div>${esc(q.passage_ko)}</div></details>`:'');
+      $('#qsumBox').innerHTML=summary();bindSum()});
     $('#next').onclick=()=>{i=(i+1)%items.length;draw()};$('#prev').onclick=()=>{i=(i-1+items.length)%items.length;draw()};
   };draw();
 }
@@ -284,7 +309,7 @@ function glossQuiz(id,gl){
   const sh=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
   if(gl.length<4)return[];
   return sh(gl).map((r,i)=>{const wrong=sh(gl.filter(x=>x['뜻']!==r['뜻'])).slice(0,3).map(x=>x['뜻']);const ch=sh([r['뜻'],...wrong]);
-    return {id:id+'-g'+i,type:'단어 뜻',question:r['단어']+' 의 뜻은?',choices:ch,answer:ch.indexOf(r['뜻']),explanation:r['단어']+' = '+r['뜻']}});
+    return {id:id+'-g-'+r['단어'],type:'단어 뜻',question:r['단어']+' 의 뜻은?',choices:ch,answer:ch.indexOf(r['뜻']),explanation:r['단어']+' = '+r['뜻']}});
 }
 function viewQuiz(){return `<a class="back" href="#home">← 홈</a><h2>연습문제</h2><p class="muted">공통 문제입니다. 학교별 문제는 각 학교 페이지의 '연습문제' 탭에서 풀 수 있고, <code>schools/학교ID/practice.json</code>에 추가합니다.</p><div id="quizBox"></div>`}
 

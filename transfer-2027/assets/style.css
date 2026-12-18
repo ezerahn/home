@@ -175,3 +175,12 @@ td .sub .pill.clash{font-size:11px}
 /* 해석 연습: 영어·해석 두 칸을 같은 너비로 */
 .interp .tbl table{table-layout:fixed;width:100%}.interp .tbl th,.interp .tbl td{width:50%;white-space:normal;vertical-align:top}.interp .tbl td:first-child{font-size:1.02em}.interp h3{margin-top:26px}
 .md.interp .tbl.mdt td:first-child,.md.interp .tbl.mdt th:first-child{white-space:normal!important;font-weight:400;overflow-wrap:anywhere}.md.interp .tbl.mdt td:first-child b{font-weight:700;color:#d9480f;text-decoration:underline;text-underline-offset:3px}.md.interp .tbl.mdt td{white-space:normal!important}
+
+/* 연습문제: 시간 측정, 별표, 기록 */
+.qtimer{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:700;background:#f6efe3;border-radius:8px;padding:3px 10px;font-size:14px}
+.qtimer.stop{background:var(--ink);color:#fff}
+.chip.qstar{font-size:13px;padding:4px 12px;border-radius:8px}
+.chip.qstar[aria-pressed=true]{background:#f5b301;border-color:#f5b301;color:#3a2a00}
+.qsum{max-width:760px;margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px}
+.qsum.fin{border:2px solid var(--ok);background:var(--ok-soft)}
+.qsum details{margin-top:6px}.qsum summary{cursor:pointer;color:var(--muted)}.qsum .btn{margin-top:8px;font-size:13px}
