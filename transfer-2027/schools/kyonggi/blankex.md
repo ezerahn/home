@@ -1,7 +1,7 @@
 # 경기대 문장 빈칸 예시
 
 - 문장 빈칸(11~20번)의 신호 5가지를 기출 문장 3개씩으로 보여 줍니다. 문장과 선지는 2024~2026학년도 기출 그대로이고 정답은 학교 정답표입니다
-- 신호 분류, 선지 뜻, "끌리는 오답"은 제 분석입니다
+- 신호 분류, 선지 뜻, "끌리는 오답", 문장 해석(빈칸에 정답을 넣은 뜻)은 제가 붙인 것입니다
 - 보는 법: 문장에서 신호를 찾고 → 건너편 내용을 읽고 → 뜻을 먼저 정한 뒤 → 선지를 봅니다
 
 ## 신호어별 읽는 법 (40문항 분류)
@@ -34,6 +34,7 @@
 - **먼저 정한 뜻** 병에 걸리지 않는, 영향받지 않는
 - **정답** ③ impervious
 - **끌리는 오답** ① innocuous. 백신·질병 글에 어울려 보이지만 "사람을 무해하게 만든다"는 말이 안 되고, 빈칸 뒤 to와도 붙지 않습니다
+- **문장 해석** 가장 효과적인 백신은 사람들을 사실상 질병에 영향받지 않게 만들어서, 감염을 걱정할 필요가 전혀 없다.
 
 ### 2025학년도 17번
 - **문장** The environmentalists were so ______ opposed to the construction of a hotel on the riverside that they staged sit-in protests at the building site.
@@ -43,6 +44,7 @@
 - **먼저 정한 뜻** 아주 강하게
 - **정답** ④ vehemently
 - **끌리는 오답** ③ presciently. 뜻을 모르면 어려워 보이는 단어를 고르기 쉽습니다. ①②는 약한 태도라 시위와 반대이므로 먼저 지웁니다
+- **문장 해석** 환경 운동가들은 강변 호텔 건설에 너무나 격렬하게 반대해서 공사 현장에서 연좌 시위를 벌였다.
 
 ### 2024학년도 12번
 - **문장** ForReal photo-editing software offers a 30-day money back guarantee, so there is no ______ to pay if you are unsatisfied!
@@ -52,6 +54,7 @@
 - **먼저 정한 뜻** 꼭 내야 하는 것, 의무
 - **정답** ③ obligation
 - **끌리는 오답** ② allegation. 정답 obligation과 철자가 닮았습니다(-gation). 네 선지가 모두 -sion·-tion으로 끝납니다
+- **문장 해석** ForReal 사진 편집 소프트웨어는 30일 환불 보증을 제공하므로, 만족하지 못하면 돈을 낼 의무가 없다.
 
 ## 짝 표현 (신호어 없음)
 - 접속사가 없으면 빈칸 바로 뒤 명사가 유일한 단서입니다. 40문항 중 9문항
@@ -64,6 +67,7 @@
 - **먼저 정한 뜻** (결승 자리를) 따내다
 - **정답** ① clinch
 - **끌리는 오답** ② fortify. "자리를 굳히다"로 읽혀 그럴듯하지만 결승 진출권은 강화하는 것이 아니라 따내는 것입니다
+- **문장 해석** 샤크스는 어젯밤 베어스를 3대 2로 이겨 전국 하키 협회 결승의 한 자리를 확정 지을 수 있었다.
 
 ### 2026학년도 15번
 - **문장** Promoting physical activity can reduce the ______ of chronic diseases such as obesity in the population.
@@ -73,6 +77,7 @@
 - **먼저 정한 뜻** 병이 퍼진 정도
 - **정답** ② prevalence
 - **끌리는 오답** ① compliance. 의료·규정 글에서 자주 보는 단어라 끌리지만 "질병의 준수"는 말이 안 됩니다
+- **문장 해석** 신체 활동을 장려하면 인구 집단에서 비만 같은 만성 질환이 퍼진 정도를 줄일 수 있다.
 
 ### 2024학년도 13번
 - **문장** Building a house is a very complicated process, and you are likely to ______ several unexpected expenses.
@@ -82,6 +87,7 @@
 - **먼저 정한 뜻** 예상 못 한 비용이 들다
 - **정답** ① incur
 - **끌리는 오답** ④ induce. incur와 모양이 닮았고(in-) "비용을 유발하다"로 읽히지만, induce는 사람의 행동이나 상태를 일으킬 때 씁니다. 비용에는 incur
+- **문장 해석** 집을 짓는 것은 아주 복잡한 과정이라, 예상하지 못한 비용을 여러 번 치르게 될 가능성이 크다.
 
 ## 목적 (To ~, In an attempt to ~)
 - 콤마 앞이 목적, 빈칸은 그 목적을 이루는 수단입니다. 40문항 중 7문항, 최근 2년은 3문제씩
@@ -94,6 +100,7 @@
 - **먼저 정한 뜻** (상대를) 달랬다
 - **정답** ③ appeased
 - **끌리는 오답** ④ mediated. 정치·갈등 글에 어울리지만 중재는 제3자가 양쪽 사이에서 하는 일입니다. 총리가 "자기 정적"을 상대로 한 일은 달래기
+- **문장 해석** 당파 간 긴장을 줄이려고 총리는 여러 정치적 타협안을 내놓아 정적들을 달랬다.
 
 ### 2026학년도 18번
 - **문장** To maintain passenger safety, regular training is ______ for commercial airline pilots.
@@ -103,6 +110,7 @@
 - **먼저 정한 뜻** 꼭 해야 하는
 - **정답** ② mandatory
 - **끌리는 오답** ④ deterministic. determine(결정하다)이 보여 "정해진"으로 읽기 쉽지만 철학 용어입니다
+- **문장 해석** 승객 안전을 유지하기 위해 민간 항공사 조종사에게는 정기 훈련이 의무다.
 
 ### 2025학년도 12번
 - **문장** In an attempt to end the labor dispute, the government offered to make several ______.
@@ -112,6 +120,7 @@
 - **먼저 정한 뜻** 양보, 물러섬
 - **정답** ② concessions
 - **끌리는 오답** ① repercussions. 분쟁 글에 어울리고 정답과 모양도 닮았습니다(-ssions). 하지만 여파는 "만드는(make)" 것이 아닙니다
+- **문장 해석** 노동 쟁의를 끝내려는 시도로 정부는 여러 가지 양보를 하겠다고 제안했다.
 
 ## 뒤에서 풀이 (콤마 + with·as·-ing, that절)
 - 콤마나 that 뒤가 빈칸의 뜻을 풀어 줍니다. 40문항 중 7문항
@@ -124,6 +133,7 @@
 - **먼저 정한 뜻** 변하다
 - **정답** ① mutate
 - **끌리는 오답** ② detract. 방사선의 나쁜 영향을 떠올려 고르기 쉽지만 뒤 내용은 "손상"이 아니라 "변화"입니다
+- **문장 해석** 방사선에 노출되면 유전자가 변이할 수 있고, 그 결과 형태와 기능 모두에 눈에 보이는 변화가 생긴다.
 
 ### 2025학년도 20번
 - **문장** Claims that the play Pericles, Prince of Tyre was written entirely by Shakespeare are ______, as evidence points clearly to there being another author.
@@ -133,6 +143,7 @@
 - **먼저 정한 뜻** 틀린, 거짓인
 - **정답** ④ spurious
 - **끌리는 오답** ③ hypothetical. 학술적인 글에 어울려 보이지만 증거가 "분명히" 반대이므로 가설이 아니라 거짓입니다. ① imperious는 -rious 모양만 같습니다
+- **문장 해석** 희곡 「페리클레스」를 전부 셰익스피어가 썼다는 주장은 거짓이다. 증거가 다른 저자가 있었음을 분명히 가리키기 때문이다.
 
 ### 2024학년도 16번
 - **문장** A 2,000-year-old ceramic bowl was recently discovered in nearly ______ condition, with only a few scratches on its underside.
@@ -142,6 +153,7 @@
 - **먼저 정한 뜻** 거의 새것 같은
 - **정답** ① pristine
 - **끌리는 오답** ③ archaic. 2천 년 된 그릇이라 끌리지만 condition(상태)을 설명하는 자리이고 뒤 내용은 "흠이 거의 없다"입니다
+- **문장 해석** 2천 년 된 도자기 그릇이 최근 바닥에 긁힌 자국 몇 개만 있는, 거의 원래 그대로의 상태로 발견되었다.
 
 ## 대조·양보 (though, rather than, while)
 - 신호어가 붙은 쪽의 반대말이 들어갑니다. 40문항 중 4문항, 2026학년도에는 없었음
@@ -154,6 +166,7 @@
 - **먼저 정한 뜻** 일부러 그런 것은 아니게
 - **정답** ① inadvertently
 - **끌리는 오답** ③ inattentively, ④ indiscreetly. 와인을 쏟은 이유처럼 읽히지만 though는 "미안해할 일이 아닐 수도 있는 사정"을 요구합니다. 네 선지가 모두 in-·il-로 시작하는 부사입니다
+- **문장 해석** 브루스는 사라의 새 러그에 와인을 쏟은 것이 몹시 미안했다. 고의로 그런 것은 아니었지만.
 
 ### 2024학년도 19번
 - **문장** The wedding photographer asked guests to ignore her presence so that she could capture ______ rather than posed photos.
@@ -163,6 +176,7 @@
 - **먼저 정한 뜻** 꾸미지 않은, 자연스러운
 - **정답** ④ candid
 - **끌리는 오답** ② cordial. 결혼식 분위기와 어울리지만 posed의 반대말이 아닙니다
+- **문장 해석** 결혼식 사진사는 포즈를 취한 사진이 아니라 자연스러운 사진을 찍을 수 있도록, 하객들에게 자신이 있는 것을 신경 쓰지 말라고 부탁했다.
 
 ### 2024학년도 20번
 - **문장** While the prosecutor argued that the defendant's DNA was the most important evidence in the case, the defense lawyer minimized its importance, calling it ______.
@@ -172,6 +186,7 @@
 - **먼저 정한 뜻** 중요하지 않은
 - **정답** ③ peripheral
 - **끌리는 오답** ② obdurate, ④ obtrusive. 변호인의 태도를 말하는 것처럼 보이지만 it은 DNA 증거입니다. ob-로 시작하는 선지가 둘입니다
+- **문장 해석** 검사는 피고의 DNA가 그 사건에서 가장 중요한 증거라고 주장한 반면, 변호인은 그것을 주변적인 것이라고 부르며 중요성을 깎아내렸다.
 
 ## 오답이 만들어지는 방식 (예시)
 
