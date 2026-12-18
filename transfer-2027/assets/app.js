@@ -234,7 +234,7 @@ function tabOverview(s,d){
   <h3>시험 개요</h3><div class="md wide">${md(d.overview)}</div>`;
 }
 function tabTips(d){return `<div class="md wide">${md(d.tips)}</div>`}
-const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['dlg','대화문 풀이'],['blank','문장 빈칸'],['blankex','문장 빈칸 예시'],['grammar','② 문법'],['reading','③ 독해'],['rdetail','독해 세부 문제'],['rwalk','독해 문항별 풀이'],['tips','풀이 팁 (전체)'],['interp','해석 연습'],['numbers','정답 번호 정리'],['qna','Q&A'],['quiz','연습문제 (예상문제)'],['wordtest','연습문제 (2027 예상 단어시험)']];
+const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['dlg','1~20번 풀이 (해석)'],['blank','문장 빈칸'],['blankex','문장 빈칸 예시'],['grammar','② 문법'],['reading','③ 독해'],['rdetail','독해 세부 문제'],['rwalk','독해 문항별 풀이'],['tips','풀이 팁 (전체)'],['interp','해석 연습'],['numbers','정답 번호 정리'],['qna','Q&A'],['quiz','연습문제 (예상문제)'],['wordtest','연습문제 (2027 예상 단어시험)']];
 async function viewSchool(id){
   const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
   const d=await loadSchool(id);
