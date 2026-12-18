@@ -151,7 +151,40 @@
 - 도치는 의문문 어순과 같습니다. did Mark discover, had he seen, is she
 - 가정법 도치: Should you ~ (혹시 ~하면), Had I known (알았더라면), Were I you (내가 너라면)
 
+### 9. 조동사 (should, must, might, could가 선지로 나올 때)
+- 기출: The children ~ hardly believe their eyes when they saw the huge pile of gifts. (2025 21번) 선지 should, must, might, could → 정답 **could**
+- 푼 방법: 빈칸 뒤 hardly → can/could와 짝. when they saw가 과거 → could. could hardly believe = 거의 믿을 수 없었다
+
+| 순서 | 빈칸 주변에서 볼 것 | 고를 것 |
+|---|---|---|
+| 1 | 빈칸 뒤에 hardly, scarcely, barely | can / could (거의 ~할 수 없다) |
+| 2 | 빈칸 뒤에 have + 과거분사 | 아래 표에서 뜻으로 고름 |
+| 3 | 문장 맨 앞 빈칸 + 주어 + 동사원형, 뒤에 주절 | Should (혹시 ~하면, If 생략) |
+| 4 | 요구·제안 동사 + that + 주어 + 빈칸 | 조동사 없이 동사원형 |
+| 5 | If절이 과거형 / had + 과거분사 | would·could·might + 동사원형 / + have 과거분사 |
+| 6 | 위에 해당 없음 | 시제를 맞춘 뒤 뜻으로 고름 |
+
+| 조동사 + have 과거분사 | 뜻 | 예문 |
+|---|---|---|
+| must have p.p. | ~했음이 틀림없다 (확신) | The ground is wet. It must have rained. 땅이 젖었다. 비가 온 게 틀림없다 |
+| can't have p.p. | ~했을 리가 없다 | He can't have seen me. 그가 나를 봤을 리 없다 |
+| may / might have p.p. | ~했을지도 모른다 | She might have missed the bus. 버스를 놓쳤을지도 모른다 |
+| should have p.p. | ~했어야 했는데 (안 했다, 후회) | I should have practiced more. 더 연습했어야 했다 (2024 10번 대화) |
+| shouldn't have p.p. | ~하지 말았어야 했는데 (했다) | You shouldn't have said that. 그 말은 하지 말았어야 했다 |
+| could have p.p. | ~할 수도 있었는데 (안 했다) | Anyone could have been deceived. 누구라도 속을 수 있었다 (2024 2번 대화) |
+
+| 뜻 | 현재 | 과거·더 약한 표현 |
+|---|---|---|
+| 능력·가능 | can | could |
+| 추측 (강함 → 약함) | must (틀림없다) → may | might, could |
+| 의무 | must, have to, should | had to |
+| 의지·미래 | will | would |
+
+- 주절이나 부사절이 과거이면 can → could, will → would, may → might로 맞춥니다
+- 굳어진 표현: can't help -ing(~하지 않을 수 없다), would rather V(차라리 ~하겠다), had better V(~하는 게 좋다), may as well V(~하는 편이 낫다), used to V(예전에 ~하곤 했다), be used to -ing(~에 익숙하다)
+- 가정법: If I **had** time, I **would** go. (지금 시간이 없다) / If I **had had** time, I **would have gone**. (그때 시간이 없었다) / **Should** you encounter any problems, please contact us. (2024 25번)
+
 ### 그 밖에 한 번씩 나온 것
-- could **hardly** believe: hardly는 그 자체가 부정이라 not과 함께 쓰지 않음 (2025 21번)
+- hardly는 그 자체가 부정이라 not과 함께 쓰지 않음 (could hardly believe, 2025 21번)
 - let their work speak for **itself**: 주어와 목적어가 같으면 재귀대명사 (2026 28번)
 - **little** freedom: 셀 수 없는 명사에는 little, 셀 수 있는 명사에는 few. a가 없으면 "거의 없는" (2023 24번)
