@@ -172,9 +172,9 @@ const viewMd=(title,key)=>`<a class="back" href="#home">← 홈</a><h2>${title}<
 async function loadSchool(id){
   if(S.cache[id])return S.cache[id];
   const b=`schools/${id}/`;
-  const [v,g,r,p,o,t,q,vm,gm,rm,gl,qa,nm,ip,bl,bx,dt,wk,dg]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json','vocab.md','grammar.md','reading.md','glossary.csv','qna.md','numbers.md','interp.md','blank.md','blankex.md','detail.md','walk.md','dlg.md'].map(f=>tryTxt(b+f)));
+  const [v,g,r,p,o,t,q,vm,gm,rm,gl,qa,nm,ip,bl,bx,dt,wk,dg,pj]=await Promise.all(['vocab.csv','grammar.csv','reading.csv','predicted.csv','overview.md','tips.md','practice.json','vocab.md','grammar.md','reading.md','glossary.csv','qna.md','numbers.md','interp.md','blank.md','blankex.md','detail.md','walk.md','dlg.md','papers.json'].map(f=>tryTxt(b+f)));
   let prac=[];try{prac=JSON.parse(q||'[]')}catch(e){console.warn('practice.json 오류',e)}
-  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac,vocabMd:vm,grammarMd:gm,readingMd:rm,gloss:parseCSV(gl),qna:qa,numbers:nm||'',interp:ip||'',blank:bl||'',blankex:bx||'',rdetail:dt||'',rwalk:wk||'',dlg:dg||''};
+  return S.cache[id]={vocab:parseCSV(v),grammar:parseCSV(g),reading:parseCSV(r),pred:parseCSV(p),overview:o,tips:t,practice:prac,vocabMd:vm,grammarMd:gm,readingMd:rm,gloss:parseCSV(gl),qna:qa,numbers:nm||'',interp:ip||'',blank:bl||'',blankex:bx||'',rdetail:dt||'',rwalk:wk||'',dlg:dg||'',paper:pj||''};
 }
 function tabVocab(id,d){
   const words=new Map(),groups=new Map();
@@ -234,12 +234,12 @@ function tabOverview(s,d){
   <h3>시험 개요</h3><div class="md wide">${md(d.overview)}</div>`;
 }
 function tabTips(d){return `<div class="md wide">${md(d.tips)}</div>`}
-const TABS=[['overview','개요'],['vocab','① 어휘·동의어'],['dlg','1~20번 풀이 (해석)'],['blank','문장 빈칸'],['blankex','문장 빈칸 예시'],['grammar','② 문법'],['reading','③ 독해'],['rdetail','독해 세부 문제'],['rwalk','독해 문항별 풀이'],['tips','풀이 팁 (전체)'],['interp','해석 연습'],['numbers','정답 번호 정리'],['qna','Q&A'],['quiz','연습문제 (예상문제)'],['wordtest','연습문제 (2027 예상 단어시험)']];
+const TABS=[['overview','개요'],['paper','기출 시험지'],['vocab','① 어휘·동의어'],['dlg','1~20번 풀이 (해석)'],['blank','문장 빈칸'],['blankex','문장 빈칸 예시'],['grammar','② 문법'],['reading','③ 독해'],['rdetail','독해 세부 문제'],['rwalk','독해 문항별 풀이'],['tips','풀이 팁 (전체)'],['interp','해석 연습'],['numbers','정답 번호 정리'],['qna','Q&A'],['quiz','연습문제 (예상문제)'],['wordtest','연습문제 (2027 예상 단어시험)']];
 async function viewSchool(id){
   const s=sch(id);if(!s)return '<p>없는 학교입니다.</p>';
   const d=await loadSchool(id);
   return `<a class="back" href="#home">← 홈</a><div class="row"><h2 style="margin:0">${esc(s.name)}</h2>${applied(id)?'<span class="pill ok">지원</span>':skipped(id)?'<span class="pill">지원 안 함</span>':''}${ddayPill(s.exam_date)}${clashPill(id)}</div>
-  <div class="tabs" role="tablist">${TABS.filter(([k])=>!['numbers','interp','blank','blankex','rdetail','rwalk','dlg'].includes(k)||d[k].trim()).map(([k,l],i)=>`<button class="tab${['vocab','grammar','reading'].includes(k)?' part':''}" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
+  <div class="tabs" role="tablist">${TABS.filter(([k])=>!['numbers','interp','blank','blankex','rdetail','rwalk','dlg','paper'].includes(k)||d[k].trim()).map(([k,l],i)=>`<button class="tab${['vocab','grammar','reading'].includes(k)?' part':''}" role="tab" data-t="${k}" aria-selected="${i===0}">${l}</button>`).join('')}</div><div id="tabBody"></div>`;
 }
 function srcBox(s,d){
   const k=s.key_src;if(!k)return '';
@@ -249,10 +249,44 @@ function srcBox(s,d){
 function bindSchool(id){
   const s=sch(id),d=S.cache[id];const body=$('#tabBody');if(!body)return;
   const show=k=>{document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.t===k));
-    body.innerHTML={overview:()=>srcBox(s,d)+tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),numbers:()=>`<div class="md wide">${md(d.numbers)}</div>`,interp:()=>`<div class="md wide interp">${md(d.interp)}</div>`,blank:()=>`<div class="md wide">${md(d.blank)}</div>`,blankex:()=>`<div class="md wide">${md(d.blankex)}</div>`,rdetail:()=>`<div class="md wide">${md(d.rdetail)}</div>`,rwalk:()=>`<div class="md wide">${md(d.rwalk)}</div>`,dlg:()=>`<div class="md wide interp">${md(d.dlg)}</div>`,qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>'<div id="quizBox"></div>',wordtest:()=>'<div id="wtBox"></div>'}[k]();
+    body.innerHTML={paper:()=>'<div id="paperBox"></div>',overview:()=>srcBox(s,d)+tabOverview(s,d),vocab:()=>tabVocab(id,d),grammar:()=>tabGrammar(id,d),reading:()=>tabReading(id,d),tips:()=>tabTips(d),numbers:()=>`<div class="md wide">${md(d.numbers)}</div>`,interp:()=>`<div class="md wide interp">${md(d.interp)}</div>`,blank:()=>`<div class="md wide">${md(d.blank)}</div>`,blankex:()=>`<div class="md wide">${md(d.blankex)}</div>`,rdetail:()=>`<div class="md wide">${md(d.rdetail)}</div>`,rwalk:()=>`<div class="md wide">${md(d.rwalk)}</div>`,dlg:()=>`<div class="md wide interp">${md(d.dlg)}</div>`,qna:()=>d.qna.trim()?`<div class="md wide">${md(d.qna)}</div>`:`<div class="empty">아직 Q&A가 없습니다. <code>schools/${id}/qna.md</code> 파일을 만들고 <code>## Q. 질문</code> 제목 아래에 답을 적으면 여기에 나옵니다.</div>`,quiz:()=>'<div id="quizBox"></div>',wordtest:()=>'<div id="wtBox"></div>'}[k]();
+    if(k==='paper')paperMount($('#paperBox'),id,d.paper);
     if(k==='wordtest')loadWT().then(()=>wtMount($('#wtBox'),id));
     if(k==='quiz')runQuiz($('#quizBox'),[...d.practice,...glossQuiz(id,d.gloss),...(S.common.practice||[])]);};
   document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.t));show('overview');
+}
+
+/* ---------- 기출 시험지 ---------- */
+function paperMount(box,id,raw){
+  let list=[];try{list=JSON.parse(raw)}catch(e){}
+  if(!box||!list.length){if(box)box.innerHTML='<p class="muted">시험지가 없습니다.</p>';return}
+  const LS='tp_v1';const load=()=>{try{return JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){return {}}};
+  const save=o=>{try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}};
+  let cur=0,graded=false,t0=null,timer=null,elapsed=0;const C='①②③④';
+  const fmt=x=>Math.floor(x/60)+'분 '+String(x%60).padStart(2,'0')+'초';
+  const draw=()=>{
+    const p=list[cur],key=id+'/'+p.id,st=load(),ans=st[key]||{};const n=p.key.length;
+    const base='schools/'+id+'/papers/'+p.id+'/';
+    let score=0,right=0,wrong=[];
+    if(graded)for(let i=0;i<n;i++){if(String(ans[i+1]||'')===p.key[i]){right++;score+=(p.pts?p.pts[i]:0)}else wrong.push(i+1)}
+    box.innerHTML=`<div class="row noprint">${list.map((x,i)=>`<button class="chip" aria-pressed="${i===cur}" data-p="${i}">${esc(x.label)}</button>`).join('')}</div>
+    <p class="muted noprint">학교가 공개한 시험지를 쪽 그대로 넣었습니다. 오른쪽(휴대폰은 아래) 답안지에 답을 누르고 채점하면 학교 정답표로 채점합니다. 고른 답은 이 기기에 저장됩니다.</p>
+    <div class="paper"><div class="ppages">${Array.from({length:p.pages},(_,i)=>`<img loading="lazy" src="${base}p${String(i+1).padStart(2,'0')}.jpg" alt="${esc(p.label)} ${i+1}쪽">`).join('')}</div>
+    <div class="psheet noprint"><div class="psh"><b>${esc(p.label)} 답안지</b><span class="qtimer" id="ptm">${t0?'⏱ '+fmt(elapsed):''}</span></div>
+      <div class="row"><button class="chip" id="pstart">${t0?'시간 다시 재기':'시간 재기 시작'}</button><button class="chip" id="pgrade">${graded?'채점 닫기':'채점하기'}</button><button class="chip" id="pclear">답 지우기</button></div>
+      ${graded?`<div class="qsum fin"><b>${right} / ${n}문제</b>${p.pts?' · '+(Math.round(score*10)/10)+'점':''}${wrong.length?'<br>틀리거나 안 푼 번호: '+wrong.join(', '):''}</div>`:''}
+      <div class="pgrid">${Array.from({length:n},(_,i)=>{const q=i+1,a=String(ans[q]||''),k=p.key[i];
+        return `<div class="prow${graded?(a===k?' ok':' no'):''}"><span class="pn">${q}</span>${[1,2,3,4].map(c=>`<button data-q="${q}" data-c="${c}" class="pb${a===String(c)?' on':''}${graded&&k===String(c)?' key':''}">${C[c-1]}</button>`).join('')}</div>`}).join('')}</div></div></div>`;
+    box.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{cur=+b.dataset.p;graded=false;stop();t0=null;elapsed=0;draw()});
+    box.querySelectorAll('.pb').forEach(b=>b.onclick=()=>{const st=load();const o=st[key]||{};const q=b.dataset.q;if(String(o[q])===b.dataset.c)delete o[q];else o[q]=+b.dataset.c;st[key]=o;save(st);
+      if(graded){draw();return}
+      b.parentElement.querySelectorAll('.pb').forEach(x=>x.classList.toggle('on',String(o[q]||'')===x.dataset.c))});
+    $('#pgrade').onclick=()=>{graded=!graded;if(graded)stop();draw()};
+    $('#pclear').onclick=()=>{const st=load();delete st[key];save(st);graded=false;draw()};
+    $('#pstart').onclick=()=>{stop();t0=Date.now();elapsed=0;timer=setInterval(()=>{const e=$('#ptm');if(!e){stop();return}elapsed=Math.floor((Date.now()-t0)/1000);e.textContent='⏱ '+fmt(elapsed)},1000);draw()};
+  };
+  const stop=()=>{if(timer){clearInterval(timer);timer=null}};
+  draw();
 }
 
 /* ---------- 연습문제 ---------- */
