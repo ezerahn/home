@@ -8,6 +8,111 @@
 - 단어만 주지 않고 **1~3문장짜리 글 속에 밑줄**을 긋습니다. 앞뒤 문맥으로 뜻을 짐작할 수 있는 문제가 많습니다
 - 선지는 단어 4개. 구(phrase) 밑줄이면 선지도 구
 
+## 문제 원문 (밑줄 표시)
+- 시험지의 밑줄을 그대로 표시했습니다. 정답은 학교 정답표입니다
+
+### 2020 오전 5번
+When such young people go to a university they probably discover ++congenial++ souls and enjoy a few years of great happiness.
+
+- ① kindred ② virtuous ③ romantic ④ immortal
+- **정답** ① kindred
+
+### 2020 오전 6번
+Once in a dry season, I wrote in large letters across two pages of notebook that innocence ends when one is stripped of the ++delusion++ that one likes oneself.
+
+- ① belief ② confidence ③ abstraction ④ misconception
+- **정답** ④ misconception
+
+### 2020 오전 7번
+Although it’s ++proverbial++ that you can’t miss what you never had, or what never truly was, romantic notions of black people’s unity and struggle in the past magnify the despair of present realities.
+
+- ① provable ② illuminating ③ well-known ④ controversial
+- **정답** ③ well-known
+
+### 2020 오전 8번
+Stress leads to symptoms such as elevated heart rate, and altered gastrointestinal and reproductive function. We also know that for both humans and animals, stress can increase ++susceptibility++ to infection.
+
+- ① defence ② immunity ③ insensitivity ④ vulnerability
+- **정답** ④ vulnerability
+
+### 2020 오전 9번
+The Foundation for Human Rights ++has decried++ the verdict, saying it is “deeply problematic” and that there is a fundamental flaw in the way in which the International Athletics Federation has approached the issue.
+
+- ① has pleaded ② has criticized ③ has triggered ④ has emphasized
+- **정답** ② has criticized
+
+### 2020 오전 10번
+Owing to all these differences of outlook a person of given tastes and ++convictions++ may find himself practically an outcast while he lives in one set, although in another set he would be accepted as an entirely ordinary human being.
+
+- ① boosts ② aptitudes ③ principles ④ conventions
+- **정답** ③ principles
+
+### 2020 오후 5번
+In 2009, an American toy company opened a huge store on the main shopping street in a major city in China, and the store ++featured++ the company’s famous doll.
+
+- ① created ② liquidated ③ highlighted ④ distributed
+- **정답** ③ highlighted
+
+### 2020 오후 6번
+You may not need a white noise machine, but your dog might. A lot of dogs are very sensitive to noises outside, such as other dogs barking or neighbours coming home late. A white noise machine or fan will ++drown out++ the noises that are keeping your pet up, which will keep your pet from waking you up.
+
+- ① dualize ② amplify ③ worsen ④ overwhelm
+- **정답** ④ overwhelm
+
+### 2020 오후 7번
+The Korean War of 1950-1953 destroyed most of the cities and upset the traditional society largely ++intact++ throughout the Japanese colonization.
+
+- ① inactive ② obsolete ③ struggling ④ untouched
+- **정답** ④ untouched
+
+### 2020 오후 8번
+In the United States, the Friday after Thanksgiving, also known as Black Friday, is the busiest shopping day of the year. There are ++surefire++ methods that business owners use to get customers into their stores on Black Friday.
+
+- ① bold ② supple ③ popular ④ foolproof
+- **정답** ④ foolproof
+
+### 2020 오후 9번
+It’s a landscape like no other on the planet—the colossal glaciers of the Himalaya, which for millennia have been ++replenished++ by monsoons that smother the mountains in new snow each summer.
+
+- ① recycled ② removed ③ restored ④ revolved
+- **정답** ③ restored
+
+### 2020 오후 10번
+Courage is the quality of being brave in a dangerous or difficult situation. The word courage comes from the Latin, cor, meaning “heart.” Courageous people have big hearts. They ++go the full distance++ for what they believe in, despite the risks.
+
+- ① travel the farthest ② pursue to the end ③ keep to themselves ④ jeopardize their lives
+- **정답** ② pursue to the end
+
+### 2021 오후1 5번
+The more researchers understand about the ingredients found in fruits, vegetables, and herbs, the more impressed they are with the power of those compounds to ++retard++ the bodily breakdown that results in cancer and other chronic diseases.
+
+- ① level off ② speed up ③ slow down ④ smooth out
+- **정답** ③ slow down
+
+### 2021 오후1 6번
+Many of the poorest countries in the world have had to deal with leaders who had little interest or skill in improving the economic ++lot++ of the citizens of their countries. Far too often they have used their positions to steal millions of dollars for their own use.
+
+- ① debt ② bargain ③ adversity ④ condition
+- **정답** ④ condition
+
+### 2021 오후1 7번
+Perhaps the mere fact of coming from a school where each grade had sixteen classes made me look with ++untoward++ disdain on a school where there were barely six classes in a grade.
+
+- ① unusual ② unfaithful ③ arbitrary ④ never-ending
+- **정답** ① unusual
+
+### 2021 오후1 8번
+A few light taps upon the pane made him turn to the window. It had begun to snow again. He watched sleepily the flakes, silver and dark, falling ++obliquely++ against the lamplight.
+
+- ① spirally ② squarely ③ vertically ④ diagonally
+- **정답** ④ diagonally
+
+### 2021 오후1 9번
+The origin of the leisure society is the dream of living like a master, with the work done by robots, mechanical slaves. ++The sting in the tail++ of this story of slaves, however, is that once freed, people often become robots themselves, at least in part of their lives.
+
+- ① The unpleasant pain ② The unexpected twist ③ The inevitable conclusion ④ The most important lesson
+- **정답** ① The unpleasant pain
+
 ## 5~10번 구간 17문제
 | 회차 | 번호 | 밑줄 | 뜻 | 정답 | 정답 뜻 | 오답 선지 |
 |---|---|---|---|---|---|---|

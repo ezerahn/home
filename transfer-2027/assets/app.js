@@ -27,7 +27,7 @@ function parseCSV(t){
 }
 function md(t){
   if(!t)return '<p class="muted">내용이 없습니다.</p>';
-  const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`(.+?)`/g,'<code>$1</code>');
+  const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\+\+(.+?)\+\+/g,'<u>$1</u>').replace(/`(.+?)`/g,'<code>$1</code>');
   let out='',list=false,tb=null;
   const flush=()=>{if(tb){out+='<div class="tbl mdt"><table><thead><tr>'+tb[0].map(c=>'<th>'+inl(c)+'</th>').join('')+'</tr></thead><tbody>'+tb.slice(1).map(r=>'<tr>'+r.map(c=>'<td>'+inl(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';tb=null}};
   for(const raw of t.split('\n')){const l=raw.trimEnd();

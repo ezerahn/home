@@ -3,7 +3,7 @@
   "id": "v1",
   "type": "동의어",
   "school": "common",
-  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The committee decided to curtail the budget.",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The committee decided to **curtail** the budget.",
   "choices": [
    "expand",
    "reduce",
@@ -17,7 +17,7 @@
   "id": "v2",
   "type": "동의어",
   "school": "common",
-  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: Her candid remarks surprised the audience.",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: Her **candid** remarks surprised the audience.",
   "choices": [
    "frank",
    "vague",
@@ -31,7 +31,7 @@
   "id": "v3",
   "type": "동의어",
   "school": "common",
-  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The new policy will mitigate the damage.",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The new policy will **mitigate** the damage.",
   "choices": [
    "worsen",
    "alleviate",
@@ -45,7 +45,7 @@
   "id": "v4",
   "type": "동의어",
   "school": "common",
-  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: He gave an ambiguous answer.",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: He gave an **ambiguous** answer.",
   "choices": [
    "clear",
    "unclear",
@@ -59,7 +59,7 @@
   "id": "v5",
   "type": "동의어",
   "school": "common",
-  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The meager profits disappointed investors.",
+  "question": "밑줄 친 단어와 뜻이 가장 가까운 것: The **meager** profits disappointed investors.",
   "choices": [
    "huge",
    "scanty",

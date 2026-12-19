@@ -7,6 +7,69 @@
 - 3회 모두 1~4번, 4문제, 각 2점. **밑줄 4개 중 틀린 것 하나 고르기**만 나왔고 빈칸형은 없었습니다
 - 문장이 2~4줄로 깁니다. 내용을 다 해석하지 않고 밑줄 앞뒤만 확인해도 풀리는 문제였습니다
 
+## 문제 원문 (밑줄 표시)
+- 시험지의 밑줄 네 곳을 그대로 표시했습니다. 틀린 곳과 고친 모양은 아래 "12문제 전체" 표에 있습니다
+
+### 2020 오전 1번
+Loneliness is the ① ++hidden++ scourge of modern life, but a new community initiative ② ++shows++ how social isolation can be ③ ++beaten++, ④ ++lead++ to better health.
+
+- **정답** ④
+
+### 2020 오전 2번
+It is a bad idea to take a shower during a thunderstorm. If lightning ① ++hits++ your house, it can travel through your ② ++plumbing++ and shock anyone ③ ++whoever++ comes into contact with water ④ ++flowing++ through it.
+
+- **정답** ③
+
+### 2020 오전 3번
+Popular opinion among creatives ① ++is++ that art is a process ② ++which++ human beings express some idea or emotion, filter it through personal experience and ③ ++set++ it against a broader cultural context—suggesting then that ④ ++what++ AI generates at the behest of computer scientists is definitely not art, or at all creative.
+
+- **정답** ②
+
+### 2020 오전 4번
+You can find the Disneyland Dad easily at malls, ① ++little league fields++, and ice cream parlors. He usually ② ++accompanies with++ a child busily eating food ③ ++forbidden++ by Mom, wearing new clothes, or ④ ++playing with++ expensive toys.
+
+- **정답** ②
+
+### 2020 오후 1번
+My horse was reluctant ① ++let++ anyone ② ++ride her++ and was content ③ ++to simply roam++ around the paddock. So, ④ ++catching++ her became a problem.
+
+- **정답** ①
+
+### 2020 오후 2번
+Anyone who ① ++loves practice++ without theory is like a sailor ② ++to going out++ to the sea without a rudder or compass and having no ③ ++idea where++ he ④ ++is going++.
+
+- **정답** ②
+
+### 2020 오후 3번
+Thailand is ① ++keenly++ aware of the effects of tourism. Upwards of 34 million people visit the country from ② ++abroad++ every year. With that ③ ++yearly++ influx of people, ④ ++come++ a need to ensure that the natural and cultural wonders Thailand is known for are protected.
+
+- **정답** ④
+
+### 2020 오후 4번
+Minho ① ++told me++ that he had attended a presentation on the gender differences that affect memory. He ② ++mentioned me++ that Dr. Kim gave the presentation. He also ③ ++reminded me++ that Dr. Kim wrote several articles on memory and ④ ++informed me++ of the next presentation.
+
+- **정답** ②
+
+### 2021 오후1 1번
+I ① ++would have++ every student ② ++come to knowing++, and the sooner the better, ③ ++that++ there can be no thorough appreciation of the literature or culture of any country ④ ++ancient or modern++ without an exact knowledge of the language.
+
+- **정답** ②
+
+### 2021 오후1 2번
+That all men are equal is an assertion ① ++which++, at ordinary times, no sane human being has ever given his assent. A man who ② ++has to undergo++ a dangerous operation does not ③ ++act on++ the supposition that one doctor is ④ ++just as good as++ another.
+
+- **정답** ①
+
+### 2021 오후1 3번
+More recently, when Slavs found themselves ① ++ruled by tyrants++ and saw no hope of escaping, some gloomily concluded that there ② ++must be something++ in the character of Slavs which ③ ++dooms them being enslaved++. This is ④ ++false reasoning++ and no free person can believe that.
+
+- **정답** ③
+
+### 2021 오후1 4번
+① ++Humanity++ can only have ② ++a satisfied sense++ of direction when it can calculate ③ ++its achievements++ with the help of an economics which understands that success even in the material world is not obtained ④ ++by the exclusive pursuit++ of self-interest.
+
+- **정답** ②
+
 ## 12문제 전체
 | 회차 | 번호 | 정답 | 틀린 부분 | 고치면 | 항목 | 이유 |
 |---|---|---|---|---|---|---|
