@@ -262,16 +262,29 @@ function paperMount(box,id,raw){
   if(!box||!list.length){if(box)box.innerHTML='<p class="muted">시험지가 없습니다.</p>';return}
   const LS='tp_v1';const load=()=>{try{return JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){return {}}};
   const save=o=>{try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}};
-  let cur=0,graded=false,t0=null,timer=null,elapsed=0;const C='①②③④';
+  let cur=0,graded=false,t0=null,timer=null,elapsed=0;const C='①②③④';const anno={};
+  const pageHtml=(p,base,pg,an,ans)=>{
+    const src=base+'p'+String(pg).padStart(2,'0')+'.jpg',alt=esc(p.label)+' '+pg+'쪽';
+    const qs=an?Object.entries(an.q).filter(([n,q])=>q.p===pg).sort((a,b)=>a[1].y-b[1].y):[];
+    if(!an||(!qs.length&&!an.m.some(m=>m.p===pg)))return `<img loading="lazy" src="${src}" alt="${alt}">`;
+    const cuts=[0,...qs.map(x=>x[1].y),1];let h='<div class="ppage">';
+    for(let j=0;j<cuts.length-1;j++){const y0=cuts[j],y1=cuts[j+1],d=y1-y0;
+      if(j>0){const [n,q]=qs[j-1],mine=String(ans[n]||''),ok=mine===String(q.a);
+        h+=`<div class="pnote ${ok?'ok':'no'}"><div class="pnh"><b>${n}번</b> ${esc(q.t)} · 정답 ${C[q.a-1]} · ${mine?('내 답 '+C[mine-1]+(ok?' (맞음)':' (틀림)')):'안 풂'}</div><div class="pnl">근거 위치: ${esc(q.loc)}</div><div class="pnt">${esc(q.note)}</div></div>`}
+      h+=`<div class="pslice" style="aspect-ratio:1/${(d*an.ar).toFixed(4)}"><img loading="lazy" src="${src}" alt="${alt}" style="transform:translateY(-${(y0*100).toFixed(3)}%)">${an.m.filter(m=>m.p===pg&&m.y+m.h/2>=y0&&m.y+m.h/2<y1).map(m=>`<span class="pmk ${m.k}" style="left:${(m.x*100).toFixed(2)}%;top:${((m.y-y0)/d*100).toFixed(2)}%;width:${(m.w*100).toFixed(2)}%;height:${(m.h/d*100).toFixed(2)}%"></span>`).join('')}</div>`}
+    return h+'</div>'};
   const fmt=x=>Math.floor(x/60)+'분 '+String(x%60).padStart(2,'0')+'초';
   const draw=()=>{
     const p=list[cur],key=id+'/'+p.id,st=load(),ans=st[key]||{};const n=p.key.length;
     const base='schools/'+id+'/papers/'+p.id+'/';
+    if(!(key in anno)){anno[key]=null;fetch(base+'anno.json').then(r=>r.ok?r.json():null).then(j=>{anno[key]=j;if(j&&graded&&list[cur]===p)draw()}).catch(()=>{})}
+    const an=anno[key];
     let score=0,right=0,wrong=[];
     if(graded)for(let i=0;i<n;i++){if(String(ans[i+1]||'')===p.key[i]){right++;score+=(p.pts?p.pts[i]:0)}else wrong.push(i+1)}
     box.innerHTML=`<div class="row noprint">${list.map((x,i)=>`<button class="chip" aria-pressed="${i===cur}" data-p="${i}">${esc(x.label)}</button>`).join('')}</div>
     <p class="muted noprint">학교가 공개한 시험지를 쪽 그대로 넣었습니다. 오른쪽(휴대폰은 아래) 답안지에 답을 누르고 채점하면 학교 정답표로 채점합니다. 고른 답은 이 기기에 저장됩니다.</p>
-    <div class="paper"><div class="ppages">${Array.from({length:p.pages},(_,i)=>`<img loading="lazy" src="${base}p${String(i+1).padStart(2,'0')}.jpg" alt="${esc(p.label)} ${i+1}쪽">`).join('')}</div>
+    ${graded&&an?'<p class="plegend noprint"><span class="pk s">파란 밑줄</span> 읽다가 표시할 신호 · <span class="pk e">주황 표시</span> 정답 근거 · 독해 문제 위의 상자에 근거 위치와 이유가 나옵니다</p>':(graded&&an===null&&anno[key]!==undefined?'':'')}
+    <div class="paper"><div class="ppages">${Array.from({length:p.pages},(_,i)=>pageHtml(p,base,i+1,graded?an:null,ans)).join('')}</div>
     <div class="psheet noprint"><div class="psh"><b>${esc(p.label)} 답안지</b><span class="qtimer" id="ptm">${t0?'⏱ '+fmt(elapsed):''}</span></div>
       <div class="row"><button class="chip" id="pstart">${t0?'시간 다시 재기':'시간 재기 시작'}</button><button class="chip" id="pgrade">${graded?'채점 닫기':'채점하기'}</button><button class="chip" id="pclear">답 지우기</button></div>
       ${graded?`<div class="qsum fin"><b>${right} / ${n}문제</b>${p.pts?' · '+(Math.round(score*10)/10)+'점':''}${wrong.length?'<br>틀리거나 안 푼 번호: '+wrong.join(', '):''}</div>`:''}

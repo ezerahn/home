@@ -1,0 +1,24 @@
+EX='2026_A형';PID='2026-1'
+# (번호, 유형, 정답, 근거 위치, [신호], [근거], 설명)
+A=[
+(21,'주제·요지',2,'첫 문장',["But humans appear to have evolved"],["humans share with other social mammals the same basic group of moral behaviors"],"첫 문장이 답입니다. \"인간은 다른 사회적 포유류와 같은 기본 도덕 행동을 공유한다\"의 share가 선지에서 hold in common으로 바뀌었습니다. ①은 But 문장(인간이 훨씬 복잡함)과 어긋나고, ③④는 지문과 반대입니다."),
+(22,'불일치',2,'마지막 문장',["It is because animals lack this capacity"],["We don’t hold them morally culpable for following their strongest impulses"],"마지막 문장 \"동물에게는 도덕적 책임을 묻지 않는다\"를 ②가 \"묻는다\"로 뒤집었습니다. culpable = censurable(비난받을 만한). ①은 바로 앞 문장(능력이 없어서 책임을 묻지 않는다)을 거꾸로 말한 것이라 맞는 내용입니다."),
+(23,'세부 질문',3,'첫 문장과 둘째 문장',["But at the very same time there was a contrary discourse"],["a place of possibility, success and threat","think of the city as alive"],"도시는 살아 있고(alive) 가능성과 위협이 함께 있는 곳이라고 했습니다 → 활기차고 역동적인(vibrant and dynamic). dull, monotonous, simple은 지문과 반대입니다."),
+(24,'불일치',1,'중간 (셋째 문장)',["But at the very same time there was a contrary discourse"],["its culture is seen to reflect the values, attitudes and mores of the people"],"\"도시의 문화는 사람들의 가치를 반영한다\"에 ①이 not을 넣어 뒤집었습니다. ③④는 But 뒤의 반대 담론(통제 ↔ 무질서)과 맞습니다."),
+(25,'주제·요지',2,'첫 문장과 마지막 문단',["Not because we don’t understand the technology, but because"],["struggling with the concept of synthetic relationships","a mix of resistance and fear"],"첫 문장 \"치료사들이 합성 관계라는 개념과 씨름하고 있다\"와 마지막 문단 \"저항과 두려움이 섞여 있다\"를 합치면 ②입니다. ①은 Not because 뒤라서 아니고, ③④는 지문에 없습니다."),
+(26,'일치',3,'마지막 문단',["What I have found"],["a mix of resistance and fear"],"a mix of(섞임) → mixed reactions. ①은 첫 문단 no clear framework for how to respond와 반대입니다."),
+(27,'밑줄이 가리키는 것',2,'같은 문단의 앞 문장',["this phenomenon"],["integrate these synthetic relationships into the therapeutic work"],"this + 명사는 바로 앞에서 말한 것을 받습니다. 같은 문단 첫 문장의 these synthetic relationships = 내담자와 챗봇의 관계입니다."),
+(28,'밑줄 뜻',3,'밑줄이 있는 문장',["In fact"],["considers it on a par with meat and dairy proteins"],"질문의 least(가장 맞지 않는 것)에 먼저 표시합니다. on a par with = ~와 동등한. 세 선지는 같은 뜻이고 in contrast to(~와 대조되는)만 반대입니다."),
+(29,'주제·요지',1,'첫 문장',["it now appears"],["one of the simplest things we can do to boost our health"],"첫 문장이 요지입니다. boost our health → promoting health. ②③④는 한 문단의 내용만 가리킵니다."),
+(30,'불일치',3,'마지막 문장',["Fortunately"],["are easy to find in many supermarkets"],"마지막 문장 easy to find를 ③이 not easy로 뒤집었습니다. 나머지 셋은 각 문단을 다른 말로 옮긴 것입니다(help prevent → conducive to)."),
+(31,'세부 질문',1,'질문의 핵심어가 있는 문장',["but especially in ancient times"],["regularly faced life-or-death situations"],"질문의 ancient times를 지문에서 찾으면 바로 뒤가 답입니다. life-or-death → life-threatening."),
+(32,'일치',2,'둘째 문단',["but while"],["some individuals still develop extreme fight-flight-or-freeze responses to specific objects or scenarios"],"\"당장 위험하지 않은데도 일부는 극단적 반응을 보인다\" = ②. ①never ③always ④Everyone처럼 딱 잘라 말하는 선지는 오답이었습니다."),
+(33,'순서 배열',4,'각 조각의 첫 단어',["(A) A hard decision is one","(C) How do we choose between them","(B) Instead of trying to decide","That way"],["we have two alternatives"],"(A) 어려운 결정이 무엇인지 → (C) them = (A)의 two alternatives, 정보를 모아도 어렵다 → (B) Instead of ~로 해결책 → 뒤 문장 That way. 대명사 them이 가리킬 말이 앞에 있어야 하므로 (C)는 (A) 뒤입니다."),
+(34,'주제·요지',1,'though 뒤 문장',["It doesn’t have to be like that, though"],["if you want to make better decisions, there are techniques you can use","make meaningful decisions"],"though에서 방향이 바뀌고 그 뒤가 본론입니다. 뇌 발달 이야기는 도입이라 ②③은 일부만 가리킵니다."),
+(35,'연결어 짝',1,'빈칸의 앞 문장과 뒤 문장',["may cover more expansive areas of the health state"],["removing a disease may not be considered the sole purpose","a person with diabetes can often be physically ill"],"(A) 앞 문장(웰니스는 더 넓은 개념)을 뒤 문장이 풀어서 다시 말함 → In other words. (B) 뒤에 당뇨 환자 사례가 옴 → For example. 쉬운 (B)부터 정하면 ①만 남습니다."),
+(36,'일치',2,'둘째 문단 첫 문장',[],["Similar people on the health continuum may measure their wellness statuses very differently"],"거의 그대로 옮긴 선지입니다. ①identical ↔ conceptually different, ③most important ↔ not the sole purpose, ④only ↔ rather than only."),
+(37,'주제·요지',1,'첫 문장의 however 뒤',["however"],["a conceptually different approach to the health state","may cover more expansive areas of the health state"],"however 뒤가 글쓴이의 말입니다: 웰니스는 건강과 다른, 더 넓은 개념. ②③은 뒷부분 사례만 가리킵니다."),
+(38,'연결어 짝',4,'빈칸의 앞 문장과 뒤 문장',["was abrupt and the result of a single crucial mutation","it is difficult to accept"],["it presupposes a single origin of traits essential for language","it allows for the further development"],"(A) 앞 \"한 번의 돌연변이 결과다\" ↔ 뒤 \"받아들이기 어렵다\" → However. (B) 단일 기원을 전제하지만 ↔ 여러 집단의 발달을 허용 → Although."),
+(39,'일치',3,'둘째 문단',["Of the two"],["the fuzzy version of monogenesis appears more realistic"],"Of the two(둘 중에서) 뒤가 답입니다. ①regardless of ethnic background와 반대, ②several unrelated sources와 반대, ④two forms는 monogenesis 이야기."),
+(40,'주제·요지',1,'각 문단의 첫 문장',[],["The theory of polygenesis","The theory of monogenesis may take two forms"],"첫 문단은 다원발생설, 둘째 문단은 단일발생설을 다룹니다 → 두 이론으로 본 언어의 기원."),
+]
