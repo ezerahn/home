@@ -1,5 +1,6 @@
 import sys,re,json,glob,subprocess,importlib,html
 sys.path.insert(0,'/home/claude/gen')
+import qtr
 R='/home/claude/home/transfer-2027/schools/dankook/papers/';KEY=json.load(open('/home/claude/dk/keys.json'))
 norm=lambda w:re.sub(r'[^a-z0-9가-힣()]','',w.lower())
 def words(pdf):
@@ -21,7 +22,7 @@ def build(mod):
     Q={};M=[];bad=[]
     for n,typ,ans,loc,sig,ev,note in list(getattr(m,'A2',[]))+list(m.A):
         assert KEY[m.EX][n-1]==ans,(n,ans,KEY[m.EX][n-1])
-        qi=qpos[n];Q[n]={'p':ws[qi][0],'y':round(ws[qi][2]-0.004,4),'t':typ,'a':ans,'loc':loc,'note':note}
+        qi=qpos[n];Q[n]={'p':ws[qi][0],'y':round(ws[qi][2]-0.004,4),'t':typ,'a':ans,'loc':loc,'note':note,'ask':qtr.ask(qtr.stem(ws,qi),typ)}
         for kind,phs in (('s',sig),('e',ev)):
             for ph in phs:
                 toks=[norm(x) for x in ph.split()];toks=[x for x in toks if x]

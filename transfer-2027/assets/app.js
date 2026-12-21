@@ -271,7 +271,7 @@ function paperMount(box,id,raw){
     for(let c=0;c<cols;c++){const x0=c/cols,x1=(c+1)/cols,qc=qs.filter(x=>(x[1].c||0)===c),cuts=[0,...qc.map(x=>x[1].y),1];h+='<div class="pcol">';
       for(let j=0;j<cuts.length-1;j++){const y0=cuts[j],y1=cuts[j+1],d=y1-y0;
         if(j>0){const [n,q]=qc[j-1],mine=String(ans[n]||''),ok=mine===String(q.a);
-          h+=`<div class="pnote ${ok?'ok':'no'}"><div class="pnh"><b>${n}번</b> ${esc(q.t)} · 정답 ${C[q.a-1]} · ${mine?('내 답 '+C[mine-1]+(ok?' (맞음)':' (틀림)')):'안 풂'}</div><div class="pnl">근거 위치: ${esc(q.loc)}</div><div class="pnt">${esc(q.note)}</div></div>`}
+          h+=`<div class="pnote ${ok?'ok':'no'}"><div class="pnh"><b>${n}번</b> ${esc(q.t)} · 정답 ${C[q.a-1]} · ${mine?('내 답 '+C[mine-1]+(ok?' (맞음)':' (틀림)')):'안 풂'}</div>${q.ask?`<div class="pna">문제가 묻는 것: ${esc(q.ask)}</div>`:''}<div class="pnl">근거 위치: ${esc(q.loc)}</div><div class="pnt">${esc(q.note)}</div></div>`}
         h+=`<div class="pslice" style="aspect-ratio:1/${(d*an.ar*cols).toFixed(4)}"><img loading="lazy" src="${src}" alt="${alt}" style="width:${cols*100}%;transform:translate(-${(x0*100).toFixed(3)}%,-${(y0*100).toFixed(3)}%)">${an.m.filter(m=>m.p===pg&&m.y+m.h/2>=y0&&m.y+m.h/2<y1&&m.x+m.w/2>=x0&&m.x+m.w/2<x1).map(m=>`<span class="pmk ${m.k}" style="left:${((m.x-x0)*cols*100).toFixed(2)}%;top:${((m.y-y0)/d*100).toFixed(2)}%;width:${(m.w*cols*100).toFixed(2)}%;height:${(m.h/d*100).toFixed(2)}%"></span>`).join('')}</div>`}
       h+='</div>'}
     return h+'</div></div>'};

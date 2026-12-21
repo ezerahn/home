@@ -1,5 +1,6 @@
 import sys,re,json,subprocess,importlib,html
 sys.path.insert(0,'/home/claude/gen')
+import qtr
 from gc_data import KEY
 R='/home/claude/home/transfer-2027/schools/gachon/papers/'
 norm=lambda w:re.sub(r'[^a-z0-9가-힣]','',re.sub(r'^\([a-e]\)','',w.lower()))
@@ -28,7 +29,7 @@ def build(mod):
     Q={};M=[];bad=[]
     for n,typ,ans,loc,sig,ev,note in m.A:
         assert KEY[m.EX][n-1]==ans,(n,ans,KEY[m.EX][n-1])
-        qi=qpos[n];Q[n]={'p':ws[qi][0],'c':int(ws[qi][1]>=0.49),'y':round(ws[qi][2]-0.004,4),'t':typ,'a':ans,'loc':loc,'note':note}
+        qi=qpos[n];Q[n]={'p':ws[qi][0],'c':int(ws[qi][1]>=0.49),'y':round(ws[qi][2]-0.004,4),'t':typ,'a':ans,'loc':loc,'note':note,'ask':qtr.ask(qtr.stem(ws,qi),typ)}
         for kind,phs in (('s',sig),('e',ev)):
             for ph in phs:
                 toks=[x for x in (norm(x) for x in ph.split()) if x]
