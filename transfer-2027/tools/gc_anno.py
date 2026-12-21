@@ -35,6 +35,7 @@ def build(mod):
                 toks=[x for x in (norm(x) for x in ph.split()) if x]
                 hits=[i for i in range(len(nw)-len(toks)+1) if all(nw[i+j]==toks[j] or (j==len(toks)-1 and nw[i+j].startswith(toks[j])) or (j==0 and nw[i+j].endswith(toks[j])) for j in range(len(toks)))]
                 hb=[h for h in hits if h<qi][-1:] if n>22 else [h for h in hits if qi<h<qpos.get(n+1,10**9)][:1]
+                if not hb and n>22: hb=[h for h in hits if qi<h<qpos.get(n+1,10**9)][:1]
                 if not hb: bad.append((n,ph,len(hits)));continue
                 line=[]
                 for w in ws[hb[0]:hb[0]+len(toks)]:

@@ -27,6 +27,8 @@ def ask(stem,typ):
     if re.search(r'least appropriate',s): return '밑줄 친 %s와 바꿔 쓰기에 가장 알맞지 않은 것은? (least = 가장 ~하지 않은)'%qq
     if re.search(r'refer to',s): return '밑줄 친 %s이(가) 가리키는 것은?'%qq
     if re.search(r'closest',s): return '밑줄 친 %s 뜻이 가장 가까운 것은?'%((uu+'와') if uu else '부분과')
+    if re.search(r'Where would the below sentence',s): return '아래 문장이 들어갈 가장 알맞은 곳은?'
+    if re.search(r'best paraphrases',s): return '지문에 따르면, 존 케이지의 음악관을 가장 잘 바꿔 말한 것은?'
     if re.search(r'NOT appropriate',s): return '밑줄 친 (A)~(D) 중 문맥에 맞지 않게 쓰인 낱말은?'
     if re.search(r'CANNOT be inferred',s): return '지문에서 추론할 수 없는 것은? (CANNOT)'
     if re.search(r'tone',s): return '글쓴이의 어조를 가장 잘 나타낸 말은?'
