@@ -206,7 +206,7 @@ td .sub .pill.clash{font-size:11px}
 .ppages .pslice img{position:absolute;left:0;top:0;width:100%;height:auto;border:0;margin:0;border-radius:0}
 .pmk{position:absolute;pointer-events:none}
 .pmk.e{background:rgba(255,170,0,.40);mix-blend-mode:multiply;border-radius:2px}
-.pmk.s{border-bottom:3px solid #2563eb;background:rgba(37,99,235,.10)}
+.pmk.s{border-bottom:2px solid #2563eb;background:rgba(37,99,235,.10)}
 .pnote{margin:6px 10px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);border-left:5px solid var(--ok);background:#f6fbf6;font-size:13.5px;line-height:1.55}
 .pnote.no{border-left-color:#d9480f;background:#fff6ef}
 .pnh{font-size:13px}.pnl{color:#2563eb;font-weight:600;margin:2px 0}.pnt{color:var(--ink)}
