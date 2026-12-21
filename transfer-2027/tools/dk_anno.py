@@ -15,10 +15,11 @@ def build(mod):
     qpos={}
     for i,w in enumerate(ws):
         mm=re.fullmatch(r'(\d{2})\.',w[5])
-        if mm and 21<=int(mm[1])<=40 and w[1]<0.2 and int(mm[1]) not in qpos: qpos[int(mm[1])]=i
-    assert len(qpos)==20,sorted(qpos)
+        mm=mm or re.fullmatch(r'(\d)\.',w[5])
+        if mm and 1<=int(mm[1])<=40 and w[1]<0.2 and int(mm[1]) not in qpos and (int(mm[1])==1 or int(mm[1])-1 in qpos): qpos[int(mm[1])]=i
+    assert len(qpos)==40,sorted(qpos)
     Q={};M=[];bad=[]
-    for n,typ,ans,loc,sig,ev,note in m.A:
+    for n,typ,ans,loc,sig,ev,note in list(getattr(m,'A2',[]))+list(m.A):
         assert KEY[m.EX][n-1]==ans,(n,ans,KEY[m.EX][n-1])
         qi=qpos[n];Q[n]={'p':ws[qi][0],'y':round(ws[qi][2]-0.004,4),'t':typ,'a':ans,'loc':loc,'note':note}
         for kind,phs in (('s',sig),('e',ev)):
@@ -26,7 +27,7 @@ def build(mod):
                 toks=[norm(x) for x in ph.split()];toks=[x for x in toks if x]
                 hits=[i for i in range(len(nw)-len(toks)+1) if all(nw[i+j]==toks[j] or (j==len(toks)-1 and nw[i+j].startswith(toks[j])) or (j==0 and nw[i+j].endswith(toks[j])) for j in range(len(toks)))]
                 lim=qpos.get(n+1,10**9) if typ=='순서 배열' else qi
-                hb=[h for h in hits if h<lim]
+                hb=[h for h in hits if h<lim] if n>20 else [h for h in hits if qi<h<qpos.get(n+1,10**9)][:1]
                 if not hb: bad.append((n,ph,len(hits)));continue
                 h=hb[-1];line=[]
                 for w in ws[h:h+len(toks)]:

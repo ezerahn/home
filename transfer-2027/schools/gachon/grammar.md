@@ -161,3 +161,124 @@
 | 빈칸 16문제 | 5 | 5 | 2 | 4 |
 
 - 틀린 밑줄 찾기는 뒤쪽 밑줄(③④)이 12문제였습니다. 쏠림이 크지 않아 번호로 고를 근거는 약합니다
+
+## 외워야 할 문법 공식 (기출 기준)
+- 자료: 2023~2026학년도 시험지 6회분의 문법 문제(2024~2026은 9~14번, 2023은 9~17번) 41문제와 학교 정답표
+- "매년"은 2023·2024·2025·2026 네 학년도에 모두 나온 것, "자주"는 두세 학년도, "한 번"은 한 학년도에만 나온 것입니다
+- 문항별 문장과 해석은 위의 "기출 예시로 보는 문법"에 있습니다. 여기는 외울 공식만 모았습니다
+
+### 한눈에
+| 구분 | 공식 | 나온 학년도 |
+|---|---|---|
+| 매년 | 1. 동사 자리인가 분사 자리인가 | 2023, 2024, 2025, 2026 |
+| 매년 | 2. 통째로 외우는 표현 (빈칸) | 2023, 2024, 2025, 2026 |
+| 자주 | 3. 능동과 수동 | 2023, 2024, 2026 |
+| 자주 | 4. 수일치와 대명사 | 2023, 2024, 2025 |
+| 자주 | 5. 연결어 (빈칸) | 2023, 2024, 2025 |
+| 자주 | 6. 조동사 + have p.p., 가정 | 2023, 2024 |
+| 자주 | 7. 어순 (도치, 명사절, so + 형용사 + a + 명사) | 2023, 2025 |
+| 자주 | 8. 전치사 + which | 2025, 2026 |
+| 자주 | 9. seem·prove 뒤 형용사 | 2023, 2024 |
+| 한 번 | 10. 짝을 맞추는 구조 | 2023 |
+
+### 매년 1. 동사 자리인가 분사 자리인가
+- **공식 ①** 한 문장(절)에 동사는 하나. 접속사가 없는데 동사가 또 나오면 그것은 분사여야 함
+- **공식 ②** 반대로 절에 동사가 하나도 없으면 분사를 동사로 고침
+- **공식 ③** 분사는 꾸미는 명사가 하는 쪽이면 -ing, 당하는 쪽이면 p.p.
+
+| 기출 | 문장 (핵심 부분) | 고친 모양 | 공식 |
+|---|---|---|---|
+| 2026 11번 | sales jumped ~, easily outsold hardcovers | outselling | ① |
+| 2025 11번 | farmhouse, which is as complete as ~, contained everything | containing | ① |
+| 2024 B형 10번 | how the city’s circulatory system flowing | flowed | ② |
+| 2023 B형 11번 | boomed from speakers and couples wearing ~ dancing | danced | ② |
+| 2026 14번 | _____, a great man had to spend | Being what he was | ① (이유의 분사구문) |
+
+### 매년 2. 통째로 외우는 표현
+| 표현 | 뜻 | 쓰이는 자리 | 기출 |
+|---|---|---|---|
+| let alone | ~은 말할 것도 없고 | 부정의 뜻 뒤 | 2025 14번 |
+| much less, still less | 하물며 ~은 더 아니다 | 부정문 뒤 | 2024 B형 12번 |
+| not so much A as B | A라기보다 B | | 2024 A형 13번 |
+| the other way around | 그 반대 | | 2024 A형 14번 |
+| in place of | ~ 대신에 | 뒤에 명사 | 2024 B형 14번 |
+| for all + 명사 | ~에도 불구하고 | | 2026 13번 |
+| given + 명사 | ~을 고려하면 | given that은 뒤에 문장 | 2026 12번 |
+| except in so far as | ~하는 한에서가 아니면 | 부정문 뒤 | 2023 A형 14번 |
+| only if | ~일 때에만 | | 2023 B형 13번 |
+
+### 자주 3. 능동과 수동
+- **공식 ①** 주어가 당하는 쪽이고 뒤에 목적어가 없으면 be + p.p.
+- **공식 ②** have + 목적어 + p.p. (목적어가 당하는 쪽), with + 명사 + p.p.
+
+| 기출 | 문장 (핵심 부분) | 고친 모양 | 공식 |
+|---|---|---|---|
+| 2026 9번 | an inmate smiled upon if he demonstrated | was smiled upon | ① |
+| 2024 B형 11번 | if they could mislead into remembering | could be misled | ① |
+| 2024 A형 9번 | have professional image-makers attach to their staffs | attached | ② |
+| 2023 B형 12번 | with sport marketing to men | marketed | ② |
+| 2023 B형 16번 | vacant industrial spaces, _____ artists as studios | which were taken over by | ① |
+
+### 자주 4. 수일치와 대명사
+- **공식 ①** 주어가 A and B이면 복수. 사이에 낀 삽입구는 지우고 봄
+- **공식 ②** 동사 바로 앞 명사가 아니라 맨 앞 명사가 주어
+- **공식 ③** 회사·단체 하나는 its
+
+| 기출 | 문장 (핵심 부분) | 고친 모양 | 공식 |
+|---|---|---|---|
+| 2025 10번 | The trial ~, and another trial ~, gives | give | ① |
+| 2023 A형 11번 | cravings, anxiety, and even depression ~ is caused | are | ①② |
+| 2024 A형 11번 | what was yesterday the bare branches | what were | ② |
+| 2024 A형 10번 | Netflix ~ on their service | its | ③ |
+
+### 자주 5. 연결어
+| 연결어 | 앞뒤 관계 | 기출 |
+|---|---|---|
+| In other words | 같은 말 다시 하기 | 2025 13번 |
+| Given this | 이유 → 결과 | 2024 B형 13번 |
+| In return | 주고받기 | 2023 A형 15번 |
+
+### 자주 6. 조동사 + have p.p., 가정
+| 공식 | 뜻 | 기출 |
+|---|---|---|
+| must have p.p. | ~했음이 틀림없다 | 2024 A형 12번 |
+| should have p.p. / cannot have p.p. | ~했어야 했다 / ~했을 리 없다 | 2024 A형 12번 오답 선지 |
+| Could + 주어 + have p.p. (= If ~ could have p.p.), 주절 would have p.p. | 과거 사실의 반대 | 2023 A형 10번 |
+| might have p.p. | ~했을 수도 있다 (실제로는 안 함) | 2023 B형 10번 |
+| otherwise + would | 그렇지 않으면 ~할 것이다 | 2023 A형 16번, 2023 B형 14번 |
+
+### 자주 7. 어순
+| 공식 | 기출 |
+|---|---|
+| 부정어(Nowhere, Never, Not only) + 동사 + 주어 | 2025 12번 (nowhere ~ are you ever further than) |
+| So + 형용사 + 동사 + 주어 + that | 2023 B형 15번 (So immensely popular was she that) |
+| 명사절은 의문사 + 주어 + 동사 | 2023 A형 13번 (how far we are from) |
+| so + 형용사 + a + 명사 / such + a + 형용사 + 명사 | 2023 A형 17번 (so fine a little fellow) |
+
+### 자주 8. 전치사 + which
+- **공식** 뒤가 완전한 문장이면 전치사 + which. 전치사는 뒤 문장의 표현이 정함
+
+| 기출 | 문장 (핵심 부분) | 고친 모양 |
+|---|---|---|
+| 2026 10번 | arms race, one whose self-promotion had to be strategic | in which |
+| 2025 9번 | a question in which there ought to be an obvious answer | to which (an answer to) |
+
+### 자주 9. seem·prove 뒤 형용사
+- **공식** seem, prove, become, remain, appear 뒤에는 형용사 (부사 아님)
+
+| 기출 | 문장 (핵심 부분) | 고친 모양 |
+|---|---|---|
+| 2023 B형 9번 | seems almost quaintly | quaint |
+| 2024 B형 9번 | proved ill-found | ill-founded |
+
+### 한 번 10. 짝을 맞추는 구조 (2023 A형)
+| 공식 | 기출 |
+|---|---|
+| as much due **to** A as **to** B | 9번 (as Christian ascetic objections → as to ~) |
+| its objective + 명사, its goal + to V | 12번 (its ultimate goal turned → to turn) |
+
+### 단국대와 겹치는 공식
+- 두 학교 모두 매년: **동사 자리와 분사, 능동·수동**
+- 두 학교 모두 나옴: 수일치, 전치사 + which, 도치(So ~, 부정어), 가정법, given
+- 가천대에만 많은 것: 통째로 외우는 표현(let alone, much less, not so much A as B), 연결어
+- 단국대에만 많은 것: 관계사 전반(who, which, what, all of which), to부정사와 -ing 구별, 시제

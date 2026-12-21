@@ -16,3 +16,20 @@ for b in range(21,41):
     perm={i:ob[b].index(oa[a][i]) for i in range(4)}
     note2=''.join(C[perm[C.index(ch)]] if ch in C else ch for ch in note)
     A.append((b,typ,perm[ans-1]+1,loc,sig,ev,note2))
+# ---- 1~20번: 같은 문장을 찾아 번호만 옮김
+import json
+from dka.a2026A import A2 as AA2
+def blocks(ex):
+    t=open('/home/claude/dk/%s_문제.raw.txt'%ex).read();t=t[:t.find('※ 다음 글을 읽고')];o={}
+    for m in re.finditer(r'(?m)^(\d{1,2})\. (.*(?:\n(?!\d{1,2}\. ).*){0,8})',t):
+        n=int(m.group(1))
+        if 1<=n<=20 and n not in o: o[n]=re.sub(r'[^a-z]','',re.sub(r'[①②③④]','',m.group(2)).lower())[:45]
+    return o
+ba,bb=blocks('2026_A형'),blocks('2026_B형');KB=json.load(open('/home/claude/dk/keys.json'))['2026_B형'];A2=[];miss=[]
+inv={v:k for k,v in bb.items()}
+for n,typ,ans,loc,sig,ev,note in AA2:
+    b=inv.get(ba.get(n))
+    if b is None: miss.append(n);continue
+    if (n<=10)!=(b<=10) or (11<=n<=15)!=(11<=b<=15): miss.append(n);continue
+    A2.append((b,typ,KB[b-1],loc,sig,ev,note))
+A2.sort();print('2026B 1-20 mapped',len(A2),'miss',miss,[(x[0],x[2]) for x in A2][:20])
