@@ -27,6 +27,11 @@ def ask(stem,typ):
     if re.search(r'least appropriate',s): return '밑줄 친 %s와 바꿔 쓰기에 가장 알맞지 않은 것은? (least = 가장 ~하지 않은)'%qq
     if re.search(r'refer to',s): return '밑줄 친 %s이(가) 가리키는 것은?'%qq
     if re.search(r'closest',s): return '밑줄 친 %s 뜻이 가장 가까운 것은?'%((uu+'와') if uu else '부분과')
+    if re.search(r'NOT appropriate',s): return '밑줄 친 (A)~(D) 중 문맥에 맞지 않게 쓰인 낱말은?'
+    if re.search(r'CANNOT be inferred',s): return '지문에서 추론할 수 없는 것은? (CANNOT)'
+    if re.search(r'tone',s): return '글쓴이의 어조를 가장 잘 나타낸 말은?'
+    if re.search(r'Why did the author mention',s): return '글쓴이가 %s을(를) 언급한 이유는?'%qq
+    if re.search(r'initial expectation',s): return '연구자들이 처음에 예상했을 내용으로 알맞은 것은?'
     if re.search(r'NOT',s): return '지문 내용과 맞지 않는 것은? (NOT true)'
     if re.search(r'(?i)\btrue\b',s): return '지문 내용과 맞는 것은?'
     if re.search(r'inferred',s): return '지문에서 추론할 수 있는 것은?'
