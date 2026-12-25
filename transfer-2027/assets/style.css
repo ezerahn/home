@@ -215,3 +215,8 @@ td .sub .pill.clash{font-size:11px}
 .pcols{display:flex;align-items:flex-start}.pcol{flex:1 1 0;min-width:0}
 @media(max-width:820px){.pcols{display:block}}
 .pna{font-weight:600;margin:3px 0 1px;color:var(--ink)}
+
+/* 시험일이 지난 학교: 회색 처리 (날짜가 지나면 자동) */
+#schTbl tr[data-past="1"] td,#schdTbl tr[data-past="1"] td{background:#f1f1ef;color:#8d8d88;box-shadow:none}
+#schTbl tr[data-past="1"] td a,#schTbl tr[data-past="1"] td b,#schdTbl tr[data-past="1"] td a,#schdTbl tr[data-past="1"] td b{color:#8d8d88}
+#schTbl tr[data-past="1"] td .pill,#schdTbl tr[data-past="1"] td .pill{background:#e4e4e1;color:#8d8d88}
