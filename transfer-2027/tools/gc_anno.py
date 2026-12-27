@@ -1,3 +1,4 @@
+import importlib
 import sys,re,json,subprocess,importlib,html
 sys.path.insert(0,'/home/claude/gen')
 import qtr
@@ -26,10 +27,13 @@ def build(mod):
         mm=re.fullmatch(r'(\d{1,2})\.',w[5])
         if mm and 1<=int(mm[1])<=40 and (w[1]<0.1 or 0.49<w[1]<0.56) and int(mm[1]) not in qpos and (int(mm[1])==1 or int(mm[1])-1 in qpos): qpos[int(mm[1])]=i
     assert len(qpos)==40,sorted(qpos)
+    try: MORE=importlib.import_module('gca.m'+mod[1:]).MORE
+    except ModuleNotFoundError: MORE={}
     Q={};M=[];bad=[]
     for n,typ,ans,loc,sig,ev,note in m.A:
         assert KEY[m.EX][n-1]==ans,(n,ans,KEY[m.EX][n-1])
         qi=qpos[n];Q[n]={'p':ws[qi][0],'c':int(ws[qi][1]>=0.49),'y':round(ws[qi][2]-0.004,4),'t':typ,'a':ans,'loc':loc,'note':note,'ask':qtr.ask(qtr.stem(ws,qi),typ)}
+        if n in MORE: Q[n]['more']=MORE[n]
         for kind,phs in (('s',sig),('e',ev)):
             for ph in phs:
                 toks=[x for x in (norm(x) for x in ph.split()) if x]

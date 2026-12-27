@@ -220,3 +220,7 @@ td .sub .pill.clash{font-size:11px}
 #schTbl tr[data-past="1"] td,#schdTbl tr[data-past="1"] td{background:#f1f1ef;color:#8d8d88;box-shadow:none}
 #schTbl tr[data-past="1"] td a,#schTbl tr[data-past="1"] td b,#schdTbl tr[data-past="1"] td a,#schdTbl tr[data-past="1"] td b{color:#8d8d88}
 #schTbl tr[data-past="1"] td .pill,#schdTbl tr[data-past="1"] td .pill{background:#e4e4e1;color:#8d8d88}
+
+/* 채점 후 자세한 설명 줄 */
+.pnm{margin-top:5px;padding-top:5px;border-top:1px dashed #e3dccf;font-size:12.5px;line-height:1.55;color:#3b3a36}
+.pnm b{color:#8a5a12;margin-right:2px}
