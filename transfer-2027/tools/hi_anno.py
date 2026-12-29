@@ -48,7 +48,7 @@ def build(only=None):
             subprocess.run(['pdftoppm','-r','110','-gray','-jpeg','-jpegopt','quality=60',S+key+'.pdf',d+'p'],check=True,stderr=subprocess.DEVNULL)
             for i,x in enumerate(sorted(f for f in os.listdir(d) if f.startswith('p-') or re.match(r'p-?\d+\.jpg',f)),1): os.rename(d+x,d+'p%02d.jpg'%i)
         npg=len([f for f in os.listdir(d) if f.endswith('.jpg')])
-        out.append({'id':pid,'label':label,'pages':npg,'key':''.join(str(a[2]) for a in sorted(m.A)),'note':'홍익대가 공개한 시험지를 쪽 그대로 넣었습니다. 학교가 정답표와 배점을 공개하지 않아 채점 기준은 직접 푼 답입니다(배점을 알 수 없어 맞은 개수만 셉니다). 직접 푼 답은 여섯 회 가운데 네 회가 ①~④ 정확히 10개씩이었고, 판단이 갈린 세 문제(2025학년도 17번, 2023학년도 16·35번)는 이 균형에 맞는 쪽을 답으로 했습니다. A형과 B형은 같은 문제를 순서만 바꾼 것이라 한 가지만 넣었습니다. 고른 답은 이 기기에 저장됩니다.'})
+        out.append({'id':pid,'label':label,'pages':npg,'key':''.join(str(a[2]) for a in sorted(m.A)),'pts':[2.5]*40,'note':'홍익대가 공개한 시험지를 쪽 그대로 넣었습니다. 학교가 정답표와 배점을 공개하지 않아 채점 기준은 직접 푼 답입니다(학교가 문항별 배점을 공개하지 않아, 점수는 40문제를 2.5점씩 똑같이 쳐서 100점 만점으로 환산한 것입니다. 실제 배점과 다를 수 있습니다). 직접 푼 답은 여섯 회 가운데 네 회가 ①~④ 정확히 10개씩이었고, 판단이 갈린 세 문제(2025학년도 17번, 2023학년도 16·35번)는 이 균형에 맞는 쪽을 답으로 했습니다. A형과 B형은 같은 문제를 순서만 바꾼 것이라 한 가지만 넣었습니다. 고른 답은 이 기기에 저장됩니다.'})
         if only and pid not in only: continue
         ws,ar=(words_ocr if key in SCAN else words_pdf)(S+key+'.pdf',*( [key] if key in SCAN else []));nw=[norm(w[5]) for w in ws];qpos={}
         for i,w in enumerate(ws):
