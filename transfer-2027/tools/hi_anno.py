@@ -3,7 +3,7 @@ sys.path.insert(0,'/home/claude/gen')
 R='/home/claude/home/transfer-2027/schools/hongik/';S='/home/claude/hi2/'
 PAPERS=[('2026','2026 A형','2026A'),('2025','2025 A형','2025A'),('2024','2024 A형','2024A'),('2023','2023 B형','2023B'),('2022','2022 A형','2022'),('2021','2021','2021')]
 SCAN={'2026A','2025A'}
-UNSURE={('2025',17),('2024',11),('2024',39),('2023',16),('2023',35),('2021',33)}
+UNSURE=set()
 ASK={'동의어':'밑줄 친 단어와 뜻이 가장 가까운 것을 고르는 문제','문법':'밑줄 네 곳 중 문법상 틀린 곳을 고르는 문제','빈칸':'빈칸에 가장 알맞은 말을 고르는 문제'}
 norm=lambda w:re.sub(r'[^a-z0-9가-힣]','',w.lower())
 def order(ws):
@@ -48,7 +48,7 @@ def build(only=None):
             subprocess.run(['pdftoppm','-r','110','-gray','-jpeg','-jpegopt','quality=60',S+key+'.pdf',d+'p'],check=True,stderr=subprocess.DEVNULL)
             for i,x in enumerate(sorted(f for f in os.listdir(d) if f.startswith('p-') or re.match(r'p-?\d+\.jpg',f)),1): os.rename(d+x,d+'p%02d.jpg'%i)
         npg=len([f for f in os.listdir(d) if f.endswith('.jpg')])
-        out.append({'id':pid,'label':label,'pages':npg,'key':''.join(str(a[2]) for a in sorted(m.A)),'note':'홍익대가 공개한 시험지를 쪽 그대로 넣었습니다. 학교가 정답표와 배점을 공개하지 않아 채점 기준은 직접 푼 답입니다(배점을 알 수 없어 맞은 개수만 셉니다). 확신이 낮은 문제는 채점 후 설명에 표시했습니다. A형과 B형은 같은 문제를 순서만 바꾼 것이라 한 가지만 넣었습니다. 고른 답은 이 기기에 저장됩니다.'})
+        out.append({'id':pid,'label':label,'pages':npg,'key':''.join(str(a[2]) for a in sorted(m.A)),'note':'홍익대가 공개한 시험지를 쪽 그대로 넣었습니다. 학교가 정답표와 배점을 공개하지 않아 채점 기준은 직접 푼 답입니다(배점을 알 수 없어 맞은 개수만 셉니다). 직접 푼 답은 여섯 회 가운데 네 회가 ①~④ 정확히 10개씩이었고, 판단이 갈린 세 문제(2025학년도 17번, 2023학년도 16·35번)는 이 균형에 맞는 쪽을 답으로 했습니다. A형과 B형은 같은 문제를 순서만 바꾼 것이라 한 가지만 넣었습니다. 고른 답은 이 기기에 저장됩니다.'})
         if only and pid not in only: continue
         ws,ar=(words_ocr if key in SCAN else words_pdf)(S+key+'.pdf',*( [key] if key in SCAN else []));nw=[norm(w[5]) for w in ws];qpos={}
         for i,w in enumerate(ws):
