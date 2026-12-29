@@ -64,8 +64,8 @@ def build(only=None):
             for kind,phs in (('s',sig),('e',ev)):
                 for ph in phs:
                     toks=[x for x in (norm(x) for x in ph.split()) if x]
-                    hits=[i for i in range(len(nw)-len(toks)+1) if all(nw[i+j]==toks[j] or (j==len(toks)-1 and nw[i+j].startswith(toks[j])) or (j==0 and nw[i+j].endswith(toks[j])) for j in range(len(toks)))]
-                    if n<29: hits=[h for h in hits if 0<=h-qi<160]
+                    hits=[i for i in range(len(nw)-len(toks)+1) if all(nw[i+j]==toks[j] or (j==len(toks)-1 and nw[i+j].startswith(toks[j])) or (j==0 and nw[i+j].endswith(toks[j])) or (len(toks[j])>=4 and (nw[i+j].endswith(toks[j]) or nw[i+j].startswith(toks[j]))) for j in range(len(toks)))]
+                    if n<29: hits=[h for h in hits if -15<=h-qi<160]
                     if not hits: bad.append((n,ph));continue
                     h=min(hits,key=lambda h:abs(h-qi));line=[]
                     for w in ws[h:h+len(toks)]:
