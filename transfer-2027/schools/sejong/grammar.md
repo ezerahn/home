@@ -37,7 +37,7 @@
 | 비교 대상 that of | 23-30, 25-24 | three times that of the sun / surpasses that of San Diego |
 | enough는 형용사 뒤 | 23-19, 24-24 | far enough away / stiff enough |
 | 상관 접속사 짝 | 24-19, 25-18, 26-18 | either ~ or / not only ~ but (also) |
-| 병렬: and·or 앞뒤는 같은 꼴 | 21-41, 22-33, 24-44 | to rein in, increases, and boost → increase / by injecting ~ or they spit → spitting |
+| 병렬: and·or 앞뒤는 같은 꼴 | 21-41, 22-33, 24-44 | allows ~, increases ~, and boost → boosts / by injecting ~ or they spit → spitting / Jagging and bumpy → Jagged |
 | 철자가 비슷한 말 | 25-35, 26-40 | thorough → through / Though → Through |
 | 관사 | 21-43, 22-40, 24-39 | an universal → a universal / A good health → Good health / handful of → a handful of |
 
