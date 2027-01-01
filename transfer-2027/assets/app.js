@@ -283,15 +283,15 @@ function paperMount(box,id,raw){
     const base='schools/'+id+'/papers/'+p.id+'/';
     if(!(key in anno)){anno[key]=null;fetch(base+'anno.json').then(r=>r.ok?r.json():null).then(j=>{anno[key]=j;if(j&&graded&&list[cur]===p)draw()}).catch(()=>{})}
     const an=anno[key];
-    let score=0,right=0,wrong=[];
-    if(graded)for(let i=0;i<n;i++){if(String(ans[i+1]||'')===p.key[i]){right++;score+=(p.pts?p.pts[i]:0)}else wrong.push(i+1)}
+    let score=0,right=0,wrong=[],miss=0;
+    if(graded)for(let i=0;i<n;i++){if(String(ans[i+1]||'')===p.key[i]){right++;score+=(p.pts?p.pts[i]:0)}else{wrong.push(i+1);if(ans[i+1]&&p.neg&&p.pts){score-=p.pts[i]*p.neg;miss++}}}
     box.innerHTML=`<div class="row noprint">${list.map((x,i)=>`<button class="chip" aria-pressed="${i===cur}" data-p="${i}">${esc(x.label)}</button>`).join('')}</div>
     <p class="muted noprint">${p.note?esc(p.note):'학교가 공개한 시험지를 쪽 그대로 넣었습니다. 오른쪽(휴대폰은 아래) 답안지에 답을 누르고 채점하면 학교 정답표로 채점합니다. 고른 답은 이 기기에 저장됩니다.'}</p>
     ${graded&&an?'<p class="plegend noprint"><span class="pk s">파란 밑줄</span> 읽다가 표시할 신호 · <span class="pk e">주황 표시</span> 정답 근거 · 독해 문제 위의 상자에 근거 위치와 이유가 나옵니다</p>':(graded&&an===null&&anno[key]!==undefined?'':'')}
     <div class="paper"><div class="ppages">${Array.from({length:p.pages},(_,i)=>pageHtml(p,base,i+1,graded?an:null,ans)).join('')}</div>
     <div class="psheet noprint"><div class="psh"><b>${esc(p.label)} 답안지</b><span class="qtimer" id="ptm">${t0?'⏱ '+fmt(elapsed):''}</span></div>
       <div class="row"><button class="chip" id="pstart">${t0?'시간 다시 재기':'시간 재기 시작'}</button><button class="chip" id="pgrade">${graded?'채점 닫기':'채점하기'}</button><button class="chip" id="pclear">답 지우기</button></div>
-      ${graded?`<div class="qsum fin"><b>${right} / ${n}문제</b>${p.pts?' · '+(Math.round(score*10)/10)+'점':''}${wrong.length?'<br>틀리거나 안 푼 번호: '+wrong.join(', '):''}</div>`:''}
+      ${graded?`<div class="qsum fin"><b>${right} / ${n}문제</b>${p.pts?' · '+(Math.round(score*100)/100)+'점':''}${p.neg?'<br><span class="muted">오답 '+miss+'개 감점 반영 · 안 푼 문제는 0점</span>':''}${wrong.length?'<br>틀리거나 안 푼 번호: '+wrong.join(', '):''}</div>`:''}
       <div class="pgrid">${Array.from({length:n},(_,i)=>{const q=i+1,a=String(ans[q]||''),k=p.key[i];
         return `<div class="prow${graded?(a===k?' ok':' no'):''}"><span class="pn">${q}</span>${Array.from({length:p.nc||4},(_,i)=>i+1).map(c=>`<button data-q="${q}" data-c="${c}" class="pb${a===String(c)?' on':''}${graded&&k===String(c)?' key':''}">${C[c-1]}</button>`).join('')}</div>`}).join('')}</div></div></div>`;
     box.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{cur=+b.dataset.p;graded=false;stop();t0=null;elapsed=0;draw()});
