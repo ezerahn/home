@@ -1,5 +1,35 @@
 15문항 63점, 문항당 4.2점으로 한 문제의 무게가 가장 큽니다.
 
+## 시그널 찾는 법 (2023~2026학년도 60문항에서 근거가 있던 자리)
+### 질문을 보면 어디를 읽을지 정해집니다
+| 질문에 이런 말이 있으면 | 지문에서 찾을 것 | 기출 |
+|---|---|---|
+| 고유 명사, 그림·기관 이름 | 그 이름이 나온 문장과 바로 다음 문장 | England's national strategy (26-54) / 그림 제목 (23-49) / Paul Crutzen (25-52) |
+| mainly, objective, strategy, alternative | 같은 뜻의 말: The bulk of, The objectives were, proposed | 26-49, 26-50, 25-52 |
+| Why, reason | because, since, due to, by -ing | because (26-59) / by reducing smog (25-51) |
+| How | by + -ing | by sometimes inserting a death's head (23-48) |
+| conclusion, conclude | 마지막 문단 마지막 문장 | 26-60 |
+| NOT true | 숫자·연도·고유 명사가 든 선지부터 지문과 대조 | 26-51, 25-48, 23-60 |
+| 밑줄 친 말의 뜻 | 밑줄 바로 다음 문장 | think for itself → R2 can figure out how to do it (25-54) |
+| it·They가 가리키는 것 | 바로 앞 문장의 명사. 뒤에 that절·to부정사가 있으면 가주어 | 24-56 |
+| 문장 넣기 | 넣을 문장의 This·them과 핵심어 | This yearning (24-60) / rebuild them (23-59) / Boys labored (26-52) |
+| 글의 목적, 주제 | 문단마다 첫 문장. 분량이 가장 많은 문단 | 24-59, 23-57, 26-53 |
+
+### 지문 안의 신호어
+- **Yet, But, However 뒤가 글쓴이의 주장** (26-48 Yet, it is just as true that ~). NOT 문제의 답도 But 뒤에서 나옵니다 (23-51 But don't trust every tern)
+- **While A, B**는 B가 요지 (25-50)
+- **인용문은 바로 앞 문장의 예시** (26-47 아인슈타인 인용 → 앞 문장 accumulated over centuries)
+- **콜론(:)과 줄표 뒤**는 풀이나 답 (25-52 an alternative: solar geoengineering)
+- **as ~ as, like**는 비유를 묻는 문제의 근거 (24-51)
+- **숫자는 바꿔서 나옵니다**: one in four → about 25% (26-56), 48곳 → 147곳 (26-51)
+- **정답 선지는 지문 낱말을 쉬운 말로 바꿉니다**: opaque → not transparent, a surge of → a large number of, antiquated → outdated
+
+### 시험장에서 쓰는 순서
+- 지문을 읽기 전에 그 지문의 질문 3~4개를 먼저 보고 고유 명사·핵심어에 동그라미
+- 지문을 읽다가 동그라미 친 말이 나오면 그 문장에서 바로 풉니다. 질문은 대체로 지문 순서대로 나옵니다
+- NOT true는 다른 문제를 풀며 확인된 선지를 지워 두고 마지막에 남은 것만 대조
+- 마지막 문장은 반드시 읽습니다. 결론·요지 문제의 근거였습니다 (26-60, 23-54)
+
 ## 유형별 문항 수 (Part V, 9개 시험 135문항)
 | 유형 | 2018 | 2019 | 2021 오전 | 2021 오후 | 2022 | 2023 | 2024 | 2025 | 2026 | 합계 |
 |---|---|---|---|---|---|---|---|---|---|---|

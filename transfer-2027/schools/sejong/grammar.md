@@ -1,4 +1,64 @@
-30문항 90점으로 배점이 가장 큽니다. 2023~2026학년도 네 회분 120문항을 문항별로 풀어 분류했습니다. 문항별 풀이와 외울 규칙은 **기출 시험지** 탭에서 채점하면 문제마다 나옵니다.
+30문항 90점으로 배점이 가장 큽니다. 맨 위 공식표는 2021~2026학년도 여섯 회분, 그 아래 유형 분석은 2023~2026학년도 네 회분 기준입니다. 문항별 풀이는 **기출 시험지** 탭에서 채점하면 나옵니다.
+
+## 필수 암기 공식 (2021~2026학년도 여섯 회분 문법 180문항 기준)
+괄호는 학년도-번호입니다. 2023~2026은 기출 시험지 탭에서 문항별 풀이를 볼 수 있고, 2021(오전 A형)·2022는 이 표를 만들려고 따로 풀었습니다. 정답은 모두 직접 푼 답입니다.
+
+### 1. 해마다 나온 것 (이것부터)
+| 공식 | 나온 문항 | 기출 표현 |
+|---|---|---|
+| 분사: 뒤에 목적어 있으면 -ing, 없고 by·in·to면 p.p. | 21-32, 22-39, 23-31·33·40·45, 24-38, 25-36·39, 26-33·43 | hugged → hugging / preserving → preserved / denting by → dented by / perceiving → perceived / prolonging → prolonged |
+| 수 일치: 주어를 찾아 동사에 맞춤 (of구·관계절·삽입구는 괄호) | 21-17, 22-42, 23-39, 24-41, 25-33·40, 26-38 | predispositions ~ is → are / methods ~ is → are / what matter → matters / What ~ are → is |
+| 품사: 동사 수식은 부사, 전치사·관사 뒤는 명사, be·look 뒤는 형용사 | 21-33, 22-36, 24-31·32·37·40, 25-43, 26-41·45 | more effective → effectively / looked differently → different / joint healthy → health / voluntary choose → voluntarily |
+| that과 what: 뒤가 완전하면 that, 비었으면 what | 22-19·32, 23-20, 24-43, 25-37 | assembled that was → what was / fear what they ~ it → that / wondered that → what |
+| 전치사 짝 | 21-27·34·37·42, 22-35, 23-32·34·35, 24-45, 25-38·44 | similar with → to / prefer ~ than → to / combine ~ into → with / regarded upon → regarded / Thanks ~ for → to |
+| 단수·복수 명사 | 21-36, 23-37·42·43, 24-35, 26-35 | an infinite number of thing → things / one of the few case → cases / one of the most critical thing → things |
+
+### 2. 두세 번 나온 것
+| 공식 | 나온 문항 | 기출 표현 |
+|---|---|---|
+| 제안·요구 동사(suggest, propose, request) + that + 주어 + 동사원형 | 21-25, 22-23, 25-28 | proposed that a delegation be sent / requested that there be / suggested that she sit down |
+| 부정어가 앞에 오면 동사 + 주어 | 21-19, 22-28, 26-39 | Never before have we had / at no time was the public in / Not only do people say |
+| fall-fell-fallen(떨어지다)과 fell-felled(베어 넘기다) | 21-45, 22-37 | Stocks felled → fell / temperature felled → fell |
+| 수동태가 안 되는 자동사 | 24-36, 26-42 (빈칸 21-29, 23-29, 25-22) | has been fallen → falling / has been emerged → has emerged / is due to expire / Consisting of / Things happen |
+| where·in which + 완전한 절 | 21-38, 22-17·27, 26-34 | which ~ visit him → where / in which he promised to / In a country where / platform that → where |
+| the 비교급, the 비교급 | 22-43, 23-17, 24-26 | the farther ~, the greatest → the greater / the more confident you'll be |
+| than이 있으면 비교급 | 21-44, 23-41 | a tough line than → tougher / important than → more important |
+| almost + all·any·every, 소유격 앞 | 23-16, 24-29, 26-24 | Almost all of the people / almost any building / almost your last chance |
+| 간접의문문은 의문사 + 주어 + 동사 | 23-22, 24-21·34, 25-25 | how accurate these illustrations are / what work-life balance should be |
+| no matter + 의문사 (+ 형용사) + 주어 + 동사, -ever | 21-21·30·35, 26-28 | no matter how necessary / no matter who they are / whatever and where → wherever |
+| 전치사 to + -ing | 23-23, 26-36 | accustomed to seeing / closer to understand → understanding |
+| be believed to have p.p. | 22-25, 23-45 | is believed to have been used / having believed → believed |
+| 대명사의 수 | 21-39, 22-31·41, 26-32 | For these looking → those / around them → it / their size → its |
+| 문두 분사구문 | 22-18, 23-29·33, 24-23, 25-29 | Placed in / Consisting of / Styled himself → Styling / When questioned / Surprised |
+| 동사가 둘이면 하나는 분사로 | 21-40, 22-30, 25-32·41 | technologies mean → meant / A new law banning ~ came / concerns → concerning / is popularized → popularized |
+| if 없는 가정법 도치 | 24-40(맞는 표현), 25-42 | had it not been for / she had not been → had she not been |
+| so ~ that | 24-20, 26-17 | so strong that nothing can escape it / so unstable that |
+| 수 표현 | 23-24, 25-26, 26-16·29 | seven hundred / thousands of applicants / hundreds of thousands of years |
+| 비교 대상 that of | 23-30, 25-24 | three times that of the sun / surpasses that of San Diego |
+| enough는 형용사 뒤 | 23-19, 24-24 | far enough away / stiff enough |
+| 상관 접속사 짝 | 24-19, 25-18, 26-18 | either ~ or / not only ~ but (also) |
+| 병렬: and·or 앞뒤는 같은 꼴 | 21-41, 22-33, 24-44 | to rein in, increases, and boost → increase / by injecting ~ or they spit → spitting |
+| 철자가 비슷한 말 | 25-35, 26-40 | thorough → through / Though → Through |
+| 관사 | 21-43, 22-40, 24-39 | an universal → a universal / A good health → Good health / handful of → a handful of |
+
+### 3. 한 번 나왔지만 공식 그대로 외우는 것
+- lie-lay-lain 눕다 / lay-laid-laid 눕히다: to lie her body → lay (26-31)
+- find-found 찾다 / found-founded 설립하다: founded in → found in (24-42)
+- withstand 견디다 / withhold 보류하다 (23-36)
+- used to + 원형(예전에 ~했다) / be used to + -ing(익숙하다): than they are used to → used to (22-38)
+- consider + -ing: considering to have → having (22-34)
+- as if + 가정법: as if they were (21-24) / wish + were, cannot help but + 원형 (26-20)
+- so + 대동사 + 주어: so does the experience (26-25) / as + 조동사 + 주어: as may cabbage (22-44)
+- 장소 부사구 + 동사 + 주어: In the park are more than 600 animals (22-26)
+- It is ~ for A to V: for a grown woman to find herself (21-23) / It didn't take long for A to V (23-25)
+- cause + 목적어 + to V (25-30), help + 목적어 + V (23-26), make + 목적어 + 형용사 (21-18, 24-24)
+- 전치사 + whom: whom → to whom (23-38) / whose + 명사 (25-45) / 쉼표 뒤 that 불가 (26-44)
+- 동격 that: Worries that (22-16), the conclusion that (24-30)
+- would rather not + 원형 (24-27), be entitled to V (22-24), Contrary to (26-23), Legend has it that (23-21)
+- ago는 과거 시제 (26-37), since는 현재완료 (24-36)
+
+### 4. 전치사 짝 모음 (기출에서 물은 것)
+similar to, prefer A to B, combine A with B, regard A as B, thanks to, fear of, at risk, in dire straits, awaken A to B, an accolade from, split A into B, answer to, impact on, confide in, revert to, extraneous to, contrary to
 
 ## Part III 빈칸에 알맞은 표현 (16–30번)
 선지 네 개가 같은 낱말을 순서만 바꿔 놓은 꼴이 대부분입니다. 새 규칙을 묻기보다 같은 규칙을 해마다 다시 냅니다.
