@@ -59,4 +59,32 @@
 - **불일치의 오답 선지는 한 단어만 바꿈.** boarding → day, "little is known" → proved. 선지의 명사·동사를 하나하나 지문과 대조
 - 빈칸은 한 단어·연결어·절 단위가 섞여 나옴. 2025년에는 "빈칸에 알맞지 않은 단어"를 고르는 문제도 있었음
 
-근거 위치는 2026학년도 한 해를 중심으로 본 것이라 경향으로만 보세요.
+## 2023~2026 네 회분 60문항 다시 분류 (문항별 풀이 기준)
+| 유형 | 문항 | 근거를 찾는 곳 |
+|---|---|---|
+| 일치·불일치 (true / NOT true) | 15 | 선지마다 지문 위치가 다름. 숫자·고유 명사·연도가 있는 선지부터 대조 |
+| 의문사로 묻는 세부 질문 (What, Why, How) | 15 | 질문의 핵심어가 지문에 그대로 있음. 그 문장 하나가 근거 |
+| 빈칸 | 11 | 빈칸 문장 안의 연결어(In contrast to, As a result, because, Which is why)와 바로 앞뒤 문장 |
+| 주제·요지·목적·글쓴이·어조 | 8 | 문단별 한 줄 요약. 분량이 가장 많은 문단이 목적 |
+| 낱말 뜻·밑줄 뜻·it이 가리키는 것 | 6 | 밑줄 바로 다음 문장이 풀이 |
+| 문장 삽입 | 3 | 넣을 문장의 This / them 같은 지시어와 '일반 → 예시', '분해 → 조립' 순서 |
+| 추론 | 2 | 지문의 두 문장을 이은 것이 정답 |
+
+### 오답이 만들어진 방식 (네 회분에서 반복된 것)
+- **낱말 하나 바꾸기**: boarding → day (2026-51), between → below (2025-48), land → horizon (2023-52), dual-mode → dual-motor (2024-59)
+- **연도 바꿔 붙이기**: 개발 시작 1996 / 첫 제작 2000 (2025-56), 수출 1500년대 / 경기 1871 (2023-60)
+- **원인과 결과 바꾸기**: 외로움의 결과를 원인으로 (2026-54), 숨이 동굴을 해침 ↔ 동굴이 숨을 해침 (2024-55)
+- **지문 낱말을 다른 주어에 붙이기**: 조종자의 headset을 로봇에 (2025-55), 저택을 그림의 소재로 (2024-54)
+- **방향 뒤집기**: increase ↔ decrease (2025-49), easier to meet → higher standards (2024-57), 알려진 바 없다 → 입증되었다 (2026-56)
+
+### 정답 선지의 바꿔 쓰기
+- opaque → not transparent, a surge of lawsuits → a large number of lawsuits (2026)
+- one in four → about 25%, Following the U.K.'s lead is Japan → Japan was not the first (2026)
+- antiquated → outdated, update → modernized (2023)
+- a death's head → the image of death (2023)
+- allergenic particles, asthma → air pollution, respiratory issues (2024)
+
+### 시간 배분
+- 지문 4개, 15문항. 2026학년도 마지막 지문은 여섯 문단으로 가장 길었음
+- 질문을 먼저 읽고 핵심어에 표시한 뒤 지문을 읽기. 질문은 대체로 지문 순서대로 나옴
+- NOT true 문제는 선지 넷을 모두 확인해야 해서 가장 오래 걸림. 다른 문제를 풀며 확인된 선지는 바로 지우기
