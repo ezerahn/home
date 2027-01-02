@@ -242,3 +242,6 @@ td .sub .pill.clash{font-size:11px}
 #schTbl td .sub{max-width:none;flex-basis:100%;padding-left:84px;font-size:12.5px}
 #schTbl td:nth-child(3){margin-top:4px;padding-top:8px!important;border-top:1px dashed var(--line)!important}
 }
+
+#schSort .chip{font-size:13px;padding:4px 12px;border-radius:8px}
+#schSort .chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
